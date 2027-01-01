@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Rich } from "@/components/rich";
-import { PageTitle, Shell } from "@/components/shell";
+import { PageTitle, Shell, Neighbors, type Step } from "@/components/shell";
 import { load } from "@/lib/load";
 
 type Claim = {
@@ -20,9 +20,10 @@ type Claim = {
 export const Route = createFileRoute("/desk/$id")({
   loader: async ({ params }) => {
     const claims = await load<Claim[]>("claims.json");
-    const claim = claims.find((item) => item.id === params.id);
-    if (!claim) throw new Error(`No answer ${params.id}`);
-    return claim;
+    const index = claims.findIndex((item) => item.id === params.id);
+    if (index < 0) throw new Error(`No answer ${params.id}`);
+    const step = (item?: Claim): Step | null => (item ? { id: item.id, title: item.title } : null);
+    return { claim: claims[index], prev: step(claims[index - 1]), next: step(claims[index + 1]) };
   },
   component: ClaimPage,
 });
@@ -40,7 +41,7 @@ function Block({ label, text, tone = "paper" }: { label: string; text: string; t
 }
 
 function ClaimPage() {
-  const claim = Route.useLoaderData();
+  const { claim, prev, next } = Route.useLoaderData();
   return (
     <Shell>
       <Link to="/desk" className="mb-6 inline-block text-sm italic text-gold">
@@ -68,6 +69,7 @@ function ClaimPage() {
           </ul>
         </section>
       ) : null}
+      <Neighbors kind="desk" prev={prev} next={next} />
     </Shell>
   );
 }

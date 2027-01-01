@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Rich } from "@/components/rich";
-import { PageTitle, Shell } from "@/components/shell";
+import { PageTitle, Shell, Neighbors, type Step } from "@/components/shell";
 import { load } from "@/lib/load";
 
 type Field = { key: string; value: string };
@@ -20,9 +20,10 @@ const KEY = "hbok-clear";
 export const Route = createFileRoute("/learn/$id")({
   loader: async ({ params }) => {
     const lessons = await load<Lesson[]>("lessons.json");
-    const lesson = lessons.find((item) => item.id === params.id);
-    if (!lesson) throw new Error(`No lesson ${params.id}`);
-    return lesson;
+    const index = lessons.findIndex((item) => item.id === params.id);
+    if (index < 0) throw new Error(`No lesson ${params.id}`);
+    const step = (item?: Lesson): Step | null => (item ? { id: item.id, title: item.title } : null);
+    return { lesson: lessons[index], prev: step(lessons[index - 1]), next: step(lessons[index + 1]) };
   },
   component: LessonPage,
 });
@@ -38,7 +39,7 @@ function readClear(): string[] {
 }
 
 function LessonPage() {
-  const lesson = Route.useLoaderData();
+  const { lesson, prev, next } = Route.useLoaderData();
   const [clear, setClear] = useState(false);
 
   useEffect(() => {
@@ -107,6 +108,7 @@ function LessonPage() {
         </button>
       </div>
       <p className="mt-3 text-sm text-dim">Your word decides when it comes back. There is no grade.</p>
+      <Neighbors kind="learn" prev={prev} next={next} />
     </Shell>
   );
 }

@@ -15,13 +15,14 @@ function Land() {
   const links = Route.useLoaderData();
   const [q, setQ] = useState("");
   const [plane, setPlane] = useState<"all" | "L" | "N">("all");
+  const [limit, setLimit] = useState(40);
   const query = q.trim().toLowerCase();
-  const shown = useMemo(() => {
+  const pool = useMemo(() => {
     return links
       .filter((link) => (plane === "all" ? true : link.id.startsWith(plane)))
-      .filter((link) => !query || `${link.id} ${link.text}`.toLowerCase().includes(query))
-      .slice(0, 40);
+      .filter((link) => !query || `${link.id} ${link.text}`.toLowerCase().includes(query));
   }, [links, plane, query]);
+  const shown = pool.slice(0, limit);
 
   return (
     <Shell wide>
@@ -52,15 +53,27 @@ function Land() {
           <button
             key={id}
             type="button"
-            onClick={() => setPlane(id)}
+            onClick={() => {
+              setPlane(id);
+              setLimit(40);
+            }}
             className={`min-h-11 border px-3 font-serif ${plane === id ? "border-gold text-gold" : "border-line text-dim"}`}
           >
             {label}
           </button>
         ))}
       </div>
-      <SearchBox value={q} onChange={setQ} label="A book, a verse, or a word" />
-      <p className="mb-3 text-sm text-luck">Luck sits beside every list in the book. This view hides the pairs below the cut.</p>
+      <SearchBox
+        value={q}
+        onChange={(value) => {
+          setQ(value);
+          setLimit(40);
+        }}
+        label="A book, a verse, or a word"
+      />
+      <p className="mb-3 text-sm text-luck">
+        {shown.length} of {pool.length} written in the book. Luck sits beside every score there. A pair that is missing is not called empty.
+      </p>
       <ol>
         {shown.map((link) => (
           <li key={link.id} className="border-t border-line py-4">
@@ -71,6 +84,15 @@ function Land() {
           </li>
         ))}
       </ol>
+      {shown.length < pool.length ? (
+        <button
+          type="button"
+          className="mt-6 min-h-12 w-full border border-line font-serif text-lg"
+          onClick={() => setLimit((n) => n + 40)}
+        >
+          Further
+        </button>
+      ) : null}
       {shown.length === 0 ? <p className="text-dim">No link in this cut matches.</p> : null}
     </Shell>
   );

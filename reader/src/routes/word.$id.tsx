@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Rich } from "@/components/rich";
-import { PageTitle, Shell } from "@/components/shell";
+import { PageTitle, Shell, Neighbors, type Step } from "@/components/shell";
 import { load } from "@/lib/load";
 
 type Word = {
@@ -40,15 +40,16 @@ const ORDER: Array<[keyof Word, string]> = [
 export const Route = createFileRoute("/word/$id")({
   loader: async ({ params }) => {
     const words = await load<Word[]>("words.json");
-    const word = words.find((item) => item.id === params.id);
-    if (!word) throw new Error(`No word ${params.id}`);
-    return word;
+    const index = words.findIndex((item) => item.id === params.id);
+    if (index < 0) throw new Error(`No word ${params.id}`);
+    const step = (item?: Word): Step | null => (item ? { id: item.id, title: item.title } : null);
+    return { word: words[index], prev: step(words[index - 1]), next: step(words[index + 1]) };
   },
   component: WordPage,
 });
 
 function WordPage() {
-  const word = Route.useLoaderData();
+  const { word, prev, next } = Route.useLoaderData();
   return (
     <Shell>
       <Link to="/word" className="mb-6 inline-block text-sm italic text-gold">
@@ -68,6 +69,7 @@ function WordPage() {
           </section>
         );
       })}
+      <Neighbors kind="word" prev={prev} next={next} />
     </Shell>
   );
 }

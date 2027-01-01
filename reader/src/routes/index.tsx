@@ -40,14 +40,17 @@ function Home() {
           וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ
         </p>
         <p className="mt-2 text-dim">And God divided the light from the darkness. Genesis 1:4</p>
-        <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-line pt-6 sm:grid-cols-4">
-          {[
-            ["55", "lessons"],
-            ["355", "answers"],
-            ["800", "words"],
-            ["314", "atoms"],
-          ].map(([n, label]) => (
-            <div key={label}>
+        <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-line pt-6">
+          {(
+            [
+              ["461,339", "words"],
+              ["55", "lessons"],
+              ["355", "answers"],
+              ["314", "build atoms"],
+              ["1,729", "word and chapter pages"],
+            ] as const
+          ).map(([n, label], index) => (
+            <div key={label} className={index === 4 ? "col-span-2" : undefined}>
               <dt className="font-serif text-3xl text-gold">{n}</dt>
               <dd className="text-sm text-dim">{label}</dd>
             </div>

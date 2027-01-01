@@ -79,3 +79,64 @@ export function SearchBox({
     </label>
   );
 }
+
+export type Step = { id: string; title: string };
+
+export function Neighbors({
+  kind,
+  prev,
+  next,
+}: {
+  kind: "learn" | "word" | "desk";
+  prev: Step | null;
+  next: Step | null;
+}) {
+  if (!prev && !next) return null;
+  return (
+    <nav className="mt-12 grid grid-cols-2 gap-3 border-t border-line pt-6" aria-label="Nearby">
+      {prev ? <StepLink kind={kind} step={prev} label="Before" align="left" /> : <span />}
+      {next ? <StepLink kind={kind} step={next} label="Next" align="right" /> : null}
+    </nav>
+  );
+}
+
+function StepLink({
+  kind,
+  step,
+  label,
+  align,
+}: {
+  kind: "learn" | "word" | "desk";
+  step: Step;
+  label: string;
+  align: "left" | "right";
+}) {
+  const className = `flex min-h-16 flex-col justify-center border border-line px-3 py-3 ${align === "right" ? "text-right" : ""}`;
+  const body = (
+    <>
+      <span className="text-sm italic text-dim">{label}</span>
+      <span className="mt-1 line-clamp-2 font-serif text-lg leading-snug text-paper">
+        <Rich text={step.title} />
+      </span>
+    </>
+  );
+  if (kind === "learn") {
+    return (
+      <Link to="/learn/$id" params={{ id: step.id }} className={className}>
+        {body}
+      </Link>
+    );
+  }
+  if (kind === "word") {
+    return (
+      <Link to="/word/$id" params={{ id: step.id }} className={className}>
+        {body}
+      </Link>
+    );
+  }
+  return (
+    <Link to="/desk/$id" params={{ id: step.id }} className={className}>
+      {body}
+    </Link>
+  );
+}
