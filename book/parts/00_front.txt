@@ -29,7 +29,7 @@ ARGUED: marked as argued, with the sides named
 NOT KNOWN: said so
 ## Signs
 H AND A NUMBER: a Hebrew word in Strong's list of 1890. G and a number: a Greek one
-W-0001: a word page, 1 being the commonest. LES: a lesson. CON: a contrast pair. L and N: links inside the Hebrew Bible, and from it to the New Testament. B: a bridge
+W AND A NUMBER: a word page, 1 being the commonest. LES: a lesson. CON: a contrast pair. L and N: links inside the Hebrew Bible, and from it to the New Testament. BR: a bridge. GR: a graded verse. One or two letters and a number in the build part: an atom
 SOUND: plain English letters, in the modern Israeli way. ch as in loch. Nobody knows exactly how King David spoke
 VERSE NUMBERS: the Hebrew ones, with the English ones beside them when they differ
 KJV: the King James Version, used because it is free for all and people know it. That is not a claim that it is the best

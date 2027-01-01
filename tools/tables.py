@@ -44,7 +44,7 @@ def look_alikes(top=300):
                             seen.add((min(n, x, key=rank().get), max(n, x, key=rank().get), " against ".join(sorted((c, d)))))
     for a, b, why in sorted(seen, key=lambda s: (rank()[s[1]], rank()[s[0]], s[2]))[:top]:
         out.append(f"- {tag(a)} and {tag(b)}; differ by {why}")
-    return out
+    return list(dict.fromkeys(out))
 
 
 def nested(seq, mirrored):

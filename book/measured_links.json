@@ -1,7 +1,7 @@
 {
  "bridge": {
   "random_pairs": 600,
-  "bridged_by_luck": 11,
+  "bridged_by_luck": 9,
   "floor_bits": 24.0
  },
  "deep_mirrors": {
@@ -13,36 +13,6 @@
   "shuffled": 236
  },
  "sources": {
-  "Heb": {
-   "links": 79,
-   "verses_reached": 16.2,
-   "top": [
-    [
-     "Lev",
-     21
-    ],
-    [
-     "Ps",
-     17
-    ],
-    [
-     "Num",
-     7
-    ],
-    [
-     "Isa",
-     5
-    ],
-    [
-     "2Chr",
-     5
-    ],
-    [
-     "Prov",
-     3
-    ]
-   ]
-  },
   "Jude": {
    "links": 4,
    "verses_reached": 16.0,
@@ -61,21 +31,51 @@
     ]
    ]
   },
-  "Rev": {
-   "links": 215,
-   "verses_reached": 14.6,
+  "Heb": {
+   "links": 77,
+   "verses_reached": 15.5,
    "top": [
     [
-     "Ezek",
-     26
+     "Lev",
+     21
     ],
+    [
+     "Ps",
+     17
+    ],
+    [
+     "Num",
+     7
+    ],
+    [
+     "2Chr",
+     5
+    ],
+    [
+     "Isa",
+     4
+    ],
+    [
+     "Prov",
+     3
+    ]
+   ]
+  },
+  "Rev": {
+   "links": 213,
+   "verses_reached": 14.3,
+   "top": [
     [
      "2Chr",
      26
     ],
     [
+     "Ezek",
+     25
+    ],
+    [
      "Deut",
-     15
+     14
     ],
     [
      "Isa",
@@ -182,7 +182,7 @@
    ]
   },
   "Rom": {
-   "links": 35,
+   "links": 34,
    "verses_reached": 6.0,
    "top": [
     [
@@ -242,8 +242,8 @@
    ]
   },
   "Acts": {
-   "links": 71,
-   "verses_reached": 4.6,
+   "links": 70,
+   "verses_reached": 4.5,
    "top": [
     [
      "Ps",
@@ -255,7 +255,7 @@
     ],
     [
      "Isa",
-     7
+     8
     ],
     [
      "Gen",
@@ -268,6 +268,36 @@
     [
      "Josh",
      4
+    ]
+   ]
+  },
+  "Gal": {
+   "links": 9,
+   "verses_reached": 4.0,
+   "top": [
+    [
+     "Isa",
+     2
+    ],
+    [
+     "Ps",
+     1
+    ],
+    [
+     "1Sam",
+     1
+    ],
+    [
+     "Gen",
+     1
+    ],
+    [
+     "Jonah",
+     1
+    ],
+    [
+     "Hag",
+     1
     ]
    ]
   },
@@ -306,11 +336,11 @@
      7
     ],
     [
-     "Gen",
+     "Ps",
      3
     ],
     [
-     "Ps",
+     "Gen",
      3
     ],
     [
@@ -357,36 +387,6 @@
     ]
    ]
   },
-  "Gal": {
-   "links": 8,
-   "verses_reached": 3.4,
-   "top": [
-    [
-     "Isa",
-     2
-    ],
-    [
-     "Ps",
-     1
-    ],
-    [
-     "1Sam",
-     1
-    ],
-    [
-     "Gen",
-     1
-    ],
-    [
-     "Jonah",
-     1
-    ],
-    [
-     "Job",
-     1
-    ]
-   ]
-  },
   "Col": {
    "links": 3,
    "verses_reached": 3.2,
@@ -406,8 +406,8 @@
    ]
   },
   "Luke": {
-   "links": 62,
-   "verses_reached": 2.9,
+   "links": 61,
+   "verses_reached": 2.8,
    "top": [
     [
      "Lev",
@@ -461,50 +461,6 @@
     ]
    ]
   },
-  "1Cor": {
-   "links": 23,
-   "verses_reached": 2.1,
-   "top": [
-    [
-     "Isa",
-     5
-    ],
-    [
-     "1Kgs",
-     4
-    ],
-    [
-     "Jer",
-     3
-    ],
-    [
-     "Deut",
-     2
-    ],
-    [
-     "Exod",
-     1
-    ],
-    [
-     "Eccl",
-     1
-    ]
-   ]
-  },
-  "1John": {
-   "links": 2,
-   "verses_reached": 1.9,
-   "top": [
-    [
-     "Deut",
-     1
-    ],
-    [
-     "Ezra",
-     1
-    ]
-   ]
-  },
   "1Tim": {
    "links": 3,
    "verses_reached": 1.8,
@@ -524,8 +480,8 @@
    ]
   },
   "John": {
-   "links": 20,
-   "verses_reached": 1.7,
+   "links": 19,
+   "verses_reached": 1.6,
    "top": [
     [
      "Jer",
@@ -540,16 +496,16 @@
      3
     ],
     [
-     "Ps",
-     2
-    ],
-    [
      "Joel",
      2
     ],
     [
      "Judg",
      2
+    ],
+    [
+     "Ps",
+     1
     ]
    ]
   },
@@ -582,31 +538,71 @@
      1
     ]
    ]
+  },
+  "1Cor": {
+   "links": 18,
+   "verses_reached": 1.1,
+   "top": [
+    [
+     "1Kgs",
+     4
+    ],
+    [
+     "Jer",
+     3
+    ],
+    [
+     "Isa",
+     2
+    ],
+    [
+     "Deut",
+     2
+    ],
+    [
+     "Exod",
+     1
+    ],
+    [
+     "Eccl",
+     1
+    ]
+   ]
+  },
+  "1John": {
+   "links": 1,
+   "verses_reached": 1.0,
+   "top": [
+    [
+     "Deut",
+     1
+    ]
+   ]
   }
  },
  "across": {
   "35": {
-   "real": 4247,
-   "shuffled": 866.0
+   "real": 4117,
+   "shuffled": 867.3
   },
   "40": {
-   "real": 1438,
-   "shuffled": 150.3
+   "real": 1374,
+   "shuffled": 140.3
   },
   "45": {
-   "real": 735,
-   "shuffled": 34.7
+   "real": 722,
+   "shuffled": 32.0
   },
   "50": {
-   "real": 446,
-   "shuffled": 6.0
+   "real": 440,
+   "shuffled": 5.0
   },
   "60": {
-   "real": 140,
-   "shuffled": 1.0
+   "real": 137,
+   "shuffled": 0.3
   },
   "70": {
-   "real": 60,
+   "real": 56,
    "shuffled": 0.0
   }
  }

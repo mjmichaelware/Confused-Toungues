@@ -51,7 +51,7 @@ def render():
          "HOW TO USE: read the Hebrew aloud, then the sound line, then guess, then look at the English"]
     for k, (ref, new, ws) in enumerate(got, 1):
         er = english_ref(ref)
-        o += [f"#### V-{k:03d} {title(ref)}" + (f", {title(er)} in English Bibles" if er != ref else ""),
+        o += [f"#### GR-{k:03d} {title(ref)}" + (f", {title(er)} in English Bibles" if er != ref else ""),
               "READ: " + strip_accents(" ".join(w.text.replace("/", "") for w in ws)), "SOUND: " + " ".join(say_word(w) for w in ws),
               "NEW: " + ("; ".join(f"{wid(n)} {tag(n)}" for n in new) or "nothing"), "KJV: " + kjv()[er]]
     return o

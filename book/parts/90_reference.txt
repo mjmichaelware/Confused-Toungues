@@ -19,6 +19,8 @@ MADE BY RULE: tested by hand on a few dozen words. Rare vowel patterns can come 
 THE COMMONEST 330 WORDS: written by hand. The rest take the source's commonest study gloss, which can be odd out of its verse
 #### Greek partners
 ALIGNED BY OTHERS: the Greek behind a Hebrew word comes from one open data set. About one content word in seven has no partner there. Forms with no number were matched by their endings; on forms whose answer is known, that rule was right 98 times in 100 when it spoke
+#### Links inside Aramaic
+LEFT OUT: the 268 Aramaic verses of Daniel, Ezra and Jeremiah 10:11 have no Hebrew links here. They need a score of their own
 #### Mirrors across chapters
 NO FAIR CHANCE TEST YET: atom K-27. Until then nothing is claimed
 #### Hard verses

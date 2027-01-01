@@ -1,8 +1,8 @@
 @ K | Links, chance and bridges | src/link
-K-01 | VerseSets | sets.py | 60 | S-020 S-019 | A link is proved by words, each counted once a verse | Make a set of lemma numbers per verse, names out | Leaving names in joins every list of kings | Genesis 1:1 has 4 members
+K-01 | VerseSets | sets.py | 60 | S-020 S-019 | A link is proved by words, each counted once a verse | Make a set of lemma numbers per verse, names out, and the 268 Aramaic verses left empty | Aramaic words are rare only because the book is Hebrew; left in, they made a quarter of the strongest links | Genesis 1:1 has 4 members
 K-02 | Postings | sets.py | 30 | K-01 | Looking up verses by word is faster than comparing verses | For each word, a sorted list of verses | Hold numbers and not strings or the phone runs out of memory | 60-verse words stop at 60
 K-03 | WordBits | score.py | 40 | K-02 | Rarer shared words say more | 2 log2( n / df ) | A word in one verse only can never link | 3 verses give 25.8 bits
-K-04 | PairScorer | score.py | 90 | K-03 | Only pairs that share a telling word need work | For each word list its pairs, add bits by pair | Trying all 269 million pairs takes hours | 18,505 pairs share two or more
+K-04 | PairScorer | score.py | 90 | K-03 | Only pairs that share a telling word need work | For each word list its pairs, add bits by pair | Trying all 269 million pairs takes hours | {m:links.no_names.real.1} pairs share two or more
 K-05 | Shuffler | chance.py | 80 | K-01 | The ground that links stand on | Deal words again inside each book, sizes kept | Dealing a word twice to one verse shrinks the set | word counts same before and after
 K-06 | ChanceTable | chance.py | 70 | K-04 K-05 | One shuffle is an anecdote | 20 shuffles with fixed seeds; low, mean, high | Running all in memory at once | ranges match this book
 K-07 | OddsLabel | chance.py | 40 | K-06 | People need it in words | Shuffled over real at the cut, as about one in so many | Zero in 20 runs is not never; say fewer than one in | every list carries a label

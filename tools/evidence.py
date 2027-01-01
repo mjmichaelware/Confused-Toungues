@@ -1,7 +1,7 @@
 """Everything the book says about one word: uses, places, forms, and how the Greek and English carry it."""
 import collections, functools, re
 import xml.etree.ElementTree as ET
-from corpus import DATA, LEX, bare, macula, parts, strip_accents, strongs, verses
+from corpus import DATA, LEX, bare, macula, one_number, parts, strip_accents, strongs, verses
 from texts import NT, greek, TITLE
 from translation import plain, GREEK_SMALL
 
@@ -61,10 +61,11 @@ def greek_words():
 
 
 @functools.cache
-def greek_verse_sets():
+def greek_verse_sets(exact=False):
+    """Verse -> Greek numbers. Exact keeps you-one and you-many apart; otherwise each dictionary word has one number."""
     out = collections.defaultdict(set)
     for g in greek():
-        out[g.ref].add(g.n)
+        out[g.ref].add(g.n if exact else int(one_number().get(str(g.n), g.n)))
     return out
 
 
@@ -108,7 +109,7 @@ def other_greek(n):
     """(share of matched places with an unnumbered partner, its commonest written forms)"""
     c = C(r["greek"].lower() for r in _rows(n) if not r["gs"] and bare(r["greek"]))
     t = sum(c.values()) + sum(k for g, k in _links()[0][n].items() if str(g) not in GREEK_SMALL or n in SMALL_OK)
-    return round(100 * sum(c.values()) / t) if t else 0, [f for f, _ in c.most_common(2)]
+    return round(100 * sum(c.values()) / t) if t else 0, [f for f, _ in c.most_common() if f.isalpha()][:2]
 
 
 @functools.cache
@@ -164,12 +165,12 @@ def count(code):
 
 def has(code, ref):
     n = int(code[1:])
-    return n in (greek_verse_sets() if ref.split(".")[0] in NT else verse_sets())[ref]
+    return n in (greek_verse_sets(True) if ref.split(".")[0] in NT else verse_sets())[ref]
 
 
 def both(codes, book=None):
     """Verses holding every one of these words."""
-    side = greek_verse_sets() if codes[0][0] == "G" else verse_sets()
+    side = greek_verse_sets(True) if codes[0][0] == "G" else verse_sets()
     ns = {int(c[1:]) for c in codes}
     return [r for r, s in side.items() if ns <= s and (not book or r.startswith(book + "."))]
 

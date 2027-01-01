@@ -26,7 +26,7 @@ WHY IT MATTERS: {f:אֶחָד} is one, {f:אַחֵר} is other. The last letter 
 DONE WHEN: you can sort ten mixed ד and ר without a slip
 #### LES-04 The rest of the alphabet
 NEEDS: LES-03
-TABLE: {letters}
+{letters}
 SAME SOUND: ט and ת are both t. כ without a dot and ח are both the loch sound. ס and שׂ are both s. ק and כּ are both k. א and ע are both silent today. Long ago each was its own sound, which is why the spelling keeps them apart
 CONTRAST: {f:עַם} is a people and {f:עִם} is with; {f:אִם} is if. In speech the last two are now the same and only the eye can tell
 DONE WHEN: you can write all 22 from memory, once, in order
@@ -39,7 +39,16 @@ CONTRAST: ם is a closed box and ס is a round one. The box only comes at the en
 DONE WHEN: you can spot every word ending in Genesis 1:1 that uses an end shape
 #### LES-06 The vowels
 NEEDS: LES-04
-A: ַ and ָ . E: ֶ and ֵ . I: ִ . O: ֹ above. U: ֻ or וּ
+| Mark, on ב | Name | Sound | As in |
+| בַ | patach | a | father |
+| בָ | qamats | a, sometimes o | father |
+| בֶ | segol | e | bed |
+| בֵ | tsere | e, or ay | bed, they |
+| בִ | chiriq | i, or ee | machine |
+| בֹ | cholam | o | more |
+| בֻ | qubbuts | u | rule |
+| בוּ | shureq | u | rule |
+| בְ | sheva | a quick e, or nothing | the first e in believe |
 HELPERS: ו and י can stop being consonants and carry a long vowel: וֹ is o, וּ is u, and י after an i or e is silent. {f:טוֹב} good. {f:רוּחַ} wind, breath, spirit. {f:עִיר} town
 CONTRAST: in {f:דָּוִד} the vav is a consonant, v. In {f:יוֹם} day it is only an o
 WHO WROTE THEM: families of scribes at Tiberias, between about 600 and 900 AD, to hold on to a reading they already knew by heart
@@ -246,7 +255,7 @@ CONTRAST: {f:וַיַּרְא} and he saw, {f:וַיִּירָא} and he was afr
 DONE WHEN: you can name the verb behind {f:וַיְהִי}, {f:וַיַּעַל} and {f:וַיֵּשְׁתְּ}
 #### LES-40 Ten verbs carry the Bible
 NEEDS: LES-39
-TABLE: {topverbs}
+{topverbs}
 DO THIS: learn their story forms first. They open a great share of all verses
 DONE WHEN: you can read Genesis 1:3 to 1:5 and name every verb
 ## Sentences

@@ -1,7 +1,7 @@
 """Verse links: inside the Hebrew Bible by shared rare Hebrew words, and across to the New Testament by shared Greek words."""
 import collections, functools, math, random
 import numpy as np
-from corpus import BOOKS, NAMES, crossrefs, macula, strongs, verses
+from corpus import BOOKS, NAMES, crossrefs, macula, strongs, verses, one_number
 from evidence import greek_form, greek_words
 from linking import names, score, sets, weight
 from texts import NT, NT_NAMES, english_ref, greek, title, verse_text, TITLE
@@ -54,8 +54,9 @@ def greek_sides():
         if r["gs"] and r["gs"] not in GREEK_SMALL | NUMERALS and not r["morph"].startswith("Np"):
             old[r["ref"]].add(int(r["gs"]))
     for g in greek():
-        if str(g.n) not in GREEK_SMALL | NUMERALS and not g.lemma[:1].isupper():
-            new[g.ref].add(g.n)
+        n = one_number().get(str(g.n), str(g.n))
+        if n not in GREEK_SMALL | NUMERALS and not g.lemma[:1].isupper():
+            new[g.ref].add(int(n))
     return old, new
 
 

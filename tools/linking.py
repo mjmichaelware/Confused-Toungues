@@ -21,9 +21,13 @@ def names():
 
 @functools.cache
 def sets(with_names=False):
-    """Each verse as a set of lemma numbers."""
+    """Each verse as a set of lemma numbers. Aramaic verses are empty: their words are rare only because the book is Hebrew."""
     skip = set() if with_names else names()
-    return [set(c) - skip for c in contents()]
+    return [set() if aramaic(ws) else set(c) - skip for c, (_, ws) in zip(contents(), verses())]
+
+
+def aramaic(ws):
+    return sum(w.morph[:1] == "A" for w in ws) * 2 > len(ws)
 
 
 def postings(ss):

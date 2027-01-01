@@ -62,8 +62,8 @@ def letters():
     out = []
     for i, x in enumerate("אבגדהוזחטיכלמנסעפצקרשת"):
         n = c[x] + c[FINAL.get(x, "")]
-        out.append(f"{x}{' (end ' + FINAL[x] + ')' if x in FINAL else ''} {NAMES22[i]}, {SOUND22[i]}" + (f", once {ONCE_WAS[i]}" if ONCE_WAS[i] else "") + f", counts as {[1, 10, 100][i // 9] * (i % 9 + 1)}, written {n:,} times")
-    return "; ".join(out)
+        out.append(f"| {x}{' ' + FINAL[x] if x in FINAL else ''} | {NAMES22[i]} | {SOUND22[i]} | {ONCE_WAS[i] or 'the same'} | {[1, 10, 100][i // 9] * (i % 9 + 1)} | {n:,} |")
+    return "\n".join(["| Letter | Name | Sound now | Long ago | Counts as | Times written |"] + out)
 
 
 def stem_table():
@@ -73,7 +73,7 @@ def stem_table():
 
 def top_verbs():
     vs = [n for n in ranked()[:200] if sum(m[:1] == "V" for _, _, m, _ in uses()[n]) * 2 > len(uses()[n])][:10]
-    return "; ".join(f"{tag(n)}, {len(uses()[n]):,} uses, story form " + next((f"{f} {s}" for f, s in story(n)), "") for n in vs)
+    return "\n".join(["| Verb | Uses | Story form: and he |"] + [f"| {tag(n)} | {len(uses()[n]):,} | " + next((f"{f} {s}" for f, s in story(n)), "") + " |" for n in vs])
 
 
 def story(n):
@@ -108,6 +108,9 @@ def fill(line, at, bad):
             if a == "stem":
                 t = dict(map(tuple, dig("m", "stems")))
                 return f"{100 * t[b] / sum(t.values()):.0f}%"
+            if a == "top":  # links from one New Testament book to one Hebrew book
+                x, y = b.split(":")
+                return shown(dict(map(tuple, dig("l", f"sources.{x}.top")))[y])
             if a == "pct":
                 return f"{100 * dig('m', b):.0f}%"
             return shown(dig(a, b))
@@ -122,7 +125,7 @@ def render(name):
     bad, out = [], []
     for i, line in enumerate((PARTS / name).read_text().splitlines(), 1):
         if line.strip():
-            out.append(fill(line.rstrip(), f"{name}:{i}", bad))
+            out += fill(line.rstrip(), f"{name}:{i}", bad).split("\n")
     return out, bad
 
 

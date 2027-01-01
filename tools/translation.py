@@ -1,13 +1,8 @@
 """What a translation splits and what it merges, measured word by word from the MACULA alignment."""
 import collections, functools, math, re
-from corpus import macula
+from corpus import GREEK_SMALL, NUMERALS, macula
 
 C = collections.Counter
-GREEK_SMALL = {"3588", "2532", "1161", "1722", "1519", "1537", "846", "3739", "1909", "575", "4314", "2596", "3756", "3361", "1063",
-               "3754", "1487", "1510", "3326", "1223", "5259", "4012", "5613", "2443", "302", "1473", "4771", "3956", "1438", "3778", ""}
-NUMERALS = {"1417", "5140", "5064", "4002", "1803", "2033", "3638", "1767", "1176", "1427", "1501", "5144", "5062", "4004", "1835", "1440", "3589", "1540",
-            "1250", "5145", "5071", "4001", "1812", "5507", "5505", "3461", "4413", "1208", "5154", "5067", "3991", "1623", "1442", "3590", "1766", "1182",
-            "1520", "1733", "1180", "1178", "3783", "1367", "5153", "4000"}  # number words link lists, not thoughts
 ENGLISH_SMALL = set("""the a an of to and his my your their her our its he she i they you it we will has had have having was were is are be been being
 shall may let in with from not by for on at as do does did would should could must might who whom which that this these those them him me us one ones thing things
 yourself himself themselves myself itself herself yourselves ourselves am said""".split())

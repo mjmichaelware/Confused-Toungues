@@ -64,7 +64,7 @@ def problems():
                 hit = [r for r in c["refs"] if r in known]
                 bad.append(f"{c['at']}: {w} is in none of {' '.join(hit)}")
         for place, codes in c["absent"]:
-            side = greek_verse_sets() if place.split(".")[0] in NT else verse_sets()
+            side = greek_verse_sets(True) if place.split(".")[0] in NT else verse_sets()
             for w in codes:
                 hit = [r for r, s in side.items() if (r + ".").startswith(place + ".") and int(w[1:]) in s]
                 if hit:

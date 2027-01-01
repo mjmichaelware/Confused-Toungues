@@ -74,6 +74,28 @@ def strongs():
     return out
 
 
+GREEK_SMALL = {"3588", "2532", "1161", "1722", "1519", "1537", "846", "3739", "1909", "575", "4314", "2596", "3756", "3361", "1063",
+               "3754", "1487", "1510", "3326", "1223", "5259", "4012", "5613", "2443", "302", "1473", "4771", "3956", "1438", "3778", ""}
+NUMERALS = {"1417", "5140", "5064", "4002", "1803", "2033", "3638", "1767", "1176", "1427", "1501", "5144", "5062", "4004", "1835", "1440", "3589", "1540",
+            "1250", "5145", "5071", "4001", "1812", "5507", "5505", "3461", "4413", "1208", "5154", "5067", "3991", "1623", "1442", "3590", "1766", "1182",
+            "1520", "1733", "1180", "1178", "3783", "1367", "5153", "4000"}  # number words link lists, not thoughts
+
+
+@functools.cache
+def one_number():
+    """Old number -> the one number kept for its dictionary word. Strong's list gives say, you and I several each."""
+    lem = collections.defaultdict(collections.Counter)
+    with open(DATA / "src" / "mg.tsv", encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+            n = re.match(r"\d*", r["strong"] or "").group()
+            if n:
+                lem[n][r["lemma"]] += 1
+    group = collections.defaultdict(list)
+    for n, c in lem.items():
+        group[c.most_common(1)[0][0]].append((n in GREEK_SMALL, n in NUMERALS, c.total(), n))
+    return {n: max(g)[3] for g in group.values() for *_, n in g}
+
+
 @functools.cache
 def macula():
     """Rows with a Strong number: dict(ref, n, text, translit, greek, gs, gloss, stem, morph, lang).
@@ -110,6 +132,8 @@ def macula():
                 if s and len(f) - k >= 4:
                     r["gs"] = min(s) if len(s) == 1 else ""
                     break
+    for r in out:
+        r["gs"] = one_number().get(r["gs"], r["gs"])
     return out
 
 

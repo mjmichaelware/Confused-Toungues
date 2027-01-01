@@ -1,6 +1,6 @@
 """Two verses in, the shortest provable road between them out. At most one verse in the middle, or no bridge at all."""
 import collections, functools, math, random
-from corpus import macula, parts, strongs, verses
+from corpus import macula, parts, strongs, verses, one_number
 from evidence import greek_form
 from linkpages import g_tag
 from linking import names, sets
@@ -20,8 +20,9 @@ def tokens():
         if r["gs"] and r["gs"] not in GREEK_SMALL | NUMERALS and not r["morph"].startswith("Np"):
             out[r["ref"]].add("G" + r["gs"])
     for g in greek():
-        if str(g.n) not in GREEK_SMALL | NUMERALS and not g.lemma[:1].isupper():
-            out.setdefault(g.ref, set()).add(f"G{g.n}")
+        n = one_number().get(str(g.n), str(g.n))
+        if n not in GREEK_SMALL | NUMERALS and not g.lemma[:1].isupper():
+            out.setdefault(g.ref, set()).add(f"G{n}")
     return out
 
 
@@ -89,7 +90,7 @@ def name(t):
 
 def entry(i, a, b, why):
     direct, middle = bridge(a, b)
-    o = [f"#### B-{i:02d} {title(a)} and {title(b)}", f"WHY ASK: {why}", f"FROM: {verse_text(a)[1]}", f"TO: {verse_text(b)[1]}"]
+    o = [f"#### BR-{i:02d} {title(a)} and {title(b)}", f"WHY ASK: {why}", f"FROM: {verse_text(a)[1]}", f"TO: {verse_text(b)[1]}"]
     if direct:
         o.append(f"DIRECT: {direct[0]:.0f} bits; proof " + ", ".join(name(t) for t in direct[1][:6]))
     if middle:
