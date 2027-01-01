@@ -2,7 +2,7 @@
 P-01 | InstallGuide | ../../INSTALL.md | 90 | - | Six commands, no more | Packages, clone, load, start | Android kills long jobs; hold a wake lock during the load | a person who has never used a terminal manages it
 P-02 | Doctor | doctor.py | 110 | S-001 | Most trouble is setup trouble | Check Python, space, folder, network, versions; say the fix | A wall of text; one line each | each failure names one command
 P-03 | LocalServer | server.py | 140 | S-005 | The browser is the screen | Serve on this phone's own address only | Binding to all addresses shows your notes to the cafe | unreachable from another device
-P-04 | Routes | routes.py | 180 | P-03 X-15 C-010 K-18 T-08 | One address for each question | Word, verse, claim, bridge, lesson, pair | Names that change break links | each route has one test
+P-04 | Routes | routes.py | 180 | P-03 X-15 B-01 C-010 K-18 T-08 | One address for each question | Word, verse, claim, bridge, lesson, pair | Names that change break links | each route has one test
 P-05 | PageShell | ../../web/index.html | 120 | - | Works before any script | Plain HTML with real links | Blank page when a script fails | readable with scripts off
 P-06 | OfflineStore | ../../web/sw.js | 110 | P-05 | No network is normal | Keep pages and data; refresh when asked | Old pages stuck after an update; number each release | airplane mode works
 P-07 | VoiceOut | device/voice.py | 70 | - | The phone may have a Hebrew voice | Ask; list voices; speak | Silence when missing; say so | returns yes or no, never hangs

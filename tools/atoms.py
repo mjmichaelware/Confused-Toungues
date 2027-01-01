@@ -4,7 +4,7 @@ from pathlib import Path
 from parts import fill
 
 SRC = Path(__file__).resolve().parent.parent / "book" / "atoms"
-ORDER = "S X C T K P A V E Q R".split()
+ORDER = "S X B C T K G P A V E Q R".split()
 FIELDS = "id title path lines needs research build watch done".split()
 
 

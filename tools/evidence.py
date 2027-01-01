@@ -73,6 +73,8 @@ def _links():
     to_g, to_h, to_e, tr = (collections.defaultdict(C) for _ in range(4))
     shown = collections.defaultdict(C)
     for r in macula():
+        if not r["n"]:
+            continue
         if r["gs"]:
             to_g[r["n"]][int(r["gs"])] += 1
             to_h[int(r["gs"])][r["n"]] += 1

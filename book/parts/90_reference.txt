@@ -1,0 +1,39 @@
+# The ledger
+## What was not checked
+RULE: this list should grow before it shrinks. Strike a line only when someone has looked
+#### History and dates
+FROM GENERAL KNOWLEDGE: chapter numbers in the early 1200s; verse numbers in printed Bibles from 1551; the dates of copies and councils; who first said a popular saying. Check each against a named source before quoting it in public
+#### Manuscript notes in the answer desk
+FROM GENERAL KNOWLEDGE: which Dead Sea scroll or early Greek copy reads what. The Hebrew text used here is one medieval codex and the Greek is one modern edition. Neither shows other copies. Every note of this kind needs a source line, which atom C-014 is for
+#### Who holds which view
+FROM GENERAL KNOWLEDGE: views given to Jews, Catholics, Orthodox, Protestants, Muslims or scholars are short, and no one from those groups has read them. Atom C-012 asks for that
+#### Two studies on learning
+LOOKED UP BY TITLE AND RESULT, NOT READ IN FULL: Kang and Pashler 2012; Brunmair and Richter 2019
+#### Other tools
+SEEN: the arc picture's count and the public cross-reference list. NOT TRIED for this book: paid study programs, card programs, film courses, web concordances. The lines about them say so
+#### The phone
+NOT TRIED: nothing here was run on a phone. Package names, voice, camera and job timer on Termux must be tested at gate 1
+#### The sound of words
+MADE BY RULE: tested by hand on a few dozen words. Rare vowel patterns can come out wrong
+#### Glosses
+THE COMMONEST 330 WORDS: written by hand. The rest take the source's commonest study gloss, which can be odd out of its verse
+#### Greek partners
+ALIGNED BY OTHERS: the Greek behind a Hebrew word comes from one open data set. About one content word in seven has no partner there. Forms with no number were matched by their endings; on forms whose answer is known, that rule was right 98 times in 100 when it spoke
+#### Mirrors across chapters
+NO FAIR CHANCE TEST YET: atom K-27. Until then nothing is claimed
+#### Hard verses
+READ BY NO ONE HARMED BY THEM: entries on slavery, violence, women, sexuality and Jews need readers who have skin in it before a public release
+## Where sources disagree
+WORD COUNTS: a number such as 41 for {w:6763} counts the words in one source. Another source splits or joins some words and gives 40. Use the count with its source
+VERSES: 23,213 in Hebrew, 23,145 or so in English for the same books, because some are split or joined. The full English count used here is {m:size.bible_verses}
+STRONG'S LIST: made in 1890. It gives some single words two numbers and some different words one
+OPENING VERSES OF PSALMS: counted in Hebrew, not in English
+## Sources, commits and licences
+TEXT OF THE HEBREW BIBLE, GRAMMAR TAGS: openscriptures/morphhb at db6c5c9b46b8f39346f10915ddb1a70dcd429901. Westminster Leningrad Codex, public domain; lemma and morphology by the Open Scriptures Hebrew Bible Project, CC BY 4.0
+HEBREW DICTIONARY: openscriptures/HebrewLexicon at 21c9add13bc727d3a951361778e97e3ff7afd1ce. Strong 1890, public domain; files CC BY 4.0
+HEBREW GLOSSES AND GREEK PARTNERS: Clear-Bible/macula-hebrew at 47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0. File hash 965cb0599beed2fe31283b615bcc369178141c0e718a66d97518d94309cfc124
+GREEK NEW TESTAMENT: Clear-Bible/macula-greek at 8423afe47b9e8f24b7772e808af45c7159a6fe7e, built on the SBL Greek New Testament, CC BY 4.0. File hash 7f71504fdee8659bdd9f85342e4103d645864c2851b8205915bb298f0c004cc5
+ENGLISH AND LATIN: seven1m/open-bibles at 3c3298f0e12b14f279c3080851e07745d8403d0a. King James and Clementine Vulgate, public domain
+CROSS-REFERENCES: OpenBible.info, CC BY, as stored in scrollmapper/bible_databases at 59b18c5af5845728c275d5b7178ad0d024172b1f, where every row appears twice
+CHANGES MADE: words were joined to numbers, counted, sounded out by rule and glossed. None of the sources endorses this book
+LETTERS IN THE PDF: Frank Ruhl Libre and EB Garamond, SIL Open Font License

@@ -76,14 +76,18 @@ def strongs():
 
 @functools.cache
 def macula():
-    """Rows with a Strong number: dict(ref, n, text, translit, greek, gs, gloss, stem, morph, lang)."""
+    """Rows with a Strong number: dict(ref, n, text, translit, greek, gs, gloss, stem, morph, lang).
+
+    The file gives joined pieces (the, and, in, his) old numbers with a letter, such as 1886a. Those get n = 0,
+    or else Dothan (1886) would own every "the"."""
     out = []
     with open(DATA / "src" / "mh.tsv", encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             d = re.match(r"\d+", r["strongnumberx"] or "")
             if d:
                 b, cv = r["ref"].split("!")[0].split(" ")
-                out.append(dict(ref=f"{M2O[b]}.{cv.replace(':', '.')}", n=int(d.group()), text=r["text"], tr=r["transliteration"],
+                joined = r["strongnumberx"][-1].isalpha() and r["pos"] in ("suffix", "particle", "preposition", "conjunction")
+                out.append(dict(ref=f"{M2O[b]}.{cv.replace(':', '.')}", n=0 if joined else int(d.group()), text=r["text"], tr=r["transliteration"],
                                 greek=r["greek"], gs=re.match(r"\d*", r["greekstrong"] or "").group(),
                                 gloss=(r["gloss"] or "").replace(".", " ").strip().lower(),
                                 word=r["xml:id"][9:12], stem=r["stem"], morph=r["morph"], lang=r["lang"], cls=r["class"], pos=r["pos"]))

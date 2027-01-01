@@ -3,7 +3,7 @@ V-01 | Colors | css/colors.css | 50 | - | Six colors with jobs | Names by job: g
 V-02 | Type | css/type.css | 90 | V-01 | Two free faces, sizes in one scale | Load only the letters needed; Hebrew a fifth larger | Vowels cut off by tight lines; line height 1.9 | Ezekiel 1:4 with all marks is clean
 V-03 | Page | css/page.css | 140 | V-02 | Margins like a book | One column, then two | Fixed widths | 320 to 1600 dots wide
 V-04 | DirectionSafe | js/rtl.js | 60 | - | Hebrew inside English jumps around | Wrap each Hebrew run and mark its language | Brackets flip | a screen reader says it in Hebrew
-V-05 | DataFiles | ../src/serve/export.py | 150 | S-025 X-15 C-006 K-11 T-01 | A site with no server | Cut data in small files by book and word | One huge file; keep each under 200 KB | 900 word files, 66 books
+V-05 | DataFiles | ../src/serve/export.py | 150 | S-025 X-15 C-006 K-11 T-01 | A site with no server | Cut data in small files by book and word | One huge file; keep each under 200 KB | every word page and book present
 V-06 | DataLoader | js/data.js | 110 | V-05 | Fetch little, keep what came | Ask, store, share one request | Two asks for one file | second visit makes no request
 V-07 | Router | js/router.js | 90 | P-05 | Each view has an address | Read the address, open the view, back button works | Hash links that lose place | every view can be sent to a friend
 V-08 | MapCanvas | js/map/canvas.js | 200 | V-06 | The square of all pairs | Move and zoom by finger; draw visible tiles | Phones with two or three dots per dot; draw at real size | 50 frames a second
