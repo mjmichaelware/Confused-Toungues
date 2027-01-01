@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #12100e;
+  --color-paper: #efe6d6;
+  --color-gold: #c8a24a;
+  --color-greek: #5b86a8;
+  --color-luck: #a8503c;
+  --color-dim: #a39886;
+  --color-line: #2c2822;
+  --color-raised: #1c1916;
+  --font-serif: "EB Garamond", Palatino, "Palatino Linotype", "Times New Roman", serif;
+  --font-hebrew: "Frank Ruhl Libre", "David Libre", "Noto Serif Hebrew", serif;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    color-scheme: dark;
+    background: var(--color-ink);
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-family: var(--font-serif);
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+
+  .hebrew {
+    font-family: var(--font-hebrew);
+    font-size: 1.2em;
+    line-height: 1.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
