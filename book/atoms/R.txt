@@ -1,0 +1,14 @@
+@ R | Release and care | release
+R-01 | Readme | ../README.md | 120 | - | The first page a stranger sees | What it is, what it is not, how to start | Promises; list what works today | no claim without a test behind it
+R-02 | Licence | ../LICENSE | 30 | - | Others must know what they may do | One open licence for code; data keeps its own | Mixing the two | both named
+R-03 | SourceCredits | ../CREDITS.md | 70 | S-026 | People gave this for free | Name each source as it asks to be named | Shortening their line | each wording as required
+R-04 | VersionNumber | version.py | 30 | - | Data and code change apart | Two numbers, shown together | One number for both | each page shows both
+R-05 | DataRelease | data_release.py | 90 | S-025 V-05 K-32 | Nobody should have to rebuild | Pack data with its hashes | Files too big for the free host; split by book | fresh phone runs from the pack
+R-06 | SiteRelease | site_release.py | 80 | V-30 R-04 Q-19 | One way out, through the tests | Copy to the free host only if all tests pass | Publishing by hand once, just this time | red tests block it
+R-07 | GoBack | site_release.py | 40 | R-06 | Mistakes get out | Keep the last three; one command returns | Data and pages from different days | back in a minute
+R-08 | Corrections | ../CORRECTIONS.md | 50 | - | Someone will know more | How to say a page is wrong; each fix dated | Silent fixes | answered, kept public
+R-09 | Ledger | ../LEDGER.md | 90 | - | What was not checked | List by entry: what, why, how to check | Shrinking it to look good | grows before it shrinks
+R-10 | UpdatePins | pins_update.py | 90 | S-001 Q-04 | Sources improve | Try the new commit; show which counts move | Updating and fixing the book in one step | a person says yes to each moved number
+R-11 | HelpPage | ../web/help.html | 90 | P-05 | One page of help | Ten questions in plain words | Explaining the machine | a stuck person gets unstuck
+R-12 | AskBeforePublic | checklist.md | 50 | P-01 R-01 R-02 R-03 R-08 R-09 R-11 | The door opens once | Names, private words, licences, contested pages read by others | Rushing for a date | every line signed by a person
+R-13 | Release | __main__.py | 50 | R-05 R-06 R-07 R-10 R-12 * | One command | Check, pack, publish, note | Doing half | a stranger answers a claim in a minute

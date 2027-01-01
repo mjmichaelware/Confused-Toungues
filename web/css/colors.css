@@ -1,0 +1,25 @@
+:root {
+  --ground: #12100e;
+  --paper: #efe6d6;
+  --chosen: #c8a24a;
+  --greek: #5b86a8;
+  --luck: #a8503c;
+  --quiet: #a39886;
+}
+
+html {
+  background: var(--ground);
+  color: var(--paper);
+}
+
+a {
+  color: var(--chosen);
+}
+
+.greek {
+  color: var(--greek);
+}
+
+.luck {
+  color: var(--luck);
+}

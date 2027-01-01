@@ -1,0 +1,358 @@
+# Hebrew from zero
+## How these lessons work
+PACE: one lesson a sitting; a fast learner can do two; nothing is skipped because each lesson names the ones it needs
+CONTRAST: every lesson sets two things side by side that a beginner mixes up; you move on when you can say what the difference is, in your own words
+NO SCORE: the program counts what you have met; it never grades you
+SOUND: the spelling in English letters follows modern Israeli speech; ch and kh are both the sound at the end of Scottish loch; q and k sound the same; the small marks for alef and ayin are left out
+CHECKED: every Hebrew form below was looked up in the Hebrew Bible by the program that builds this book; a form that is not there stops the build
+## Reading
+#### LES-01 Right to left, consonants first
+NEEDS: nothing
+RULE: Hebrew runs right to left. The 22 letters are all consonants. Vowels were added later as small marks around them, so a page with no marks is still readable to someone who knows the words
+LOOK: {f:מֶלֶךְ} is m, l, kh from the right. Take the marks away and it is מלך
+CONTRAST: the same three letters give {f:מֶלֶךְ} a king, {f:מָלַךְ} he was king, and {f:מֹלֵךְ} one who is king. The letters hold the idea and the vowels say what it is doing
+TRY: point to the first letter of אדם, then the last. The first is on the right
+DONE WHEN: you start at the right edge without thinking about it
+#### LES-02 Six letters you can use today
+NEEDS: LES-01
+LETTERS: א alef, silent, holds a vowel. ב bet, b with a dot inside, v without. מ mem, m. ל lamed, l, the only letter that rises above the line. ש shin, sh. ם is mem at the end of a word
+WORDS: {f:אָב} father. {f:אֵם} mother. {f:שֵׁם} name. {f:שָׁם} there. {f:לֵב} heart, mind
+CONTRAST: {f:שֵׁם} and {f:שָׁם} have the same letters. Two dots side by side under the letter say e; the small T shape says a. One mark turns name into there
+DONE WHEN: you can read the five words with the English covered
+#### LES-03 Letters that look alike
+NEEDS: LES-02
+PAIRS: ב bet has a foot that sticks out at the lower right, כ kaf is round. ד dalet has a sharp corner, ר resh is a smooth bend. ה he has a gap in its left leg, ח chet is closed. ו vav is a straight stroke, ז zayin has a hat on both sides. ו vav reaches the line, י yod hangs in the air. ג gimel has a split foot, נ nun does not
+WHY IT MATTERS: {f:אֶחָד} is one, {f:אַחֵר} is other. The last letter is dalet or resh. In Deuteronomy 6:4 the scribes write that dalet extra large so that nobody can say the LORD is other
+DONE WHEN: you can sort ten mixed ד and ר without a slip
+#### LES-04 The rest of the alphabet
+NEEDS: LES-03
+{letters}
+SAME SOUND: ט and ת are both t. כ without a dot and ח are both the loch sound. ס and שׂ are both s. ק and כּ are both k. א and ע are both silent today. Long ago each was its own sound, which is why the spelling keeps them apart
+CONTRAST: {f:עַם} is a people and {f:עִם} is with; {f:אִם} is if. In speech the last two are now the same and only the eye can tell
+DONE WHEN: you can write all 22 from memory, once, in order
+#### LES-05 Five letters change shape at the end
+NEEDS: LES-04
+RULE: כ מ נ פ צ become ך ם ן ף ץ when they end a word
+WORDS: {f:מֶלֶךְ} king. {f:אָדָם} human. {f:בֵּן} son. {f:כֶּסֶף} silver. {f:אֶרֶץ} land, earth
+USE: old writing had few gaps between words, and an end shape still tells you where a word stops
+CONTRAST: ם is a closed box and ס is a round one. The box only comes at the end
+DONE WHEN: you can spot every word ending in Genesis 1:1 that uses an end shape
+#### LES-06 The vowels
+NEEDS: LES-04
+| Mark, on ב | Name | Sound | As in |
+| בַ | patach | a | father |
+| בָ | qamats | a, sometimes o | father |
+| בֶ | segol | e | bed |
+| בֵ | tsere | e, or ay | bed, they |
+| בִ | chiriq | i, or ee | machine |
+| בֹ | cholam | o | more |
+| בֻ | qubbuts | u | rule |
+| בוּ | shureq | u | rule |
+| בְ | sheva | a quick e, or nothing | the first e in believe |
+HELPERS: ו and י can stop being consonants and carry a long vowel: וֹ is o, וּ is u, and י after an i or e is silent. {f:טוֹב} good. {f:רוּחַ} wind, breath, spirit. {f:עִיר} town
+CONTRAST: in {f:דָּוִד} the vav is a consonant, v. In {f:יוֹם} day it is only an o
+WHO WROTE THEM: families of scribes at Tiberias, between about 600 and 900 AD, to hold on to a reading they already knew by heart
+DONE WHEN: you can sound out {f:שָׁלוֹם} and {f:מִזְבֵּחַ}
+#### LES-07 The two dots that mean almost nothing
+NEEDS: LES-06
+RULE: two dots one above the other under a letter are called shewa. At the start of a word it is a quick e: {f:בְּרִית} covenant. In the middle, after a short vowel, it is silence: {f:מִדְבָּר} wilderness
+THREE QUICK VOWELS: א ה ח ע cannot hold a bare shewa well, so they take a mix: ֲ quick a, ֱ quick e, ֳ quick o. {f:אֱלֹהִים} God. {f:אֲנִי} I
+CONTRAST: {f:בְּ} in, quick e; {f:בַּת} daughter, full a
+DONE WHEN: you can say why the first shewa in {f:בְּרִית} is spoken and the one in {f:מִדְבָּר} is not
+#### LES-08 The dot inside a letter
+NEEDS: LES-07
+TWO JOBS: in ב כ פ it makes the sound hard: b not v, k not kh, p not f. In any letter after a full vowel it doubles the letter
+DOUBLE: {f:הַמֶּלֶךְ} the king is said ham-melekh. The dot is the trace of a swallowed sound
+NEVER DOUBLE: א ה ח ע ר refuse the dot, and the vowel before them stretches to make up for it: {f:הָאָרֶץ} the land, with a long a
+CONTRAST: {f:קָדַשׁ} he was holy and {f:קִדַּשׁ} he made holy. The doubled middle letter changes the verb
+DONE WHEN: you can say what the dot is doing in each letter of {f:דִּבֶּר} he spoke
+#### LES-09 Syllables and stress
+NEEDS: LES-08
+RULE: every syllable starts with a consonant. Open ends in a vowel, closed ends in a consonant. Stress is on the last syllable unless the word is of the melekh kind, where it is on the first
+CONTRAST: {f:בָּנוּ} can be they built, stress at the end, or in us, stress at the front. Only the stress tells
+HIDDEN O: ָ in a closed syllable with no stress is o, not a: {f:חָכְמָה} wisdom is chokhmah. {f:כָּל} all is kol
+DONE WHEN: you can clap the syllables of {f:מִשְׁפָּטִים} judgments
+#### LES-10 Read your first verse
+NEEDS: LES-09
+READ: {v:Gen.1.1}
+WORD BY WORD: in-beginning, created, God, marker, the-sky, and-marker, the-land
+NOTICE: the verb comes before the one who does it. The word את is never translated; it only points at what the verb lands on
+NOTICE: the first word has no "the". It can be "in the beginning God created" or "when God began to create"
+DONE WHEN: you can read the verse aloud three times without the English letters
+#### LES-11 Reading without the vowels
+NEEDS: LES-10
+RULE: synagogue scrolls and the Dead Sea Scrolls have no vowel marks. You read by knowing the word and by what makes sense
+TRY: בראשית ברא אלהים את השמים ואת הארץ
+CONTRAST: דבר can be {f:דָּבָר} word, {f:דִּבֶּר} he spoke, or {f:דֶּבֶר} plague. In Hosea 13:14 the old Greek and the marked Hebrew make different choices
+DONE WHEN: you can read Genesis 1:1 to 1:3 bare
+## Little words that stick to the front
+#### LES-12 The
+NEEDS: LES-10
+RULE: the is one letter, ה, stuck on the front with a doubled next letter: {f:הַיּוֹם} the day. There is no word for a or an: {f:יוֹם} is day or a day
+BEFORE THROAT LETTERS: {f:הָעִיר} the town, {f:הָאִישׁ} the man
+CONTRAST: in Genesis 1:5 the King James has "the first day". The Hebrew is {f:יוֹם} {f:אֶחָד}, one day, with no the. The sixth day has one: {f:הַשִּׁשִּׁי}
+DONE WHEN: you can add the to king, house and land
+#### LES-13 In, like, to, from
+NEEDS: LES-12
+RULE: ב in, by, with. כ like. ל to, for. מ from. They stick to the next word and swallow the ה of the: {f:בַּבַּיִת} in the house
+CONTRAST: {f:בְּיוֹם} on a day, {f:בַּיּוֹם} on the day. One vowel
+FROM: {f:מִן} stands alone or shrinks to מ and doubles the next letter
+WATCH: ב is in, with, by, against and at the price of. "An eye for an eye" in Deuteronomy 19:21 uses this letter
+DONE WHEN: you can take {f:בַּיָּם} apart: in, the, sea
+#### LES-14 And
+NEEDS: LES-13
+RULE: and is ו stuck on the front: {f:וְאֵת}. Before ב מ פ or a shewa it becomes {f:וּבֵין} u
+CONTRAST: Hebrew uses one word where English picks and, but, so, then, or now. In {v:Song.1.5} the King James chose but. The Hebrew letter is only and. Black and beautiful is what it says
+DONE WHEN: you can list three English words this one letter has been given in your Bible
+#### LES-15 The word nobody translates
+NEEDS: LES-13
+RULE: {f:אֵת} or {f:אֶת} marks the thing the verb acts on, when it is a definite thing. There are {H853} of them
+CONTRAST: a second word with the same letters means with: {H854} uses. {f:אִתִּי} is with me and {f:אֹתִי} is me
+DO NOT: build a doctrine on alef and tav being first and last. It is a grammar mark
+DONE WHEN: you can find both in Genesis 1:1
+## Nouns
+#### LES-16 He-words and she-words
+NEEDS: LES-12
+RULE: every noun is masculine or feminine. Feminine often ends in ־ָה or ־ת: {f:תּוֹרָה}, {f:בְּרִית}. Parts of the body that come in pairs are feminine: {f:יָד} hand
+CONTRAST: {f:רוּחַ} wind, breath, spirit is usually feminine. In Genesis 1:2 the verb with it, {f:מְרַחֶפֶת}, is feminine. Greek pneuma is neither, and Latin spiritus is masculine. Grammar is not biology, but each translation changes what the ear hears
+DONE WHEN: you can guess the gender of ten nouns from their ending and know that some will fool you
+#### LES-17 One, two, many
+NEEDS: LES-16
+RULE: masculine many is ־ִים: {f:מְלָכִים} kings. Feminine many is ־וֹת: {f:תּוֹרֹת} teachings. Pairs take ־ַיִם: {f:עֵינַיִם} eyes, {f:יָדַיִם} hands
+ODD ONES: {f:אָבוֹת} fathers has the feminine ending. {f:נָשִׁים} women has the masculine one
+ALWAYS MANY: {f:שָׁמַיִם} sky, {f:מַיִם} water, {f:פָּנִים} face, {f:חַיִּים} life
+CONTRAST: {f:אֱלֹהִים} has the many ending. With a one-verb it is God, {f:בָּרָא}. With a many-verb it is gods. The verb decides
+DONE WHEN: you can say why "created" in Genesis 1:1 tells you how many
+#### LES-18 King of the land
+NEEDS: LES-17
+RULE: of is not a word. Two nouns stand together and the first one shortens: {f:דְּבַר} {f:יְהוָה} the word of the LORD. Only the last one can have the
+SHORTENING: {f:בַּיִת} house becomes {f:בֵּית} house of. {f:בָּנִים} sons becomes {f:בְּנֵי} sons of
+CONTRAST: {v:Gen.1.2} has {f:רוּחַ} {f:אֱלֹהִים}: spirit of God, wind of God, or a God-sized wind. The grammar allows all three
+DONE WHEN: you can turn "house" and "David" into house of David
+#### LES-19 Good, and the good one
+NEEDS: LES-18
+RULE: the describing word comes after and matches: {f:אִישׁ} {f:טוֹב} a good man. If the noun has the, so does the other word
+CONTRAST: {f:הָעִיר} {f:הַגְּדוֹלָה} the big city. Put only one the and it becomes a sentence: the city is big
+NO IS: Hebrew does not need is. {v:Ps.23.1} begins with the LORD, my shepherd
+DONE WHEN: you can tell the good man from the man is good
+#### LES-20 More than, most
+NEEDS: LES-19
+RULE: there is no -er or -est. More than is from: {f:טוֹב} ... {f:מִן}. Most is done with the, or by saying a word twice: holy of holies, song of songs, breath of breaths
+THREE TIMES: {v:Isa.6.3} says holy three times, which is as strong as Hebrew gets
+DONE WHEN: you can explain the title Song of Songs
+## Who
+#### LES-21 I, you, he, she
+NEEDS: LES-17
+WORDS: {f:אֲנִי} or {f:אָנֹכִי} I. {f:אַתָּה} you, one man. {f:אַתְּ} you, one woman. {f:הוּא} he. {f:הִיא} she. {f:אֲנַחְנוּ} we. {f:אַתֶּם} you, many. {f:הֵם} they
+CONTRAST: modern English has one you. Hebrew has four. In Jeremiah 29:11 it is many. In Isaiah 54:17 it is one woman, the city
+DONE WHEN: every time you meet you in an English Bible, you ask which one
+#### LES-22 My, your, his
+NEEDS: LES-21, LES-18
+RULE: my, your and his are endings. {f:דְּבָרִי} my word, {f:דְּבָרְךָ} your word, {f:דְּבָרוֹ} his word, {f:בֵּיתָהּ} her house. On many things a yod comes in: {f:דְּבָרָיו} his words
+WITH LITTLE WORDS: {f:לִי} to me, {f:לְךָ} to you, {f:לוֹ} to him, {f:לָהּ} to her, {f:לָנוּ} to us, {f:לָהֶם} to them
+NO HAVE: Hebrew has no verb have. There is to me a son
+CONTRAST: {f:לוֹ} to him and {f:לֹא} not sound the same. In Psalm 100:3 the letters say "not we ourselves" and the margin says "we are his"
+DONE WHEN: you can say my king, his king, to us
+#### LES-23 This, that, who, what
+NEEDS: LES-19
+WORDS: {f:זֶה} this, he. {f:זֹאת} this, she. {f:אֵלֶּה} these. {f:מִי} who. {f:מָה} what. {f:אֲשֶׁר} which, that, who
+THE QUESTION MARK: a ה with a quick vowel on the front of a sentence makes it a question: {f:הֲשֹׁמֵר} in Genesis 4:9, the keeper of my brother am I?
+CONTRAST: {f:הָ} the, {f:הֲ} is it so
+DONE WHEN: you can turn a statement into a question with one letter
+## The verb
+#### LES-24 Three letters do the work
+NEEDS: LES-10
+RULE: most verbs stand on three consonants. Vowels and added letters tell you who, when and how. The dictionary form is he did: {f:שָׁמַר} he guarded
+CONTRAST: a root is a clue, not a meaning. {f:לֶחֶם} bread and {f:נִלְחַם} he fought share three letters and nobody can show that one means the other. Count uses, and do not preach roots
+DONE WHEN: you can pull the three letters out of {f:מִשְׁמֶרֶת}, {f:שֹׁמֵר} and {f:שְׁמַרְתֶּם}
+#### LES-25 Done: the perfect
+NEEDS: LES-24, LES-21
+RULE: endings say who. {f:שָׁמַר} he kept. {f:שָׁמְרָה} she kept. {f:שָׁמַרְתָּ} you kept. {f:שָׁמַרְתִּי} I kept. {f:שָׁמְרוּ} they kept
+WHAT IT SAYS: the act is seen whole, from outside. Usually that is past: kept, has kept, had kept
+CONTRAST: in {v:Jer.1.5} the verbs are done: {f:יְדַעְתִּיךָ} I knew you. To the one speaking it is settled
+DONE WHEN: you can put I, you and they on {f:כָּתַב} he wrote
+#### LES-26 Not done: the imperfect
+NEEDS: LES-25
+RULE: letters on the front say who. {f:יִשְׁמֹר} he will keep. {f:תִּשְׁמֹר} she or you will keep. {f:אֶשְׁמֹר} I will keep. {f:נִשְׁמֹר} we will keep. {f:יִשְׁמְרוּ} they will keep
+WHAT IT SAYS: the act is open. It may be will, would, used to, can, should
+CONTRAST: {v:Exod.3.14} has {f:אֶהְיֶה} twice. It is the open form of be: I am, I will be, I keep being. English has to pick one. The Greek picked the one who is
+DONE WHEN: you can say why I AM and I WILL BE are both honest
+#### LES-27 And then: the story form
+NEEDS: LES-26
+RULE: {f:וַ} with a doubled next letter in front of an open form makes the next step of a story: {f:וַיֹּאמֶר} and he said. {f:וַיְהִי} and it happened. {f:וַיֵּלֶךְ} and he went
+WHAT IT DOES: it pulls a story forward one beat at a time. When it stops, the camera stops
+CONTRAST: in Genesis 1:2 the form is not there: {f:הָיְתָה}. So the verse sets a scene, and the story starts at {f:וַיֹּאמֶר} in verse 3
+DONE WHEN: you can count the beats in Genesis 4:8
+#### LES-28 And you shall: the law form
+NEEDS: LES-27
+RULE: {f:וְ} in front of a done form turns it to what will or should follow: {f:וְאָהַבְתָּ} and you shall love, {f:וְהָיָה} and it shall be
+CONTRAST: {f:וַיְהִי} and it was, {f:וְהָיָה} and it will be. Same verb, mirror forms
+READ: {v:Deut.6.5}
+DONE WHEN: you can tell story from instruction by the first word of a verse
+#### LES-29 The one who does it
+NEEDS: LES-25
+RULE: o then e marks the doer: {f:שֹׁמֵר} keeper, keeping. {f:שֹׁמְרִים} keepers. Done to: {f:כָּתוּב} written
+NO TIME: it has no time of its own. He keeps, was keeping, is about to keep
+CONTRAST: {f:הִנֵּה} with a doer means it is about to happen. In Genesis 6:17 God says look, me, bringing the flood
+DONE WHEN: you can turn he sits into the one sitting
+#### LES-30 Do it, let it
+NEEDS: LES-26
+RULE: an order is the open form without its front letter: {f:שְׁמֹר} keep! {f:לֵךְ} go! {f:שִׁמְעוּ} listen, all of you! Let it be is a shortened open form: {f:יְהִי}
+NO ORDER WITH NOT: Hebrew never puts not before an order form. It uses the open form: {f:לֹא} for never, {f:אַל} for do not, now
+CONTRAST: the ten words use {f:לֹא}: {v:Exod.20.13} It is you do not, ever
+DONE WHEN: you can hear the difference between a standing rule and a plea
+#### LES-31 To do
+NEEDS: LES-26
+RULE: ל in front of a short form: {f:לִשְׁמֹר} to keep, {f:לֵאמֹר} saying, which works as an opening quotation mark
+DOUBLED VERB: put a bare form of the verb before the verb and it is surely. {v:Gen.2.17} ends {f:מוֹת} {f:תָּמוּת}, dying you will die
+CONTRAST: the King James has surely die. The Hebrew says die twice. Nothing in it says when the dying ends
+DONE WHEN: you can find a doubled verb in Genesis 3:4
+## Seven ways to say one verb
+#### LES-32 Simple, and done to
+NEEDS: LES-28
+SIMPLE: the qal, {stem:qal} of all Hebrew verb uses: {f:שָׁבַר} he broke
+DONE TO: the niphal adds נ: {f:נִשְׁבַּר} it was broken, {f:נִשְׁמַר} he was guarded, he watched himself
+CONTRAST: in Genesis 12:3 {f:וְנִבְרְכוּ} can be will be blessed or will bless themselves. Paul reads it as the first
+DONE WHEN: you can hear the נ as happening to
+#### LES-33 Strong or many
+NEEDS: LES-32, LES-08
+RULE: the piel doubles the middle letter: {f:שִׁבֵּר} he smashed, {f:דִּבֶּר} he spoke, {f:קִדַּשׁ} he made holy. Done to: the pual, {f:כֻּפַּר} it was covered
+NOT ALWAYS STRONGER: many piels are just the normal form of that verb. Do not preach intensity from a dot
+CONTRAST: {f:כָּבֵד} he was heavy, {f:כַּבֵּד} honor! Honor is treating someone as having weight
+DONE WHEN: you can find the doubled letter in {f:וַיְבָרֶךְ} and say why it is missing
+#### LES-34 Make it happen
+NEEDS: LES-32
+RULE: the hiphil puts ה in front and i inside: {f:הִמְלִיךְ} he made king, from {f:מָלַךְ}. {f:הוֹצִיא} he brought out, from {f:יָצָא} he went out. Done to: the hophal, {f:הוּבָא} it was brought
+CONTRAST: {v:Exod.20.2} has {f:הוֹצֵאתִיךָ}: I made you go out. The first of the ten words is a rescue
+DONE WHEN: you can turn he came into he brought
+#### LES-35 To each other, to oneself
+NEEDS: LES-33
+RULE: the hithpael puts הת in front and doubles the middle: {f:הִתְהַלֵּךְ} he walked about, {f:הִתְפַּלֵּל} he prayed
+CONTRAST: in Genesis 3:8 God is {f:מִתְהַלֵּךְ} in the garden: not going somewhere, just walking around. In {v:Gen.5.24} Enoch does the same with God
+DONE WHEN: you can say what walking about has that walking does not
+#### LES-36 The seven on one page
+NEEDS: LES-35
+TABLE: qal does; niphal is done to; piel does hard, often, or makes a state; pual is the piel done to; hiphil makes another do; hophal is the hiphil done to; hithpael does to oneself or about
+COUNTS: {stems}
+DONE WHEN: you can name the stem of {f:נִשְׁבַּר}, {f:שִׁבֵּר}, {f:הִמְלִיךְ} and {f:הִתְהַלֵּךְ}
+## Verbs with a weak letter
+#### LES-37 When the first letter slips
+NEEDS: LES-34
+NUN: it melts into the next letter: {f:נָתַן} he gave, {f:יִתֵּן} he will give. {f:נָפַל} he fell, {f:יִפֹּל} he will fall
+YOD: it drops: {f:יָשַׁב} he sat, {f:יֵשֵׁב} he will sit. {f:הָלַךְ} he walked behaves the same: {f:יֵלֵךְ}
+ALEF: it goes quiet: {f:אָמַר} he said, {f:יֹאמַר} he will say
+CONTRAST: {f:יֵשֵׁב} he will sit and {f:יָשֻׁב} he will turn back. Only the vowels differ
+DONE WHEN: you can find the missing letter in {f:וַיִּתֵּן} and {f:וַיֵּשֶׁב}
+#### LES-38 When the middle is hollow
+NEEDS: LES-37
+RULE: a ו or י in the middle vanishes in the past: {f:קָם} he stood, {f:יָקוּם} he will stand, {f:וַיָּקָם} and he stood. {f:בָּא} he came. {f:מֵת} he died. {f:שָׁב} he turned
+CONTRAST: {f:שָׁב} he turned back and {f:שָׁבָה} he took captive
+DONE WHEN: a two-letter verb makes you look for a hidden middle
+#### LES-39 When the end falls off
+NEEDS: LES-37
+RULE: verbs that end in ה lose it in the story form: {f:עָשָׂה} he made, {f:יַעֲשֶׂה} he will make, {f:וַיַּעַשׂ} and he made. {f:רָאָה} he saw, {f:וַיַּרְא} and he saw. {f:בָּנָה} he built, {f:וַיִּבֶן} and he built
+CONTRAST: {f:וַיַּרְא} and he saw, {f:וַיִּירָא} and he was afraid. In Genesis 3 the woman sees in verse 6 and the man is afraid in verse 10: {f:וָאִירָא}
+DONE WHEN: you can name the verb behind {f:וַיְהִי}, {f:וַיַּעַל} and {f:וַיֵּשְׁתְּ}
+#### LES-40 Ten verbs carry the Bible
+NEEDS: LES-39
+{topverbs}
+DO THIS: learn their story forms first. They open a great share of all verses
+DONE WHEN: you can read Genesis 1:3 to 1:5 and name every verb
+## Sentences
+#### LES-41 What comes first matters
+NEEDS: LES-27
+RULE: the normal order is verb, doer, thing. Anything moved to the front is being pointed at
+READ: {v:Gen.4.1} The man comes first, before his verb. So it steps out of the story line: now the man had known
+CONTRAST: {f:וַיִּתֵּן} {f:הֶבֶל} would carry on. In Genesis 4:4 Abel comes first: and Abel, he brought too
+DONE WHEN: you ask what is first in every verse you read
+#### LES-42 Not, there is, there is not
+NEEDS: LES-30
+WORDS: {f:לֹא} not, with verbs. {f:אֵין} there is not. {f:יֵשׁ} there is. {f:בִּלְתִּי} so as not to
+READ: {v:Ps.14.1}
+CONTRAST: {f:אֵין} {f:אֱלֹהִים} is there is no God. It may mean God is nowhere around rather than God does not exist
+DONE WHEN: you can read the three words the fool says
+#### LES-43 If, because, so that, until
+NEEDS: LES-42
+WORDS: {f:אִם} if. {f:כִּי} because, that, when, if, but, surely. {f:לְמַעַן} so that. {f:פֶּן} or else. {f:עַד} until
+OATHS: if in an oath means not. In Psalm 95:11 the Hebrew says if they come into my rest, and it means they never will
+CONTRAST: {f:כִּי} has {H3588} uses and English needs six words for it. In Genesis 8:21 it is for or though. God will not curse the ground again because people are bad, or although they are
+DONE WHEN: you can try two meanings of {f:כִּי} on one verse and say what changes
+#### LES-44 Numbers
+NEEDS: LES-16
+WORDS: {f:אֶחָד} one. {f:שְׁנַיִם} two. {f:שָׁלֹשׁ} three. {f:אַרְבַּע} four. {f:חָמֵשׁ} five. {f:שֵׁשׁ} six. {f:שֶׁבַע} seven. {f:שְׁמֹנֶה} eight. {f:תֵּשַׁע} nine. {f:עֶשֶׂר} ten. {f:מֵאָה} hundred. {f:אֶלֶף} thousand, clan
+CROSSED: from three to ten a feminine-looking number goes with a masculine noun
+CONTRAST: {f:שֶׁבַע} seven and {f:נִשְׁבַּע} he swore. Look at Genesis 21:28 to 31, where both are in play
+DONE WHEN: you can read the days in Genesis 1
+## The scribes' other marks
+#### LES-45 The mark that splits every verse
+NEEDS: LES-10
+RULE: each verse has a main rest, shown by ֑ under a word, called atnah. In prose outside Psalms, Proverbs and Job, {m:accents.percent}% of verses have exactly one. In verses of ten or more words it is {m:accents.bands.10+.1}%
+THEN: each half is split again, and each quarter, by weaker marks. The system is a tree of twos all the way down
+WHERE IT FALLS: on average {pct:accents.mean_split} of the way through the verse
+USE: read to the atnah, breathe, read to the end. You will understand twice as much
+CONTRAST: Isaiah 40:3. The marks split after calling: a voice calls: in the wilderness clear a way. The Gospels split after wilderness: a voice calling in the wilderness: clear a way
+DONE WHEN: you can find the atnah in Genesis 1:1, under {f:אֱלֹהִים}
+#### LES-46 Written one way, read another
+NEEDS: LES-11
+RULE: in over a thousand places the scribes kept the letters they received and put the vowels of another word on them, with the right letters in the margin. Written is ketiv, read is qere
+THE NAME: יהוה has the vowels of a word that is read instead, {f:אֲדֹנָי}. Jehovah comes from reading both at once
+CONTRAST: changing the page and noting the change are two acts. They did the second
+DONE WHEN: you can explain the word Jehovah in two sentences
+## Poetry
+#### LES-47 Say it twice
+NEEDS: LES-41
+RULE: a line of Hebrew poetry has two halves, sometimes three. The second says it again, turns it over, or takes it further. Small words drop out
+READ: {v:Ps.19.2}
+THREE KINDS: again, as here. Against, as in {v:Prov.10.1} Further, as in {v:Ps.1.1}, where walking becomes standing and then sitting
+CONTRAST: the second half is not new information about a second thing. In Zechariah 9:9 the king rides a donkey, on a colt. It is one animal said twice. Matthew 21:7 has two
+DONE WHEN: you can label five proverbs: again, against, further
+#### LES-48 Same order, turned order
+NEEDS: LES-47
+RULE: pairs can come back in the same order, A B A B, or turned around, A B B A
+MEASURED: where two words each appear twice in a verse, they come back in the same order more often than turned: {m:mirrors.verse.ABAB} against {m:mirrors.verse.ABBA}. For three words the same order is found {l:same_order.real} times, and shuffled text gives {l:same_order.shuffled}. Turned order is found {l:deep_mirrors.real} times, and shuffled text gives {l:deep_mirrors.shuffled}
+SO: inside a verse, Hebrew repeats in step far more than chance would. Three-deep mirrors are rarer than chance, so each one you find was worth someone's trouble
+READ: {v:Gen.9.6} Shed, blood, human, human, blood, shed
+DONE WHEN: you can read Genesis 9:6 aloud and hear the turn
+#### LES-49 Sound that carries sense
+NEEDS: LES-47
+RULE: Hebrew writers pun in serious places. {f:עֲרוּמִּים} naked and {f:עָרוּם} shrewd sit one verse apart in Genesis 2:25 and 3:1
+READ: {v:Isa.5.7} He hoped for {f:מִשְׁפָּט} and got {f:מִשְׂפָּח}; for {f:צְדָקָה} and got {f:צְעָקָה}. Justice, bloodshed; right, a scream. One letter each time
+LOST: no translation can keep this. It is the best single answer to what is lost in English
+DONE WHEN: you can say the four words of Isaiah 5:7 from memory
+#### LES-50 The limping line
+NEEDS: LES-47
+RULE: a lament, {f:קִינָה}, often has a long half and a short one, three beats and two. The line comes up short, like a person who cannot finish
+READ: {v:Lam.1.1}
+DONE WHEN: you can hear the missing beat
+## Reading on your own
+#### LES-51 A way through a verse
+NEEDS: LES-45
+STEPS: find the atnah. Find the verb in each half. Who does it? To what? What was moved to the front? Is there a word said twice? Only then open the dictionary
+CONTRAST: looking up every word first gives you a list. Finding the verb first gives you a sentence
+TRY: {v:Ruth.1.16}
+DONE WHEN: you can do the steps on a verse you have not seen
+#### LES-52 How to use a word page
+NEEDS: LES-51
+STEPS: read WHERE to see which books own the word. Read GREEK to see what the first translators heard. Read KEEPS COMPANY WITH to see what it lives beside. Look at three uses yourself. Then say what it means
+WARNING: a word does not mean everything it can mean every time. The sentence picks
+CONTRAST: root, history and use. When they disagree, use wins
+DONE WHEN: you can write one honest line on {f:חֶסֶד}
+#### LES-53 How to answer someone
+NEEDS: LES-52
+STEPS: ask which verse. Open it. Read it in Hebrew or Greek. Say what the words are. Say what they do not say. Say who disagrees. Stop
+WHY STOP: the facts do the work. Nobody has to be told they are stupid
+CONTRAST: winning and showing. If they look at the page with you, you are done
+DONE WHEN: you can take any entry in the answer desk, close the book, and give it in four sentences
+#### LES-54 What to read, in order
+NEEDS: LES-53
+FIRST: Genesis 22, Ruth, Jonah, 1 Samuel 3, Genesis 37 to 45. Mostly story forms and common words
+NEXT: Deuteronomy 5 and 6, 1 Kings 17 to 19, Ecclesiastes 1 to 3, Psalms 23, 24, 121, 136
+THEN: Isaiah 6 and 40 to 55, Jeremiah 29 to 31, Ezekiel 1 and 37
+LAST: Hosea, Job. They are the hardest Hebrew in the Bible
+HOW FAR YOU ARE: the 300 commonest words outside of names cover {m:coverage.table.300.words}% of the naming, doing and describing words; 500 cover {m:coverage.table.500.words}%; 1,000 cover {m:coverage.table.1000.words}%. But with 1,000 words only {m:coverage.table.1000.verses}% of verses have no new word at all, so expect to meet strangers for years
+DONE WHEN: you have read one chapter a day for a month
+#### LES-55 A word about Aramaic
+NEEDS: LES-54
+RULE: Daniel 2:4 to 7:28, Ezra 4:8 to 6:18 and 7:12 to 26, and Jeremiah 10:11 are in Aramaic, a sister language. The is at the end of the word, {f:מַלְכָּא} the king
+NOT TAUGHT HERE: this book marks it and glosses it, and leaves it there
+DONE WHEN: you can tell that you have crossed over

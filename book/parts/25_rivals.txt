@@ -1,0 +1,48 @@
+# Other tools, and the tests to beat them
+## How to read this
+RULE: nothing here says the app is better. Each line says what a tool is good at, what was not found in it, and a test the finished app must pass. Until the test is run, the claim is open
+CHECKED: what was looked at is marked seen; everything else is marked from memory and must be checked before it is quoted in public
+#### The arc picture
+GOOD AT: one glance, wide fame, real beauty. Seen: 63,779 links drawn
+LEFT OUT: you cannot pick out a link, read a verse, or see which links beat chance
+TEST: from the full map to any two verses in the original language in at most three taps, in under two seconds on a mid-range phone
+#### The public cross-reference lists
+GOOD AT: {m:openbible.pairs} pairs gathered by many hands. Seen in full
+LEFT OUT: no reason given for a link, no measure of chance
+TEST: every link names its proof words and its bits, and the page says whether the list has it
+#### Free web concordances
+GOOD AT: fast lookup of a word number in any verse. From memory
+LEFT OUT: shares by book, what the Greek did with the word, the twin it is confused with
+TEST: one screen answers how often, where, as what in Greek, and next to what
+#### Large paid study programs
+GOOD AT: huge libraries, tagged texts, deep search, years of work. From memory
+LEFT OUT: cost, weight, a desktop mind. Chance tests were not found
+TEST: full function on an old phone with no network and no account, free, with the data open
+#### Flash-card programs
+GOOD AT: spaced review that works. From memory
+LEFT OUT: the twin on the other side, the verse around the word
+TEST: each card shows two things and asks for the difference, and always carries a verse the learner can already mostly read
+#### Hebrew courses with film and voice
+GOOD AT: hearing and seeing meaning without English. From memory
+LEFT OUT: any way to check a claim about a verse
+TEST: after lesson 10 the learner reads a real verse; after lesson 53 they can answer a claim with the page open
+#### General chat assistants
+GOOD AT: talking, explaining, patience
+LEFT OUT: they can invent a verse, a count or a root and sound sure
+TEST: 300 questions with known answers; zero invented references, zero wrong counts, because counts come from the database and never from the model
+#### Academic databases of the Hebrew text
+GOOD AT: the finest grammar tagging there is. Seen: one leading set is barred from commercial use, so it is not used here
+LEFT OUT: a door for people without training
+TEST: a person with no Hebrew finds every use of a word, sorted by stem, within one minute of opening the site
+## The feature table
+| Question | Passing answer |
+| Does it teach reading from nothing? | 55 lessons, each with a contrast and a done line |
+| Does it read a claim and answer it? | the answer desk, 355 entries, each tied to verses |
+| Does it join two verses someone calls contradictory? | the bridge finder, with proof words or a plain no |
+| Does it know when to say nothing? | no bridge for at least 95 of 100 random pairs |
+| Does it show what a translation loses? | bits lost by word, and a slider that shows it |
+| Does it show all pairs? | {m:size.bible_pairs} places, {m:size.tiles} tiles |
+| Does it work with no network? | everything but the optional model |
+| Does it work with no model at all? | every screen; the model only rewords |
+| Can someone else repeat the numbers? | pinned sources, one command |
+| Is the data open? | every file with its licence |

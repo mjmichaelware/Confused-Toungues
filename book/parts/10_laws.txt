@@ -1,0 +1,128 @@
+# The ontology as rules
+## What this part does
+SOURCE: the owner's ontology of distinction, restated as rules a program can obey. Each law has a place in the app and a test. A law with no test is only a mood
+AXIOM: a thing is known by its boundary with what it is not. No boundary, no thing
+#### LAW-01 Distinction comes first
+SAYS: nothing is shown alone. Every word, form, verse and claim is shown next to the nearest thing it is not
+TEXT: {v:Gen.1.4} The verb is {w:914}, used five times in the first chapter
+APP: every word page carries LOOKS LIKE or SAME LETTERS where one exists; every lesson carries CONTRAST
+TEST: a lesson with no contrast line fails the build
+#### LAW-02 Two poles and what stands between
+SAYS: a pair is never just a pair. There is the one, the other, the boundary that holds them apart, and the new thing that appears because of it
+TEXT: {v:Gen.2.18} The help is {f:כְּנֶגְדּוֹ}, as opposite him: matching and facing at once
+APP: contrast records have four fields: pole A, pole B, the mark that separates them, what the contrast lets you see
+TEST: a contrast record with an empty third or fourth field is refused
+#### LAW-03 A state can be held, not only chosen
+SAYS: for any axis there are four states: absent, pole A, pole B, both held in tension. Forcing a yes or no destroys the text
+TEXT: {v:Exod.34.7} Forgiving and not clearing the guilty stand in one verse
+APP: two bits per axis: 00 absent, 01 pole A, 10 pole B, 11 both
+TEST: no screen or data field stores an axis as true or false
+#### LAW-04 The boundary has thickness
+SAYS: real edges are not zero wide. Meanings overlap at the rim
+TEXT: {v:1Kgs.7.26}
+APP: counts are shown as shares, never rounded up to all or none; a use that fits two senses is listed under both
+TEST: no word page says always or never unless the count is the full count or zero
+#### LAW-05 The form is not the thing
+SAYS: a word, a picture, a tool and a translation point past themselves. When one of them is treated as the thing, it has become an idol
+TEXT: {v:Ps.115.8}
+APP: the app keeps sending you back to the page of the text. Every answer ends with the verse open
+TEST: no answer can be shared without its verse reference attached
+#### LAW-06 The tool must work toward being put down
+SAYS: the app succeeds when you need it less
+TEXT: {v:2Kgs.18.4} A healing object is broken up when people start burning incense to it
+APP: help fades. English letters go first, then vowel marks, then glosses, each when you choose
+TEST: a full chapter can be read with every help off; no streak, no penalty for leaving
+#### LAW-07 The reader is the observer
+SAYS: the program brings evidence. The person decides what it means
+TEXT: {v:Exod.20.19} A voice between is asked for; the app must not become one
+APP: the program states counts, places and readings. It never says what God means
+TEST: answers are scanned for the program speaking for God or the reader; any hit blocks the answer
+#### LAW-08 Nobody is scored
+SAYS: verses get scores. People do not
+TEXT: {v:1Sam.16.7}
+APP: the trainer stores what you have met and when. There is no grade, level, rank or comparison with others
+TEST: no field in the database holds a judgment of the person
+#### LAW-09 Close by default
+SAYS: when the evidence is missing, the gate stays shut
+TEXT: {v:Deut.19.15}
+APP: a link needs at least two shared telling words. A claim needs a verse and a word in it. Otherwise the program says it has nothing
+TEST: NO STRUCTURAL BRIDGE is a normal result, and random pairs must get it nearly always. Measured: {l:bridge.bridged_by_luck} of {l:bridge.random_pairs} random pairs got a bridge by luck
+#### LAW-10 A witness span for every claim
+SAYS: show the words that make you say it
+TEXT: {v:Acts.17.11}
+APP: every statement stored by the program carries the verse and the word positions that support it
+TEST: delete the span and the statement disappears
+#### LAW-11 Use beats root
+SAYS: where a word has been used outranks where it came from
+TEXT: {f:לֶחֶם} bread and {f:נִלְחַם} he fought share letters and nothing else anyone can show
+APP: word pages put counts and company before any root; roots are marked as history
+TEST: no gloss is produced from a root alone
+#### LAW-12 The present has width
+SAYS: a word is heard with what came before it and what is expected next. A single gloss is a frozen point
+TEXT: {v:John.3.3}, and the man hears the other sense
+APP: no word is shown without at least its clause; tapping a word keeps the line in view
+TEST: no screen shows a word with no verse
+#### LAW-13 Meaning splits at every size
+SAYS: contrast works between words, between sentences, and between stories. A contradiction at one size can be a harmony at the next
+TEXT: {v:Prov.26.4} then {v:Prov.26.5}
+APP: three planes, word, verse, passage, kept apart in the data and on the map
+TEST: a link always says which plane it lives on
+#### LAW-14 Most things are not connected
+SAYS: if everything links to everything, nothing has been said. The work is the throwing away
+APP: of {m:size.bible_pairs} pairs the map keeps 48,365 at one in ten thousand, 4,837 at one in a hundred thousand, 484 at one in a million
+TEST: every view says what share of links it is hiding
+#### LAW-15 Chance is the ground
+SAYS: a pattern counts only if shuffled text does not make it
+APP: every score ships with its shuffled twin
+TEST: a chart with no chance line cannot be published
+#### LAW-16 The voice is flat
+SAYS: state the facts. Do not say people are stupid. The page does it, or it is not so
+APP: no adjective of praise or contempt in any generated text
+TEST: a word list of sneers and boasts is checked on every build
+#### LAW-17 What is unknown is written down
+SAYS: the edge of knowledge is part of knowledge
+TEXT: {v:Deut.29.28}
+APP: nobody knows what Selah means, and the page says so
+TEST: every entry has a place for what is still argued, and the ledger lists what was not checked
+#### LAW-18 Judge the machine by what it does
+SAYS: with people, the gap between word and deed is muddied by conscience. With a program it is clean: what it said and what it did either match or do not
+APP: every action of the agent is logged twice, as plan and as effect, and compared
+TEST: a mismatch stops the run
+#### LAW-19 One writer
+SAYS: a thing with two authors has none
+APP: only one process writes the database. Everything else asks it
+TEST: a second writer is refused
+#### LAW-20 Nothing is repeated
+SAYS: two copies of one fact will someday disagree
+APP: each fact is stored once and looked up everywhere else
+TEST: the build fails on two files with the same function and on two rows with the same meaning
+#### LAW-21 Rest is built in
+SAYS: a system that cannot stop is a slave driver
+TEXT: {v:Exod.23.12}
+APP: the agent works inside set hours and set limits, one day in seven it does nothing unless asked
+TEST: with the clock set to the rest day, no task starts
+#### LAW-22 The stranger is protected
+SAYS: people who disagree, other faiths, and people harmed by these verses will read this
+TEXT: {v:Lev.19.34}
+APP: contested entries give each serious reading in words its own holders would accept
+TEST: no reading is described only by its opponents
+#### LAW-23 The same words do not prove the same mind
+SAYS: two people can arrive at one sentence by different roads. Agreement on the surface is not proof that what lies under it is one
+TEXT: {v:Matt.4.6} The words are from Psalm 91, and the one quoting them is the devil
+APP: a link says that two verses share words. It never says they mean the same, or that one took it from the other, unless the text says it is quoting
+TEST: generated link text is scanned for the words means the same and copied from; any hit fails the build
+#### LAW-24 Truth shows up between people
+SAYS: nobody carries it in a pocket. Two people with half a map each can still find it, if neither is lying
+TEXT: {v:Prov.27.17}
+APP: an answer opens with the verse and not with a verdict, and says what is still argued before it says what to say
+TEST: in every entry the order is the words, what they say, what they do not say, what is argued, then SAY IT
+#### LAW-25 Say it twice
+SAYS: words wear out, and so do stories. One telling keeps the old words exactly. The other says it so a neighbor can hear it
+TEXT: {v:Neh.8.8}
+APP: each answer has both: the Hebrew or Greek with its counts, and SAY IT in kitchen words
+TEST: SAY IT is checked against a list of church and college words on every build
+#### LAW-26 What was told apart stays told apart
+SAYS: a difference, once seen, is not wiped out by a later one. Erase the edge and both sides are lost
+TEXT: {v:Jer.36.32} The king burns the scroll, and it is written again with more
+APP: a correction is added beside what it corrects, with its date. The old line stays readable
+TEST: the history of any entry can be read back to its first version

@@ -1,0 +1,31 @@
+@ V | The public site | web
+V-01 | Colors | css/colors.css | 50 | - | Six colors with jobs | Names by job: ground, paper, chosen, greek, luck, quiet | Color alone carrying meaning | contrast 7 to 1 for text
+V-02 | Type | css/type.css | 90 | V-01 | Two free faces, sizes in one scale | Load only the letters needed; Hebrew a fifth larger | Vowels cut off by tight lines; line height 1.9 | Ezekiel 1:4 with all marks is clean
+V-03 | Page | css/page.css | 140 | V-02 | Margins like a book | One column, then two | Fixed widths | 320 to 1600 dots wide
+V-04 | DirectionSafe | js/rtl.js | 60 | - | Hebrew inside English jumps around | Wrap each Hebrew run and mark its language | Brackets flip | a screen reader says it in Hebrew
+V-05 | DataFiles | ../src/serve/export.py | 150 | S-025 X-15 C-006 K-11 T-01 | A site with no server | Cut data in small files by book and word | One huge file; keep each under 200 KB | every word page and book present
+V-06 | DataLoader | js/data.js | 110 | V-05 | Fetch little, keep what came | Ask, store, share one request | Two asks for one file | second visit makes no request
+V-07 | Router | js/router.js | 90 | P-05 | Each view has an address | Read the address, open the view, back button works | Hash links that lose place | every view can be sent to a friend
+V-08 | MapCanvas | js/map/canvas.js | 200 | V-06 | The square of all pairs | Move and zoom by finger; draw visible tiles | Phones with two or three dots per dot; draw at real size | 50 frames a second
+V-09 | TileFetch | js/map/tiles.js | 120 | K-30 V-08 | Only what is on screen | Ask for visible tiles and one ring around | Asking for tiles that are empty; ship the list of full ones | under 2 MB for a minute of use
+V-10 | TileShader | js/map/shader.js | 150 | V-09 | Color from four channels on the graphics chip | Bits to light, language to hue, listed or not to edge | Old phones lack the newer version; fall back to plain drawing | same picture both ways
+V-11 | HalfSquare | js/map/canvas.js | 40 | V-08 | A with B is B with A | Use the empty half for the chosen pair's text | A mirrored half doubles the noise | no pair drawn twice
+V-12 | BookEdges | js/map/edges.js | 90 | V-08 S-006 | You need to know where you are | Book names along the sides, fading with zoom | 66 names on a phone; show those in view | always at least one name per side
+V-13 | PairCard | js/map/card.js | 130 | V-08 X-15 K-07 | A dot is two verses | Tap: both verses, proof words, bits, odds, listed or not | Fat fingers; take the strongest dot nearby | three taps from the whole to a verse
+V-14 | HiddenShare | js/map/hidden.js | 60 | V-09 K-07 | Say what is not shown | One line: shown, hidden, expected by luck | Hiding it in a menu | always on screen
+V-15 | LanguageSlider | js/map/slider.js | 110 | K-31 V-10 | Watch links die in translation | Blend two pyramids | Comparing raw bits between languages; use rank by chance | Genesis 3:16 and 4:7 sink in English
+V-16 | LandMesh | js/land/mesh.js | 200 | V-09 | Height is the fourth reading | Lift the tile's dots by a slow curve | Needles; cap and smooth | 50 frames a second or offer flat
+V-17 | LandLight | js/land/light.js | 110 | V-16 V-01 | One low sun from the east | Soft shade, warm edge, dark floor at the chance line | Shine and glow | looks like paper, not plastic
+V-18 | LandCamera | js/land/camera.js | 120 | V-16 | Turn without getting lost | Tilt and turn within limits; double tap goes home | Upside down views | home is always one tap
+V-19 | LandOrFlat | js/land/choice.js | 50 | V-16 V-08 | Flat first | Offer the land; remember the choice | Forcing it on weak phones | flat is the default
+V-20 | FallenPeaks | js/land/fall.js | 90 | V-15 V-16 | The loss made visible | As the slider moves, sinking peaks leave a ring where they stood | Too fast to see; a second each | the ring opens the two words that merged
+V-21 | WordRiver | js/river.js | 230 | X-06 X-07 X-08 V-06 | One word splits into many and many join into one | Hebrew left, Greek middle, English right; width by share | Forty thin streams; join those under 3% as others, and say how many | chesed's river fits a phone
+V-22 | BridgeView | js/bridge.js | 200 | K-18 K-19 V-06 | Two verses and what holds them | Verses top and bottom, threads between shared words, middle verse if any | Threads crossing into a knot; order by position | a plain no is as well made as a yes
+V-23 | BridgePicker | js/bridge.js | 70 | V-22 X-18 X-17 | Choosing must be easy | Type a verse or its words | Two boxes that look alike; name them one and the other | any pair in under 20 seconds
+V-24 | VisionsPage | js/visions.js | 220 | K-09 V-04 V-06 | Ezekiel and John side by side | Two columns, lines between shared words as you scroll | Saying what it means | no sentence of comment on the page
+V-25 | HowWeKnow | how.html | 180 | S-026 K-06 R-09 | Trust by showing | Sources, chance tables, ledger | Burying the ledger | linked from every page
+V-26 | TableBehind | js/table.js | 90 | V-13 V-21 V-22 | Every picture has words behind it | A switch to a plain table | Leaving out the numbers | all pages usable without sight
+V-27 | KeyPaths | js/keys.js | 80 | V-07 | No mouse needed | Arrows, enter, escape on every view | Traps with no way out | whole site by keyboard
+V-28 | LessMotion | js/motion.js | 40 | V-16 V-20 | Some people get sick from motion | Obey the phone's setting | Stopping only some of it | nothing moves by itself
+V-29 | FirstScreen | js/home.js | 130 | V-07 V-08 V-14 | One box and the land behind it | Ask what someone told you; the map waits below | A welcome speech | the box works at once
+V-30 | SiteStart | js/main.js | 80 | V-03 V-04 V-11 V-12 V-17 V-18 V-19 V-23 V-24 V-25 V-26 V-27 V-28 V-29 * | Small first load | Load views when opened | Everything in one file | first screen under 300 KB

@@ -1,0 +1,97 @@
+# How the text got here
+= The Bible has been translated so many times we can't know what it said
+@ Isa.40.8 Jer.36.4 Jer.36.32
+w H1697 H7121
+s Modern Bibles are translated once, from Hebrew, Aramaic and Greek. The Great Isaiah Scroll is about a thousand years older than the Leningrad Codex, and is largely the same text.
+n Copies do differ, in thousands of small places and a few large ones.
+a It is one step, not a chain. The differences are known and printed at the bottom of the page in scholars' editions.
+= The King James is the original Bible
+@ 1John.5.7 Acts.12.4
+w G3957
+s It is from 1611, and it rests heavily on William Tyndale. In Acts 12:4 it has Easter where the Greek says pascha, Passover.
+n The words about "the Father, the Word, and the Holy Ghost: and these three are one" at 1 John 5:7 are in no early Greek copy.
+a A great English book made from late copies. Check 1 John 5:7 in any modern Bible. Half the verse is gone, because it was never there.
+= Hebrew vowels were made up in the Middle Ages
+@ Gen.1.1 Neh.8.8
+w H7225
+s The little signs were written down between about 600 and 900 AD by families of scribes called Masoretes. They were recording a reading passed down by mouth.
+n The signs are late. The sounds are mostly much older, as Greek spellings of Hebrew names show.
+a The marks are late, the reading is old. The letters alone are older still.
+= The Masoretes hid the truth by changing the text
+@ Judg.18.30 1Sam.3.13 Gen.18.22
+w H4519
+k H4872
+s In Judges 18:30 a small n hangs above the line, turning Moses into Manasseh. They left it raised so that you can see it.
+n They did not change the letters in secret. They wrote notes in the margin: written this way, read that way.
+a They raised the letter. Anyone can see what was done. That is the opposite of hiding.
+= The chapters and verses are part of the Bible
+@ Gen.2.3 Isa.52.13 Isa.53.1
+w H5650
+s Chapter numbers were added around 1200 by Stephen Langton. Greek verse numbers are from Robert Estienne in 1551. Hebrew verse ends are older than the numbers.
+n They sometimes cut badly. Genesis 1 should end at 2:3, and Isaiah 53 should start at 52:13.
+a The numbers are an address, not the house. Some of them are in the wrong place.
+= The apocrypha were taken out by Protestants
+@ Jude.1.14 Dan.3.23
+w G1802
+s The Greek Old Testament had more books than the Hebrew. Catholics and Orthodox keep them. Luther moved them to a section between the Testaments. The 1611 King James printed them. Jude 14 quotes Enoch.
+n The Jewish Bible never had them. So they were not in the Hebrew to be taken out.
+a It depends which Bible you started with. The Greek one had them, the Hebrew one did not.
+= Constantine chose the books of the Bible at Nicaea
+@ 2Pet.3.16 Luke.1.1
+w G1124 G1992
+s Nicaea in 325 argued about whether the Son is fully God, and about the date of Easter. The first list of exactly these 27 books that we have is in a letter by Athanasius in 367.
+n No record of Nicaea speaks of a vote on books.
+a That is from a novel. The list grew over time by use, and the vote never happened.
+= Moses wrote all five books
+@ Deut.34.5 Deut.34.6 Deut.31.9 Gen.36.31
+w H4872 H3789
+s Deuteronomy 31:9 says Moses wrote this torah. Chapter 34 tells his death and burial and says "no man knoweth of his sepulchre unto this day". Genesis 36:31 speaks of a time before kings ruled in Israel.
+n The books as a whole never name an author.
+o Moses with later touches, or several sources joined over centuries. Ibn Ezra hinted at the problem in the 1100s.
+a The last chapter describes his funeral. Everyone agrees someone else held the pen for at least that.
+= Paul wrote all the letters with his name on them
+@ 2Thess.2.2 2Thess.3.17 Rom.16.22
+w G1992
+s Seven are accepted by nearly all scholars: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon. Tertius says "I Tertius, who wrote this epistle" in Romans 16:22.
+n Hebrews does not name any author.
+o The rest are debated because of style, words and setting.
+a Seven nearly everyone accepts. 2 Thessalonians itself warns about fake letters from Paul.
+= The Gospels were written by eyewitnesses who signed them
+@ Luke.1.1 Luke.1.2 John.21.24
+w G845
+s Luke says he used reports passed on by eyewitnesses. John 21:24 says "we know that his testimony is true" about the beloved disciple. None of the four names its author in the text.
+n The titles are on every copy that has its beginning, and are early, but they are titles.
+a Luke tells you straight out that he was not there and that he asked people who were.
+= The Dead Sea Scrolls changed everything, or proved everything
+@ Isa.53.11 Deut.32.8
+w H7200
+k H216
+s The Isaiah Scroll mostly matches. At 53:11 the scrolls add a word, light: he shall see light. At Deuteronomy 32:8 a scroll has "sons of God" where the standard text has "sons of Israel".
+n They contain no New Testament book that is generally accepted.
+a They mostly agree with what we had, and in a few famous places they do not. Both halves of that are news.
+= Hebrew is a picture language, and each letter has a secret meaning
+@ Gen.1.1 Ps.119.1
+w H7225
+s The letters began as pictures about 3,800 years ago: ox, house, head. By the time the Bible was written they were sounds, as ours are.
+n No ancient reader is known to have read a word by adding up letter pictures.
+a Our A was an ox too. You do not read apple as ox plus something. Same with Hebrew.
+= Every Hebrew word has a three-letter root that tells you what it really means
+@ Gen.3.1 Num.21.9 Prov.9.5
+w H5175 H5178 H3899
+k H3898
+s Roots are real and useful. But bread, lechem, and fight, nilcham, share three letters and nobody can show that bread means fighting.
+n A word means what people use it to mean. Nice comes from a Latin word for ignorant.
+a The root is a clue. The uses are the evidence. Count the uses.
+= The old Greek translation is a bad copy of the Hebrew
+@ Isa.7.14 Ps.40.7 Heb.10.5
+w H241
+k G4983
+s It was made from Hebrew scrolls older than any we have, between about 250 and 100 BC. Sometimes it keeps a better reading. The New Testament mostly quotes it. Psalm 40:7 has "ears you dug for me" in Hebrew and "a body you prepared for me" in Greek, and Hebrews argues from the Greek.
+n It is not one translation but many, by different hands.
+a It was the Bible of the first Christians, and sometimes it is a window onto an older Hebrew page.
+= Jesus and the apostles used our Old Testament
+@ Luke.24.44 Matt.23.35
+w G3551 G4396 G5568
+s Luke 24:44 names three parts: law, prophets and psalms. The Hebrew order ends with Chronicles, not Malachi, and "Abel to Zachariah" in Matthew 23:35 seems to follow it.
+n The edges were not yet fixed for everyone.
+a Same books, different order. Theirs ends with a king saying go home and build. Ours ends with a warning.

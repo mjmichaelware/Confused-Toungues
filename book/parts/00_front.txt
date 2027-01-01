@@ -1,0 +1,35 @@
+# Before you start
+## What this book is
+IT IS: a course in ancient Hebrew from the first letter, a desk reference for answering what people say about the Bible, and the full plan for an app and a public site that do both
+IT IS NOT: a commentary, a creed, or an argument with anyone. It puts the words on the table
+THE AIM: when someone tells you what the Bible says, you can open the verse, read the Hebrew or hear the Greek, and say what is there, what is not there, and what is still argued
+## How to use it if you are a person
+DAY 1: lessons 1 to 3. An hour. Draw the letters as you go
+FIRST WEEK: lessons 1 to 11, and the first line of the Bible. Use the letter pairs in the contrast section each day
+FIRST MONTH: lessons to 31, word pages W-0001 to W-0100, and the first twenty of the hundred graded verses
+AFTER THAT: lessons to 50, a few word pages a day, one chapter a week from the easy end of the reading order
+ANY DAY: someone says something about the Bible. Look in the answer desk. Say it in your own words. Ask what they think
+WHEN YOU ARE STUCK: read the verse aloud to its main rest, stop, find the verb
+## How to use it if you are an AI agent building from it
+READ FIRST: the laws, the system, then the one track you are building. Do not load the whole book at once; it is too long and you will lose the middle
+ONE ATOM AT A TIME: take an atom whose NEEDS are all done. Write only the file it names. Write its test from DONE WHEN before the code. Run it. Then the next
+DO NOT INVENT: no verse, count, form or date that is not in the data. If the data disagrees with this book, stop and report it; do not change either
+LIMITS: 500 lines a file. No second copy of anything. No new dependency without an atom that says why
+REPORT: what passed, what failed, what you skipped. Plain words
+A GATE IS A GATE: do not start past a gate that has not been proved
+## What is written and what is computed
+WRITTEN BY HAND: the laws, research, lessons, contrast pairs, answer desk, system, math and build atoms. The verses, counts and word data inside them are filled in by code
+COMPUTED: the word pages, chapter pages, links, bridges, graded verses and tables. Code made them from open data. They share a layout on purpose, like a dictionary, and nobody has proofread each line
+WHY IT MATTERS: a computed line is as good as its source and its rule. It will not lie to please you, and it will not notice when it is silly
+## How sure is each kind of statement
+COUNTED: word counts, places, shares, scores. Repeatable with one command. Small differences between sources are in the ledger
+IN THE TEXT: the words in a verse. Checked by code against the Hebrew or Greek named in the sources
+COMMONLY HELD: what most scholars of different backgrounds accept. Written from general knowledge, not looked up for this book
+ARGUED: marked as argued, with the sides named
+NOT KNOWN: said so
+## Signs
+H AND A NUMBER: a Hebrew word in Strong's list of 1890. G and a number: a Greek one
+W AND A NUMBER: a word page, 1 being the commonest. LES: a lesson. CON: a contrast pair. L and N: links inside the Hebrew Bible, and from it to the New Testament. BR: a bridge. GR: a graded verse. One or two letters and a number in the build part: an atom
+SOUND: plain English letters, in the modern Israeli way. ch as in loch. Nobody knows exactly how King David spoke
+VERSE NUMBERS: the Hebrew ones, with the English ones beside them when they differ
+KJV: the King James Version, used because it is free for all and people know it. That is not a claim that it is the best

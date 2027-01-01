@@ -1,0 +1,24 @@
+@ X | Words, forms and sound | src/lex
+X-01 | SoundMaker | sound.py | 140 | S-024 X-02 | Pointed Hebrew can be said by rule in the modern way | Turn letters and vowels into plain English letters | The T-shaped vowel is o in closed unstressed syllables | 200 hand-checked words come out right
+X-02 | SyllableCutter | sound.py | 90 | S-024 | Stress and syllables decide a or o | Cut at each full vowel; mark open and closed | Quick vowels do not make a syllable of their own | the syllables of Genesis 1:1 match a hand list
+X-03 | LetterTable | letters.json | 60 | - | 22 letters, five end shapes, sounds then and now | Name, sound, old sound, number value, look-alikes, stroke order | Shin and sin share one letter | 27 shapes
+X-04 | FormTable | forms.py | 100 | S-010 S-020 | The real forms of a verb are the ones in the text | Group uses by stem, shape and person; keep the commonest spelling | Endings such as him and his hide the plain form | no form is shown that the text lacks
+X-05 | StemShare | forms.py | 40 | X-04 | A verb's meaning moves with its stem | Count uses per stem | Rare stems have odd names; keep them | shamar shows mostly qal
+X-06 | GreekPartner | partner.py | 90 | S-013 S-020 | The Greek behind a word shows what early readers heard | Count partners; drop small words; give shares | Alignment gaps are not zeros; show how many places had none | tsela: pleura first, and klitos listed though it has no number
+X-07 | HebrewPartner | partner.py | 60 | X-06 | Turned around, the same table shows merges | For a Greek word, list Hebrew partners by share | Names crowd the list | nomos is mostly torah
+X-08 | EnglishShare | partner.py | 70 | S-013 | Glosses show scattering | Strip small words; count | He blessed and blessed are one gloss | et gives none and says why
+X-09 | LookAlike | twins.py | 90 | S-021 S-024 | Beginners mix words one letter apart | Compare letters; swap pairs that look or sound alike | Swapping any letter gives thousands of useless twins | echad finds acher
+X-10 | SameLetters | twins.py | 40 | S-021 S-024 | Same letters, other vowels, other word | Group by bare letters | Strong's splits some single words in two | davar finds dibber
+X-11 | Company | company.py | 90 | S-020 | A word is known by what it keeps near | Score neighbors in the verse by surprise times count | Very common words win on count alone; cap them | throne finds sit
+X-12 | ExampleVerse | example.py | 80 | S-021 S-020 | The best example is one you can already read | Choose the verse whose hardest other word is easiest | Verses full of names look easy | no example over 14 words
+X-13 | NeedsGraph | example.py | 70 | X-12 | A word page depends on the words in its example | Link each word to the commoner words beside it | Links to rarer words would make a loop | the graph has no loop
+X-14 | GlossTable | glosses.json | 420 | - | Function words need a human gloss | Write by hand for the 420 commonest | The commonest contextual gloss can be silly, such as O for you | no gloss starts with than
+X-15 | WordPageData | page.py | 130 | X-01 X-05 X-06 X-08 X-09 X-10 X-11 X-13 X-14 | One record feeds phone, site and book | Join all parts in one dictionary with fixed keys | Two callers building their own version drift apart | the book's page and the app's page agree
+X-16 | WordSearch | search.py | 120 | S-021 X-01 X-14 | People type English, sounds or Hebrew | Try Hebrew letters, then sound, then gloss, then number | People write h for ch; fold both | hesed, chesed and mercy all find 2617
+X-17 | VerseSearch | search.py | 110 | S-015 S-024 | People remember a verse badly | Full-text search on King James and two more versions | Old spellings; fold thou and you | money root evil finds 1 Timothy 6:10
+X-18 | ReferenceParser | refs.py | 120 | S-006 S-017 | People write Gen 1:1, Genesis 1.1, 1 Cor 13 | Read all common ways, ranges too | Jude has one chapter | 200 written styles parse
+X-19 | LossMeter | loss.py | 90 | X-06 X-07 | Merging can be counted in bits | Work out H(X), H(X given Y) and the best guess | Rare words make it look smaller | {m:translation.greek.lost_bits} bits for Greek
+X-20 | ScatterMeter | loss.py | 50 | X-08 | Scattering is the other loss | Count the renderings of each Hebrew word and their evenness | Tense changes are not scattering | chesed scores high, zahav low
+X-21 | LemmaNotes | notes.json | 300 | - | Some words need a sentence from a person | Short notes for the 200 words in the answer desk | A note can smuggle in a sermon | each note names a verse
+X-22 | RootNote | roots.py | 60 | S-011 | Roots are history, not proof | Show the root last, marked as history | Strong's guesses are old | no page opens with a root
+X-23 | WordPageView | ../../web/js/word.js | 260 | X-15 X-22 X-21 * | The word in the middle, uses around it | Draw counts by book, forms, partners, twins, example | Right-to-left text inside left-to-right lines jumps; isolate it | tsela: 41 uses, each opens its verse

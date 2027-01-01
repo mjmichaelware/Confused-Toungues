@@ -1,0 +1,29 @@
+@ T | Lessons and the trainer | src/learn
+T-01 | LessonReader | lessons.py | 90 | - | Lessons are text a person can edit | Read blocks; needs, rule, words, contrast, done | A missing contrast | 55 lessons
+T-02 | LessonFormCheck | lessons.py | 60 | T-01 S-024 | No made-up Hebrew in a lesson | Look up each form in the text | Chant marks and joined letters hide a match | a planted wrong vowel is caught
+T-03 | LessonOrder | lessons.py | 50 | T-01 | Needs must point back | Sort by needs; refuse loops | A lesson needing a later one | one order exists
+T-04 | LetterDrill | letters.py | 110 | X-03 | Dalet or resh is settled by the eye | Show two letters in the same word | Fonts differ; use three | both words are real
+T-05 | StrokePad | ../../web/js/stroke.js | 220 | X-03 | Drawing fixes a letter in the hand | Record strokes; compare direction and order; lay yours over the scribe's | Left-handed writers start elsewhere | no stroke is called wrong, only different
+T-06 | ContrastTable | contrast.py | 110 | X-09 X-10 X-04 S-005 | The unit of learning is a pair | Build pairs from twins, forms and stems; store the mark between | Pairs nobody confuses waste time | 600 pairs, each with an example verse
+T-07 | HandContrasts | contrasts.json | 320 | T-01 | The best pairs are chosen by a person | Load the contrast pairs printed in this book: saw and feared, in and in the, in us and they built | Too clever for a beginner; tie each to a lesson | each names its lesson
+T-08 | ContrastPicker | pick.py | 110 | T-06 T-07 T-09 | Mix what looks alike; do not mix everything | Choose due pairs, then new ones whose needs are met; never two of a kind in a row | Mixing plain word lists can hurt learning; mix pairs only | a sitting holds 12 pairs, 4 new at most
+T-09 | MetTable | met.py | 80 | S-005 | It keeps what you have met, not how good you are | First time, last time, times, next time | A field named score will creep in | no judgment field
+T-10 | Spacing | met.py | 50 | T-09 | Gaps of 1, 3, 7, 16, 35 and 90 days | Move on when you say clear; back to one day when not | Missing a week piles up; spread the backlog over days | never more than 30 waiting
+T-11 | SayWhatDiffers | turn.py | 120 | T-08 | You name the boundary; that is the whole exercise | Show both; take your words; then show the mark | Judging your wording by machine; do not | the learner decides clear or again
+T-12 | HelpLevels | help.py | 60 | T-09 | Help must fade | Three switches: letters, glosses, vowels; each yours | Turning help off for someone who is tired | every switch goes both ways
+T-13 | ReadyVerse | ready.py | 90 | S-021 T-09 | Reading starts as early as it can | Offer verses with one unknown word at most | Names count as known; show how to say them | after 300 words more than one verse in eight
+T-14 | ChapterShare | ready.py | 60 | T-13 | What a chapter asks of you | Share of its words you have met | Calling it your level | the sentence is about the chapter
+T-15 | AtnahReader | phrase.py | 90 | S-023 | Read to the rest, breathe, go on | Show the verse in halves, then quarters | Poetry books split by other marks | Genesis 1:1 in two lines
+T-16 | VerbSpotter | spot.py | 80 | S-010 | Find the verb first | Hide all but ask for the verb in each half | Verses with no verb are common; say so | Psalm 23:1 first half has none
+T-17 | WordOrderDrill | spot.py | 70 | S-010 S-023 | What is first is pointed at | Ask what was moved to the front | The story form is always first; skip it | Genesis 4:1 puts the man first
+T-18 | SoundPlayer | sound_out.py | 90 | X-01 P-07 | Hearing helps even in a modern voice | Ask the phone to speak Hebrew; else the spelling | Many phones have no Hebrew voice; check first | works with no voice installed
+T-19 | SpeakBack | speech_in.py | 110 | P-08 X-01 | Saying it aloud is half of reading | Record, turn to text, compare by sound | Old and modern sounds differ; accept both | never says wrong, says what it heard
+T-20 | BareText | bare.py | 50 | T-12 S-024 | Scrolls have no vowels | Same verse, letters only, tap to check | Too early it discourages; offer after lesson 11 | every verse can go bare
+T-21 | AnswerDrill | answer_drill.py | 90 | C-007 T-08 | The goal is talking with people | Give a claim as someone would say it; you answer; then compare with the entry | Turning it into winning; ask what was shown | 355 claims, ten a week
+T-22 | TwoReadings | answer_drill.py | 60 | C-012 T-21 | Know the other side's best case | Ask for the reading you do not hold, in its own words | Mockery | each contested claim has two
+T-23 | WeekPlan | plan.py | 80 | T-03 T-08 T-13 T-21 | A plan you can change | Six days: lessons, pairs, a reading, claims | Guilt; a missed day just moves | the seventh day is empty
+T-24 | ReadingPath | plan.py | 70 | T-14 | Easiest chapters first | Use the chapter order in this book | Easy by words can be dull; let the person skip | Genesis 22 and Ruth early
+T-25 | NoteKeeper | notes.py | 70 | S-005 | Your readings are yours | Keep notes by verse, on the phone only | Mixing notes with facts on one screen | notes look different from facts
+T-26 | SelfTest | self_test.py | 90 | T-09 T-11 | Does mixing work for this person | Split pairs in two sets, one mixed, one not; compare after 30 days | Showing the result as a grade | shown to the owner only, as a method result
+T-27 | TrainerView | ../../web/js/trainer.js | 300 | T-04 T-05 T-10 T-11 T-12 T-15 T-16 T-17 T-18 T-19 T-20 * | One thing on the screen | Two forms large, one question, one field | Too many buttons | usable with one thumb
+T-28 | LessonView | ../../web/js/lesson.js | 220 | T-02 T-03 T-22 T-23 T-24 T-25 * | A lesson is one page you can scroll | Rule, look, contrast, try, done | Hebrew too small; a fifth larger than the Latin | lesson 1 readable in bright sun

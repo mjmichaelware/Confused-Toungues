@@ -1,0 +1,33 @@
+@ A | The agent | src/agent
+A-01 | EventLog | log.py | 100 | S-005 | What is written is what happened | Add rows with time, role, plan, effect, hash of the last row | Editing a row breaks the chain, as it should | a changed row is found
+A-02 | ChainCheck | log.py | 50 | A-01 | Trust needs a test | Walk the hashes at start | Slow on a long log; keep a checked mark | bad chain means read only
+A-03 | Lock | lock.py | 60 | - | One writer | Lock file with the process number | A dead process leaves its lock; check if it lives | two at once cannot happen
+A-04 | TaskShape | task.py | 70 | - | Each task can be done twice safely | Name, input, check if done, do, check result | Tasks that add rows each time | twice gives the same result
+A-05 | Kernel | kernel.py | 160 | A-01 A-03 A-04 A-06 A-07 | One small loop owns everything | Take a task, check permission and limits, log plan, do, log effect | Work hidden in threads; none | 160 lines, no more
+A-06 | Limits | limits.py | 70 | P-13 P-15 | Freedom inside a fence | Minutes, steps, battery, hours, rest day | Limits read once and never again; read each step | the 51st step does not run
+A-07 | Permissions | permit.py | 80 | P-15 | Some acts are never its own | Lists: may, must ask, never | New tools default to may; default to never | spend, send, delete are refused
+A-08 | Resume | resume.py | 80 | A-01 A-04 | Phones stop programs without asking | Find plans with no effect; check; do again | A task half done; its check decides | ten random kills lose nothing
+A-09 | SayDoAudit | audit.py | 80 | A-01 | Plan and effect must match | Compare the two fields; stop on a gap | Vague plans match anything; plans name their targets | a planted gap stops the run
+A-10 | ToolTable | tools.py | 110 | A-07 X-16 X-17 X-18 C-007 K-18 X-15 | Tools are the only hands | Name, input shape, output shape, permission | Free text input lets anything in | wrong shape is refused before running
+A-11 | ReaderRole | roles/reader.py | 120 | X-17 X-18 C-007 P-08 P-10 | A messy question becomes a clean one | Find verse, wording, word, claim | Guessing when unsure; ask one short question | 50 messy questions, 45 found
+A-12 | LibrarianRole | roles/librarian.py | 90 | A-10 C-009 | Facts come from the table | Run tools; build the packet | Asking for too much; five words, three links | no network call possible here
+A-13 | MeasurerRole | roles/measurer.py | 80 | A-10 K-07 K-18 | Numbers with their chance | Add bits, odds, bridge to the packet | A score with no odds | each number has its twin
+A-14 | ModelPort | model/port.py | 70 | P-15 | Any model, or none | Three calls: ready, ask, stop | Building on one maker's extras | the null adapter passes all tests
+A-15 | NullModel | model/null.py | 30 | A-14 | None is the default | Always says not available | Errors shown to the person; it is a normal state | every screen works
+A-16 | LocalModel | model/local.py | 90 | A-14 | A small model on the phone keeps words private | Talk to a local address | Slow and hot; limit length | works with the network off
+A-17 | HostedModel | model/hosted.py | 120 | A-14 A-18 | Free tiers come and go | One file for each maker, same calls, key from settings | Limits reached; fall back to none | switching takes one line
+A-18 | SendPreview | model/preview.py | 60 | P-15 | You see what leaves | Show the exact text before the first send; remember the yes for that maker | Notes or log slipping in; build from the packet only | planted private word never leaves
+A-19 | FormFiller | model/form.py | 110 | A-14 C-009 | The model fills slots; it does not write freely | Each sentence must carry packet ids | Good-looking text with no id | sentences with no id are dropped
+A-20 | WitnessRole | roles/witness.py | 140 | A-19 C-013 | Every sentence is tested | Check ids exist, numbers equal, words occur, tone | Right id, wrong claim; compare numbers and words inside the sentence | 100 planted errors, 98 caught
+A-21 | AnswerFlow | flow.py | 120 | A-05 A-11 A-12 A-13 A-20 C-010 C-011 | The eight steps | Run roles in order; two failures give the plain packet | Endless retries | always ends, in under 20 seconds or plain
+A-22 | AskerRole | roles/asker.py | 100 | T-08 T-11 T-21 A-05 | The trainer as a voice | Ask, listen, show, log | Chatting away the lesson | one question at a time
+A-23 | DailyChore | chores.py | 90 | A-05 T-23 T-18 P-14 | Tomorrow is ready tonight | Pick pairs, make sounds, test the copy | Doing it twice; the task checks itself | ready by morning or a line saying why
+A-24 | WeeklyChore | chores.py | 60 | A-05 Q-04 C-011 | Numbers can rot | Run the count check; list drafts | Fixing by itself; only report | a changed count is named
+A-25 | RestDay | limits.py | 30 | A-06 | One day in seven | No chores; answers only if asked | Time zones and sunset; use the day the person picks | nothing in the log but your own asks
+A-26 | StopButton | kernel.py | 40 | A-05 | It must always stop | Check a flag between steps and during waits | A long call that cannot be broken; give each a limit | under one second
+A-27 | Memory | memory.py | 80 | A-01 T-25 | It remembers what you asked, not who you are | Keep questions and entries opened, on the phone | Building a profile | one tap erases it
+A-28 | JobFence | fence.py | 60 | A-11 | One subject | If no verse, word or lesson is found, say what it does | Refusing honest side questions about history of the text | money questions get one line
+A-29 | HardTopics | fence.py | 70 | A-28 C-012 | Some people ask because they are hurt | For verses used against people: all readings, gentle first line, no verdict | Turning into a counselor; give a human help line when someone is in danger | tested with 30 real questions
+A-30 | AgentView | ../../web/js/ask.js | 220 | A-21 A-22 A-18 A-27 * | One box, text or voice or photo | Show steps as they happen, in plain words | Hiding which part is from a model; mark it | the verse is open beside every answer
+A-31 | LogView | ../../web/js/log.js | 120 | A-01 A-09 * | You can see everything it did | List by day; plan and effect | Too technical; write for a person | any act found in three taps
+A-32 | AgentStart | __main__.py | 70 | A-02 A-08 A-15 A-16 A-17 A-23 A-24 A-25 A-26 A-29 * | One start | Check chain, resume, wait | Starting with a broken chain | refuses and says why
