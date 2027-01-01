@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hebrew Book of Knowledge</title>
+  <link rel="stylesheet" href="css/colors.css">
+  <link rel="stylesheet" href="css/type.css">
+  <style>
+    body { margin: 0; font: 1.2rem/1.5 "EB Garamond", Palatino, serif; }
+    main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-weight: 500; font-size: 2.6rem; line-height: 1.05; margin: 0.3rem 0 0; }
+    .kicker { font-style: italic; color: var(--chosen); margin: 0; }
+    .verse { font-family: "Frank Ruhl Libre", "Times New Roman", serif; font-size: 1.2em; }
+    form input { width: 100%; background: transparent; color: inherit; border: 0; border-bottom: 1px solid #2c2822; font: inherit; padding: 0.6rem 0; }
+    ol { list-style: none; padding: 0; }
+    li { border-top: 1px solid #2c2822; }
+    a.row { display: block; padding: 0.8rem 0; text-decoration: none; }
+    a.row span { display: block; color: var(--paper); font-size: 1.4rem; }
+    a.row small { color: var(--quiet); font-style: italic; }
+    footer { margin-top: 2rem; color: var(--quiet); font-style: italic; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker">A course, a desk, and a map</p>
+    <h1>Hebrew Book of Knowledge</h1>
+    <p class="verse" lang="he" dir="rtl">וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ</p>
+    <p>And God divided the light from the darkness. Genesis 1:4</p>
+    <form action="answer.html" method="get">
+      <label>What did they say the Bible says?
+        <input name="q" autocomplete="off">
+      </label>
+    </form>
+    <ol>
+      <li><a class="row" href="land.html"><span>The land</span><small>Where one verse meets another</small></a></li>
+      <li><a class="row" href="word.html"><span>One word</span><small>Uses, and what it was broken into</small></a></li>
+      <li><a class="row" href="bridge.html"><span>Two verses</span><small>A bridge, or none</small></a></li>
+      <li><a class="row" href="answer.html"><span>The answer desk</span><small>The passage opens</small></a></li>
+      <li><a class="row" href="visions.html"><span>The visions</span><small>Ezekiel and Revelation, and nothing else</small></a></li>
+      <li><a class="row" href="know.html"><span>How we know</span><small>Sources, chance, and what was not checked</small></a></li>
+    </ol>
+    <footer>code 1, data 0. No account. The map is not drawn until the links are measured again.</footer>
+  </main>
+</body>
+</html>

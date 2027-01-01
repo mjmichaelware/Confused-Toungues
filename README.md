@@ -5,7 +5,7 @@ A course in ancient Hebrew from the first letter, a desk reference for what peop
 - **Read it:** [`docs/Hebrew_Book_of_Knowledge.pdf`](docs/Hebrew_Book_of_Knowledge.pdf)
 - **Give it to an AI:** [`docs/Hebrew_Book_of_Knowledge.txt`](docs/Hebrew_Book_of_Knowledge.txt). Same words, plain text.
 
-The book is finished. A reader of it is in [`reader/`](reader/). It opens the lessons, the desk, the eight hundred words, the chapters, the links, and the list of all 314 atoms, from the counts already written here. It does not remeasure the corpus. `book/` and `tools/` are untouched. The Python atoms in part H are still the build plan.
+The book is finished. The app is being built one atom at a time on `app/full-reader`. Passing tests live in `tests/step1_test.py`. Code is in `src/`, `web/` and `release/`. The database has not been rebuilt, and gate 1 is not proved. A browser copy of the written pages is in `reader/`. It does not remeasure anything. `book/` and `tools/` are untouched.
 
 <!-- numbers: written by tools/build_book.py -->
 **461,339 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.

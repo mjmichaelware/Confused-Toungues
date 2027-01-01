@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { PageTitle, SearchBox, Shell } from "@/components/shell";
 import { load, slug } from "@/lib/load";
 
@@ -13,6 +13,10 @@ export const Route = createFileRoute("/desk/")({
 function Desk() {
   const claims = Route.useLoaderData();
   const [q, setQ] = useState("");
+  useEffect(() => {
+    const asked = new URLSearchParams(window.location.search).get("q");
+    if (asked) setQ(asked);
+  }, []);
   const query = q.trim().toLowerCase();
   const shown = useMemo(() => {
     if (!query) return claims;
