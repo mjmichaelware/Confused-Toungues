@@ -97,7 +97,7 @@ BUILD: track S. PROOF: all counts in this book come out the same from the new co
 #### GATE-2 One word, done right
 BUILD: track X to the point where the page for {w:6763} is finished in the browser. PROOF: {H6763} uses, nineteen of them in Exodus, each one opens its verse
 #### GATE-3 Answers
-BUILD: track C. PROOF: 327 claims load, each verse holds its words
+BUILD: track C. PROOF: 355 claims load, each verse holds its words
 #### GATE-4 Lessons
 BUILD: track T. PROOF: a person who knows no Hebrew finishes lessons 1 to 10 and reads Genesis 1:1
 #### GATE-5 Links

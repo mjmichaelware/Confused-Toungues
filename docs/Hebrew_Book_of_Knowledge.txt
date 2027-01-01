@@ -55,17 +55,17 @@ SOURCE: the owner's ontology of distinction, restated as rules a program can obe
 AXIOM: a thing is known by its boundary with what it is not. No boundary, no thing
 #### LAW-01 Distinction comes first
 SAYS: nothing is shown alone. Every word, form, verse and claim is shown next to the nearest thing it is not
-TEXT: Genesis 1:4 וַיַּרְא אֱלֹהִים אֶת הָאוֹר כִּי טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ / vayyar elohim et haor ki tov vayyavdel elohim ben haor uven hachoshekh / And God saw the light, that it was good: and God divided the light from the darkness.. The verb is בָּדַל badal (separate), used five times in the first chapter
+TEXT: Genesis 1:4 וַיַּרְא אֱלֹהִים אֶת הָאוֹר כִּי טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ / vayyar elohim et haor ki tov vayyavdel elohim ben haor uven hachoshekh / And God saw the light, that it was good: and God divided the light from the darkness. The verb is בָּדַל badal (separate), used five times in the first chapter
 APP: every word page carries LOOKS LIKE or SAME LETTERS where one exists; every lesson carries CONTRAST
 TEST: a lesson with no contrast line fails the build
 #### LAW-02 Two poles and what stands between
 SAYS: a pair is never just a pair. There is the one, the other, the boundary that holds them apart, and the new thing that appears because of it
-TEXT: Genesis 2:18 וַיֹּאמֶר יְהוָה אֱלֹהִים לֹא טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ אֶעֱשֶׂהּ לּוֹ עֵזֶר כְּנֶגְדּוֹ / vayyomer YHWH elohim lo tov hevot haadam levaddo eeseh lo ezer kenegdo / And the LORD God said, It is not good that the man should be alone; I will make him an help meet for him.. The help is כְּנֶגְדּוֹ kenegdo, as opposite him: matching and facing at once
+TEXT: Genesis 2:18 וַיֹּאמֶר יְהוָה אֱלֹהִים לֹא טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ אֶעֱשֶׂהּ לּוֹ עֵזֶר כְּנֶגְדּוֹ / vayyomer YHWH elohim lo tov hevot haadam levaddo eeseh lo ezer kenegdo / And the LORD God said, It is not good that the man should be alone; I will make him an help meet for him. The help is כְּנֶגְדּוֹ kenegdo, as opposite him: matching and facing at once
 APP: contrast records have four fields: pole A, pole B, the mark that separates them, what the contrast lets you see
 TEST: a contrast record with an empty third or fourth field is refused
 #### LAW-03 A state can be held, not only chosen
 SAYS: for any axis there are four states: absent, pole A, pole B, both held in tension. Forcing a yes or no destroys the text
-TEXT: Exodus 34:7 נֹצֵר חֶסֶד לָאֲלָפִים נֹשֵׂא עָוֺן וָפֶשַׁע וְחַטָּאָה וְנַקֵּה לֹא יְנַקֶּה פֹּקֵד עֲוֺן אָבוֹת עַל בָּנִים וְעַל בְּנֵי בָנִים עַל שִׁלֵּשִׁים וְעַל רִבֵּעִים / notser chesed laalafim nose avon vafesha vechattaah venaqqeh lo yenaqqeh poqed avon avot al banim veal bene vanim al shilleshim veal ribbeim / Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children’s children, unto the third and to the fourth generation.. Forgiving and not clearing the guilty stand in one verse
+TEXT: Exodus 34:7 נֹצֵר חֶסֶד לָאֲלָפִים נֹשֵׂא עָוֺן וָפֶשַׁע וְחַטָּאָה וְנַקֵּה לֹא יְנַקֶּה פֹּקֵד עֲוֺן אָבוֹת עַל בָּנִים וְעַל בְּנֵי בָנִים עַל שִׁלֵּשִׁים וְעַל רִבֵּעִים / notser chesed laalafim nose avon vafesha vechattaah venaqqeh lo yenaqqeh poqed avon avot al banim veal bene vanim al shilleshim veal ribbeim / Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children’s children, unto the third and to the fourth generation. Forgiving and not clearing the guilty stand in one verse
 APP: two bits per axis: 00 absent, 01 pole A, 10 pole B, 11 both
 TEST: no screen or data field stores an axis as true or false
 #### LAW-04 The boundary has thickness
@@ -80,12 +80,12 @@ APP: the app keeps sending you back to the page of the text. Every answer ends w
 TEST: no answer can be shared without its verse reference attached
 #### LAW-06 The tool must work toward being put down
 SAYS: the app succeeds when you need it less
-TEXT: 2 Kings 18:4 הוּא הֵסִיר אֶת הַבָּמוֹת וְשִׁבַּר אֶת הַמַּצֵּבֹת וְכָרַת אֶת הָאֲשֵׁרָה וְכִתַּת נְחַשׁ הַנְּחֹשֶׁת אֲשֶׁר עָשָׂה מֹשֶׁה כִּי עַד הַיָּמִים הָהֵמָּה הָיוּ בְנֵי יִשְׂרָאֵל מְקַטְּרִים לוֹ וַיִּקְרָא לוֹ נְחֻשְׁתָּן / hu hesir et habbamot veshibbar et hammatsevot vekharat et haasherah vekhittat nechash hannechoshet asher asah mosheh ki ad hayyamim hahemmah hayu vene yisrael meqatterim lo vayyiqra lo nechushtan / He removed the high places, and brake the images, and cut down the groves, and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan.. A healing object is broken up when people start burning incense to it
+TEXT: 2 Kings 18:4 הוּא הֵסִיר אֶת הַבָּמוֹת וְשִׁבַּר אֶת הַמַּצֵּבֹת וְכָרַת אֶת הָאֲשֵׁרָה וְכִתַּת נְחַשׁ הַנְּחֹשֶׁת אֲשֶׁר עָשָׂה מֹשֶׁה כִּי עַד הַיָּמִים הָהֵמָּה הָיוּ בְנֵי יִשְׂרָאֵל מְקַטְּרִים לוֹ וַיִּקְרָא לוֹ נְחֻשְׁתָּן / hu hesir et habbamot veshibbar et hammatsevot vekharat et haasherah vekhittat nechash hannechoshet asher asah mosheh ki ad hayyamim hahemmah hayu vene yisrael meqatterim lo vayyiqra lo nechushtan / He removed the high places, and brake the images, and cut down the groves, and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan. A healing object is broken up when people start burning incense to it
 APP: help fades. English letters go first, then vowel marks, then glosses, each when you choose
 TEST: a full chapter can be read with every help off; no streak, no penalty for leaving
 #### LAW-07 The reader is the observer
 SAYS: the program brings evidence. The person decides what it means
-TEXT: Exodus 20:19 וַיֹּאמְרוּ אֶל מֹשֶׁה דַּבֵּר אַתָּה עִמָּנוּ וְנִשְׁמָעָה וְאַל יְדַבֵּר עִמָּנוּ אֱלֹהִים פֶּן נָמוּת / vayyomru el mosheh dabber attah immanu venishmaah veal yedabber immanu elohim pen namut / And they said unto Moses, Speak thou with us, and we will hear: but let not God speak with us, lest we die.. A voice between is asked for; the app must not become one
+TEXT: Exodus 20:19 וַיֹּאמְרוּ אֶל מֹשֶׁה דַּבֵּר אַתָּה עִמָּנוּ וְנִשְׁמָעָה וְאַל יְדַבֵּר עִמָּנוּ אֱלֹהִים פֶּן נָמוּת / vayyomru el mosheh dabber attah immanu venishmaah veal yedabber immanu elohim pen namut / And they said unto Moses, Speak thou with us, and we will hear: but let not God speak with us, lest we die. A voice between is asked for; the app must not become one
 APP: the program states counts, places and readings. It never says what God means
 TEST: answers are scanned for the program speaking for God or the reader; any hit blocks the answer
 #### LAW-08 Nobody is scored
@@ -157,6 +157,26 @@ SAYS: people who disagree, other faiths, and people harmed by these verses will 
 TEXT: Leviticus 19:34 כְּאֶזְרָח מִכֶּם יִהְיֶה לָכֶם הַגֵּר הַגָּר אִתְּכֶם וְאָהַבְתָּ לוֹ כָּמוֹךָ כִּי גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם אֲנִי יְהוָה אֱלֹהֵיכֶם / keezrach mikkem yihyeh lakhem hagger haggar ittekhem veahavta lo kamokha ki gerim heyitem beerets mitsrayim ani YHWH elohekhem / But the stranger that dwelleth with you shall be unto you as one born among you, and thou shalt love him as thyself; for ye were strangers in the land of Egypt: I am the LORD your God.
 APP: contested entries give each serious reading in words its own holders would accept
 TEST: no reading is described only by its opponents
+#### LAW-23 The same words do not prove the same mind
+SAYS: two people can arrive at one sentence by different roads. Agreement on the surface is not proof that what lies under it is one
+TEXT: Matthew 4:6 καὶ λέγει αὐτῷ· Εἰ υἱὸς εἶ τοῦ θεοῦ, βάλε σεαυτὸν κάτω· γέγραπται γὰρ ὅτι Τοῖς ἀγγέλοις αὐτοῦ ἐντελεῖται περὶ σοῦ καὶ ἐπὶ χειρῶν ἀροῦσίν σε, μήποτε προσκόψῃς πρὸς λίθον τὸν πόδα σου. / And saith unto him, If thou be the Son of God, cast thyself down: for it is written, He shall give his angels charge concerning thee: and in their hands they shall bear thee up, lest at any time thou dash thy foot against a stone. The words are from Psalm 91, and the one quoting them is the devil
+APP: a link says that two verses share words. It never says they mean the same, or that one took it from the other, unless the text says it is quoting
+TEST: generated link text is scanned for the words means the same and copied from; any hit fails the build
+#### LAW-24 Truth shows up between people
+SAYS: nobody carries it in a pocket. Two people with half a map each can still find it, if neither is lying
+TEXT: Proverbs 27:17 בַּרְזֶל בְּבַרְזֶל יָחַד וְאִישׁ יַחַד פְּנֵי רֵעֵהוּ / barzel bevarzel yachad veish yachad pene reehu / Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.
+APP: an answer opens with the verse and not with a verdict, and says what is still argued before it says what to say
+TEST: in every entry the order is the words, what they say, what they do not say, what is argued, then SAY IT
+#### LAW-25 Say it twice
+SAYS: words wear out, and so do stories. One telling keeps the old words exactly. The other says it so a neighbor can hear it
+TEXT: Nehemiah 8:8 וַיִּקְרְאוּ בַסֵּפֶר בְּתוֹרַת הָאֱלֹהִים מְפֹרָשׁ וְשׂוֹם שֶׂכֶל וַיָּבִינוּ בַּמִּקְרָא / vayyiqreu vassefer betorat haelohim meforash vesom sekhel vayyavinu bammiqra / So they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading.
+APP: each answer has both: the Hebrew or Greek with its counts, and SAY IT in kitchen words
+TEST: SAY IT is checked against a list of church and college words on every build
+#### LAW-26 What was told apart stays told apart
+SAYS: a difference, once seen, is not wiped out by a later one. Erase the edge and both sides are lost
+TEXT: Jeremiah 36:32 וְיִרְמְיָהוּ לָקַח מְגִלָּה אַחֶרֶת וַיִּתְּנָהּ אֶל בָּרוּךְ בֶּן נֵרִיָּהוּ הַסֹּפֵר וַיִּכְתֹּב עָלֶיהָ מִפִּי יִרְמְיָהוּ אֵת כָּל דִּבְרֵי הַסֵּפֶר אֲשֶׁר שָׂרַף יְהוֹיָקִים מֶלֶךְ יְהוּדָה בָּאֵשׁ וְעוֹד נוֹסַף עֲלֵיהֶם דְּבָרִים רַבִּים כָּהֵמָּה / veyirmeyahu laqach megillah acheret vayyittenah el barukh ben neriyyahu hassofer vayyikhtov aleha mippi yirmeyahu et kol divre hassefer asher saraf yehoyaqim melekh yehudah baesh veod nosaf alehem devarim rabbim kahemmah / Then took Jeremiah another roll, and gave it to Baruch the scribe, the son of Neriah; who wrote therein from the mouth of Jeremiah all the words of the book which Jehoiakim king of Judah had burned in the fire: and there were added besides unto them many like words. The king burns the scroll, and it is written again with more
+APP: a correction is added beside what it corrects, with its date. The old line stays readable
+TEST: the history of any entry can be read back to its first version
 
 === PART C | Research ===
 What is lost, what a link is, and how to see 483 million of anything. Written
@@ -250,7 +270,7 @@ TEST: a person with no Hebrew finds every use of a word, sorted by stem, within 
 ## The feature table
 | Question | Passing answer |
 | Does it teach reading from nothing? | 55 lessons, each with a contrast and a done line |
-| Does it read a claim and answer it? | the answer desk, 327 entries, each tied to verses |
+| Does it read a claim and answer it? | the answer desk, 355 entries, each tied to verses |
 | Does it join two verses someone calls contradictory? | the bridge finder, with proof words or a plain no |
 | Does it know when to say nothing? | no bridge for at least 95 of 100 random pairs |
 | Does it show what a translation loses? | bits lost by word, and a slider that shows it |
@@ -492,7 +512,7 @@ DONE WHEN: you can turn he sits into the one sitting
 NEEDS: LES-26
 RULE: an order is the open form without its front letter: שְׁמֹר shemor keep! לֵךְ lekh go! שִׁמְעוּ shimu listen, all of you! Let it be is a shortened open form: יְהִי yehi
 NO ORDER WITH NOT: Hebrew never puts not before an order form. It uses the open form: לֹא lo for never, אַל al for do not, now
-CONTRAST: the ten words use לֹא lo: Exodus 20:13 לֹא תִּרְצָח / lo tirtsach / Thou shalt not kill.. It is you do not, ever
+CONTRAST: the ten words use לֹא lo: Exodus 20:13 לֹא תִּרְצָח / lo tirtsach / Thou shalt not kill. It is you do not, ever
 DONE WHEN: you can hear the difference between a standing rule and a plea
 #### LES-31 To do
 NEEDS: LES-26
@@ -568,7 +588,7 @@ DONE WHEN: you can read Genesis 1:3 to 1:5 and name every verb
 #### LES-41 What comes first matters
 NEEDS: LES-27
 RULE: the normal order is verb, doer, thing. Anything moved to the front is being pointed at
-READ: Genesis 4:1 וְהָאָדָם יָדַע אֶת חַוָּה אִשְׁתּוֹ וַתַּהַר וַתֵּלֶד אֶת קַיִן וַתֹּאמֶר קָנִיתִי אִישׁ אֶת יְהוָה / vehaadam yada et chavvah ishto vattahar vatteled et qayin vattomer qaniti ish et YHWH / And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD.. The man comes first, before his verb. So it steps out of the story line: now the man had known
+READ: Genesis 4:1 וְהָאָדָם יָדַע אֶת חַוָּה אִשְׁתּוֹ וַתַּהַר וַתֵּלֶד אֶת קַיִן וַתֹּאמֶר קָנִיתִי אִישׁ אֶת יְהוָה / vehaadam yada et chavvah ishto vattahar vatteled et qayin vattomer qaniti ish et YHWH / And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD. The man comes first, before his verb. So it steps out of the story line: now the man had known
 CONTRAST: וַיִּתֵּן vayyitten הֶבֶל hevel would carry on. In Genesis 4:4 Abel comes first: and Abel, he brought too
 DONE WHEN: you ask what is first in every verse you read
 #### LES-42 Not, there is, there is not
@@ -611,7 +631,7 @@ DONE WHEN: you can explain the word Jehovah in two sentences
 NEEDS: LES-41
 RULE: a line of Hebrew poetry has two halves, sometimes three. The second says it again, turns it over, or takes it further. Small words drop out
 READ: Psalms 19:2 הַשָּׁמַיִם מְסַפְּרִים כְּבוֹד אֵל וּמַעֲשֵׂה יָדָיו מַגִּיד הָרָקִיעַ / hashamayim mesapperim kevod el umaaseh yadav maggid haraqia / The heavens declare the glory of God; and the firmament sheweth his handywork. (Psalms 19:1 in English Bibles)
-THREE KINDS: again, as here. Against, as in Proverbs 10:1 מִשְׁלֵי שְׁלֹמֹה בֵּן חָכָם יְשַׂמַּח אָב וּבֵן כְּסִיל תּוּגַת אִמּוֹ / mishle shelomoh ben chakham yesammach av uven kesil tugat immo / The proverbs of Solomon. A wise son maketh a glad father: but a foolish son is the heaviness of his mother.. Further, as in Psalms 1:1 אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים וּבְדֶרֶךְ חַטָּאִים לֹא עָמָד וּבְמוֹשַׁב לֵצִים לֹא יָשָׁב / ashre haish asher lo halakh baatsat reshaim uvderekh chattaim lo amad uvmoshav letsim lo yashav / Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful., where walking becomes standing and then sitting
+THREE KINDS: again, as here. Against, as in Proverbs 10:1 מִשְׁלֵי שְׁלֹמֹה בֵּן חָכָם יְשַׂמַּח אָב וּבֵן כְּסִיל תּוּגַת אִמּוֹ / mishle shelomoh ben chakham yesammach av uven kesil tugat immo / The proverbs of Solomon. A wise son maketh a glad father: but a foolish son is the heaviness of his mother. Further, as in Psalms 1:1 אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים וּבְדֶרֶךְ חַטָּאִים לֹא עָמָד וּבְמוֹשַׁב לֵצִים לֹא יָשָׁב / ashre haish asher lo halakh baatsat reshaim uvderekh chattaim lo amad uvmoshav letsim lo yashav / Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful., where walking becomes standing and then sitting
 CONTRAST: the second half is not new information about a second thing. In Zechariah 9:9 the king rides a donkey, on a colt. It is one animal said twice. Matthew 21:7 has two
 DONE WHEN: you can label five proverbs: again, against, further
 #### LES-48 Same order, turned order
@@ -619,12 +639,12 @@ NEEDS: LES-47
 RULE: pairs can come back in the same order, A B A B, or turned around, A B B A
 MEASURED: where two words each appear twice in a verse, they come back in the same order more often than turned: 5,034 against 3,105. For three words the same order is found 505 times, and shuffled text gives 236. Turned order is found 149 times, and shuffled text gives 250
 SO: inside a verse, Hebrew repeats in step far more than chance would. Three-deep mirrors are rarer than chance, so each one you find was worth someone's trouble
-READ: Genesis 9:6 שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת הָאָדָם / shofekh dam haadam baadam damo yishafekh ki betselem elohim asah et haadam / Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man.. Shed, blood, human, human, blood, shed
+READ: Genesis 9:6 שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת הָאָדָם / shofekh dam haadam baadam damo yishafekh ki betselem elohim asah et haadam / Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man. Shed, blood, human, human, blood, shed
 DONE WHEN: you can read Genesis 9:6 aloud and hear the turn
 #### LES-49 Sound that carries sense
 NEEDS: LES-47
 RULE: Hebrew writers pun in serious places. עֲרוּמִּים arummim naked and עָרוּם arum shrewd sit one verse apart in Genesis 2:25 and 3:1
-READ: Isaiah 5:7 כִּי כֶרֶם יְהוָה צְבָאוֹת בֵּית יִשְׂרָאֵל וְאִישׁ יְהוּדָה נְטַע שַׁעֲשׁוּעָיו וַיְקַו לְמִשְׁפָּט וְהִנֵּה מִשְׂפָּח לִצְדָקָה וְהִנֵּה צְעָקָה / ki kherem YHWH tsevaot bet yisrael veish yehudah neta shaashuav vayqav lemishpat vehinneh mispach litsdaqah vehinneh tseaqah / For the vineyard of the LORD of hosts is the house of Israel, and the men of Judah his pleasant plant: and he looked for judgment, but behold oppression; for righteousness, but behold a cry.. He hoped for מִשְׁפָּט mishpat and got מִשְׂפָּח mispach; for צְדָקָה tsedaqah and got צְעָקָה tseaqah. Justice, bloodshed; right, a scream. One letter each time
+READ: Isaiah 5:7 כִּי כֶרֶם יְהוָה צְבָאוֹת בֵּית יִשְׂרָאֵל וְאִישׁ יְהוּדָה נְטַע שַׁעֲשׁוּעָיו וַיְקַו לְמִשְׁפָּט וְהִנֵּה מִשְׂפָּח לִצְדָקָה וְהִנֵּה צְעָקָה / ki kherem YHWH tsevaot bet yisrael veish yehudah neta shaashuav vayqav lemishpat vehinneh mispach litsdaqah vehinneh tseaqah / For the vineyard of the LORD of hosts is the house of Israel, and the men of Judah his pleasant plant: and he looked for judgment, but behold oppression; for righteousness, but behold a cry. He hoped for מִשְׁפָּט mishpat and got מִשְׂפָּח mispach; for צְדָקָה tsedaqah and got צְעָקָה tseaqah. Justice, bloodshed; right, a scream. One letter each time
 LOST: no translation can keep this. It is the best single answer to what is lost in English
 DONE WHEN: you can say the four words of Isaiah 5:7 from memory
 #### LES-50 The limping line
@@ -4182,7 +4202,7 @@ PASSAGE: Matthew 18:16 ἐὰν δὲ μὴ ἀκούσῃ, παράλαβε μ�
 KING JAMES: But if he will not hear thee, then take with thee one or two more, that in the mouth of two or three witnesses every word may be established.
 ALSO: Matthew 18:20. For where two or three are gathered together in my name, there am I in the midst of them.
 ALSO: Deuteronomy 19:15. One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth: at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established.
-WORD: δύο (G1417); 136 New Testament uses: Matthew 40, Luke 29, Mark 18, John 13; study glosses two, *, twice ten thousand, two.; in the Greek Old Testament it stands for שְׁנַיִם shᵉnayim 89%, עָשָׂר ʻâsâr 7%, אַמָּה ʼammâh 1%.
+WORD: δύο (G1417); 136 New Testament uses: Matthew 40, Luke 29, Mark 18, John 13; study glosses two, *, twice ten thousand; in the Greek Old Testament it stands for שְׁנַיִם shᵉnayim 89%, עָשָׂר ʻâsâr 7%, אַמָּה ʼammâh 1%.
 WORD: τρεῖς (G5140); 68 New Testament uses: Acts 13, Matthew 12, Revelation 11, Luke 10; study glosses three; in the Greek Old Testament it stands for שָׁלוֹשׁ shâlôwsh 92%, תְּלָת tᵉlâth 2%, אַמָּה ʼammâh 1%.
 COMPARE: עֵד ʻêd (H5707); 70 uses: Deuteronomy 14, Proverbs 11, Isaiah 9, Jeremiah 6; King James has witness; old Greek μάρτυς 72%, μαρτύριον 10%, μαρτυρέω 5%.
 SAYS: The setting is a case against a brother who did wrong. Two or three witnesses is the rule from Deuteronomy 19:15, quoted four verses earlier.
@@ -4427,7 +4447,7 @@ ALSO: Nehemiah 8:6. And Ezra blessed the LORD, the great God. And all the people
 ALSO: John 3:3. Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.
 ALSO: 2 Corinthians 1:20. For all the promises of God in him are yea, and in him Amen, unto the glory of God by us.
 WORD: אָמֵן ʼâmên (H543); 30 uses: Deuteronomy 12, Psalms 7, Nehemiah 3, Numbers 2; King James has Amen, so be it, truth; old Greek γίνομαι 85%, 11% other words such as αμην.
-WORD: ἀμήν (G281); 128 New Testament uses: John 50, Matthew 31, Mark 14, Revelation 8; study glosses truly, amen, amen..
+WORD: ἀμήν (G281); 128 New Testament uses: John 50, Matthew 31, Mark 14, Revelation 8; study glosses truly, amen.
 SAYS: It is from the root for firm, the same as faith and truth. In John Jesus says it twice at the start of a sentence, where the King James has "Verily, verily".
 DOES NOT SAY: It is not a full stop.
 SAY IT: It means that is solid. Jesus puts it at the front.
@@ -4771,6 +4791,340 @@ SAYS: Luke 24:44 names three parts: law, prophets and psalms. The Hebrew order e
 DOES NOT SAY: The edges were not yet fixed for everyone.
 SAY IT: Same books, different order. Theirs ends with a king saying go home and build. Ours ends with a warning.
 
+### Exile, pardon and the throne
+#### ASK-328 Jesus said he was not good, so he was denying he is God
+PASSAGE: Mark 10:17 Καὶ ἐκπορευομένου αὐτοῦ εἰς ὁδὸν προσδραμὼν εἷς καὶ γονυπετήσας αὐτὸν ἐπηρώτα αὐτόν· Διδάσκαλε ἀγαθέ, τί ποιήσω ἵνα ζωὴν αἰώνιον κληρονομήσω;
+KING JAMES: And when he was gone forth into the way, there came one running, and kneeled to him, and asked him, Good Master, what shall I do that I may inherit eternal life?
+ALSO: Mark 10:18. And Jesus said unto him, Why callest thou me good? there is none good but one, that is, God.
+ALSO: Matthew 19:17. And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.
+WORD: ἀγαθός (G18); 101 New Testament uses: Romans 21, Matthew 16, Luke 16, 1 Peter 7; study glosses good, goods, generous, kindly; in the Greek Old Testament it stands for טוֹב ṭôwb 88%, טוּב ṭûwb 6%, טוֹב ṭôwb 2%.
+SAYS: A man kneels and calls him good teacher. He answers with a question: why do you call me good? No one is good but one, God.
+DOES NOT SAY: He does not say "I am not good" or "I am God". Matthew words the question differently: why do you ask me about the good?
+STILL ARGUED: Some hear a refusal of the title. Others hear a prompt: do you know what you just said?
+SAY IT: He asks the man a question and leaves it standing. Anyone who uses the verse as proof, either way, has answered it for him.
+#### ASK-329 "Woe to that man" is Jesus cursing Judas
+PASSAGE: Matthew 18:7 οὐαὶ τῷ κόσμῳ ἀπὸ τῶν σκανδάλων· ἀνάγκη γὰρ ἐλθεῖν τὰ σκάνδαλα, πλὴν οὐαὶ τῷ ἀνθρώπῳ δι’οὗ τὸ σκάνδαλον ἔρχεται.
+KING JAMES: Woe unto the world because of offences! for it must needs be that offences come; but woe to that man by whom the offence cometh!
+ALSO: Mark 14:21. The Son of man indeed goeth, as it is written of him: but woe to that man by whom the Son of man is betrayed! good were it for that man if he had never been born.
+ALSO: Mark 13:17. But woe to them that are with child, and to them that give suck in those days!
+ALSO: Revelation 18:10. Standing afar off for the fear of her torment, saying, Alas, alas, that great city Babylon, that mighty city! for in one hour is thy judgment come.
+WORD: οὐαί (G3759); 46 New Testament uses: Luke 15, Revelation 14, Matthew 13, Mark 2; study glosses woe, woes; in the Greek Old Testament it stands for הוֹי hôwy 55%, אוֹי ʼôwy 27%, הָיָה hâyâh 4%.
+SAYS: Ouai is a cry, like alas. Mark 13:17 uses it for women who are pregnant when disaster comes. In Revelation 18:10 kings cry it over a burning city.
+DOES NOT SAY: The word alone does not tell you whether the speaker is angry or grieving. The line to Judas adds: better for him if he had not been born.
+STILL ARGUED: Warning, grief, or both at once.
+SAY IT: It is the noise people make at a funeral. Matthew 18:7 puts both halves in one verse: such things must come, and alas for the one who brings them.
+#### ASK-330 The second death means the soul stops existing
+PASSAGE: Revelation 2:11 ὁ ἔχων οὖς ἀκουσάτω τί τὸ πνεῦμα λέγει ταῖς ἐκκλησίαις. ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου.
+KING JAMES: He that hath an ear, let him hear what the Spirit saith unto the churches; He that overcometh shall not be hurt of the second death.
+ALSO: Revelation 20:6. Blessed and holy is he that hath part in the first resurrection: on such the second death hath no power, but they shall be priests of God and of Christ, and shall reign with him a thousand years.
+ALSO: Revelation 20:14. And death and hell were cast into the lake of fire. This is the second death.
+ALSO: Revelation 21:8. But the fearful, and unbelieving, and the abominable, and murderers, and whoremongers, and sorcerers, and idolaters, and all liars, shall have their part in the lake which burneth with fire and brimstone: which is the second death.
+WORD: δεύτερος (G1208); 44 New Testament uses: Revelation 13, Acts 5, Hebrews 5, Matthew 4; study glosses second, second time, afterward, again; in the Greek Old Testament it stands for שֵׁנִי shênîy 81%, שְׁנַיִם shᵉnayim 6%, מִשְׁנֶה mishneh 5%.
+WORD: θάνατος (G2288); 120 New Testament uses: Romans 22, Revelation 19, Hebrews 10, 2 Corinthians 9; study glosses death, by death, fatal, dead; in the Greek Old Testament it stands for מָוֶת mâveth 42%, מוּת mûwth 31%, דֶּבֶר deber 17%.
+SAYS: The phrase is found in Revelation and nowhere else in the Bible. Twice the book explains it: the lake of fire is the second death.
+DOES NOT SAY: It does not explain what the lake does to a person. Revelation 20:10 speaks of torment for ever for the devil, the beast and the false prophet.
+STILL ARGUED: Endless pain, an end of being, or a fire that finally heals: all three have been held since early times.
+SAY IT: The book names it and says who goes there. What it is like is where the argument starts.
+#### ASK-331 Outer darkness is in Revelation
+PASSAGE: Matthew 8:12 οἱ δὲ υἱοὶ τῆς βασιλείας ἐκβληθήσονται εἰς τὸ σκότος τὸ ἐξώτερον· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
+KING JAMES: But the children of the kingdom shall be cast out into outer darkness: there shall be weeping and gnashing of teeth.
+ALSO: Matthew 22:13. Then said the king to the servants, Bind him hand and foot, and take him away, and cast him into outer darkness; there shall be weeping and gnashing of teeth.
+ALSO: Matthew 25:30. And cast ye the unprofitable servant into outer darkness: there shall be weeping and gnashing of teeth.
+WORD: ἐξώτερος (G1857); 3 New Testament uses: Matthew 3; study glosses outer.
+WORD: σκότος (G4655); 30 New Testament uses: Matthew 6, Luke 4, Acts 3, Ephesians 3; study glosses darkness; in the Greek Old Testament it stands for חֹשֶׁךְ chôshek 80%, אֲפֵלָה ʼăphêlâh 4%, חֲשֵׁכָה chăshêkâh 4%.
+ABSENT: ἐξώτερος (G1857) is nowhere in Revelation.
+SAYS: The phrase is Matthew's alone, three times. Each time someone who expected to be inside a feast or a house is put out of it.
+DOES NOT SAY: It is not called hell, and no fire is mentioned in those three verses.
+SAY IT: It is the dark outside a lit house with a party in it. Three times, all in Matthew.
+#### ASK-332 The wandering stars in Jude are fallen angels, or Cain in Nod
+PASSAGE: Jude 1:11 οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν, καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν, καὶ τῇ ἀντιλογίᾳ τοῦ Κόρε ἀπώλοντο.
+KING JAMES: Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the gainsaying of Core.
+ALSO: Jude 1:13. Raging waves of the sea, foaming out their own shame; wandering stars, to whom is reserved the blackness of darkness for ever.
+ALSO: Genesis 4:12. When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earth.
+ALSO: Genesis 4:16. And Cain went out from the presence of the LORD, and dwelt in the land of Nod, on the east of Eden.
+WORD: πλανήτης (G4107); 1 New Testament use: Jude 1; study glosses wandering.
+WORD: ἀστήρ (G792); 24 New Testament uses: Revelation 14, Matthew 5, 1 Corinthians 3, Mark 1; study glosses stars, star; in the Greek Old Testament it stands for כּוֹכָב kôwkâb 88%, צָבָא tsâbâʼ 12%.
+WORD: נוֹד Nôwd (H5113); 1 use: Genesis 1; King James has Nod; old Greek 100% other words such as ναιδ.
+WORD: נוּד nûwd (H5110); 24 uses: Jeremiah 11, Psalms 3, Genesis 2, Job 2; King James has bemoan, flee, get, mourn, make to move, take pity, remove, shake, skip for joy and more; old Greek σαλεύω 10%, 65% other words such as τρέμων and μεταναστεύου.
+SAYS: Jude is talking about teachers who have slipped into the church. He calls them clouds without rain, dead trees, wild waves, and stars that wander. Planetes, wanderer, is where we get planet.
+DOES NOT SAY: He does not use the name Nod. He does name Cain, two verses earlier: they went the way of Cain. In Genesis Nod sounds like the word for wanderer in Cain's sentence.
+STILL ARGUED: Some hear the book of Enoch behind it, where stars that leave their path are locked up.
+SAY IT: A star you cannot steer by. He is describing bad guides, and he had just named Cain.
+#### ASK-333 Cain wandered for the rest of his life
+PASSAGE: Genesis 4:12 כִּי תַעֲבֹד אֶת הָאֲדָמָה לֹא תֹסֵף תֵּת כֹּחָהּ לָךְ נָע וָנָד תִּהְיֶה בָאָרֶץ
+KING JAMES: When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earth.
+ALSO: Genesis 4:16. And Cain went out from the presence of the LORD, and dwelt in the land of Nod, on the east of Eden.
+ALSO: Genesis 4:17. And Cain knew his wife; and she conceived, and bare Enoch: and he builded a city, and called the name of the city, after the name of his son, Enoch.
+WORD: נוּעַ nûwaʻ (H5128); 40 uses: Isaiah 8, Psalms 7, Amos 4, Judges 3; King James has continually, fugitive, make, to up and down, be gone away, move, be promoted, reel, remove and more; old Greek 83% other words such as κινεῖσθαι and ἐσαλεύθησαν.
+WORD: נוּד nûwd (H5110); 24 uses: Jeremiah 11, Psalms 3, Genesis 2, Job 2; King James has bemoan, flee, get, mourn, make to move, take pity, remove, shake, skip for joy and more; old Greek σαλεύω 10%, 65% other words such as τρέμων and μεταναστεύου.
+WORD: נוֹד Nôwd (H5113); 1 use: Genesis 1; King James has Nod; old Greek 100% other words such as ναιδ.
+WORD: עִיר ʻîyr (H5892); 1095 uses: Joshua 158, Jeremiah 138, 2 Chronicles 89, 2 Kings 66; King James has Ai, city, court, town; old Greek πόλις 98%.
+WORD: בָּנָה bânâh (H1129); 375 uses: 1 Kings 67, 2 Chronicles 60, 1 Chronicles 29, Nehemiah 24; King James has build, obtain children, make, repair, set, surely; old Greek οἰκοδομέω 77%, ἀνοικοδομέω 4%, υἱός 1%, 16% other words such as οἰκοδομήσει and οἰκοδομήσωμεν.
+SAYS: God says he will be a wanderer. He settles in a land whose name sounds like Wandering, and the next thing told is that a city is being built and named for his son.
+DOES NOT SAY: It does not say whether the sentence was lifted, broken, or carried out in some other way.
+STILL ARGUED: The grammar leaves room for the builder to be Cain or his son Enoch.
+SAY IT: The first city in the Bible is built in the land of wandering. The text puts the two side by side and does not comment.
+#### ASK-334 The Lamb was slain before the world began
+PASSAGE: Revelation 13:8 καὶ προσκυνήσουσιν αὐτὸν πάντες οἱ κατοικοῦντες ἐπὶ τῆς γῆς, οὗ οὐ γέγραπται τὸ ὄνομα αὐτοῦ ἐν τῷ βιβλίῳ τῆς ζωῆς τοῦ ἀρνίου τοῦ ἐσφαγμένου ἀπὸ καταβολῆς κόσμου.
+KING JAMES: And all that dwell upon the earth shall worship him, whose names are not written in the book of life of the Lamb slain from the foundation of the world.
+ALSO: Revelation 17:8. The beast that thou sawest was, and is not; and shall ascend out of the bottomless pit, and go into perdition: and they that dwell on the earth shall wonder, whose names were not written in the book of life from the foundation of the world, when they behold the beast that was, and is not, and yet is.
+ALSO: 1 Peter 1:20. Who verily was foreordained before the foundation of the world, but was manifest in these last times for you,
+WORD: ἀρνίον (G721); 30 New Testament uses: Revelation 29, John 1; study glosses lamb, lambs, lamb’s; in the Greek Old Testament it stands for גְּדִי gᵉdîy 23%, טָלֶה ṭâleh 15%, בֵּן bên 15%.
+WORD: σφάζω (G4969); 10 New Testament uses: Revelation 8, 1 John 2; study glosses slain, murdered, murder, slaughter; in the Greek Old Testament it stands for שָׁחַט shâchaṭ 82%, טָבַח ṭâbach 13%.
+WORD: καταβολή (G2602); 11 New Testament uses: Hebrews 3, Matthew 2, Revelation 2, Luke 1; study glosses foundation, conceive.
+SAYS: Revelation 13:8 ends: the Lamb who was slain from the foundation of the world. The Greek word order lets that last phrase go with slain, or with written, further back in the sentence.
+DOES NOT SAY: Revelation 17:8 uses the same phrase, and there it can only go with written: names written from the foundation of the world.
+STILL ARGUED: Both readings have good readers. 1 Peter 1:20 says known beforehand, which is near the first.
+SAY IT: Either the Lamb was slain from the start, or the names were written from the start. The Greek allows both. The same book, four chapters later, has the second.
+#### ASK-335 To forgive means to say it was all right
+PASSAGE: Matthew 6:12 καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν·
+KING JAMES: And forgive us our debts, as we forgive our debtors.
+ALSO: Mark 1:18. And straightway they forsook their nets, and followed him.
+ALSO: Luke 4:18. The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,
+ALSO: Numbers 14:19. Pardon, I beseech thee, the iniquity of this people according unto the greatness of thy mercy, and as thou hast forgiven this people, from Egypt even until now.
+WORD: ἀφίημι (G863); 143 New Testament uses: Matthew 47, Mark 34, Luke 31, John 15; study glosses left, forgiven, forgive, let; in the Greek Old Testament it stands for נוּחַ nûwach 27%, סָלַח çâlach 21%, נָשָׂא nâsâʼ 11%.
+WORD: ἄφεσις (G859); 17 New Testament uses: Luke 5, Acts 5, Mark 2, Hebrews 2; study glosses forgiveness, release, liberty; in the Greek Old Testament it stands for יוֹבֵל yôwbêl 54%, דְּרוֹר dᵉrôwr 19%, שְׁמִטָּה shᵉmiṭṭâh 14%.
+WORD: סָלַח çâlach (H5545); 47 uses: Leviticus 10, Numbers 8, Jeremiah 7, 2 Chronicles 6; King James has forgive, pardon, spare; old Greek ἀφίημι 56%, ἵλεως 8%, καθαρίζω 8%, 28% other words such as ἱλάσῃ and καθαρίσει.
+WORD: נָשָׂא nâsâʼ (H5375); 651 uses: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47; King James has accept, advance, arise, (able to, , suffer to) bear, bring, burn, carry, cast and more; old Greek αἴρω 24%, λαμβάνω 23%, ἀναλαμβάνω 7%, 21% other words such as ἦρα and ἐλάβοσαν.
+SAYS: The Greek verb is let go. It is the same verb when fishermen leave their nets. The noun is used in Luke 4:18 for letting captives out. Hebrew has carry, and a second verb, salach, 47 uses, always of God.
+DOES NOT SAY: None of these words says the deed was good, or that it did not happen.
+SAY IT: You drop the claim. You do not change what was done. In Greek it is the word for leaving your nets on the beach.
+#### ASK-336 Christians should mock and insult the devil
+PASSAGE: Jude 1:9 ὁ δὲ Μιχαὴλ ὁ ἀρχάγγελος, ὅτε τῷ διαβόλῳ διακρινόμενος διελέγετο περὶ τοῦ Μωϋσέως σώματος, οὐκ ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας, ἀλλὰ εἶπεν· Ἐπιτιμήσαι σοι κύριος.
+KING JAMES: Yet Michael the archangel, when contending with the devil he disputed about the body of Moses, durst not bring against him a railing accusation, but said, The Lord rebuke thee.
+ALSO: Zechariah 3:2. And the LORD said unto Satan, The LORD rebuke thee, O Satan; even the LORD that hath chosen Jerusalem rebuke thee: is not this a brand plucked out of the fire?
+ALSO: 2 Peter 2:11. Whereas angels, which are greater in power and might, bring not railing accusation against them before the Lord.
+WORD: ἐπιτιμάω (G2008); 29 New Testament uses: Luke 12, Mark 9, Matthew 6, 2 Timothy 1; study glosses rebuked, rebuke, warned, strictly warned; in the Greek Old Testament it stands for גָּעַר gâʻar 100%.
+WORD: βλασφημία (G988); 18 New Testament uses: Revelation 5, Matthew 4, Mark 3, Luke 1; study glosses slander, blasphemy, blasphemies, blasphemous.
+WORD: גָּעַר gâʻar (H1605); 14 uses: Psalms 4, Isaiah 2, Zechariah 2, Malachi 2; King James has corrupt, rebuke, reprove; old Greek ἐπιτιμάω 36%, ἀπειλή 14%, 36% other words such as ἐπετίμησας and ἐπιτιμήσετε.
+SAYS: Jude says the archangel Michael, arguing with the devil, did not dare to speak an insulting judgment. He said: the Lord rebuke you. In Zechariah the LORD says the same words to the satan.
+DOES NOT SAY: The quarrel over the body of Moses is not in the Old Testament. Early writers say it came from a book now lost.
+SAY IT: The strongest angel in the book would not do it. He handed it upward, in three words of Greek.
+#### ASK-337 The devil's main work is tempting people
+PASSAGE: Revelation 12:10 Καὶ ἤκουσα φωνὴν μεγάλην ἐν τῷ οὐρανῷ λέγουσαν· Ἄρτι ἐγένετο ἡ σωτηρία καὶ ἡ δύναμις καὶ ἡ βασιλεία τοῦ θεοῦ ἡμῶν καὶ ἡ ἐξουσία τοῦ χριστοῦ αὐτοῦ, ὅτι ἐβλήθη ὁ κατήγωρ τῶν ἀδελφῶν ἡμῶν, ὁ κατηγορῶν αὐτοὺς ἐνώπιον τοῦ θεοῦ ἡμῶν ἡμέρας καὶ νυκτός.
+KING JAMES: And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
+ALSO: 1 Timothy 3:11. Even so must their wives be grave, not slanderers, sober, faithful in all things.
+ALSO: Job 1:9. Then Satan answered the LORD, and said, Doth Job fear God for nought?
+ALSO: Zechariah 3:1. And he shewed me Joshua the high priest standing before the angel of the LORD, and Satan standing at his right hand to resist him.
+WORD: κατήγορος (G2725); 6 New Testament uses: Acts 4, John 1, Revelation 1; study glosses accusers, accuser.
+WORD: διάβολος (G1228); 37 New Testament uses: Matthew 6, Luke 5, Revelation 5, 1 John 4; study glosses devil, slanderers; in the Greek Old Testament it stands for שָׂטָן sâṭân 93%.
+WORD: שָׂטָן sâṭân (H7854); 27 uses: Job 14, 1 Kings 4, Zechariah 3, Numbers 2; King James has adversary, Satan, withstand; old Greek διάβολος 74%, ἐπιβουλή 16%, 11% other words such as ἐνδιαβάλλειν and σαταν.
+SAYS: Revelation 12:10 calls him the accuser of our brothers, who accuses them day and night. Diabolos means slanderer, and 1 Timothy 3:11 uses the plural for ordinary people: women who are not to be slanderers.
+DOES NOT SAY: He does also tempt. Matthew 4 shows it.
+SAY IT: One of his names means slanderer. The other means the one who stands up against you. You do not need horns to do either.
+#### ASK-338 Melchizedek was an angel, or Jesus before he was born
+PASSAGE: Genesis 14:18 וּמַלְכִּי צֶדֶק מֶלֶךְ שָׁלֵם הוֹצִיא לֶחֶם וָיָיִן וְהוּא כֹהֵן לְאֵל עֶלְיוֹן
+KING JAMES: And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God.
+ALSO: Genesis 14:20. And blessed be the most high God, which hath delivered thine enemies into thy hand. And he gave him tithes of all.
+ALSO: Psalms 110:4. The LORD hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek.
+ALSO: Hebrews 7:2. To whom also Abraham gave a tenth part of all; first being by interpretation King of righteousness, and after that also King of Salem, which is, King of peace;
+ALSO: Hebrews 7:3. Without father, without mother, without descent, having neither beginning of days, nor end of life; but made like unto the Son of God; abideth a priest continually.
+WORD: מַלְכִּי־צֶדֶק Malkîy-Tsedeq (H4442); 4 uses: Genesis 2, Psalms 2; King James has Melchizedek; old Greek 100% other words such as μελξισεδεκ.
+WORD: מַעֲשֵׂר maʻăsêr (H4643); 32 uses: Deuteronomy 7, Numbers 6, Nehemiah 6, 2 Chronicles 4; King James has tenth, tithe; old Greek δεκάτη 30%, δέκατος 10%, 60% other words such as ἐπιδέκατα and ἐπιδέκατον.
+WORD: ἀπάτωρ (G540); 1 New Testament use: Hebrews 1; study glosses without father.
+WORD: ἀφομοιόω (G871); 1 New Testament use: Hebrews 1; study glosses resembling.
+SAYS: Genesis gives him three verses: king of Salem, priest of God Most High, bread and wine, a blessing, a tenth. Hebrews notices that no father, mother, birth or death is written down, and says he is made like the Son of God.
+DOES NOT SAY: Like is not the same as is. Genesis says "he gave him a tenth" and does not say who gave it; Hebrews says Abraham.
+STILL ARGUED: A man, an angel, Shem under another name, or Christ: all have been argued, by Jews and Christians.
+SAY IT: Genesis is a book of family trees, and he walks in without one. Hebrews builds on that silence. It says like.
+#### ASK-339 Bible family trees have no gaps, so you can add up the age of the earth
+PASSAGE: Matthew 1:8 Ἀσὰφ δὲ ἐγέννησεν τὸν Ἰωσαφάτ, Ἰωσαφὰτ δὲ ἐγέννησεν τὸν Ἰωράμ, Ἰωρὰμ δὲ ἐγέννησεν τὸν Ὀζίαν,
+KING JAMES: And Asa begat Josaphat; and Josaphat begat Joram; and Joram begat Ozias;
+ALSO: 1 Chronicles 3:11. Joram his son, Ahaziah his son, Joash his son,
+ALSO: 1 Chronicles 3:12. Amaziah his son, Azariah his son, Jotham his son,
+ALSO: Matthew 1:17. So all the generations from Abraham to David are fourteen generations; and from David until the carrying away into Babylon are fourteen generations; and from the carrying away into Babylon unto Christ are fourteen generations.
+WORD: γεννάω (G1080); 97 New Testament uses: Matthew 45, John 18, 1 John 10, Acts 7; study glosses born, fathered, begotten, became the father of; in the Greek Old Testament it stands for יָלַד yâlad 97%, הָיָה hâyâh 2%.
+WORD: בֵּן bên (H1121); 4931 uses: 1 Chronicles 706, Numbers 611, Genesis 365, Nehemiah 246; King James has afflicted, age, ite, ed one, appointed to, arrow, ian, one born, bough and more; old Greek υἱός 96%, τέκνον 1%.
+SAYS: Matthew 1:8 says Joram fathered Uzziah. 1 Chronicles has three kings between them: Ahaziah, Joash and Amaziah. Matthew then counts fourteen, fourteen and fourteen.
+DOES NOT SAY: Matthew does not say he left anyone out. No verse adds the years up.
+STILL ARGUED: Why those three: to make the number, or because of the family they came from.
+SAY IT: Fathered can skip generations, and here you can watch it do it. Put Matthew 1:8 next to 1 Chronicles 3:11 and count.
+#### ASK-340 Becoming like a child means being innocent
+PASSAGE: Matthew 18:1 Ἐν ἐκείνῃ τῇ ὥρᾳ προσῆλθον οἱ μαθηταὶ τῷ Ἰησοῦ λέγοντες· Τίς ἄρα μείζων ἐστὶν ἐν τῇ βασιλείᾳ τῶν οὐρανῶν;
+KING JAMES: At the same time came the disciples unto Jesus, saying, Who is the greatest in the kingdom of heaven?
+ALSO: Matthew 18:3. And said, Verily I say unto you, Except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven.
+ALSO: Matthew 18:4. Whosoever therefore shall humble himself as this little child, the same is greatest in the kingdom of heaven.
+WORD: παιδίον (G3813); 52 New Testament uses: Matthew 18, Luke 13, Mark 12, John 3; study glosses child, children, little children, little child; in the Greek Old Testament it stands for יֶלֶד yeled 45%, נַעַר naʻar 30%, בֵּן bên 12%.
+WORD: ταπεινόω (G5013); 14 New Testament uses: Luke 5, Matthew 3, 2 Corinthians 2, Philippians 2; study glosses humbles, humbled, humble, made low; in the Greek Old Testament it stands for עָנָה ʻânâh 36%, עָנָה ʻânâh 7%, דָּכָא dâkâʼ 7%.
+SAYS: The disciples asked who is greatest. He stood a child among them, and the next verse says what he means: whoever makes himself low like this child.
+DOES NOT SAY: He does not mention innocence, trust or wonder. People add those.
+SAY IT: They asked about rank. A child had none. That is the point he says out loud.
+#### ASK-341 God speaks in a still small voice
+PASSAGE: 1 Kings 19:12 וְאַחַר הָרַעַשׁ אֵשׁ לֹא בָאֵשׁ יְהוָה וְאַחַר הָאֵשׁ קוֹל דְּמָמָה דַקָּה
+KING JAMES: And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice.
+ALSO: 1 Kings 19:13. And it was so, when Elijah heard it, that he wrapped his face in his mantle, and went out, and stood in the entering in of the cave. And, behold, there came a voice unto him, and said, What doest thou here, Elijah?
+ALSO: Psalms 107:29. He maketh the storm a calm, so that the waves thereof are still.
+ALSO: Job 4:16. It stood still, but I could not discern the form thereof: an image was before mine eyes, there was silence, and I heard a voice, saying,
+WORD: קוֹל qôwl (H6963); 506 uses: Jeremiah 82, Psalms 59, Deuteronomy 38, 1 Samuel 37; King James has aloud, bleating, crackling, cry, fame, lightness, lowing, noise, hold peace and more; old Greek φωνή 97%.
+WORD: דְּמָמָה dᵉmâmâh (H1827); 3 uses: 1 Kings 1, Job 1, Psalms 1; King James has calm, silence, still; old Greek 100% other words such as αὔραν and αὔρας.
+WORD: דַּק daq (H1851); 14 uses: Genesis 6, Leviticus 3, Exodus 2, Isaiah 2; King James has dwarf, lean, very little thing, small, thin; old Greek λεπτόν 83%.
+SAYS: The Hebrew is three words: a sound, stillness, thin. The middle word is used 3 times in the Bible. In Psalm 107 it is the calm after a storm.
+DOES NOT SAY: It does not say the thin sound spoke. Words come in the next verse, after Elijah covers his face and goes out.
+STILL ARGUED: A whisper, or a silence you can hear.
+SAY IT: A sound of thin silence. The wind, the quake and the fire each get "the LORD was not in it". The silence gets no comment at all.
+#### ASK-342 A spiritual body means a ghost
+PASSAGE: 1 Corinthians 15:44 σπείρεται σῶμα ψυχικόν, ἐγείρεται σῶμα πνευματικόν. Εἰ ἔστιν σῶμα ψυχικόν, ἔστιν καὶ πνευματικόν.
+KING JAMES: It is sown a natural body; it is raised a spiritual body. There is a natural body, and there is a spiritual body.
+ALSO: 1 Corinthians 2:14. But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned.
+ALSO: Jude 1:19. These be they who separate themselves, sensual, having not the Spirit.
+WORD: ψυχικός (G5591); 6 New Testament uses: 1 Corinthians 4, James 1, Jude 1; study glosses natural, unspiritual, worldly.
+WORD: πνευματικός (G4152); 26 New Testament uses: 1 Corinthians 15, Romans 3, Ephesians 3, Colossians 2; study glosses spiritual.
+WORD: σῶμα (G4983); 142 New Testament uses: 1 Corinthians 46, Matthew 14, Luke 13, Romans 13; study glosses body, bodies, corpse, bodily; in the Greek Old Testament it stands for גְּוִיָּה gᵉvîyâh 28%, פֶּגֶר peger 12%, נְבֵלָה nᵉbêlâh 12%.
+SAYS: Paul sets two bodies side by side: a psychikos body and a pneumatikos one. Psychikos comes from psyche, soul or life. Neither word means physical, and both are bodies.
+DOES NOT SAY: He does not say the second body cannot be touched. He also says, six verses on, that flesh and blood cannot inherit the kingdom.
+STILL ARGUED: What he thought it was made of is argued.
+SAY IT: He did not say body now and spirit later. He said body and body: one run by breath, one run by Spirit.
+#### ASK-343 "O death, where is your sting" was always a shout of victory
+PASSAGE: 1 Corinthians 15:55 ποῦ σου, θάνατε, τὸ νῖκος;ποῦ σου, θάνατε, τὸ κέντρον;
+KING JAMES: O death, where is thy sting? O grave, where is thy victory?
+ALSO: Hosea 13:14. I will ransom them from the power of the grave; I will redeem them from death: O death, I will be thy plagues; O grave, I will be thy destruction: repentance shall be hid from mine eyes.
+WORD: κέντρον (G2759); 4 New Testament uses: 1 Corinthians 2, Acts 1, Revelation 1; study glosses sting, goads, stings.
+WORD: קֹטֶב qôṭeb (H6987); 1 use: Hosea 1; King James has destruction.
+WORD: דֶּבֶר deber (H1698); 49 uses: Jeremiah 17, Ezekiel 12, Exodus 3, 2 Chronicles 3; King James has murrain, pestilence, plague; old Greek θάνατος 83%, λιμός 6%.
+WORD: שְׁאוֹל shᵉʼôwl (H7585); 66 uses: Psalms 16, Isaiah 10, Proverbs 9, Job 8; King James has grave, hell, pit; old Greek ᾅδης 93%, θάνατος 5%.
+SAYS: Paul is using Hosea 13:14. There the words are: where are your plagues, death; where is your destruction, Sheol; and the verse ends, compassion is hidden from my eyes.
+DOES NOT SAY: Hosea's Hebrew has no sting. The word kentron, a goad or a stinger, comes through the Greek.
+STILL ARGUED: In Hosea it may be a rescue, or it may be God calling death in to do its work. The word read as where can also be read as I will be, which is what the King James has.
+SAY IT: In Hosea it may be a threat. Paul turned it round. Read both and you can watch him do it.
+#### ASK-344 Colossians says Jesus holds the atoms together
+PASSAGE: Colossians 1:16 ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα ἐν τοῖς οὐρανοῖς καὶ ἐπὶ τῆς γῆς, τὰ ὁρατὰ καὶ τὰ ἀόρατα, εἴτε θρόνοι εἴτε κυριότητες εἴτε ἀρχαὶ εἴτε ἐξουσίαι· τὰ πάντα δι’αὐτοῦ καὶ εἰς αὐτὸν ἔκτισται·
+KING JAMES: For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him:
+ALSO: Colossians 1:17. And he is before all things, and by him all things consist.
+WORD: συνίστημι (G4921); 16 New Testament uses: 2 Corinthians 9, Romans 3, Luke 1, Galatians 1; study glosses commend, demonstrates, commending, commends.
+SAYS: The verb is stand together: all things stand together in him. The King James has consist, which meant that in 1611.
+DOES NOT SAY: It says nothing about how. There is no physics in the sentence.
+SAY IT: It says everything hangs together in him. What holds an atom is a different question, and he was not asked it.
+#### ASK-345 Jesus went to his death without wanting a way out
+PASSAGE: Matthew 26:39 καὶ προελθὼν μικρὸν ἔπεσεν ἐπὶ πρόσωπον αὐτοῦ προσευχόμενος καὶ λέγων· Πάτερ μου, εἰ δυνατόν ἐστιν, παρελθάτω ἀπ’ἐμοῦ τὸ ποτήριον τοῦτο· πλὴν οὐχ ὡς ἐγὼ θέλω ἀλλ’ὡς σύ.
+KING JAMES: And he went a little farther, and fell on his face, and prayed, saying, O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt.
+ALSO: Matthew 26:53. Thinkest thou that I cannot now pray to my Father, and he shall presently give me more than twelve legions of angels?
+ALSO: Mark 14:36. And he said, Abba, Father, all things are possible unto thee; take away this cup from me: nevertheless not what I will, but what thou wilt.
+WORD: ποτήριον (G4221); 31 New Testament uses: 1 Corinthians 8, Matthew 7, Mark 6, Luke 5; study glosses cup, cups; in the Greek Old Testament it stands for כּוֹס kôwç 93%.
+WORD: θέλω (G2309); 208 New Testament uses: Matthew 42, Luke 28, Mark 25, John 23; study glosses want, wants, wanted, willing; in the Greek Old Testament it stands for חָפֵץ châphêts 32%, אָבָה ʼâbâh 29%, מָאֵן mâʼên 19%.
+WORD: λεγιών (G3003); 4 New Testament uses: Mark 2, Matthew 1, Luke 1; study glosses legion, legions.
+SAYS: He asks for the cup to pass, and then says: not as I want, but as you want. Later that night he says he could ask for more than twelve legions of angels.
+DOES NOT SAY: He does not say he wants it. He does not say he cannot leave.
+STILL ARGUED: How one person holds two wants was argued for six centuries and settled for most churches at a council in 681.
+SAY IT: Both are on the page within fifteen verses: he asked for another way, and he said the door was open. Then he stayed.
+#### ASK-346 Jesus sweated blood
+PASSAGE: Luke 22:44 καὶ γενόμενος ἐν ἀγωνίᾳ ἐκτενέστερον προσηύχετο· καὶ ἐγένετο ὁ ἱδρὼς αὐτοῦ ὡσεὶ θρόμβοι αἵματος καταβαίνοντες ἐπὶ τὴν γῆν.
+KING JAMES: And being in an agony he prayed more earnestly: and his sweat was as it were great drops of blood falling down to the ground.
+WORD: ἱδρώς (G2402); 1 New Testament use: Luke 1; study glosses sweat.
+WORD: ὡσεί (G5616); 20 New Testament uses: Luke 9, Acts 5, Matthew 3, Mark 1; study glosses about, like, as; in the Greek Old Testament it stands for כְּמוֹ kᵉmôw 70%, דִּי dîy 10%.
+WORD: θρόμβος (G2361); 1 New Testament use: Luke 1; study glosses drops.
+WORD: αἷμα (G129); 97 New Testament uses: Hebrews 21, Revelation 19, Matthew 11, Acts 11; study glosses blood; in the Greek Old Testament it stands for דָּם dâm 99%.
+SAYS: Luke writes that his sweat became like drops of blood falling to the ground. Like is in the Greek.
+DOES NOT SAY: It does not say the drops were blood.
+STILL ARGUED: Some of the oldest copies do not have this verse or the one before it. Printed Bibles often put a mark there.
+SAY IT: Luke says like. And the verse is missing from some early copies, so hold it with an open hand.
+#### ASK-347 Moses was kept out of the land for hitting a rock
+PASSAGE: Numbers 20:8 קַח אֶת הַמַּטֶּה וְהַקְהֵל אֶת הָעֵדָה אַתָּה וְאַהֲרֹן אָחִיךָ וְדִבַּרְתֶּם אֶל הַסֶּלַע לְעֵינֵיהֶם וְנָתַן מֵימָיו וְהוֹצֵאתָ לָהֶם מַיִם מִן הַסֶּלַע וְהִשְׁקִיתָ אֶת הָעֵדָה וְאֶת בְּעִירָם
+KING JAMES: Take the rod, and gather thou the assembly together, thou, and Aaron thy brother, and speak ye unto the rock before their eyes; and it shall give forth his water, and thou shalt bring forth to them water out of the rock: so thou shalt give the congregation and their beasts drink.
+ALSO: Numbers 20:11. And Moses lifted up his hand, and with his rod he smote the rock twice: and the water came out abundantly, and the congregation drank, and their beasts also.
+ALSO: Numbers 20:12. And the LORD spake unto Moses and Aaron, Because ye believed me not, to sanctify me in the eyes of the children of Israel, therefore ye shall not bring this congregation into the land which I have given them.
+ALSO: Exodus 17:6. Behold, I will stand before thee there upon the rock in Horeb; and thou shalt smite the rock, and there shall come water out of it, that the people may drink. And Moses did so in the sight of the elders of Israel.
+ALSO: Deuteronomy 1:37. Also the LORD was angry with me for your sakes, saying, Thou also shalt not go in thither.
+WORD: דָבַר dâbar (H1696); 1142 uses: Numbers 119, Jeremiah 114, Exodus 87, 1 Kings 77; King James has answer, appoint, bid, command, commune, declare, destroy, give, name and more; old Greek λαλέω 77%, λέγω 8%, διηγέομαι 6%.
+WORD: נָכָה nâkâh (H5221); 501 uses: 2 Kings 56, 1 Samuel 53, 2 Samuel 47, Joshua 38; King James has beat, cast forth, clap, give, go forward, indeed, kill, make, murderer and more; old Greek πατάσσω 57%, ἀναιρέω 2%, παίω 2%, 33% other words such as ἐπάταχας and πατάχει.
+WORD: אָמַן ʼâman (H539); 108 uses: Psalms 17, Isaiah 15, Job 10, Exodus 8; King James has hence, assurance, believe, bring up, establish, fail, be faithful, nurse, trust and more; old Greek πιστεύω 37%, πιστός 29%, 32% other words such as πιστωθήτω and ἐμπιστεύσατε.
+WORD: קָדַשׁ qâdash (H6942); 173 uses: Leviticus 31, Exodus 28, 2 Chronicles 25, Ezekiel 16; King James has appoint, bid, consecrate, dedicate, defile, hallow, holy, keep, prepare and more; old Greek ἁγιάζω 68%, ἁγνίζω 4%, ἅγιος 2%, 23% other words such as ἡγνίσθησαν and ἡγίασαν.
+SAYS: He was told to speak to the rock and he struck it twice. The reason given is: you did not trust me, to show me holy in front of the people.
+DOES NOT SAY: It does not say which act was the failure. In Exodus 17 he had been told to strike a rock.
+STILL ARGUED: The blow, the anger, the words "shall we bring you water", or all of it. In Deuteronomy Moses says it was because of the people.
+SAY IT: The reason on the page is trust. What he did wrong exactly, the text leaves for you to find, and people have been looking ever since.
+#### ASK-348 Renewing your mind is positive thinking
+PASSAGE: Romans 12:1 Παρακαλῶ οὖν ὑμᾶς, ἀδελφοί, διὰ τῶν οἰκτιρμῶν τοῦ θεοῦ παραστῆσαι τὰ σώματα ὑμῶν θυσίαν ζῶσαν ἁγίαν εὐάρεστον τῷ θεῷ, τὴν λογικὴν λατρείαν ὑμῶν·
+KING JAMES: I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
+ALSO: Romans 12:2. And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
+WORD: συσχηματίζομαι (G4964); 2 New Testament uses: Romans 1, 1 Peter 1; study glosses conformed.
+WORD: μεταμορφόομαι (G3339); 4 New Testament uses: Matthew 1, Mark 1, Romans 1, 2 Corinthians 1; study glosses transfigured, transformed.
+WORD: ἀνακαίνωσις (G342); 2 New Testament uses: Romans 1, Titus 1; study glosses renewing, renewal.
+WORD: νοῦς (G3563); 24 New Testament uses: 1 Corinthians 7, Romans 6, Ephesians 2, Revelation 2; study glosses mind, minds, understanding; in the Greek Old Testament it stands for לֵבָב lêbâb 50%.
+WORD: λογικός (G3050); 2 New Testament uses: Romans 1, 1 Peter 1; study glosses spiritual.
+SAYS: Two verbs are set against each other: do not be pressed into this age's pattern, be changed in form. The second is the verb used when Jesus shines on the mountain.
+DOES NOT SAY: Be changed is passive. He does not say who does it in this verse. The aim is given: so you can test what God wants.
+SAY IT: It is about being able to tell, not about feeling good. Something is already shaping you, he says, and it can be changed.
+#### ASK-349 "The stones will cry out" is about nature praising God
+PASSAGE: Luke 19:39 καί τινες τῶν Φαρισαίων ἀπὸ τοῦ ὄχλου εἶπαν πρὸς αὐτόν· Διδάσκαλε, ἐπιτίμησον τοῖς μαθηταῖς σου.
+KING JAMES: And some of the Pharisees from among the multitude said unto him, Master, rebuke thy disciples.
+ALSO: Luke 19:40. And he answered and said unto them, I tell you that, if these should hold their peace, the stones would immediately cry out.
+ALSO: Habakkuk 2:11. For the stone shall cry out of the wall, and the beam out of the timber shall answer it.
+WORD: λίθος (G3037); 59 New Testament uses: Luke 14, Matthew 11, Mark 8, Revelation 8; study glosses stone, stones, a millstone, stone’s; in the Greek Old Testament it stands for אֶבֶן ʼeben 90%, אֶבֶן ʼeben 2%, מִן min 2%.
+WORD: κράζω (G2896); 55 New Testament uses: Matthew 12, Acts 11, Revelation 11, Mark 10; study glosses cried out, crying out, shouting, shouted; in the Greek Old Testament it stands for קָרָא qârâʼ 52%, שָׁוַע shâvaʻ 22%, זָעַק zâʻaq 19%.
+WORD: אֶבֶן ʼeben (H68); 273 uses: Exodus 33, Deuteronomy 25, 1 Kings 24, Joshua 22; King James has carbuncle, mason, plummet, stone, weight; old Greek λίθος 86%, λίθινος 7%, ξύλον 1%.
+WORD: זָעַק zâʻaq (H2199); 72 uses: Judges 13, 1 Samuel 10, Jeremiah 8, 2 Samuel 5; King James has assemble, call, cry, come with such a company, gather, cause to be proclaimed; old Greek βοάω 36%, ἀναβοάω 12%, κράζω 8%, 33% other words such as κεκράχονται and ἐκέκραχαν.
+SAYS: The Pharisees tell him to quiet his followers. He says that if they are silent the stones will shout. In Habakkuk a stone cries out from the wall of a house built with stolen money.
+DOES NOT SAY: Luke does not say he is quoting. The word pair is the same idea.
+STILL ARGUED: Praise, or accusation, or both. In the next verse he weeps over the city, and in verse 44 he speaks of its stones.
+SAY IT: In the prophet, a stone cries out because of what the house was built with. Next he talks about those stones coming down.
+#### ASK-350 Idols are statues that other religions have
+PASSAGE: Psalms 115:4 עֲצַבֵּיהֶם כֶּסֶף וְזָהָב מַעֲשֵׂה יְדֵי אָדָם
+KING JAMES: Their idols are silver and gold, the work of men’s hands.
+ALSO: Psalms 115:8. They that make them are like unto them; so is every one that trusteth in them.
+ALSO: Ezekiel 14:3. Son of man, these men have set up their idols in their heart, and put the stumblingblock of their iniquity before their face: should I be enquired of at all by them?
+ALSO: Colossians 3:5. Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
+ALSO: 2 Kings 18:4. He removed the high places, and brake the images, and cut down the groves, and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan.
+WORD: עָצָב ʻâtsâb (H6091); 17 uses: Psalms 4, Hosea 4, Isaiah 2, 1 Samuel 1; King James has idol, image; old Greek εἴδωλον 91%.
+WORD: גִּלּוּל gillûwl (H1544); 48 uses: Ezekiel 39, 2 Kings 4, 1 Kings 2, Leviticus 1; King James has idol; old Greek εἴδωλον 68%, 21% other words such as ἐνθυμήματα and ἐπιτηδεύματα.
+WORD: πλεονεξία (G4124); 10 New Testament uses: Ephesians 2, 2 Peter 2, Mark 1, Luke 1; study glosses greed, covetousness, extortion, greediness; in the Greek Old Testament it stands for בֶּצַע betsaʻ 100%.
+WORD: εἰδωλολατρία (G1495); 4 New Testament uses: 1 Corinthians 1, Galatians 1, Colossians 1, 1 Peter 1; study glosses idolatry.
+SAYS: Psalm 115 says those who make them become like them. Ezekiel speaks of men who have put idols up in their hearts. Paul calls greed idolatry. Hezekiah breaks a bronze snake that Moses had made.
+DOES NOT SAY: None of these needs a foreign temple.
+SAY IT: One of them was made by Moses, on God's order. It became an idol when people would not let go of it.
+#### ASK-351 God was glad to give Israel a king
+PASSAGE: 1 Samuel 8:7 וַיֹּאמֶר יְהוָה אֶל שְׁמוּאֵל שְׁמַע בְּקוֹל הָעָם לְכֹל אֲשֶׁר יֹאמְרוּ אֵלֶיךָ כִּי לֹא אֹתְךָ מָאָסוּ כִּי אֹתִי מָאֲסוּ מִמְּלֹךְ עֲלֵיהֶם
+KING JAMES: And the LORD said unto Samuel, Hearken unto the voice of the people in all that they say unto thee: for they have not rejected thee, but they have rejected me, that I should not reign over them.
+ALSO: Deuteronomy 17:15. Thou shalt in any wise set him king over thee, whom the LORD thy God shall choose: one from among thy brethren shalt thou set king over thee: thou mayest not set a stranger over thee, which is not thy brother.
+ALSO: Hosea 13:11. I gave thee a king in mine anger, and took him away in my wrath.
+WORD: מָאַס mâʼaç (H3988); 76 uses: Job 12, Jeremiah 12, Isaiah 10, 1 Samuel 9; King James has abhor, cast away, contemn, despise, disdain, loathe, melt away, refuse, reject and more; old Greek ἀπωθέομαι 29%, ἀποδοκιμάζω 13%, ἀπειθέω 5%, 41% other words such as ἐχουδένωσας and ὑπερεῖδον.
+WORD: מָלַךְ mâlak (H4427); 348 uses: 2 Kings 90, 2 Chronicles 79, 1 Kings 62, 1 Chronicles 27; King James has consult, indeed, be king, be queen, reign, rule, surely; old Greek βασιλεύω 93%, βασιλεία 3%, βασιλεύς 1%.
+WORD: מֶלֶךְ melek (H4428); 2522 uses: 2 Kings 370, 1 Kings 305, 2 Samuel 284, 2 Chronicles 277; King James has king, royal; old Greek βασιλεύς 97%.
+SAYS: God tells Samuel: they have not rejected you, they have rejected me from being king over them. Then he tells him to do what they ask.
+DOES NOT SAY: Deuteronomy 17 allows a king, with limits. So the books do not say one simple thing.
+STILL ARGUED: Whether asking was the wrong, or asking to be like the other nations.
+SAY IT: He says yes, and he says what the yes costs. Hosea puts it shorter: I gave you a king in my anger.
+#### ASK-352 "My ways are higher than your ways" means stop asking questions
+PASSAGE: Isaiah 55:7 יַעֲזֹב רָשָׁע דַּרְכּוֹ וְאִישׁ אָוֶן מַחְשְׁבֹתָיו וְיָשֹׁב אֶל יְהוָה וִירַחֲמֵהוּ וְאֶל אֱלֹהֵינוּ כִּי יַרְבֶּה לִסְלוֹחַ
+KING JAMES: Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD, and he will have mercy upon him; and to our God, for he will abundantly pardon.
+ALSO: Isaiah 55:8. For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD.
+ALSO: Isaiah 55:9. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.
+WORD: מַחֲשָׁבָה machăshâbâh (H4284); 56 uses: Jeremiah 12, Isaiah 9, Proverbs 8, Psalms 6; King James has cunning, curious work, device, imagination, invented, means, purpose, thought; old Greek λογισμός 43%, διαλογισμός 24%, 19% other words such as διανοεῖται and ἀρξιτεκτονίας.
+WORD: דֶּרֶךְ derek (H1870); 706 uses: Ezekiel 107, Proverbs 75, Psalms 66, Jeremiah 57; King James has along, away, because of, by, conversation, custom, ward, journey, manner and more; old Greek ὁδός 96%.
+WORD: סָלַח çâlach (H5545); 47 uses: Leviticus 10, Numbers 8, Jeremiah 7, 2 Chronicles 6; King James has forgive, pardon, spare; old Greek ἀφίημι 56%, ἵλεως 8%, καθαρίζω 8%, 28% other words such as ἱλάσῃ and καθαρίσει.
+SAYS: The verse before it says: let the wicked come back, and our God will pardon again and again. Then: for my thoughts are not your thoughts.
+DOES NOT SAY: It is not about suffering, or about questions that have no answer.
+SAY IT: Read one verse up. The thing that is higher than your ways is how much he forgives.
+#### ASK-353 The Bible is against curiosity
+PASSAGE: Proverbs 25:2 כְּבֹד אֱלֹהִים הַסְתֵּר דָּבָר וּכְבֹד מְלָכִים חֲקֹר דָּבָר
+KING JAMES: It is the glory of God to conceal a thing: but the honour of kings is to search out a matter.
+ALSO: Job 38:3. Gird up now thy loins like a man; for I will demand of thee, and answer thou me.
+WORD: סָתַר çâthar (H5641); 81 uses: Psalms 23, Isaiah 14, Job 8, Deuteronomy 6; King James has be absent, keep close, conceal, hide, secret, surely; old Greek ἀποστρέφω 36%, κρύπτω 16%, ἀποκρύπτω 3%, 40% other words such as κρυβήσομαι and ἐσκέπασέν.
+WORD: חָקַר châqar (H2713); 27 uses: Job 6, Proverbs 4, Psalms 3, Jeremiah 3; King James has find out, search, seek, sound, try; old Greek δοκιμάζω 12%, 69% other words such as ἐραυνήσεις and ἐρευνήσωσιν.
+SAYS: Proverbs 25:2 has two halves: God's glory is to hide a thing, and the glory of kings is to search a thing out. In Job, God answers a man's questions with more than sixty of his own.
+DOES NOT SAY: It does not promise that everything hidden will be found.
+SAY IT: The hiding and the searching are both called glory, in one line.
+#### ASK-354 "To him who has, more will be given" is about money
+PASSAGE: Matthew 13:11 ὁ δὲ ἀποκριθεὶς εἶπεν αὐτοῖς· Ὅτι ὑμῖν δέδοται γνῶναι τὰ μυστήρια τῆς βασιλείας τῶν οὐρανῶν, ἐκείνοις δὲ οὐ δέδοται.
+KING JAMES: He answered and said unto them, Because it is given unto you to know the mysteries of the kingdom of heaven, but to them it is not given.
+ALSO: Matthew 13:12. For whosoever hath, to him shall be given, and he shall have more abundance: but whosoever hath not, from him shall be taken away even that he hath.
+ALSO: Matthew 25:15. And unto one he gave five talents, to another two, and to another one; to every man according to his several ability; and straightway took his journey.
+ALSO: Matthew 25:29. For unto every one that hath shall be given, and he shall have abundance: but from him that hath not shall be taken away even that which he hath.
+ALSO: Luke 8:18. Take heed therefore how ye hear: for whosoever hath, to him shall be given; and whosoever hath not, from him shall be taken even that which he seemeth to have.
+WORD: τάλαντον (G5007); 14 New Testament uses: Matthew 14; study glosses talents, talent; in the Greek Old Testament it stands for כִּכָּר kikkâr 93%.
+WORD: ἔχω (G2192); 707 New Testament uses: Revelation 100, John 87, Luke 77, Matthew 73; study glosses have, has, had, having; in the Greek Old Testament it stands for אֵצֶל ʼêtsel 24%, יָד yâd 9%, עֻמָּה ʻummâh 6%.
+SAYS: Jesus says it twice in Matthew. The first time it is about understanding stories. The second time it ends the story of the talents, and a talent was a weight of silver or gold.
+DOES NOT SAY: Talent did not mean a gift or skill. English got that meaning from this story.
+SAY IT: The first time he says it, it is about listening. Luke says so outright: watch how you hear.
+#### ASK-355 God looks down on our weakness with pity
+PASSAGE: Hebrews 4:15 οὐ γὰρ ἔχομεν ἀρχιερέα μὴ δυνάμενον συμπαθῆσαι ταῖς ἀσθενείαις ἡμῶν, πεπειρασμένον δὲ κατὰ πάντα καθ’ὁμοιότητα χωρὶς ἁμαρτίας.
+KING JAMES: For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.
+ALSO: Hebrews 10:34. For ye had compassion of me in my bonds, and took joyfully the spoiling of your goods, knowing in yourselves that ye have in heaven a better and an enduring substance.
+WORD: συμπαθέω (G4834); 2 New Testament uses: Hebrews 2; study glosses sympathize with, had compassion.
+WORD: ἀσθένεια (G769); 24 New Testament uses: 2 Corinthians 6, Luke 4, Hebrews 4, John 2; study glosses weakness, weaknesses, infirmities, sicknesses.
+SAYS: The verb is sympatheo, suffer along with. It is used twice in the New Testament, both times in Hebrews. The other time it is people who stood with prisoners.
+DOES NOT SAY: It does not say he watches from above. It says he was tested in every way, without sin.
+SAY IT: It is the word for feeling it with someone, and sympathy comes straight from it. It is a word for standing beside.
+
 === PART F | Data and math ===
 Sources, tables, formulas, chance and the map. Written
 
@@ -4977,7 +5331,7 @@ BUILD: track S. PROOF: all counts in this book come out the same from the new co
 #### GATE-2 One word, done right
 BUILD: track X to the point where the page for צֵלָע tsela (side) is finished in the browser. PROOF: 41 uses, nineteen of them in Exodus, each one opens its verse
 #### GATE-3 Answers
-BUILD: track C. PROOF: 327 claims load, each verse holds its words
+BUILD: track C. PROOF: 355 claims load, each verse holds its words
 #### GATE-4 Lessons
 BUILD: track T. PROOF: a person who knows no Hebrew finishes lessons 1 to 10 and reads Genesis 1:1
 #### GATE-5 Links
@@ -4996,21 +5350,21 @@ WATCH: no second subject. No model as the source of a fact. No score on a person
 One file, one job, one test. In an order with no loops. Written, callers and order worked out by code
 
 ## The plan in numbers
-ATOMS: 311 in 13 tracks; 256 files; about 27,710 lines; longest file 420 lines; 24 steps from first to last
+ATOMS: 314 in 13 tracks; 257 files; about 27,860 lines; longest file 420 lines; 24 steps from first to last
 STEP 1: S-001 S-004 S-006 S-024 X-03 X-14 X-21 C-001 C-012 C-013 C-014 T-01 K-21 P-01 P-05 P-07 P-08 P-09 P-12 P-13 A-03 A-04 V-01 V-04 Q-01 Q-02 Q-03 R-01 R-02 R-04 R-08 R-09
-STEP 2: S-002 S-005 X-02 T-02 T-03 T-04 T-05 T-07 G-01 G-02 G-03 G-04 G-05 G-06 G-07 G-08 G-09 G-10 G-11 G-12 P-02 P-06 P-14 V-02 V-07 E-21 E-22 Q-15 R-11
+STEP 2: S-002 S-005 X-02 T-02 T-03 T-04 T-05 T-07 G-01 G-02 G-03 G-04 G-05 G-06 G-07 G-08 G-09 G-10 G-11 G-12 P-02 P-06 P-14 V-02 V-07 E-21 E-22 R-11
 STEP 3: S-003 X-01 B-19 T-09 T-25 G-13 P-03 P-15 P-16 A-01 V-03 V-27 Q-07 Q-08
 STEP 4: S-007 S-011 S-012 S-014 S-015 S-016 S-018 B-11 T-10 T-12 T-18 T-19 P-11 P-17 A-02 A-06 A-07 A-08 A-09 A-14 A-18 A-27 E-11
 STEP 5: S-008 S-009 S-017 S-022 X-17 X-22 T-20 A-05 A-15 A-16 A-17 A-25 A-31 Q-10 Q-11 Q-18
 STEP 6: S-010 S-013 S-020 S-023 X-18 A-26
 STEP 7: S-019 X-04 X-06 X-08 X-11 C-002 T-15 T-16 T-17 K-22 K-25 E-26 Q-06
-STEP 8: S-021 X-05 X-07 X-20 B-12 B-13 C-003 C-004 C-005 C-008 K-01 K-08 K-23 K-24 K-26 K-27
+STEP 8: S-021 X-05 X-07 X-20 B-12 B-13 C-003 C-004 C-005 C-008 C-018 K-01 K-08 K-23 K-24 K-26 K-27
 STEP 9: S-025 X-09 X-10 X-12 X-16 X-19 C-006 T-13 K-02 K-05 K-09
-STEP 10: S-026 X-13 B-01 B-06 B-25 C-007 T-06 T-14 K-03 K-10 K-14 P-10 E-12 Q-05
+STEP 10: S-026 X-13 B-01 B-06 B-25 C-007 C-020 T-06 T-14 K-03 K-10 K-14 P-10 E-12 Q-05
 STEP 11: X-15 B-02 B-07 B-08 B-09 B-10 B-14 B-16 B-17 B-29 T-08 T-24 K-04 K-15 K-16 P-18 A-11 Q-17 R-03
 STEP 12: X-23 B-03 B-15 C-009 T-11 T-21 K-06 K-11 A-28 R-12
-STEP 13: B-04 B-20 B-22 C-010 T-22 T-23 T-26 T-27 K-07 K-12 K-13 K-17 K-28 A-19 A-22 A-29 V-05 V-25
-STEP 14: B-05 B-18 B-21 B-26 B-27 B-28 C-011 C-017 T-28 K-18 K-29 A-20 A-23 V-06
+STEP 13: B-04 B-20 B-22 C-010 C-019 T-22 T-23 T-26 T-27 K-07 K-12 K-13 K-17 K-28 A-19 A-22 A-29 V-05 V-25
+STEP 14: B-05 B-18 B-21 B-26 B-27 B-28 C-011 C-017 T-28 K-18 K-29 A-20 A-23 V-06 Q-15
 STEP 15: B-23 B-24 C-015 K-19 K-20 K-30 K-31 P-04 A-10 V-08 V-21 V-24 E-13 E-14 E-29
 STEP 16: B-30 C-016 K-32 A-12 A-13 V-09 V-11 V-12 V-13 V-22 E-01 E-04 E-05 E-06 E-07 E-08 E-09 E-10 E-15 E-16 E-17 E-18 E-20 E-28 Q-12 Q-16
 STEP 17: A-21 V-10 V-14 V-16 V-23 V-26 E-02 E-03 E-19 E-23 E-24 E-25 Q-04 R-05
@@ -5585,7 +5939,7 @@ WATCH FOR: Two names for one page
 DONE WHEN: each address opens
 
 ## Track C: Claims and answers
-FOLDER: src/claim; 17 atoms; about 2,130 lines
+FOLDER: src/claim; 20 atoms; about 2,280 lines
 #### C-001 ClaimFormat
 PATH: src/claim/format.md; about 80 lines; step 1
 NEEDS: nothing; CALLED BY: C-002 C-011
@@ -5595,11 +5949,11 @@ WATCH FOR: A missing field is easy to overlook
 DONE WHEN: the format page's example loads
 #### C-002 ClaimReader
 PATH: src/claim/read.py; about 90 lines; step 7
-NEEDS: C-001 X-18; CALLED BY: C-003 C-004 C-005 C-008
+NEEDS: C-001 X-18; CALLED BY: C-003 C-004 C-005 C-008 C-018
 WHY: Text in, records out
 BUILD: Read blocks; keep file and line for error messages
 WATCH FOR: Two claims can share words; the claim line is the key
-DONE WHEN: 327 records
+DONE WHEN: 355 records
 #### C-003 WitnessCheck
 PATH: src/claim/check.py; about 90 lines; step 8
 NEEDS: C-002 S-020; CALLED BY: C-006
@@ -5623,11 +5977,11 @@ WATCH FOR: A typed number near a live one can disagree
 DONE WHEN: no bare count in any claim file
 #### C-006 ClaimStore
 PATH: src/claim/store.py; about 60 lines; step 9
-NEEDS: S-005 C-003 C-004 C-005; CALLED BY: C-007 V-05 E-29
+NEEDS: S-005 C-003 C-004 C-005; CALLED BY: C-007 C-020 V-05 E-29
 WHY: Checked claims go in the database
 BUILD: Write claim, verses, words; replace by key
 WATCH FOR: A removed claim must vanish too
-DONE WHEN: reload leaves 327
+DONE WHEN: reload leaves 355
 #### C-007 ClaimFinder
 PATH: src/claim/find.py; about 130 lines; step 10
 NEEDS: C-006 C-008 X-17 X-18; CALLED BY: C-015 C-017 T-21 A-10 A-11
@@ -5686,7 +6040,7 @@ WATCH FOR: From-memory notes must be marked until checked
 DONE WHEN: every note has a source or a mark
 #### C-015 AnswerView
 PATH: web/js/answer.js; about 240 lines; step 15
-NEEDS: C-007 C-010 C-012 C-014 C-011; CALLED BY: C-016 Q-16 and a person
+NEEDS: C-007 C-010 C-012 C-014 C-011 C-020; CALLED BY: C-016 Q-16 and a person
 WHY: Say what you heard, see the page
 BUILD: One box, then passage, words, says, does not, argued, aloud
 WATCH FOR: The keyboard hides the answer on phones
@@ -5705,6 +6059,27 @@ WHY: 300 questions with known answers
 BUILD: Run all; count invented verses and wrong numbers
 WATCH FOR: Questions copied from the entries prove nothing; use fresh wording
 DONE WHEN: zero invented, zero wrong
+#### C-018 PlainWordsCheck
+PATH: src/claim/tone.py; about 40 lines; step 8
+NEEDS: C-002; CALLED BY: Q-15
+WHY: SAY IT is for a neighbor, not a classroom
+BUILD: Scan that one line of each claim for church and college words
+WATCH FOR: The word may be the very thing the claim is about; let it stand in the claim line
+DONE WHEN: no hit in 355 claims
+#### C-019 SharedNotSame
+PATH: src/claim/tone.py; about 40 lines; step 13
+NEEDS: K-11; CALLED BY: Q-15
+WHY: Shared words show a tie, not what it means
+BUILD: Scan link and bridge text for lines that say two verses mean the same or one copied
+WATCH FOR: A verse that says it is quoting may be called a quote
+DONE WHEN: no hit in any link
+#### C-020 EntryHistory
+PATH: src/claim/history.py; about 70 lines; step 10
+NEEDS: C-006; CALLED BY: C-015
+WHY: A correction that wipes the old line hides the mistake
+BUILD: Keep each version with its date and the reason it changed
+WATCH FOR: Storing whole copies grows; store the changed field
+DONE WHEN: the first version of a twice-corrected entry can be read
 
 ## Track T: Lessons and the trainer
 FOLDER: src/learn; 28 atoms; about 3,000 lines
@@ -5854,7 +6229,7 @@ NEEDS: C-007 T-08; CALLED BY: T-22 T-23 A-22
 WHY: The goal is talking with people
 BUILD: Give a claim as someone would say it; you answer; then compare with the entry
 WATCH FOR: Turning it into winning; ask what was shown
-DONE WHEN: 327 claims, ten a week
+DONE WHEN: 355 claims, ten a week
 #### T-22 TwoReadings
 PATH: src/learn/answer_drill.py; about 60 lines; step 13
 NEEDS: C-012 T-21; CALLED BY: T-28
@@ -5979,7 +6354,7 @@ WATCH FOR: Shuffling the Hebrew side too hides the effect of book style
 DONE WHEN: 722 real, 32.0 shuffled at 45 bits
 #### K-11 LinkStore
 PATH: src/link/keep.py; about 80 lines; step 12
-NEEDS: S-005 K-04 K-09; CALLED BY: B-04 B-18 K-12 K-13 K-17 K-28 K-29 V-05
+NEEDS: S-005 K-04 K-09; CALLED BY: B-04 B-18 C-019 K-12 K-13 K-17 K-28 K-29 V-05
 WHY: Only links at or above the floor are worth room
 BUILD: Write pair, plane, language, bits, proof words
 WATCH FOR: Store A before B always
@@ -7109,8 +7484,8 @@ BUILD: Check names, order, contrast, language marks
 WATCH FOR: A tool's pass is not a person's; ask one
 DONE WHEN: all pages pass, one person who uses a reader agrees
 #### Q-15 ToneTest
-PATH: tests/tone_test.py; about 40 lines; step 2
-NEEDS: C-013; CALLED BY: Q-19
+PATH: tests/tone_test.py; about 40 lines; step 14
+NEEDS: C-013 C-018 C-019; CALLED BY: Q-19
 WHY: The voice stays flat
 BUILD: Run the tone list on all text
 WATCH FOR: Quotes of insults in the text

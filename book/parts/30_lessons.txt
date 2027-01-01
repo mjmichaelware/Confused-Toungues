@@ -199,7 +199,7 @@ DONE WHEN: you can turn he sits into the one sitting
 NEEDS: LES-26
 RULE: an order is the open form without its front letter: {f:שְׁמֹר} keep! {f:לֵךְ} go! {f:שִׁמְעוּ} listen, all of you! Let it be is a shortened open form: {f:יְהִי}
 NO ORDER WITH NOT: Hebrew never puts not before an order form. It uses the open form: {f:לֹא} for never, {f:אַל} for do not, now
-CONTRAST: the ten words use {f:לֹא}: {v:Exod.20.13}. It is you do not, ever
+CONTRAST: the ten words use {f:לֹא}: {v:Exod.20.13} It is you do not, ever
 DONE WHEN: you can hear the difference between a standing rule and a plea
 #### LES-31 To do
 NEEDS: LES-26
@@ -262,7 +262,7 @@ DONE WHEN: you can read Genesis 1:3 to 1:5 and name every verb
 #### LES-41 What comes first matters
 NEEDS: LES-27
 RULE: the normal order is verb, doer, thing. Anything moved to the front is being pointed at
-READ: {v:Gen.4.1}. The man comes first, before his verb. So it steps out of the story line: now the man had known
+READ: {v:Gen.4.1} The man comes first, before his verb. So it steps out of the story line: now the man had known
 CONTRAST: {f:וַיִּתֵּן} {f:הֶבֶל} would carry on. In Genesis 4:4 Abel comes first: and Abel, he brought too
 DONE WHEN: you ask what is first in every verse you read
 #### LES-42 Not, there is, there is not
@@ -303,7 +303,7 @@ DONE WHEN: you can explain the word Jehovah in two sentences
 NEEDS: LES-41
 RULE: a line of Hebrew poetry has two halves, sometimes three. The second says it again, turns it over, or takes it further. Small words drop out
 READ: {v:Ps.19.2}
-THREE KINDS: again, as here. Against, as in {v:Prov.10.1}. Further, as in {v:Ps.1.1}, where walking becomes standing and then sitting
+THREE KINDS: again, as here. Against, as in {v:Prov.10.1} Further, as in {v:Ps.1.1}, where walking becomes standing and then sitting
 CONTRAST: the second half is not new information about a second thing. In Zechariah 9:9 the king rides a donkey, on a colt. It is one animal said twice. Matthew 21:7 has two
 DONE WHEN: you can label five proverbs: again, against, further
 #### LES-48 Same order, turned order
@@ -311,12 +311,12 @@ NEEDS: LES-47
 RULE: pairs can come back in the same order, A B A B, or turned around, A B B A
 MEASURED: where two words each appear twice in a verse, they come back in the same order more often than turned: {m:mirrors.verse.ABAB} against {m:mirrors.verse.ABBA}. For three words the same order is found {l:same_order.real} times, and shuffled text gives {l:same_order.shuffled}. Turned order is found {l:deep_mirrors.real} times, and shuffled text gives {l:deep_mirrors.shuffled}
 SO: inside a verse, Hebrew repeats in step far more than chance would. Three-deep mirrors are rarer than chance, so each one you find was worth someone's trouble
-READ: {v:Gen.9.6}. Shed, blood, human, human, blood, shed
+READ: {v:Gen.9.6} Shed, blood, human, human, blood, shed
 DONE WHEN: you can read Genesis 9:6 aloud and hear the turn
 #### LES-49 Sound that carries sense
 NEEDS: LES-47
 RULE: Hebrew writers pun in serious places. {f:עֲרוּמִּים} naked and {f:עָרוּם} shrewd sit one verse apart in Genesis 2:25 and 3:1
-READ: {v:Isa.5.7}. He hoped for {f:מִשְׁפָּט} and got {f:מִשְׂפָּח}; for {f:צְדָקָה} and got {f:צְעָקָה}. Justice, bloodshed; right, a scream. One letter each time
+READ: {v:Isa.5.7} He hoped for {f:מִשְׁפָּט} and got {f:מִשְׂפָּח}; for {f:צְדָקָה} and got {f:צְעָקָה}. Justice, bloodshed; right, a scream. One letter each time
 LOST: no translation can keep this. It is the best single answer to what is lost in English
 DONE WHEN: you can say the four words of Isaiah 5:7 from memory
 #### LES-50 The limping line

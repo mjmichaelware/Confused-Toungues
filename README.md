@@ -9,7 +9,7 @@ The app itself is not built yet. This repository holds the book, the data it res
 
 ## What is written and what is computed
 
-About 54,000 words were typed: the laws, research, lessons, answers, design and build atoms. Code filled in the verses, counts and word data, and made the word pages, chapter pages, links and tables from open data. Nobody has proofread every computed line. Part M of the book lists what was not checked.
+About 57,000 words were typed: the laws, research, lessons, answers, design and build atoms. Code filled in the verses, counts and word data, and made the word pages, chapter pages, links and tables from open data. Nobody has proofread every computed line. Part M of the book lists what was not checked.
 
 ## Folders
 

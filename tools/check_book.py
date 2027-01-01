@@ -8,6 +8,9 @@ LOW, HIGH, LIMIT = 300_000, 500_000, 500
 # Plain Bible words such as dumb and fool are glosses here, so they are not on the list.
 SNEERS = r"\b(idiot|moron|amazing|incredible|mind-blowing|revolutionary|game-chang\w+|cutting-edge|seamless\w*|leverag\w+)\b"
 
+CHURCH = r"\b(justification|sanctification|propitiation|atonement|soteriolog\w+|eschatolog\w+|hermeneutic\w*|exege\w+|ontolog\w+|incarnat\w+|hypostas\w+|typolog\w+|pericope|salvific|paradigm)\b"
+SAME = r"\b(means? the same|copied from|borrowed from)\b"
+
 
 def check():
     t = (OUT / f"{NAME}.txt").read_text()
@@ -16,6 +19,7 @@ def check():
     if not LOW <= n <= HIGH:
         bad.append(f"{n:,} words, outside {LOW:,} to {HIGH:,}")
     bad += [f"line {i}: two spaces together" for i, x in enumerate(ls, 1) if "  " in x or x != x.strip()][:5]
+    bad += [f"line {i}: two full stops: {x[:60]}" for i, x in enumerate(ls, 1) if re.search(r"[^.]\.\.( |$)", x)][:5]
     bad += ["two blank lines together"] if "\n\n\n" in t else []
     bad += [f"line {i}: unfilled mark {m.group()}" for i, x in enumerate(ls, 1) for m in [re.search(r"\{[\w:.]+\}", x)] if m][:5]
     ids = collections.Counter(m.group(1) for x in ls for m in [re.match(r"(?:#### |- )?([A-Z]{1,4}-\d{2,4})\b(?=[ :])", x)] if m)
@@ -25,6 +29,8 @@ def check():
     long = collections.Counter(x for x in ls if len(x.split()) >= 12 and not re.match(r"(KJV|KING JAMES|PASSAGE|ALSO|READ|SOUND|WORD|SAME LETTERS|FROM|TO|THE MIDDLE VERSE|START WITH|LOOKS LIKE|SIZE|COMPARE|- \d+\. )", x))
     bad += [f"said {v} times: {k[:90]}" for k, v in long.items() if v > 1][:10]
     bad += [f"tone: {m.group()} in: {x[:80]}" for x in ls for m in [re.search(SNEERS, x, re.I)] if m and not x.startswith(("KJV", "ENGLISH", "KING JAMES"))][:10]
+    bad += [f"church word in SAY IT: {m.group()} in: {x[:80]}" for x in ls for m in [re.search(CHURCH, x, re.I)] if m and x.startswith("SAY IT:")]
+    bad += [f"a link claims sameness: {x[:80]}" for x in ls if re.match(r"(- )?(L|X|BR|N)-\d+ ", x) and re.search(SAME, x, re.I)]
     private = [w for w in os.environ.get("CT_PRIVATE", "").split(",") if w]
     for f in [p for d in ("book", "tools", "docs") for p in (ROOT / d).rglob("*") if p.suffix in (".txt", ".py", ".json", ".cjs", ".css", ".md")]:
         s = f.read_text()

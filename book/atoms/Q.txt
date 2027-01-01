@@ -13,7 +13,7 @@ Q-11 | PrivacyTest | privacy_test.py | 80 | A-18 P-16 | Nothing about the person
 Q-12 | SpeedTest | speed_test.py | 70 | P-04 K-17 | A slow answer is no answer | Time each route on the phone | Timing on a desk machine | 95 of 100 under 300 ms
 Q-13 | MapSpeed | map_speed.js | 80 | V-10 | The land must be smooth | Move for a minute; record frames | A cool phone; test a warm one | 50 a second, or the flat map
 Q-14 | EyeAndEar | access_test.js | 90 | V-26 V-27 | Everyone | Check names, order, contrast, language marks | A tool's pass is not a person's; ask one | all pages pass, one person who uses a reader agrees
-Q-15 | ToneTest | tone_test.py | 40 | C-013 | The voice stays flat | Run the tone list on all text | Quotes of insults in the text | empty list
+Q-15 | ToneTest | tone_test.py | 40 | C-013 C-018 C-019 | The voice stays flat | Run the tone list on all text | Quotes of insults in the text | empty list
 Q-16 | ReadersTest | people.md | 60 | T-28 C-015 | Real people | Five beginners, one lesson; five askers, one claim | Helping them; sit on your hands | four of five finish without help
 Q-17 | LicenceTest | licence_test.py | 60 | S-026 | Open data has duties | Every shown source has its line; share-alike data stays apart | A source added later | none missing
 Q-18 | SafeTest | safe_test.py | 80 | P-03 A-07 | It must not be a door | Try other devices, odd paths, huge input | Trusting the home network | all refused

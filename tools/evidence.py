@@ -191,7 +191,7 @@ def word_line(code):
         return "; ".join(o)
     f, k, gl, bk = greek_words()[n]
     o = [f"{f} ({code})", f"{k} New Testament use{'s' * (k != 1)}: " + ", ".join(f"{TITLE[b]} {c}" for b, c in bk.most_common(4))]
-    g = [x for x, _ in gl.most_common(5) if x]
+    g = list(dict.fromkeys(x.strip(".") for x, _ in gl.most_common(5) if x.strip(".")))
     if g:
         o.append("study glosses " + ", ".join(g[:4]))
     h, t = behind(n, 3)

@@ -37,7 +37,7 @@ TEST: a person with no Hebrew finds every use of a word, sorted by stem, within 
 ## The feature table
 | Question | Passing answer |
 | Does it teach reading from nothing? | 55 lessons, each with a contrast and a done line |
-| Does it read a claim and answer it? | the answer desk, 327 entries, each tied to verses |
+| Does it read a claim and answer it? | the answer desk, 355 entries, each tied to verses |
 | Does it join two verses someone calls contradictory? | the bridge finder, with proof words or a plain no |
 | Does it know when to say nothing? | no bridge for at least 95 of 100 random pairs |
 | Does it show what a translation loses? | bits lost by word, and a slider that shows it |

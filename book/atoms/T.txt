@@ -19,7 +19,7 @@ T-17 | WordOrderDrill | spot.py | 70 | S-010 S-023 | What is first is pointed at
 T-18 | SoundPlayer | sound_out.py | 90 | X-01 P-07 | Hearing helps even in a modern voice | Ask the phone to speak Hebrew; else the spelling | Many phones have no Hebrew voice; check first | works with no voice installed
 T-19 | SpeakBack | speech_in.py | 110 | P-08 X-01 | Saying it aloud is half of reading | Record, turn to text, compare by sound | Old and modern sounds differ; accept both | never says wrong, says what it heard
 T-20 | BareText | bare.py | 50 | T-12 S-024 | Scrolls have no vowels | Same verse, letters only, tap to check | Too early it discourages; offer after lesson 11 | every verse can go bare
-T-21 | AnswerDrill | answer_drill.py | 90 | C-007 T-08 | The goal is talking with people | Give a claim as someone would say it; you answer; then compare with the entry | Turning it into winning; ask what was shown | 327 claims, ten a week
+T-21 | AnswerDrill | answer_drill.py | 90 | C-007 T-08 | The goal is talking with people | Give a claim as someone would say it; you answer; then compare with the entry | Turning it into winning; ask what was shown | 355 claims, ten a week
 T-22 | TwoReadings | answer_drill.py | 60 | C-012 T-21 | Know the other side's best case | Ask for the reading you do not hold, in its own words | Mockery | each contested claim has two
 T-23 | WeekPlan | plan.py | 80 | T-03 T-08 T-13 T-21 | A plan you can change | Six days: lessons, pairs, a reading, claims | Guilt; a missed day just moves | the seventh day is empty
 T-24 | ReadingPath | plan.py | 70 | T-14 | Easiest chapters first | Use the chapter order in this book | Easy by words can be dull; let the person skip | Genesis 22 and Ruth early

@@ -101,8 +101,9 @@ def fill(line, at, bad):
                 return f"{b} {attested()[key(b)]}"
             if a == "w":
                 return tag(int(b))
-            if a == "v":
-                return verse(b)
+            if a == "v":  # a verse with a sentence after it ends in a full stop, whatever the verse ended in
+                x = verse(b)
+                return x if m.string[m.end():m.end() + 1] != " " or x[-1] in ".?!" else x.rstrip(",;:") + "."
             if a == "n":
                 return b
             if a == "stem":
