@@ -414,5 +414,21 @@
     "bytes": 13194256,
     "sha256": "023aca4fac5ebe46e633a8be94e1a143f49d2b1eb5075dd7183a107e9e4cc629",
     "licence": "CC BY"
+  },
+  {
+    "repository": "Clear-Bible/macula-greek",
+    "commit": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+    "path": "SBLGNT/tei/04-john.xml",
+    "bytes": 1148305,
+    "sha256": "c8797b5e5c0e1d1349d111b8acaedc757cb88095c7eb1494b3c379a999fa8290",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "repository": "Clear-Bible/macula-greek",
+    "commit": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+    "path": "SBLGNT/tei/02-mark.xml",
+    "bytes": 852572,
+    "sha256": "411dd3882b9cae08107831d7aa4c5794352f7e3fe58fe3f0bb7113bf6ec2a053",
+    "licence": "CC BY 4.0"
   }
 ]
