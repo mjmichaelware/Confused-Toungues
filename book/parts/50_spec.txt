@@ -1,0 +1,79 @@
+# Data and math
+## Sources
+RULE: each source is fetched at one fixed commit and checked by its hash. Nothing is fetched while the app runs
+| Source | What it gives | Licence |
+| openscriptures/morphhb | the Hebrew text, word numbers, grammar tags, chant marks | text public domain; tags CC BY 4.0 |
+| openscriptures/HebrewLexicon | Strong's 1890 Hebrew dictionary | text public domain; markup CC BY 4.0 |
+| Clear-Bible/macula-hebrew | word-by-word glosses and the Greek word behind each Hebrew one | CC BY 4.0 |
+| Clear-Bible/macula-greek | the Greek New Testament, tagged | CC BY 4.0 |
+| seven1m/open-bibles | King James, Latin Vulgate and other free versions | public domain |
+| scrollmapper/bible_databases | the public cross-reference list | CC BY |
+| STEPBible-Data | names, places, verse number maps | CC BY 4.0 |
+| ubs-open-license | a dictionary by meaning | CC BY-SA, kept in its own folder |
+NOT USED: one well-known Hebrew database and two Greek Old Testaments that bar commercial use or limit sharing
+## Tables in the database
+verse: id, book, chapter, number, plane, English id. One row for each Hebrew and each Greek verse
+word: verse, position, text, bare text, sound, lemma, grammar code, gloss, Greek lemma behind it
+lemma: number, language, dictionary form, sound, gloss, count, rank, name or not
+use: lemma, verse, position. The only place counts come from
+link: verse A, verse B, plane, language, bits, shared words. Only links at or above the floor are stored
+contrast: pole A, pole B, the mark between, what it shows, example verses
+claim: text, verses, words, what it says, what it does not, what is argued
+met: lemma or lesson, first time, last time, times seen, next time. About the learner; never leaves the phone
+event: number, time, who, plan, effect, hash of the one before
+## Numbers used everywhere
+n: the number of verses on one side. {m:size.verses} in the Hebrew Bible
+df(w): in how many verses word w is found
+bits(w): 2 log2( n / df(w) ), the surprise of finding w in both of two given verses
+TELLING: w counts only if df(w) is 60 or less inside the Hebrew Bible
+score(A, B): the sum of bits over the telling words that A and B share
+CROSS: for a Hebrew verse and a New Testament verse, bits(w) = log2( n1 / df1(w) ) + log2( n2 / df2(w) ), over shared Greek words, with number words and the smallest words left out
+FLOOR: two or more telling words and 24 bits for a bridge step
+WORKED: {w:8669} is in {H8669} verses. bits = 2 log2( {m:size.verses} / 3 ) = 25.8. {w:4910} is in 74 verses here, past the 60 limit, so the map's score leaves it out; the bridge finder allows words up to 400 verses and adds its 16.6. Genesis 3:16 and 4:7 meet at about 42 bits
+## Chance
+SHUFFLE: keep every verse's size and every word's count; deal the words again inside each book; score; repeat 20 times; report low, mean and high
+| Shared telling words, names left out | Real | Shuffled inside each book |
+| one or more | {m:links.no_names.real.0} | {m:links.no_names.inside_book.0.1} |
+| two or more | {m:links.no_names.real.1} | {m:links.no_names.inside_book.1.1} |
+| three or more | {m:links.no_names.real.2} | {m:links.no_names.inside_book.2.1} |
+| four or more | {m:links.no_names.real.3} | {m:links.no_names.inside_book.3.1} |
+| 40 bits or more | {m:links.no_names.real.6} | {m:links.no_names.inside_book.6.1} |
+| 60 bits or more | {m:links.no_names.real.8} | {m:links.no_names.inside_book.8.1} |
+| Hebrew to New Testament, bits at least | Real | Shuffled |
+| 35 | {l:across.35.real} | {l:across.35.shuffled} |
+| 45 | {l:across.45.real} | {l:across.45.shuffled} |
+| 50 | {l:across.50.real} | {l:across.50.shuffled} |
+| 60 | {l:across.60.real} | {l:across.60.shuffled} |
+ODDS: for any cut-off, the share of links that luck explains is about shuffled divided by real. Print it beside every list
+## Loss
+H(X): the average bits needed to name the Hebrew word at a random place: {m:translation.greek.hebrew_bits}
+H(X|Y): the bits still missing when you know the Greek word there: {m:translation.greek.lost_bits}
+KEPT: H(X) minus H(X|Y). Do the same for Latin and English. The slider moves along these numbers
+WARNING: small counts make loss look smaller than it is. Report only words with 15 uses or more
+## The axes
+TWO BITS EACH: 00 absent, 01 pole A, 10 pole B, 11 both held
+FIRST TWELVE: light and dark; holy and common; clean and unclean; life and death; near and far; open and shut; free and bound; remember and forget; one and many; speech and silence; seed and dust; blessing and curse
+WHO SETS THEM: form and word lists set what they can. Anything that needs judgment is proposed by a model or a person, needs a span of words as proof, and is kept apart as proposed until a person agrees
+DISTANCE: count the axes where one verse holds A and the other B. That is opposition. Count the axes both touch. That is shared ground. Strong opposition on wide shared ground is what people call a contradiction, and it is where to look for a bridge
+CALIBRATION: 60 verses marked by hand before any program marks one. If program and hand agree on fewer than nine in ten, the axis is not used
+## The bridge
+GIVEN: verses A and B
+DIRECT: score them. If it clears the floor, print the proof words
+ONE STEP: for every verse M that shares a telling word with both, take the weaker of score(A, M) and score(M, B). Keep the M with the strongest weak side
+STOP: at most one verse in the middle. With two or more, anything reaches anything
+ELSE: print NO STRUCTURAL BRIDGE, and list what the verses do share
+MEASURED: {l:bridge.bridged_by_luck} of {l:bridge.random_pairs} random pairs get a bridge at this floor
+## The map
+PLACE: x is verse A, y is verse B, both in Bible order
+TILES: 256 dots a side; {m:size.tiles} tiles; levels from the deepest: {m:size.tile_levels.0}, {m:size.tile_levels.1}, {m:size.tile_levels.2}, {m:size.tile_levels.3}, {m:size.tile_levels.4}, {m:size.tile_levels.5}, {m:size.tile_levels.6}, {m:size.tile_levels.7}
+ZOOM OUT: one dot takes the largest of four, never the mean
+COLOR CHANNELS: bits in the first, language in the second, plane in the third, listed or not in the fourth
+HEIGHT: bits times a slow curve, so that 30 bits is a hill and 170 is a peak and not a needle
+EMPTY TILES: not stored. Most of them are empty
+SLIDER: four sets of tiles; between two of them the shader blends, so a link that dies in translation is seen to sink
+## Zoom by meaning
+| View | Links kept | One in |
+| the library | 484 | a million |
+| the shelf | 4,837 | a hundred thousand |
+| the book | 48,365 | ten thousand |
+| the verse | all at or above the floor | measured |

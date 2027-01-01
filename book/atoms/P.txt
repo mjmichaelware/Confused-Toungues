@@ -1,0 +1,19 @@
+@ P | The phone | src/serve
+P-01 | InstallGuide | ../../INSTALL.md | 90 | - | Six commands, no more | Packages, clone, load, start | Android kills long jobs; hold a wake lock during the load | a person who has never used a terminal manages it
+P-02 | Doctor | doctor.py | 110 | S-001 | Most trouble is setup trouble | Check Python, space, folder, network, versions; say the fix | A wall of text; one line each | each failure names one command
+P-03 | LocalServer | server.py | 140 | S-005 | The browser is the screen | Serve on this phone's own address only | Binding to all addresses shows your notes to the cafe | unreachable from another device
+P-04 | Routes | routes.py | 180 | P-03 X-15 C-010 K-18 T-08 | One address for each question | Word, verse, claim, bridge, lesson, pair | Names that change break links | each route has one test
+P-05 | PageShell | ../../web/index.html | 120 | - | Works before any script | Plain HTML with real links | Blank page when a script fails | readable with scripts off
+P-06 | OfflineStore | ../../web/sw.js | 110 | P-05 | No network is normal | Keep pages and data; refresh when asked | Old pages stuck after an update; number each release | airplane mode works
+P-07 | VoiceOut | device/voice.py | 70 | - | The phone may have a Hebrew voice | Ask; list voices; speak | Silence when missing; say so | returns yes or no, never hangs
+P-08 | VoiceIn | device/speech.py | 80 | - | Speak instead of typing | Use the phone's recognizer; Hebrew or English | It sends sound to its maker; ask first | off until switched on
+P-09 | CameraIn | device/camera.py | 80 | - | A photo of a page | Take, shrink, turn upright | Huge files; 1600 dots is enough | deleted after reading
+P-10 | PageReader | device/ocr.py | 120 | P-09 X-16 | Print to Hebrew words | Free reader first; match to real words of the text | Vowel marks confuse it; compare letters only | a clear photo of Genesis 1:1 finds Genesis 1:1
+P-11 | ShareIn | device/share.py | 60 | P-03 | Someone sends you a claim | Take shared text and open the answer page | Links with tracking; keep the words only | from a message to an answer in one tap
+P-12 | Notice | device/notice.py | 50 | - | One quiet line a day at most | Use the phone's notice; never at night | Nagging | off by one switch
+P-13 | Battery | device/power.py | 40 | - | Work must not drain the phone | Read charge and charger | No reading on some phones; then assume low | no chores under 30%
+P-14 | Scheduler | device/schedule.py | 80 | P-13 | The phone's own job timer outlives the terminal | Set one daily job; remove old ones | Two timers doing one job | one job listed
+P-15 | Settings | settings.py | 80 | S-005 | One page of choices | Help, sound, rest day, model, limits | Keys must not be shown or logged | keys never appear in any page or log
+P-16 | Backup | backup.py | 90 | S-005 | A phone falls in the sea | Copy of your part only, to a file you choose | Sending it anywhere by itself | restore gives equal tables
+P-17 | Restore | backup.py | 60 | P-16 | A copy never tested is a hope | Open, count, compare, then swap | Writing over good data; keep the old one | wrong file is refused
+P-18 | StartStop | ../../bin/hebrew | 70 | P-02 P-03 P-06 P-10 P-11 P-12 P-14 P-15 P-17 * | One word starts it and one stops it | Start, stop, status, doctor | A second start; say it is running | stop takes under a second

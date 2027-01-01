@@ -1,0 +1,20 @@
+@ Q | Proof | tests
+Q-01 | AtomCheck | atoms_test.py | 110 | - | The plan is data and can be tested | Each atom has a path, a need or a start mark, a caller, a check | Atoms added in a hurry | no orphan, no loop
+Q-02 | LineLimit | lines_test.py | 40 | - | 500 lines a file | Count; fail over the limit | Data files hiding code; count both | the longest file is named
+Q-03 | SameTwice | same_test.py | 90 | - | One thing in one place | Compare function bodies and rows by shape | Tiny helpers look alike; ignore under five lines | a planted copy is found
+Q-04 | CountTest | counts_test.py | 120 | S-025 K-32 | This book's numbers are the target | Load the numbers file; compare all | Changing the book to fit a bug | every number equal or inside its range
+Q-05 | HandCounts | hand_test.py | 90 | S-025 | Ten counts done by a person | tsela, teshuqah, chashmal, bohu and six more, by eye | Trusting the same source twice | person and program agree
+Q-06 | ParserStorm | refs_fuzz.py | 70 | X-18 | People type anything | Throw random text at every reader | Endless loops | no crash in 100,000 tries
+Q-07 | HebrewShow | show_test.py | 90 | V-02 V-04 | Marks break in quiet ways | Draw 20 hard words; compare pictures | Font changes; keep the font with the code | no mark lost or moved
+Q-08 | NoNetwork | offline_test.py | 50 | P-06 | Offline is the normal case | Cut the network; open every view | A forgotten web font | all views open
+Q-09 | NoModel | null_test.py | 50 | A-15 A-21 | The model is a guest | Run the claim bench with none | Messages that say sorry | bench passes
+Q-10 | PullThePlug | kill_test.py | 80 | A-08 | It will happen | Kill at random moments, restart, compare | Tests that only kill between steps | ten of ten
+Q-11 | PrivacyTest | privacy_test.py | 80 | A-18 P-16 | Nothing about the person leaves | Plant a secret word in notes, log, settings; watch everything sent | Error reports carrying it | never seen outside
+Q-12 | SpeedTest | speed_test.py | 70 | P-04 K-17 | A slow answer is no answer | Time each route on the phone | Timing on a desk machine | 95 of 100 under 300 ms
+Q-13 | MapSpeed | map_speed.js | 80 | V-10 | The land must be smooth | Move for a minute; record frames | A cool phone; test a warm one | 50 a second, or the flat map
+Q-14 | EyeAndEar | access_test.js | 90 | V-26 V-27 | Everyone | Check names, order, contrast, language marks | A tool's pass is not a person's; ask one | all pages pass, one person who uses a reader agrees
+Q-15 | ToneTest | tone_test.py | 40 | C-013 | The voice stays flat | Run the tone list on all text | Quotes of insults in the text | empty list
+Q-16 | ReadersTest | people.md | 60 | T-28 C-015 | Real people | Five beginners, one lesson; five askers, one claim | Helping them; sit on your hands | four of five finish without help
+Q-17 | LicenceTest | licence_test.py | 60 | S-026 | Open data has duties | Every shown source has its line; share-alike data stays apart | A source added later | none missing
+Q-18 | SafeTest | safe_test.py | 80 | P-03 A-07 | It must not be a door | Try other devices, odd paths, huge input | Trusting the home network | all refused
+Q-19 | RunAll | __main__.py | 70 | Q-01 Q-02 Q-03 Q-04 Q-05 Q-06 Q-07 Q-08 Q-09 Q-10 Q-11 Q-12 Q-13 Q-14 Q-15 Q-16 Q-17 Q-18 C-017 T-26 * | One command, one answer | Run in groups side by side; say pass or the first failure in plain words | Skipping a red one | all green or not done

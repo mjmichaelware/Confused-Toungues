@@ -1,0 +1,110 @@
+# The name of God
+= God's name is God
+@ Exod.3.15 Exod.6.3
+w H3068 H430
+k H136
+s The name is four letters, YHWH, used {H3068} times under this number. Most English Bibles print LORD in capitals in its place. Elohim is a noun meaning god.
+n "LORD" is not a translation of the four letters. It is what readers said aloud to avoid saying the name.
+a Wherever you see LORD in capitals, there is a name under it, not a title.
+= God's name is Jehovah
+@ Exod.6.3 Gen.2.4
+w H3068
+k H136
+s Scribes kept the four consonants and wrote under them the vowels of Adonai, my Lord, as a signal to say that word. Read straight across, the mix gives Jehovah.
+n No ancient Hebrew speaker said Jehovah. Yahweh is the usual scholarly guess, from Greek spellings and short forms such as Yah.
+a Jehovah is the consonants of one word with the vowels of another. Yahweh is a good guess. Nobody has a recording.
+= "I AM THAT I AM" is God's name
+@ Exod.3.14 Exod.3.12
+w H1961
+s Ehyeh is the imperfect of to be: I am, I will be, I am being. Two verses earlier God uses the same form to say "I will be with thee". The Greek turned it into "I am the being one".
+n It does not say "I exist" in a philosopher's sense, though the Greek leans that way.
+o "I am who I am", "I will be what I will be", and "I will be there as I will be there" are all fair.
+a Two verses before, the same word means I will be with you. Read the answer in that light: it is a promise before it is a definition.
+= Elohim is plural, so the Bible has many gods
+@ Gen.1.1 Exod.20.3 Ps.82.1
+w H430 H1254
+s The ending is plural. When it means Israel's God the verb is singular: "he created". When it means other gods the verb is plural. Psalm 82 uses both senses in one verse.
+n The plural ending does not prove many gods, and it does not prove the Trinity. Hebrew uses such plurals for weight and rank.
+a Look at the verb. Genesis 1:1 has a plural noun and a singular verb. The verb tells you how many.
+= The Bible says no other gods exist
+@ Exod.20.3 Ps.82.1 Isa.45.5 Exod.15.11
+w H430 H410
+s Exodus 20:3 says have no others before me. Exodus 15:11 asks who is like you among the gods. Isaiah 45:5 says "there is no God beside me".
+n The first commandment does not deny that others exist. Isaiah comes much closer.
+o Scholars often see a path from worship of one among many to belief in one only. Others read the older lines as poetry or as speaking of angels.
+a Early lines say worship no other. Isaiah says there is no other. Those are two different sentences, and both are in there.
+= El Shaddai means God Almighty
+@ Gen.17.1 Exod.6.3
+w H7706 H410
+s Shaddai is used {H7706} times, {H7706 Job} of them in Job. The old Greek often says almighty, and English followed.
+n Nobody is sure what the word means. Mountain, breast and destroyer have all been argued from similar words.
+a Almighty is an old guess that stuck. The honest footnote says: meaning uncertain.
+= God is jealous, so God is petty
+@ Exod.20.5 Exod.34.14 Num.25.11
+w H7067 H7068
+s Qanna is used only of God. Its root also covers zeal, as in Numbers 25:11, where "zealous" and "jealousy" are the same root in one verse.
+n It is not the word for wanting what someone else has. That is another verb.
+a It is the word for a husband or wife who will not share. In the same book God is the one who brought them out, so the picture is a marriage.
+= The God of the Old Testament is angry and the New Testament God is loving
+@ Exod.34.6 Exod.34.7 Ps.103.8
+w H7349 H2587 H2617 H639
+s The longest thing God says about himself in the Torah starts with mercy: compassionate, gracious, slow to anger, great in chesed. "Slow to anger" is literally long of nostrils. It is quoted again and again in the Hebrew Bible.
+n It does not stop at mercy. The next verse says he does not simply clear the guilty.
+a Ask them to read Exodus 34:6. That is God's own description, and mercy comes first. Then read verse 7, because it is there too.
+= God punishes children for what their parents did
+@ Exod.20.5 Exod.20.6 Ezek.18.20 Deut.24.16
+w H5771 H6485
+s Exodus says he visits the avon of fathers on children to the third and fourth generation of those who hate him, and shows chesed to thousands. Ezekiel 18:20 says the son shall not carry the father's avon. It is the same word.
+n Exodus does not say innocent grandchildren are found guilty in court. Deuteronomy 24:16 forbids that.
+o Readings: consequences that run through a family, against guilt that belongs to one person. Or a later prophet correcting an old saying, which Ezekiel 18:2 seems to say outright.
+a Exodus says the damage travels. Ezekiel says the guilt does not. They use the same word, and it means both.
+= God is a man with a beard on a throne
+@ Num.23.19 Exod.33.20 Dan.7.9
+w H6440 H6268
+s The Bible gives God a face, hands and a back, and in Daniel 7 white hair. It also says he is not a man, that no one can see his face and live, and that Israel saw no form at Sinai.
+n It never says the body language is a description of a body, and it never stops to say it is not.
+a The writers use a body to talk about him and then tell you that you cannot see him. The two habits sit side by side.
+= God is always "he"
+@ Deut.32.18 Isa.42.14 Isa.49.15
+w H2342 H3205
+s The verbs and pronouns are masculine. The pictures are not always. Deuteronomy 32:18 says he gave birth to you in labor pains. Isaiah 42:14 has him cry like a woman giving birth.
+n Hebrew has no neuter, so every noun has to be one or the other.
+a The grammar is masculine. Some of the pictures are a mother in labor. Both are there, and the King James hides the second in Deuteronomy.
+= Lord of Hosts is a title about angels singing
+@ 1Sam.17.45 Isa.1.9
+w H6635 H3068
+s Tsava is an army. David explains the title himself: "the God of the armies of Israel". It can also be the army of the sky, the stars.
+n It is never used in the Torah or in Ezekiel as a title.
+a Hosts means armies. It is a military title, and David says so to Goliath.
+= Nobody can see God
+@ Exod.33.11 Exod.33.20 Gen.32.31 John.1.18
+w H6440 G3708
+s In one chapter Moses speaks with God "face to face" and is then told no one can see his face and live. Jacob says he saw God face to face. John 1:18 says no one has seen God.
+n "Face to face" can be an idiom for directly, in person.
+a Exodus 33 says both in the same chapter, nine verses apart. Whoever put it together meant you to notice.
+= Yahweh and Allah are different words, so different gods
+@ Gen.33.20 Deut.32.15 Dan.2.18
+w H433 H426 H410
+s Hebrew El and Eloah, Aramaic Elah and Arabic Allah are family words for god. Arabic-speaking Christians and Jews also say Allah.
+n Sharing a word does not prove the teachings are the same, and it does not prove they differ.
+a The words are cousins. Whether the beliefs match is a real question. The word will not answer it.
+= Holy means morally perfect
+@ Lev.19.2 Isa.6.3 Gen.38.21
+w H6918 H6948
+k H6944
+s The root q-d-sh is about being set apart. Pots, days, ground and clothes can be holy. The same root gives the word for a shrine woman in Genesis 38:21.
+n It does not by itself mean good. A holy pot has done nothing good.
+a Holy means set apart for. Goodness comes in when a people set apart for a good God are told to act like it, which is Leviticus 19.
+= The fear of the LORD means being scared of God
+@ Prov.1.7 Deut.10.12 Exod.20.20
+w H3374 H3372
+s The root covers terror and awe. In Exodus 20:20 Moses says "Fear not" and then that God's fear should be before them, both from that root in one verse. In Deuteronomy 10:12 fear stands beside love.
+n It is not softened to polite respect either. People at Sinai shake.
+a In one verse Moses says do not be afraid, and keep the fear. The word has two sides and he uses both.
+= God hardened Pharaoh's heart, so Pharaoh had no choice
+@ Exod.7.13 Exod.8.15 Exod.9.12 Exod.9.34
+w H2388 H3513 H3820
+s Three verbs are used: be strong, be heavy, be hard. Sometimes his heart is the subject, sometimes Pharaoh does it, and sometimes God does it. God first does it by direct statement at 9:12, after the sixth plague.
+n No verse says he had no choice. God does say beforehand, in 4:21 and 7:3, that he will do it.
+o Readings: God gives a man over to what he has already chosen, or God simply rules the outcome. Romans 9 takes it up again.
+a Read it in order. Pharaoh makes his own heart heavy several times before the text says God made it strong.

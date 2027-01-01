@@ -1,0 +1,613 @@
+{
+ "bridge": {
+  "random_pairs": 600,
+  "bridged_by_luck": 11,
+  "floor_bits": 24.0
+ },
+ "deep_mirrors": {
+  "real": 149,
+  "shuffled": 250
+ },
+ "same_order": {
+  "real": 505,
+  "shuffled": 236
+ },
+ "sources": {
+  "Heb": {
+   "links": 79,
+   "verses_reached": 16.2,
+   "top": [
+    [
+     "Lev",
+     21
+    ],
+    [
+     "Ps",
+     17
+    ],
+    [
+     "Num",
+     7
+    ],
+    [
+     "Isa",
+     5
+    ],
+    [
+     "2Chr",
+     5
+    ],
+    [
+     "Prov",
+     3
+    ]
+   ]
+  },
+  "Jude": {
+   "links": 4,
+   "verses_reached": 16.0,
+   "top": [
+    [
+     "Jer",
+     2
+    ],
+    [
+     "Mic",
+     1
+    ],
+    [
+     "Ps",
+     1
+    ]
+   ]
+  },
+  "Rev": {
+   "links": 215,
+   "verses_reached": 14.6,
+   "top": [
+    [
+     "Ezek",
+     26
+    ],
+    [
+     "2Chr",
+     26
+    ],
+    [
+     "Deut",
+     15
+    ],
+    [
+     "Isa",
+     14
+    ],
+    [
+     "1Kgs",
+     14
+    ],
+    [
+     "1Chr",
+     11
+    ]
+   ]
+  },
+  "1Pet": {
+   "links": 20,
+   "verses_reached": 14.3,
+   "top": [
+    [
+     "Ps",
+     5
+    ],
+    [
+     "Isa",
+     5
+    ],
+    [
+     "Prov",
+     5
+    ],
+    [
+     "Exod",
+     1
+    ],
+    [
+     "Dan",
+     1
+    ],
+    [
+     "Gen",
+     1
+    ]
+   ]
+  },
+  "Eph": {
+   "links": 33,
+   "verses_reached": 7.7,
+   "top": [
+    [
+     "Lev",
+     10
+    ],
+    [
+     "1Kgs",
+     5
+    ],
+    [
+     "Isa",
+     5
+    ],
+    [
+     "Ps",
+     3
+    ],
+    [
+     "Num",
+     3
+    ],
+    [
+     "Gen",
+     2
+    ]
+   ]
+  },
+  "Jas": {
+   "links": 17,
+   "verses_reached": 7.4,
+   "top": [
+    [
+     "Gen",
+     4
+    ],
+    [
+     "Isa",
+     2
+    ],
+    [
+     "Deut",
+     2
+    ],
+    [
+     "Prov",
+     1
+    ],
+    [
+     "Hag",
+     1
+    ],
+    [
+     "Exod",
+     1
+    ]
+   ]
+  },
+  "Rom": {
+   "links": 35,
+   "verses_reached": 6.0,
+   "top": [
+    [
+     "Ps",
+     9
+    ],
+    [
+     "Isa",
+     9
+    ],
+    [
+     "Prov",
+     3
+    ],
+    [
+     "Gen",
+     2
+    ],
+    [
+     "2Chr",
+     2
+    ],
+    [
+     "Deut",
+     1
+    ]
+   ]
+  },
+  "Matt": {
+   "links": 68,
+   "verses_reached": 4.8,
+   "top": [
+    [
+     "Isa",
+     13
+    ],
+    [
+     "Gen",
+     9
+    ],
+    [
+     "Jer",
+     6
+    ],
+    [
+     "Ps",
+     5
+    ],
+    [
+     "Prov",
+     4
+    ],
+    [
+     "Lev",
+     4
+    ]
+   ]
+  },
+  "Acts": {
+   "links": 71,
+   "verses_reached": 4.6,
+   "top": [
+    [
+     "Ps",
+     14
+    ],
+    [
+     "Deut",
+     10
+    ],
+    [
+     "Isa",
+     7
+    ],
+    [
+     "Gen",
+     7
+    ],
+    [
+     "Joel",
+     4
+    ],
+    [
+     "Josh",
+     4
+    ]
+   ]
+  },
+  "Phil": {
+   "links": 16,
+   "verses_reached": 3.8,
+   "top": [
+    [
+     "Lev",
+     10
+    ],
+    [
+     "Num",
+     3
+    ],
+    [
+     "Deut",
+     1
+    ],
+    [
+     "Prov",
+     1
+    ],
+    [
+     "Isa",
+     1
+    ]
+   ]
+  },
+  "Mark": {
+   "links": 29,
+   "verses_reached": 3.6,
+   "top": [
+    [
+     "Isa",
+     7
+    ],
+    [
+     "Gen",
+     3
+    ],
+    [
+     "Ps",
+     3
+    ],
+    [
+     "2Kgs",
+     2
+    ],
+    [
+     "Josh",
+     2
+    ],
+    [
+     "Lev",
+     2
+    ]
+   ]
+  },
+  "2Cor": {
+   "links": 11,
+   "verses_reached": 3.5,
+   "top": [
+    [
+     "Isa",
+     3
+    ],
+    [
+     "Exod",
+     2
+    ],
+    [
+     "Ezek",
+     2
+    ],
+    [
+     "Ps",
+     1
+    ],
+    [
+     "Deut",
+     1
+    ],
+    [
+     "Gen",
+     1
+    ]
+   ]
+  },
+  "Gal": {
+   "links": 8,
+   "verses_reached": 3.4,
+   "top": [
+    [
+     "Isa",
+     2
+    ],
+    [
+     "Ps",
+     1
+    ],
+    [
+     "1Sam",
+     1
+    ],
+    [
+     "Gen",
+     1
+    ],
+    [
+     "Jonah",
+     1
+    ],
+    [
+     "Job",
+     1
+    ]
+   ]
+  },
+  "Col": {
+   "links": 3,
+   "verses_reached": 3.2,
+   "top": [
+    [
+     "2Chr",
+     1
+    ],
+    [
+     "Exod",
+     1
+    ],
+    [
+     "Neh",
+     1
+    ]
+   ]
+  },
+  "Luke": {
+   "links": 62,
+   "verses_reached": 2.9,
+   "top": [
+    [
+     "Lev",
+     11
+    ],
+    [
+     "Isa",
+     9
+    ],
+    [
+     "Ps",
+     9
+    ],
+    [
+     "Ezek",
+     5
+    ],
+    [
+     "Num",
+     3
+    ],
+    [
+     "Jer",
+     3
+    ]
+   ]
+  },
+  "1Thess": {
+   "links": 5,
+   "verses_reached": 2.2,
+   "top": [
+    [
+     "Isa",
+     1
+    ],
+    [
+     "1Sam",
+     1
+    ],
+    [
+     "2Chr",
+     1
+    ],
+    [
+     "Ezek",
+     1
+    ],
+    [
+     "Prov",
+     1
+    ]
+   ]
+  },
+  "1Cor": {
+   "links": 23,
+   "verses_reached": 2.1,
+   "top": [
+    [
+     "Isa",
+     5
+    ],
+    [
+     "1Kgs",
+     4
+    ],
+    [
+     "Jer",
+     3
+    ],
+    [
+     "Deut",
+     2
+    ],
+    [
+     "Exod",
+     1
+    ],
+    [
+     "Eccl",
+     1
+    ]
+   ]
+  },
+  "1John": {
+   "links": 2,
+   "verses_reached": 1.9,
+   "top": [
+    [
+     "Deut",
+     1
+    ],
+    [
+     "Ezra",
+     1
+    ]
+   ]
+  },
+  "1Tim": {
+   "links": 3,
+   "verses_reached": 1.8,
+   "top": [
+    [
+     "Ezek",
+     1
+    ],
+    [
+     "Ps",
+     1
+    ],
+    [
+     "Gen",
+     1
+    ]
+   ]
+  },
+  "John": {
+   "links": 20,
+   "verses_reached": 1.7,
+   "top": [
+    [
+     "Jer",
+     4
+    ],
+    [
+     "Isa",
+     4
+    ],
+    [
+     "Ezek",
+     3
+    ],
+    [
+     "Ps",
+     2
+    ],
+    [
+     "Joel",
+     2
+    ],
+    [
+     "Judg",
+     2
+    ]
+   ]
+  },
+  "2Tim": {
+   "links": 11,
+   "verses_reached": 1.2,
+   "top": [
+    [
+     "Exod",
+     3
+    ],
+    [
+     "1Chr",
+     1
+    ],
+    [
+     "1Kgs",
+     1
+    ],
+    [
+     "2Chr",
+     1
+    ],
+    [
+     "2Kgs",
+     1
+    ],
+    [
+     "2Sam",
+     1
+    ]
+   ]
+  }
+ },
+ "across": {
+  "35": {
+   "real": 4247,
+   "shuffled": 866.0
+  },
+  "40": {
+   "real": 1438,
+   "shuffled": 150.3
+  },
+  "45": {
+   "real": 735,
+   "shuffled": 34.7
+  },
+  "50": {
+   "real": 446,
+   "shuffled": 6.0
+  },
+  "60": {
+   "real": 140,
+   "shuffled": 1.0
+  },
+  "70": {
+   "real": 60,
+   "shuffled": 0.0
+  }
+ }
+}

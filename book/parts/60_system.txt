@@ -1,0 +1,112 @@
+# The system
+## One job
+JOB: teach one person to read ancient Hebrew from nothing, and let that person answer any claim about the Bible with what the Hebrew and Greek words say
+NOT ITS JOB: money, news, general chat, other languages as subjects, prayer, preaching. A request outside the job gets one line saying so
+GREEK: shown as evidence, with sound and gloss, never taught as a course
+HOME: a phone running Termux. One folder, one database file, one local address in the browser. A public site is a second thing built from the same data
+COST: nothing. Every required part is free. A model is optional and can be swapped
+## What people call an agent operating system, in plain parts
+AGENT: a loop that takes a question, makes a plan, uses tools, checks its work, and answers
+AUTONOMOUS: it does set chores without being asked: prepares tomorrow's lesson, checks data, finishes half-done work. Inside limits you can read on one page
+PERSISTENT: it remembers across days because every step is written in a log. Kill it in the middle and it picks up where it was
+NATIVE: it runs on the phone itself, with the phone's own scheduler, camera, microphone and share button
+MULTIMODAL: it takes typed text, speech, a photo of a page, and letters drawn with a finger
+MANY MINDS: several small roles with different duties, which check each other. Not many models arguing
+OPERATING SYSTEM: a small kernel that owns the clock, the log, the locks and the permissions. Everything else is a program it runs
+## The roles
+#### ROLE-1 Reader
+DOES: turns what you said, typed, photographed or drew into a clean question: which claim, which verses, which words
+NEVER: answers
+HANDS TO: Librarian
+#### ROLE-2 Librarian
+DOES: fetches verses, uses, counts, forms, Greek, links. Only from the database
+NEVER: reads the network, guesses a number
+HANDS TO: Measurer and Witness
+#### ROLE-3 Measurer
+DOES: runs scores, odds, bridges
+NEVER: says what a score means for faith
+HANDS TO: Witness
+#### ROLE-4 Witness
+DOES: checks every sentence of a draft against the evidence. Each sentence must name a verse, a word or a count that is in the packet
+NEVER: lets a sentence through because it sounds right
+HANDS TO: you, or back with the failed line marked
+#### ROLE-5 Asker
+DOES: runs the trainer: picks the next contrast, shows two things, asks what differs, listens
+NEVER: grades
+HANDS TO: the log
+## How a claim is answered
+STEP 1 HEAR: "the Bible says money is the root of all evil"
+STEP 2 FIND: look in the answer desk by words and by verse. If it is there, show it. Done, with no model
+STEP 3 IF NOT THERE: search the King James text and the other free versions for the nearest wording, then open the verse
+STEP 4 GATHER: the verse in its language, each telling word, its uses, its Greek or Hebrew partner, the verses it shares bits with
+STEP 5 DRAFT: with no model, the packet is laid out under fixed headings. With a model, it may turn the packet into four sentences and nothing more
+STEP 6 CHECK: the Witness tests every sentence. Two failures and the plain packet is shown instead
+STEP 7 SHOW: what it says, what it does not say, what is argued, and the page open beside it
+STEP 8 KEEP: new entries wait in a drawer marked proposed until you accept them
+## What the model may and may not do
+MAY: rephrase, shorten, pick which facts come first, understand a messy question, read a photo when the phone cannot
+MAY NOT: supply a verse, a count, a date, a root, a manuscript reading or a name that is not in the packet
+HOW IT IS HELD: it gets the packet and a form to fill. Every slot takes only an id from the packet. Text outside the form is thrown away
+SWAPPING: one adapter file for each provider, all with the same three calls. The choice is a line in a settings file. None is the default
+PRIVACY: the question and the packet go out; your name, your log and your place in the lessons never do. The screen shows exactly what will be sent before the first time
+## Persistence
+LOG: one table, added to, never changed. Each row: number, time, role, plan, effect, and the hash of the row before
+RESUME: on start, read the last rows. A plan with no effect is done again. Every task is safe to do twice
+LOCK: one process holds the write lock. A second one may read
+SNAPSHOT: each night the database is copied; seven are kept; a copy is opened and counted before the oldest is dropped
+## Chores it does alone
+DAILY: pick tomorrow's contrasts; make sound files for them if the phone can speak; check the last snapshot opens
+WEEKLY: run the number checks against the book; list answer desk drafts waiting for you
+NEVER ALONE: spend, send, post, delete, install, change settings, contact a person
+LIMITS: 10 minutes a day, 50 steps a run, no work under 30% battery unless charging, none on the rest day
+STOP: one button and one command, both obeyed within a second
+## The trainer
+UNIT: a contrast. Two forms, two words, two verses or two readings, side by side
+TURN: show both; ask what differs; you say, type or draw it; it shows the mark that separates them and where each lives
+NO MARKS OUT OF TEN: after the answer it asks you: clear, or show me again. Your word decides when it comes back
+WHEN IT COMES BACK: after 1, 3, 7, 16, 35 and 90 days while you say clear; the next day when you do not
+WHAT COMES NEXT: a word is offered only when its page's NEEDS are met. A verse is offered when at most one word in it is new
+HELP FADES: you turn off English letters, then glosses, then vowel marks. It suggests; it never insists
+SPEECH: the phone's Hebrew voice is modern Israeli. The screen says so. Nobody has heard King David
+WRITING: draw the letter; the program compares strokes and shows your letter on top of the scribe's shape
+COUNTS: how many words you have met, and what share of each chapter that opens. That is information about the chapters, not about you
+## The public site
+PAGE 1 THE LAND: the full square of verse pairs, flat, warm light on near black. Your finger moves it like a map. Under it one line: how many links you see and how many luck would make
+PAGE 2 ONE WORD: a word in the middle, its uses around it by book, and the Greek and English words it was broken into, drawn as a river that splits and joins
+PAGE 3 TWO VERSES: type or pick two. The bridge is drawn word to word, or the page says there is none
+PAGE 4 THE ANSWER DESK: type what someone told you. The passage opens
+PAGE 5 THE VISIONS: Ezekiel 1 on the left and Revelation 4 on the right, with threads between shared words, and nothing else said
+PAGE 6 HOW WE KNOW: sources, commits, hashes, the chance test, the ledger of what was not checked
+NO ACCOUNT, NO ADS, NO TRACKING, NO COOKIES
+SIZE: first screen under 300 KB before the map tiles; readable with scripts turned off
+## How it looks
+MOOD: a fine printed book in a dark room. Not a dashboard
+COLOR: near black with a little brown in it, #12100e; paper white, #efe6d6; one gold, #c8a24a, for what is chosen; one blue, #5b86a8, for Greek; one red, #a8503c, for what luck explains
+TYPE: Frank Ruhl Libre for Hebrew, EB Garamond for the rest. Hebrew is set a fifth larger than the Latin beside it. Labels in italic or small capitals
+SPACE: one column on a phone, two on a desk. Margins like a book
+MOTION: only what shows a relation: a link lights from one verse to the other in a third of a second. None if the phone asks for less motion
+NEVER: neon, badges, progress rings, confetti, stars, typewriter letters outside code, all capitals in headings, a robot
+ACCESS: every picture has a table behind it; every color has a shape too; all of it works by keyboard and by voice reader; Hebrew is marked as Hebrew so that readers speak it right to left
+## The folders
+src/data: fetch, check, load. src/lex: words, forms, sound. src/link: bits, chance, bridge, tiles. src/claim: the answer desk. src/learn: lessons and the trainer. src/agent: kernel, roles, adapters. src/serve: the local address. web: the pages. tests: one for each atom. book: this book and its tools
+RULE: no file over 500 lines. No two functions that do one thing. Names are words
+BUILD: Python from its standard library for everything that runs on the phone; browser code with no framework and no build step
+## The order of building
+#### GATE-1 The text stands
+BUILD: track S. PROOF: all counts in this book come out the same from the new code
+#### GATE-2 One word, done right
+BUILD: track X to the point where the page for {w:6763} is finished in the browser. PROOF: {H6763} uses, nineteen of them in Exodus, each one opens its verse
+#### GATE-3 Answers
+BUILD: track C. PROOF: 327 claims load, each verse holds its words
+#### GATE-4 Lessons
+BUILD: track T. PROOF: a person who knows no Hebrew finishes lessons 1 to 10 and reads Genesis 1:1
+#### GATE-5 Links
+BUILD: track K. PROOF: the chance tables in this book are reproduced within their ranges
+#### GATE-6 The agent
+BUILD: tracks P and A. PROOF: pull the plug at ten random moments; nothing is lost and nothing is done twice
+#### GATE-7 The land
+BUILD: track V. PROOF: 50 frames a second on a three-year-old mid-range phone; every dot opens two verses
+#### GATE-8 The door opens
+BUILD: tracks E, Q and R. PROOF: a stranger answers a claim in a minute with no help
+## Do not turn it into something else
+WATCH: no second subject. No model as the source of a fact. No score on a person. No account. No feature without an atom in this book or a new one written first

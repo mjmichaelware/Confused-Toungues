@@ -1,0 +1,31 @@
+@ E | Exhibits | web/exhibits
+E-01 | Tsela | tsela.json | 60 | V-21 X-15 | {w:6763}: 41 uses, 19 in Exodus for the sides of the holy tent and its furniture, 2 in Genesis | Show all 41 by what has the side: tent, ark, temple, hill, woman | Saying Eve is a temple; show and stop | 41 rows, each opens
+E-02 | LongingAndRule | longing.json | 50 | V-22 K-18 | {w:8669} is found three times: Genesis 3:16, 4:7, Song 7:11 | Lay the three in a triangle; the first two share the verb | Leaving out the third | all three always shown
+E-03 | TohuBohu | tohu.json | 40 | V-22 K-18 | The pair of words comes back in Jeremiah 4:23 and Isaiah 34:11 | Genesis 1:2 in the middle, the two undoings on the sides | Saying a world came before | three verses, one pair
+E-04 | LightAndDark | badal.json | 50 | V-21 K-22 | {w:914} runs through Genesis 1 and then through Leviticus | Uses by who divides what | Dark is not called bad in Genesis 1:4; point to what is not said | {H914} uses, each opens
+E-05 | ThreeSins | sins.json | 50 | V-21 X-19 | Miss, bend, rebel: {w:2398}, {w:5771}, {w:6588} | The river from three words into one English word | Forcing each use to fit its root | Exodus 34:7 holds all three
+E-06 | Nefesh | nefesh.json | 60 | V-21 X-08 | {w:5315} has {H5315} uses: throat, life, self, corpse, soul | Uses sorted by what it does: hungers, bleeds, dies, longs | Choosing one sense as the real one | five groups, each with verses
+E-07 | Ruach | ruach.json | 60 | V-21 X-06 | {w:7307} is wind, breath and spirit; Ezekiel 37 uses all | One verse line; the English word changes color as the sense turns | Deciding the unclear ones; leave them both | Ezekiel 37:9 shows three
+E-08 | HevelSmoke | hevel.json | 50 | V-21 X-19 | {w:1892}: breath, and the name of Abel | Ecclesiastes 1:2 with five translations of one word | Solving it | the name sits beside the word
+E-09 | Chesed | chesed.json | 50 | V-21 X-20 | {w:2617}: {H2617} uses, half in Psalms | English renderings as streams | A definition in gold letters; show uses | Ruth 3:10 included
+E-10 | HeardAndObeyed | shema.json | 40 | V-21 | {w:8085}: one verb for hear and obey | Same verb, two English columns | Overstating; most uses are plain hearing | share of each shown
+E-11 | VineyardPun | pun.json | 50 | X-01 V-04 | Isaiah 5:7: two pairs, one letter apart | Letters light up as they change; sound plays | Explaining the joke twice | works with sound off
+E-12 | NakedShrewd | arum.json | 40 | X-09 V-04 | Genesis 2:25 and 3:1 sit side by side | Two words, same letters, one seam between chapters | Chapter break hides it; show no break | the seam is visible
+E-13 | AngelsOfEgypt | passover.json | 40 | C-004 V-06 | Exodus 12 with every doer marked | Who strikes, who passes, who is held back | Adding an angel | zero uses of malakh shown as zero
+E-14 | BronzeSea | sea.json | 70 | V-06 | 10 across, 30 around, one hand thick | Draw the bowl; slide the true width from 9.5 to 10.5; show where both round right | Claiming hidden pi | the overlap of both roundings is marked
+E-15 | EzekielThrone | throne.json | 60 | V-24 | Ezekiel 1 and Revelation 4 | Threads: lightning, lamps, eagle, lion, calf, throne, stone | Silence about what differs: four faces each, one face each | differences threaded in another shape
+E-16 | RiverAndTrees | river47.json | 50 | V-24 | Genesis 2, Ezekiel 47, Revelation 22 | Three rivers on one page | Calling it prediction | three texts, no comment
+E-17 | MeasuringReed | reed.json | 40 | V-24 | Ezekiel 40 and Revelation 21 share the strongest Ezekiel link | The two cities to scale | Cubits and stadia differ; state the sizes used | both plans on one sheet
+E-18 | LionThenLamb | lamb.json | 40 | V-24 | Revelation 5:5 is heard, 5:6 is seen | Sound first, then sight | A picture of a lamb; use the words | two screens
+E-19 | SonOfMan | human.json | 60 | V-22 K-14 | Ezekiel, Daniel 7, Mark 14 | Three uses; note that the bridge finder needs the phrase score here | Hiding that the first score missed it | says found by phrase
+E-20 | AlmahParthenos | almah.json | 50 | V-21 C-012 | Isaiah 7:14 in Hebrew, Greek, Matthew | Three columns and the date line in 7:16 | Mocking either side | both readings in their own words
+E-21 | LikeALion | lion.json | 50 | C-014 V-04 | Psalm 22:17: one stroke | Draw the letter; lengthen it; the word changes | Saying which is right | copies listed
+E-22 | RaisedNun | nun.json | 40 | V-04 | Judges 18:30: Moses or Manasseh | The hanging letter drawn as scribes wrote it | Calling it a cover-up | the letter lifts under the finger
+E-23 | OneCensus | census.json | 40 | V-22 | 2 Samuel 24:1 and 1 Chronicles 21:1 | Word by word, what stayed and what changed | Explaining it for them | the changed subject stands out
+E-24 | FoolTwice | fool.json | 30 | V-22 K-24 | Proverbs 26:4 and 26:5 | The two lines laid over each other | A winner | difference is four words
+E-25 | FaithAndWorks | works.json | 60 | V-22 C-012 | Romans 3:28 and James 2:24 with Genesis 15:6 and 22 | The bridge, then Abraham's two chapters on a time line | Church history as a fight | same three Greek words lit
+E-26 | TreeOfTwos | accents.json | 70 | S-023 V-04 | A verse splits in two, and again | Genesis 1:1 opens like a folding rule | Musical notes nobody can read | taps open each level
+E-27 | StepOrMirror | mirrors.json | 60 | K-26 V-26 | 505 in step against 236 by luck; 149 turned against 250 | Two bars and their chance lines, then ten verses of each | Selling mirrors; the number says otherwise | luck always beside real
+E-28 | OneWordLost | lost.json | 60 | X-19 X-20 V-21 | The words that lose most in Greek and in English | A list you can walk, most lost first | Small counts; 15 uses or more | each row opens its river
+E-29 | WeekOfWords | week.json | 50 | V-06 C-006 | Seven claims, seven pages | One a day, chosen by people's questions | Chasing anger; choose useful ones | no comment counts shown
+E-30 | ExhibitFrame | js/frame.js | 180 | V-07 V-26 E-01 E-02 E-03 E-04 E-05 E-06 E-07 E-08 E-09 E-10 E-11 E-12 E-13 E-14 E-15 E-16 E-17 E-18 E-19 E-20 E-21 E-22 E-23 E-24 E-25 E-26 E-27 E-28 E-29 * | One frame, many exhibits | Title, text, picture, table, source line | Each exhibit growing its own code | 29 exhibits, one frame
