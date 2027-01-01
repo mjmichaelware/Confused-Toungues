@@ -77,10 +77,27 @@ def tally(parts):
                 word_pages=n(r"#### W-"), chapters=n(r"READING ORDER: "), links=n(r"- [LN]-\d{4}"), bridges=n(r"#### BR-"))
 
 
+START, END = "<!-- numbers: written by tools/build_book.py -->", "<!-- end of numbers -->"
+
+
+def front_page(parts, text):
+    """Put this build's size, and the line where each part starts, into the README."""
+    c = tally(parts)
+    at = {m.group(1): i for i, x in enumerate(text.splitlines(), 1) if (m := re.match(r"=== PART (\w) ", x))}
+    ends = [*[v - 2 for v in list(at.values())[1:]], text.count("\n")]
+    rows = [f"| {p[0]} | {p[1]} | {c['by_part'][p[0]]:,} | {a:,} to {e:,} |" for p, a, e in zip(parts, at.values(), ends)]
+    block = "\n".join([START, f"**{c['words']:,} words:** {c['lessons']} lessons, {c['claims']} answers, {c['laws']} laws, {c['atoms']} build atoms, {c['word_pages']} word pages, {c['chapters']} chapter pages and {c['links']:,} verse links.", "",
+                       "| Part | What it is | Words | Lines in the text file |", "|---|---|---|---|", *rows, END])
+    f = ROOT / "README.md"
+    a, _, b = f.read_text().partition(START)
+    f.write_text(a + block + b.partition(END)[2])
+
+
 if __name__ == "__main__":
     parts, bad = gather()
     print("\n".join(bad) or "no problems in any part")
     OUT.mkdir(exist_ok=True)
     t = as_text(parts)
     (OUT / f"{NAME}.txt").write_text(t)
+    front_page(parts, t)
     print({k: v for k, v in tally(parts).items()}, f"{len(t) / 1e6:.1f} MB")

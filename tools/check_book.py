@@ -37,6 +37,9 @@ def check():
         bad += [f"{f.name} holds a private word" for w in private if re.search(rf"\b{re.escape(w)}\b", s)]
         if f.suffix in (".py", ".cjs", ".css") and s.count("\n") > LIMIT:
             bad.append(f"{f.name} is over {LIMIT} lines")
+    size = re.search(r"\*\*([\d,]+) words:\*\*", (ROOT / "README.md").read_text())
+    body = words([x for x in ls[1:]]) - sum(words(ls[i:i + 2]) for i, x in enumerate(ls) if x.startswith("=== PART "))
+    bad += [] if size and size.group(1) == f"{body:,}" else [f"README gives {size and size.group(1)} words, the book has {body:,}"]
     bad += atoms.problems()
     return n, len(ids), bad
 

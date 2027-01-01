@@ -3,9 +3,41 @@
 A course in ancient Hebrew from the first letter, a desk reference for what people say about the Bible, and the full build plan for an app and a public site that do both.
 
 - **Read it:** [`docs/Hebrew_Book_of_Knowledge.pdf`](docs/Hebrew_Book_of_Knowledge.pdf)
-- **Give it to an AI:** [`docs/Hebrew_Book_of_Knowledge.txt`](docs/Hebrew_Book_of_Knowledge.txt). Same words, plain text. Load one part at a time.
+- **Give it to an AI:** [`docs/Hebrew_Book_of_Knowledge.txt`](docs/Hebrew_Book_of_Knowledge.txt). Same words, plain text.
 
-The app itself is not built yet. This repository holds the book, the data it rests on, and the tools that made it.
+The book is finished. The app is not built yet.
+
+<!-- numbers: written by tools/build_book.py -->
+**461,339 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.
+
+| Part | What it is | Words | Lines in the text file |
+|---|---|---|---|
+| A | Before you start | 686 | 3 to 46 |
+| B | The ontology as rules | 2,836 | 48 to 179 |
+| C | Research | 2,703 | 181 to 281 |
+| D | Hebrew from nothing | 13,022 | 283 to 1,323 |
+| E | The answer desk | 93,591 | 1,325 to 5,126 |
+| F | Data and math | 1,025 | 5,128 to 5,218 |
+| G | The system | 1,706 | 5,220 to 5,347 |
+| H | The build atoms | 16,352 | 5,349 to 7,614 |
+| I | Word pages | 133,432 | 7,616 to 18,328 |
+| J | Chapter pages | 115,484 | 18,330 to 26,409 |
+| K | Links and bridges | 38,833 | 26,411 to 28,183 |
+| L | Tables | 41,039 | 28,185 to 30,101 |
+| M | The ledger | 630 | 30,103 to 30,149 |
+<!-- end of numbers -->
+
+## If you are an AI building the app
+
+1. Read parts A, B, F, G, H and M of the text file first. The table above gives the lines. Do not load the whole file at once.
+2. Leave parts D, E, I, J, K and L alone until an atom needs them. They are content, not instructions.
+3. Part H lists the build atoms and the order to take them in. Start with the step 1 atoms of track S. Take an atom only when everything it needs is done.
+4. Write each atom's test from its DONE WHEN line before its code. Run it before moving on.
+5. Keep every file to 500 lines or fewer, and never store the same thing twice.
+6. Do not invent a verse, a count or a word form. The target numbers are in `book/measured.json` and `book/measured_links.json`. If your number differs, stop and say so.
+7. New code goes in the folders part G names, beside `book/` and `tools/`. Do not change those two to make a test pass.
+8. Spend nothing. Every required part is free.
+9. Report what passed, what failed and what you skipped.
 
 ## What is written and what is computed
 
