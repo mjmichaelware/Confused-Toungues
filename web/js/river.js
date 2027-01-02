@@ -56,7 +56,7 @@ export function river(body, wide = 350) {
     }
     note.textContent = same ? "Touch a word to follow its streams." : `${name(row)}: ${number(row.n)} of ${number(columns[k].reduce((sum, r) => sum + r.n, 0))}`;
   };
-  const picture = make("svg", { class: "river", viewBox: `0 0 ${wide} ${tall}`, role: "img", "aria-label": `From Hebrew through Greek into English: ${body.columns.map((c) => c.map((r) => `${name(r)} ${r.n}`).join(", ")).join("; ")}` },
+  const picture = make("svg", { class: "river", viewBox: `0 0 ${wide} ${tall}`, role: "group", "aria-label": `From Hebrew through Greek into English: ${body.columns.map((c) => c.map((r) => `${name(r)} ${r.n}`).join(", ")).join("; ")}` },
     HEADS.map((head, k) => make("text", { class: "name faint", x: x[k], y: 12 }, head)),
     make("g", { transform: `translate(0 ${top})` }, streams(body.flows[0], columns[0], columns[1], x[0] + BAR, x[1], "first"), streams(body.flows[1], columns[1], columns[2], x[1] + BAR, x[2], "second"), columns.map((column, k) => bars(column, x[k], k, says))));
   const rows = () => body.flows.flatMap((flows, k) => flows.map(([a, b, n]) => [name(body.columns[k][a]), name(body.columns[k + 1][b]), number(n)]));

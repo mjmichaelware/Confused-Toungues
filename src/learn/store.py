@@ -8,6 +8,7 @@ from src.claim import fill, packet
 from src.data.books import title
 from src.data.clean import reading
 from src.data.grammar import HEBREW_STEM
+from src.data.store import by_section
 from src.learn import lessons
 from src.lex.words import Words
 
@@ -174,7 +175,4 @@ def get(db, number):
 
 def listing(db):
     """[[section, [[number, title]]]]"""
-    out = {}
-    for r in db.execute("SELECT number, section, title FROM lesson ORDER BY number"):
-        out.setdefault(r["section"], []).append([r["number"], r["title"]])
-    return [[name, rows] for name, rows in out.items()]
+    return by_section(db.execute("SELECT section, number, title FROM lesson ORDER BY number"))

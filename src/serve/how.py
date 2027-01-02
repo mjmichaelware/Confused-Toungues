@@ -27,7 +27,7 @@ def _cell(text):
 
 
 def _table(heads, rows, name):
-    return f'<div class="scroll"><table><caption>{name}</caption><thead><tr>' + "".join(f'<th scope="col">{h}</th>' for h in heads) + "</tr></thead><tbody>" \
+    return f'<div class="scroll" role="region" tabindex="0" aria-label="{html.escape(name, quote=True)}"><table><caption>{name}</caption><thead><tr>' + "".join(f'<th scope="col">{h}</th>' for h in heads) + "</tr></thead><tbody>" \
         + "".join("<tr>" + "".join(f"<td>{cell}</td>" for cell in row) + "</tr>" for row in rows) + "</tbody></table></div>"
 
 

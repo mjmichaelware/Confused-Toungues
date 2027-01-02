@@ -3,6 +3,7 @@
 Safe to run again. Finished downloads are kept, and the tables are replaced in one step or not at all.
 """
 
+import json
 import shutil
 import sys
 import time
@@ -94,6 +95,7 @@ def run():
     print("Building the book.")
     found = build()
     page = report.write(found)
+    (fetch.home() / "counts.json").write_text(json.dumps(found, ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n".join(f"{name}: {value:,}" if isinstance(value, int) else f"{name}: {value}" for name, value in found.items()))
     print(f"Done in {(time.time() - start) / 60:.1f} minutes. Database: {book_path()}. Sources: {page}")
     print("Next, find the links between verses. Run: python3 -m src.link")

@@ -198,7 +198,7 @@ class Served(Phone):
 
 class Own(Phone):
     def test_P02_each_failure_names_one_command(self):
-        with mock.patch.object(doctor, "_network", lambda: (True, "Every text is here. No network is needed.")):
+        with mock.patch.object(doctor, "_network", lambda: (True, "Everything is here. No network is needed.")):
             self.assertEqual([line for good, line in doctor.look() if not good], [])
         for good, line in doctor.look():
             self.assertNotIn("\n", line)
@@ -215,7 +215,7 @@ class Own(Phone):
             "old Python": mock.patch.object(sys, "version_info", (3, 9, 1)),
             "shared storage": mock.patch.object(doctor, "SHARED", (str(self.home.resolve()),)),
             "no space": mock.patch.object(shutil, "disk_usage", lambda _: full._replace(free=1 << 20)),
-            "no texts": mock.patch.object(fetch, "place", lambda _: self.home / "nothing"),
+            "no texts": mock.patch.multiple(fetch, place=lambda _: self.home / "nothing", home=lambda: self.home / "fresh"),
             "no book": mock.patch.object(doctor, "book_path", no_db),
             "old book": mock.patch.object(doctor, "book_path", lambda: old),
             "no links": mock.patch.object(doctor, "book_path", lambda: bare),

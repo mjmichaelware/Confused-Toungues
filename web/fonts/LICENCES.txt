@@ -207,3 +207,12 @@ Under the same SIL Open Font License, Version 1.1, printed above.
 Noto Serif Hebrew (noto.woff2)
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)
 Under the same SIL Open Font License, Version 1.1, printed above.
+
+
+-----------------------------------------------------------
+Which file is which
+-----------------------------------------------------------
+hebrew.woff2, hebrew-bold.woff2: Frank Ruhl Libre, the Hebrew letters
+latin.woff2, latin-italic.woff2, greek.woff2, greek-marks.woff2: EB Garamond
+heebo.woff2: Heebo
+noto.woff2: Noto Serif Hebrew

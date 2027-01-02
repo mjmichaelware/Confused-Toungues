@@ -2,7 +2,7 @@
 import collections, functools, re
 import xml.etree.ElementTree as ET
 from corpus import DATA, LEX, bare, macula, one_number, parts, strip_accents, strongs, verses
-from texts import NT, greek, TITLE
+from texts import NT, greek, macula_by, TITLE
 from translation import plain, GREEK_SMALL
 
 C = collections.Counter
@@ -124,16 +124,8 @@ def other_greek(n):
     return round(100 * sum(c.values()) / t) if t else 0, [f for f, _ in c.most_common() if f.isalpha()][:2]
 
 
-@functools.cache
-def _by_number():
-    out = collections.defaultdict(list)
-    for r in macula():
-        out[r["n"]].append(r)
-    return out
-
-
 def _rows(n):
-    return _by_number()[n]
+    return macula_by("n")[n]
 
 
 SMALL_OK = {259, 1931, 589, 3605, 6213, 120}

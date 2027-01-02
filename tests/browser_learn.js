@@ -51,10 +51,10 @@ module.exports = ({ test, open, still }) => {
   test("T-27 one question, one field, one thumb", async (browser) => {
     const page = await open(browser, "?train=pairs&lesson=4", { viewport: { width: 360, height: 640 }, hasTouch: true });
     const count = async (what) => (await page.$$(`main ${what}`)).length;
-    assert.deepEqual([await count("h2"), await count("textarea"), await count("button")], [1, 1, 1]);
+    assert.deepEqual([await count("h1"), await count("textarea"), await count("button")], [1, 1, 1]);
     const low = await page.$eval(".choices", (x) => x.getBoundingClientRect().bottom);
     assert.ok(low <= 640, `the button ends at ${low}`);
-    const mark = async () => page.textContent("h2");
+    const mark = async () => page.textContent("h1");
     assert.equal(await mark(), "What tells them apart?");
     await page.fill("textarea", "<b>the last letter</b>");
     await page.tap(".choices button");
@@ -109,7 +109,7 @@ module.exports = ({ test, open, still }) => {
       await page.click(".choices button >> nth=0");
       const lit = await page.$$eval(".lit", (all) => all.map((x) => x.textContent[0]));
       assert.deepEqual(lit, ["ד", "ר"]);
-      assert.match(await page.textContent("h2"), /That is the one|This one was/);
+      assert.match(await page.textContent("h1"), /That is the one|This one was/);
       assert.ok(shown.includes("ד") || shown.includes("ר"));
       await page.click("text=Go on");
     }

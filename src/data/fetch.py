@@ -12,7 +12,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-PINS = json.loads(Path(__file__).with_name("pins.json").read_text(encoding="utf-8"))
+PINS = json.loads(Path(os.environ.get("HEBREW_BOOK_PINS") or Path(__file__).with_name("pins.json")).read_text(encoding="utf-8"))  # another list only to try newer sources: release/pins_update.py
 HOST, LARGE_HOST = "https://raw.githubusercontent.com", "https://media.githubusercontent.com/media"
 CHUNK = 1 << 20
 
@@ -53,9 +53,8 @@ def commit_download(part, dest, expected):
     part.replace(dest)
 
 
-def download(row, root=None, url=None):
-    """One file: to a temporary name, size, hash, then its real name."""
-    dest = place(row, root)
+def _stream(row, dest, url=None):
+    """The bytes of one file, under a temporary name"""
     dest.parent.mkdir(parents=True, exist_ok=True)
     part = dest.with_name(dest.name + ".part")
     ask = urllib.request.Request(url or address(row), headers={"Accept-Encoding": "gzip", "User-Agent": "hebrew-book"})
@@ -65,24 +64,44 @@ def download(row, root=None, url=None):
             while block := body.read(CHUNK):
                 out.write(block)
         except EOFError:
-            pass  # cut off inside the packed stream; the size test below says so
+            pass  # cut off inside the packed stream; the size test that follows says so
+    return part
+
+
+def download(row, root=None, url=None):
+    """One file: to a temporary name, size, hash, then its real name."""
+    dest = place(row, root)
+    part = _stream(row, dest, url)
     if part.stat().st_size == row["bytes"]:
         check(part, row["sha256"], dest.name)
     commit_download(part, dest, row["bytes"])
     return dest
 
 
-def check(path, expected, name=None):
+def bring(row, root):
+    """A file whose bytes nobody has measured yet. It takes the place of the old one under root, and never writes into it, since that may be shared."""
+    dest = place(row, root)
+    part = _stream(row, dest)
+    digest(part)
+    part.replace(dest)
+    return dest
+
+
+def digest(path, name=None):
     """Hash a file in pieces, so that an 84 MB table never sits in memory."""
-    digest = hashlib.sha256()
+    whole = hashlib.sha256()
     with open(path, "rb") as handle:
         first = handle.read(64)
         if first.startswith(b"version https://git-lfs"):
             raise HashMismatch(f"{name or Path(path).name} is a pointer to the file, not the file")
-        digest.update(first)
+        whole.update(first)
         while block := handle.read(CHUNK):
-            digest.update(block)
-    if digest.hexdigest() != expected:
+            whole.update(block)
+    return whole.hexdigest()
+
+
+def check(path, expected, name=None):
+    if digest(path, name) != expected:
         raise HashMismatch(f"{name or Path(path).name} is not the file this book was measured on")
 
 

@@ -1,0 +1,21 @@
+# Twenty words that a screen gets wrong first. The place, which word of it, the word, and what is hard about it.
+Ps.89.48	7	שָּׁ֝֗וְא	five marks on one letter, the most in the Bible
+Ps.27.13	1	לׅׄוּלֵׅׄ֗אׅׄ	dots above and below each letter, set there by the scribes
+Gen.16.5	19	וּבֵינֶֽיׄךָ	a dot over one letter, and a line beside the vowel
+2Sam.11.1	6	הַמַּלְאֿכִ֗ים	a bar over a letter that is not to be read
+Num.35.5	7	אַלְפַּ֪יִם	a moon below
+Num.35.5	8	בָּֽאַמָּ֟ה	a cow's horns above, the only time in the five books
+Gen.27.25	14	ל֦וֹ	two lines below an l, which reaches high
+Gen.19.16	1	וַֽיִּתְמַהְמָ֓הּ	the chain above, and a point inside the last h
+Gen.17.20	1	וּֽלְיִשְׁמָעֵ֘אל	a hook above, over a vowel below
+Job.3.13	7	יָנ֬וּחַֽ	the last vowel is said before its letter
+Gen.4.13	6	עֲוֺנִ֖י	a v with an o that belongs to it and is not a long o
+Gen.2.23	14	לֻֽקֳחָה	a line beside three dots, and then a short o
+Gen.1.11	6	עֵ֚שֶׂב	a mark that stands before the vowel
+Song.1.6	5	שֶׁשֱּׁזָפַ֖תְנִי	a short e of five dots below one sh, and a point and a dot with it
+Gen.1.2	3	תֹ֨הוּ֙	the o and a mark above the same letter
+Gen.1.2	5	וְחֹ֖שֶׁךְ	two dots inside the tail of a final k
+Exod.20.3	1	לֹֽ֣א	two readings at once: two marks below one letter
+Exod.20.3	3	לְךָ֛	a vowel and a mark at the tail of a final k
+Gen.2.12	8	הַשֹּֽׁהַם	the dot of the sh and the dot of the o side by side
+1Kgs.12.28	12	יְרוּשָׁלִַ֔ם	two vowels below one l, the second one left over from a longer spelling

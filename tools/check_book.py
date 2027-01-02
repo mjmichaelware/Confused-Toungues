@@ -1,6 +1,5 @@
 """Prove the finished text: size, spacing, unique names, no copied lines, no private words, no file over 500 lines."""
 import collections, os, re, sys
-from pathlib import Path
 import atoms
 from build_book import NAME, OUT, ROOT, words
 

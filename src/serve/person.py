@@ -171,7 +171,7 @@ def took_out(db, mine, sent, date):
 
 def say(db, mine, sent, date):
     name = the_name.get(mine)
-    return sound_out.verse(db, _verse(db, sent["verse"]), name) if "verse" in sent else sound_out.word(reading(str(sent.get("form", "")))[:80], str(sent.get("sound", ""))[:80], name)
+    return sound_out.verse(db, _verse(db, str(sent["verse"])), name) if "verse" in sent else sound_out.word(reading(str(sent.get("form", "")))[:80], str(sent.get("sound", ""))[:80], name)
 
 
 def heard(db, mine, sent, date):

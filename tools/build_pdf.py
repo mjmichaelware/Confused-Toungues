@@ -1,7 +1,6 @@
 """Make the designed PDF: HTML from the finished lines, printed by Chromium, then joined, numbered and given a clickable contents."""
-import html, io, json, os, re, subprocess, sys
+import html, io, json, os, re, subprocess
 from pathlib import Path
-from PIL import Image
 from pypdf import PdfReader, PdfWriter
 from pypdf.annotations import Link
 from pypdf.generic import Fit
@@ -92,15 +91,19 @@ def drawings():
     e, img = figures.edges(), lambda n: f"file://{figures.OUT / n}"
     names = dict(Gen="Genesis", Exod="Exodus", Lev="Leviticus", Num="Numbers", Deut="Deuteronomy", Judg="Judges", **{"1Sam": "Samuel", "1Kgs": "Kings", "1Chr": "Chronicles"}, Job="Job", Ps="Psalms", Prov="Proverbs", Isa="Isaiah", Jer="Jeremiah", Ezek="Ezekiel", Matt="Matthew", Luke="Luke", Acts="Acts", Rom="Romans", Heb="Hebrews")
     side = "".join(f'<span style="top:{50 * sum(e[b]):.2f}%">{n}</span>' for b, n in names.items())
-    square = f'<figure><div class="map"><img src="{img("square.png")}">{side}</div><figcaption>The whole square. Every pair of verses has a place; {SHOWN[0]:,} pairs of 30 bits or more are lit, and the rest are dark. The diagonal is each book talking to itself. The bright squares near the top are the tent in Exodus, told once as orders and once as work. The thin streak right of Kings is Chronicles telling it again. The rungs at the lower right are Matthew, Mark and Luke. Aramaic verses are left out.</figcaption></figure>'
+    square = f'<figure><div class="map"><img src="{img("square.png")}">{side}</div><figcaption>The whole square. Every pair of verses has a place; {SHOWN[0]:,} pairs of 30 bits or more are lit, and the rest are dark. ' \
+             'The diagonal is each book talking to itself. The bright squares near the top are the tent in Exodus, told once as orders and once as work. The thin streak right of Kings is Chronicles telling it again. The rungs at the lower right are Matthew, Mark and Luke. Aramaic verses are left out.</figcaption></figure>'
     marks = "".join(f'<i style="left:{x:.1f}%">{n}</i>' for n, x in chapter_marks("Ezek", (1, 10, 20, 30, 40, 47)))
     rows = "".join(f'<span style="top:{y:.1f}%">{n}</span>' for n, y in chapter_marks("Rev", (1, 4, 9, 14, 18, 21)))
     ez = f'<figure><div class="map" style="margin-bottom:5mm"><img src="{img("ezekiel_revelation.png")}">{rows}{marks}</div><figcaption>Ezekiel across, Revelation down, numbers are chapters. {SHOWN[1]} links of 35 bits or more. The cluster at the upper left is Ezekiel 1 and Revelation 4, the throne. The row at the lower right is the measured city.</figcaption></figure>'
     n, a = m["links"]["no_names"], l["across"]["45"]
-    pair = '<figure><div class="pairs">' + bars("Verse pairs in the Hebrew Bible sharing three or more rare words", n["real"][2], n["inside_book"][2][1]) + bars("Hebrew verses tied to New Testament verses at 45 bits or more", a["real"], a["shuffled"]) + "</div><figcaption>Gold is the text as it stands. Gray is the same text with its words dealt out again at random inside each book. Each panel has its own scale.</figcaption></figure>"
+    pair = '<figure><div class="pairs">' + bars("Verse pairs in the Hebrew Bible sharing three or more rare words", n["real"][2], n["inside_book"][2][1]) + bars("Hebrew verses tied to New Testament verses at 45 bits or more", a["real"], a["shuffled"]) + "</div>" \
+        "<figcaption>Gold is the text as it stands. Gray is the same text with its words dealt out again at random inside each book. Each panel has its own scale.</figcaption></figure>"
     par = '<figure><div class="pairs">' + bars("Verses repeating three words in step", l["same_order"]["real"], l["same_order"]["shuffled"]) + bars("Verses turning three words around", l["deep_mirrors"]["real"], l["deep_mirrors"]["shuffled"]) + "</div><figcaption>In step is twice as common as luck would make it. Turned around is rarer than luck would make it.</figcaption></figure>"
     c = lambda h, t: f'<span>{inline(h)}<small>{t}</small></span>'
-    tree = '<figure><div class="tree"><div>' + c("בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ", "the verse") + '</div><div style="grid-template-columns:1fr 1fr">' + c("בְּרֵאשִׁית בָּרָא אֱלֹהִים", "in beginning, God created") + c("אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ", "the sky and the land") + '</div><div style="grid-template-columns:1fr 1.4fr 1.2fr 1.2fr">' + c("בְּרֵאשִׁית", "in beginning") + c("בָּרָא אֱלֹהִים", "God created") + c("אֵת הַשָּׁמַיִם", "the sky") + c("וְאֵת הָאָרֶץ", "and the land") + "</div></div><figcaption>Genesis 1:1 cut in two by the scribes' marks, and each half cut in two again. Read from right to left.</figcaption></figure>"
+    tree = '<figure><div class="tree"><div>' + c("בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ", "the verse") + '</div><div style="grid-template-columns:1fr 1fr">' + c("בְּרֵאשִׁית בָּרָא אֱלֹהִים", "in beginning, God created") + c("אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ", "the sky and the land") \
+        + '</div><div style="grid-template-columns:1fr 1.4fr 1.2fr 1.2fr">' + c("בְּרֵאשִׁית", "in beginning") + c("בָּרָא אֱלֹהִים", "God created") + c("אֵת הַשָּׁמַיִם", "the sky") + c("וְאֵת הָאָרֶץ", "and the land") \
+        + "</div></div><figcaption>Genesis 1:1 cut in two by the scribes' marks, and each half cut in two again. Read from right to left.</figcaption></figure>"
     return {"## What a link is": pair, "## How to show 483 million of anything": (1, square), "## Everything is split in two": tree, "## Parallel, and mirror": par, "## Ezekiel to John": ez}
 
 

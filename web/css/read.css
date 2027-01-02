@@ -41,7 +41,7 @@ main .verse > * + * { margin-top: .4rem; }
 .plain .w.noted { padding-inline-end: .35rem; }
 .plain .w .sign { top: -.5rem; }
 
-.panel summary, main > details > summary, section > details > summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; gap: .6rem; }
+.panel summary, .places summary, main > details > summary, section > details > summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; gap: .6rem; }
 summary::before { content: "+"; color: var(--chosen); width: 1ch; }
 details[open] > summary::before { content: "−"; }
 .panel .pick { padding: .3rem 0 .6rem; }

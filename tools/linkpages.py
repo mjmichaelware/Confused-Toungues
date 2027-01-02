@@ -1,11 +1,11 @@
 """Verse links: inside the Hebrew Bible by shared rare Hebrew words, and across to the New Testament by shared Greek words."""
 import collections, functools, math, random
 import numpy as np
-from corpus import BOOKS, NAMES, crossrefs, macula, strongs, verses, one_number
+from corpus import BOOKS, NAMES, NUMERALS, crossrefs, macula, one_number, verses
 from evidence import greek_form, greek_words
-from linking import names, score, sets, weight
-from texts import NT, NT_NAMES, english_ref, greek, title, verse_text, TITLE
-from translation import GREEK_SMALL, NUMERALS
+from linking import score, sets
+from texts import NT, NT_NAMES, english_ref, greek, title
+from translation import GREEK_SMALL
 from wordpages import rank, tag
 
 TOP_HEBREW, TOP_GREEK = 1100, 500

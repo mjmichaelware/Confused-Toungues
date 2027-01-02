@@ -96,7 +96,8 @@ function page(got, text, again) {
   const heed = care(got.care ?? {}), box = make("div", { class: "side" }, part("Ask something else", entry()));
   if (got.kind === "answer") return [...heed, ...draw(got.packet, written(got.written, got.packet, again)), ...ties(got.packet), box];
   const head = make("section", { class: "wide" }, make("p", { class: "label" }, "You asked"), make("h1", null, curly(text)));
-  if (got.kind === "lesson") return [...heed, head, make("section", null, make("p", null, "The trainer asks, and you say what you see."), make("ul", { class: "claims" }, [["?train=pairs", "Pairs to tell apart"], ["?train=voice", "Be asked aloud, one at a time"], ["?train=claims", "Answer something people say"], ["?learn=today", "Today"]].map(([to, name]) => make("li", null, make("a", { href: to }, name))))), box];
+  if (got.kind === "lesson") return [...heed, head, make("section", null, make("p", null, "The trainer asks, and you say what you see."),
+    make("ul", { class: "claims" }, [["?train=pairs", "Pairs to tell apart"], ["?train=voice", "Be asked aloud, one at a time"], ["?train=claims", "Answer something people say"], ["?learn=today", "Today"]].map(([to, name]) => make("li", null, make("a", { href: to }, name))))), box];
   if (got.kind === "unsure") return [...heed, head, make("section", null, make("p", null, curly(got.line)), make("ul", { class: "claims" }, [...got.read.claims.map((c) => [`?claim=${c.number}`, c.claim]), ...got.read.titles.map((name, i) => [`?verse=${got.read.verses[i]}`, name]),
     ...got.read.words.slice(0, 4).map((w) => [`?word=${w.language}${w.number}`, `${w.sound}, ${w.gloss}`])].map(([to, name]) => make("li", null, make("a", { href: to }, curly(name)))))), box];
   if (got.kind === "care") return [...heed, make("section", { class: "wide" }, make("p", null, got.line), make("p", null, make("a", { href: `?verse=${got.care.near.verse.replace(/\.\d+$/, "")}&from=4` }, "Read it"))), box];
@@ -129,7 +130,8 @@ async function run(text, place) {
 
 async function before() {
   const { asked, drafts, photo } = await mine("questions"), list = make("div", { class: "side" }), open = drafts.filter((d) => d.state === "proposed");
-  const past = () => (asked.length ? part("What you asked", make("ul", { class: "claims past" }, asked.map((a) => make("li", null, make("a", { href: `?ask=${encodeURIComponent(a.text)}` }, curly(a.text)), make("span", { class: "label small" }, `${a.way === "typed" ? "" : `${a.way}, `}${shown(a.time.slice(0, 10))}`), a.opened.length ? make("span", { class: "label small" }, a.opened.length === 1 ? "1 page opened" : `${a.opened.length} pages opened`) : null))),
+  const past = () => (asked.length ? part("What you asked", make("ul", { class: "claims past" }, asked.map((a) => make("li", null, make("a", { href: `?ask=${encodeURIComponent(a.text)}` }, curly(a.text)),
+    make("span", { class: "label small" }, `${a.way === "typed" ? "" : `${a.way}, `}${shown(a.time.slice(0, 10))}`), a.opened.length ? make("span", { class: "label small" }, a.opened.length === 1 ? "1 page opened" : `${a.opened.length} pages opened`) : null))),
     make("p", { class: "label" }, "These stay on this phone. The book keeps what you asked and nothing about who you are."),
     make("p", null, button("Erase all of it", async () => { const { gone } = await tell("erase"); held.clear(); list.replaceChildren(make("p", null, `${gone} ${gone === 1 ? "question is" : "questions are"} gone, here and in the nightly copies.`)); }))) : null);
   list.append(...[open.length ? part("Waiting for your yes", open.map((d) => make("div", { class: "passage" }, make("p", null, make("a", { href: `?ask=${encodeURIComponent(d.claim)}` }, curly(d.claim))), make("p", null, mixed(d.says)), waiting(d)))) : null, past()].filter(Boolean));

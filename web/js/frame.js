@@ -56,7 +56,7 @@ async function every() {
 
 export async function show({ exhibit: name }) {
   if (name === "all") return every();
-  const body = await record(`exhibit/${name}`), blocks = await Promise.all(body.show.map(async (block) => make("section", { class: `exhibit-part of-${block.kind}` }, block.head ? make("h2", null, mixed(block.head)) : null, await picture(block))));
+  const body = await record(`exhibit/${name}`), blocks = await Promise.all(body.show.map(async (block) => make("section", { class: `exhibit-part of-${block.kind}` }, make("h2", { class: block.head ? null : "heard-only" }, block.head ? mixed(block.head) : "The picture"), await picture(block))));
   return { title: body.title, look: "exhibit", body: [make("section", { class: "opening" }, make("h1", null, body.title), body.say.map((line) => make("p", null, spoken(line)))), ...blocks,
     make("section", null, make("h2", null, "What this does not say"), make("p", null, spoken(body.not))),
     make("section", null, make("p", { class: "row" }, body.go.map(([text, to]) => make("a", { href: to, class: to === "?ask=" ? "at-home" : null }, mixed(text)))), make("p", { class: "label small" }, body.source)), near(body.near)] };

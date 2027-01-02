@@ -19,7 +19,7 @@ export function bowl({ held: { across, around, from, to } }) {
     said.replaceChildren(`${fixed(width)} across, which rounds to ${Math.round(width)}. `, make("br"), `${fixed(line)} around, which rounds to ${Math.round(line)}. `, make("br"), make("span", { class: both ? "both-right" : "label" }, both ? "Both are as written." : "Only the width is as written."));
   };
   const picture = make("div", { class: "bowl-host" }, make("svg", { viewBox: `0 0 ${SIZE} ${SIZE}`, class: "bowl", role: "img", "aria-label": "The bowl from above, with its rim a hand thick" }, rim, inner, wide),
-    make("div", null, make("label", { class: "slider" }, make("span", { class: "label" }, "The true width, in cubits"), make("input", { type: "range", min: from, max: to, step: 0.01, value: 9.6, oninput: (event) => set(Number(event.target.value)) })),
+    make("div", null, make("label", { class: "sliding" }, make("span", { class: "label" }, "The true width, in cubits"), make("input", { type: "range", min: from, max: to, step: 0.01, value: 9.6, oninput: (event) => set(Number(event.target.value)) })),
       make("div", { class: "ranges" }, [[`The width rounds to ${across}`, to], [`The way around rounds to ${around}`, most]].map(([name, end], k) => make("div", { class: k ? "range around" : "range" }, make("span", { class: "label small" }, name), make("div", null, make("b", { style: { width: share(end) } }), marks[k])))),
       make("p", { class: "label small" }, `Both are right from ${fixed(from)} to ${fixed(most)} cubits.`), said));
   set(9.6);
@@ -33,7 +33,8 @@ export function cities({ held: { small, large } }) {
     make("rect", { class: "large", x: 1, y: 1, width: SIZE - 2, height: SIZE - 2 }), make("rect", { class: "small-city", x: 70 - side / 2, y: 70 - side / 2, width: side, height: side }), make("circle", { class: "ring", cx: 70, cy: 70, r: 5 }),
     make("path", { class: "ray", d: `M72 75L${mid - 72} ${mid - 20}M75 72L${mid - 20} ${mid - 72}` }), make("circle", { class: "glass", cx: mid, cy: mid, r: 74 }),
     make("rect", { class: "small-city", x: mid - (side * TIMES) / 2, y: mid - (side * TIMES) / 2, width: side * TIMES, height: side * TIMES }), make("text", { x: mid, y: mid + 92, "text-anchor": "middle" }, `${TIMES} times larger`)),
-  make("dl", { class: "told" }, [large, small].map((c) => [make("dt", null, make("a", { href: `?verse=${c.verse}` }, curly(c.name))), make("dd", null, `${c.says}, about ${number(Math.round(c.km * 10) / 10)} km.`)]), make("dt", { class: "label" }, "Side by side"), make("dd", null, `${number(Math.round(large.km / small.km))} to 1. At this scale the smaller one is too small to see. It lies inside the little ring.`)));
+  make("dl", { class: "told" }, [large, small].map((c) => [make("dt", null, make("a", { href: `?verse=${c.verse}` }, curly(c.name))), make("dd", null, `${c.says}, about ${number(Math.round(c.km * 10) / 10)} km.`)]),
+    make("dt", { class: "label" }, "Side by side"), make("dd", null, `${number(Math.round(large.km / small.km))} to 1. At this scale the smaller one is too small to see. It lies inside the little ring.`)));
 }
 
 /** What was counted, and a line where luck alone would end. */

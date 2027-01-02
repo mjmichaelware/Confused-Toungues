@@ -53,17 +53,17 @@ function pair(item, help, { read, send, heard } = SILENT) {
       const choose = async (clear) => {
         try { const got = await send({ key: turn.key, words: words.value, clear, way: turn.way }); item.back.push(got.back); next(); } catch (err) { fail(place, err); }
       };
-      place.replaceChildren(...[make("h2", { tabindex: "-1" }, mixed(`${begun(body.mark)}.`)),
+      place.replaceChildren(...[make("h1", { tabindex: "-1" }, mixed(`${begun(body.mark)}.`)),
         words.value.trim() ? make("p", null, make("span", { class: "label" }, "You said: "), words.value.trim()) : null,
         body.before ? make("p", null, make("span", { class: "label" }, `On ${shown(body.before[1])} you said: `), body.before[0]) : null,
         make("div", { class: "poles" }, body.poles.map((p) => make("div", { class: "pole" }, make("a", { href: p.word ? `?word=H${p.word}` : null }, hebrew(p.form)), make("span", { class: "sound" }, p.sound), make("span", null, curly(p.shows))))),
         ...body.poles.map((p) => make("div", { class: "passage" }, make("p", null, make("a", { href: `?verse=${p.verse.verse}` }, p.verse.title)), verseLine(p.verse, p.at))),
         make("p", { class: "label" }, "Explained in ", make("a", { href: `?lesson=${body.lesson[0]}` }, curly(body.lesson[1])), "."),
         make("div", { class: "choices" }, button("Clear", () => choose(true)), button("Show me again", () => choose(false)))].filter(Boolean));
-      place.querySelector("h2").focus();
+      place.querySelector("h1").focus();
     };
     place.replaceChildren(make("div", { class: "poles big" }, turn.forms.map(([text, sound]) => make("div", { class: "pole" }, hebrew(text), help.letters ? make("span", { class: "sound" }, sound) : null))),
-      make("h2", { tabindex: "-1" }, turn.question), words, make("div", { class: "choices" }, heard ? button("Say it", () => heard(words).catch((err) => fail(place, err))) : null, button("Show the mark", reveal)));
+      make("h1", { tabindex: "-1" }, turn.question), words, make("div", { class: "choices" }, heard ? button("Say it", () => heard(words).catch((err) => fail(place, err))) : null, button("Show the mark", reveal)));
   };
 }
 
@@ -85,11 +85,11 @@ async function letters({ pair: both }) {
   const rows = await record(`letters/${both}`), day = new Date().getDate();
   const draw = (row, place, next) => {
     const i = rows.indexOf(row), which = (i * 5 + day + row.words[0].letters.length) % 3 % 2, font = FONTS[i % 3];
-    const settle = (chosen) => place.replaceChildren(make("h2", { tabindex: "-1" }, chosen === which ? "That is the one" : mixed(`This one was ${row.choice[which]}`)),
+    const settle = (chosen) => place.replaceChildren(make("h1", { tabindex: "-1" }, chosen === which ? "That is the one" : mixed(`This one was ${row.choice[which]}`)),
       make("div", { class: "poles" }, row.words.map((w) => make("div", { class: "pole" }, litWord(w.word, row.at, font), make("span", { class: "sound" }, w.sound), make("span", null, w.gloss)))),
       make("p", null, MARK[both]), make("div", { class: "choices" }, button("Go on", next)));
     place.replaceChildren(make("div", { class: "poles big one-word" }, make("div", { class: "pole" }, make("bdi", { lang: "he", dir: "rtl", style: { "font-family": `"${font}"` } }, row.words[which].letters))),
-      make("h2", { tabindex: "-1" }, "Which word is this?"), make("div", { class: "choices" }, row.words.map((w, n) => button([make("i", null, w.sound), `, ${w.gloss}`], () => settle(n)))));
+      make("h1", { tabindex: "-1" }, "Which word is this?"), make("div", { class: "choices" }, row.words.map((w, n) => button([make("i", null, w.sound), `, ${w.gloss}`], () => settle(n)))));
   };
   return run(rows, draw, () => [...home("That is all of them"), make("p", null, MARK[both])]);
 }
@@ -99,15 +99,15 @@ function claim(item, place, next) {
   const end = async (clear) => { try { await tell("claim", { number: item.number, clear }); next(); } catch (err) { fail(place, err); } };
   const sides = async () => {
     const { readings } = await mine("sides", { number: item.number });
-    const spot = make("div", { class: "passage" }, make("h3", null, "Which of these is yours?"), readings.map((r, i) => button(mixed(r), () =>
-      spot.replaceChildren(make("h3", null, "Now say the other one"), make("p", null, mixed(readings[1 - i])), make("p", { class: "label" }, "Put it in your own words, so that someone who holds it would say yes, that is what I mean.")), "side-button")));
+    const spot = make("div", { class: "passage" }, make("h2", null, "Which of these is yours?"), readings.map((r, i) => button(mixed(r), () =>
+      spot.replaceChildren(make("h2", null, "Now say the other one"), make("p", null, mixed(readings[1 - i])), make("p", { class: "label" }, "Put it in your own words, so that someone who holds it would say yes, that is what I mean.")), "side-button")));
     return spot;
   };
   const reveal = async () => {
-    place.replaceChildren(make("h2", { tabindex: "-1" }, "Set your answer beside the page"), make("p", null, make("a", { href: `?claim=${item.number}`, target: "_blank" }, mixed(item.claim))),
+    place.replaceChildren(make("h1", { tabindex: "-1" }, "Set your answer beside the page"), make("p", null, make("a", { href: `?claim=${item.number}`, target: "_blank" }, mixed(item.claim))),
       make("ul", { class: "claims" }, item.then.map((x) => make("li", null, x))), item.two ? await sides() : "",
       make("div", { class: "choices" }, button("Clear", () => end(true)), button("Show me again", () => end(false))));
-    place.querySelector("h2").focus();
+    place.querySelector("h1").focus();
   };
   place.replaceChildren(make("p", { class: "label" }, "Someone says to you"), make("h1", { tabindex: "-1" }, mixed(begun(item.heard))), make("p", null, "Answer out loud, as you would to a friend. Then look."), make("div", { class: "choices" }, button("I have answered", reveal)));
 }

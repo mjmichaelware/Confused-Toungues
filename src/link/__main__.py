@@ -6,6 +6,7 @@ import shutil
 import sys
 import time
 
+from src.data import number
 from src.data.fetch import home
 from src.data.store import Busy, connect, writing
 from src.link import bridge, chance, cross, keep, marker, mirror, phrase, score, sense, sets, tension, tiles, versions
@@ -169,6 +170,7 @@ def build(path=None, say=print):
                 step(work)
                 say(f"  {name}: {time.time() - start:.0f} s")
             (new / "numbers.json").write_text(json.dumps(work.numbers, ensure_ascii=False, indent=1), encoding="utf-8")
+        number.write(db, new)
         if folder.exists():
             folder.rename(old)
         new.rename(folder)
@@ -187,7 +189,7 @@ def main():
     for name, table in found["lines"].items():
         first = next(iter(table.values()))
         print(f"{name}: {first['real']:,} links. {chance.odds(first['real'], first['shuffled'], first['runs'])}")
-    print(f"Done in {(time.time() - start) / 60:.1f} minutes. {sum(found['stored'].values()):,} links kept. Numbers: {home() / 'links' / 'numbers.json'}")
+    print(f"Done in {(time.time() - start) / 60:.1f} minutes. {sum(found['stored'].values()):,} links kept. Numbers: {home() / 'links' / 'numbers.json'}. Data: {number.read(home() / 'links')}")
     return 0
 
 

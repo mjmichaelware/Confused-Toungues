@@ -20,7 +20,7 @@ main.lesson > section > p { max-width: none; }
 .lit { color: var(--chosen); }
 
 .turn-card { min-height: 60vh; }
-.turn-card h2:focus-visible, .turn-card h1:focus-visible { outline: none; }
+.turn-card h1 { font-size: var(--head); }
 textarea { width: 100%; resize: vertical; line-height: 1.4; }
 .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .8rem; }
 .choices.three { grid-template-columns: repeat(3, 1fr); }
@@ -41,7 +41,7 @@ button.plain { border: 0; padding: 0 .2rem; min-height: 2.75rem; color: var(--pa
 .told { min-height: 3rem; display: grid; gap: .4rem; }
 
 .pick { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.1rem; align-items: center; position: relative; }
-.pick legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pick legend, .heard-only, .heard .line .one :lang(grc), .heard .line .one :lang(he) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .pick label, .check { display: inline-flex; gap: .5rem; align-items: center; min-height: 2.75rem; cursor: pointer; }
 input[type="radio"], input[type="checkbox"] { min-height: 0; width: 1.25rem; height: 1.25rem; accent-color: var(--chosen); margin: 0; flex: none; }
 

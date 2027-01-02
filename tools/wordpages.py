@@ -1,8 +1,8 @@
 """One computed page for each of the commonest Hebrew words. Every line is a fact from the pinned data, never prose."""
 import collections, functools, math, re
 from pathlib import Path
-from corpus import consonants, human, macula, parts, strip_accents, strongs, verses
-from evidence import KIND, SHAPE, behind, books, english, kjv_list, old_greek, old_usage, other_greek, stems, uses, _links
+from corpus import consonants, parts, strip_accents, strongs, verses
+from evidence import KIND, SHAPE, behind, books, english, kjv_list, old_greek, old_usage, other_greek, stems, uses
 from linking import names
 from say import say
 from texts import english_ref, kjv, title, TITLE
@@ -198,7 +198,7 @@ def say_word(w):
 
 
 def render(how_many=HOW_MANY):
-    out, run, sec = [], 0, None
+    out, run = [], 0
     for i, n in enumerate(ranked()[:how_many]):
         if i % 50 == 0:
             out.append(f"### Words {i + 1} to {min(i + 50, how_many)}")

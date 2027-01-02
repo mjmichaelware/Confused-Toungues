@@ -5668,7 +5668,7 @@ PATH: src/lex/glosses.json; about 420 lines; step 1
 NEEDS: nothing; CALLED BY: X-15 X-16 B-01
 WHY: Function words need a human gloss
 BUILD: Write by hand for the 420 commonest
-WATCH FOR: The commonest contextual gloss can be silly, such as O for you
+WATCH FOR: The commonest contextual gloss can be odd, such as O for you
 DONE WHEN: no gloss starts with than
 #### X-15 WordPageData
 PATH: src/lex/page.py; about 130 lines; step 11
@@ -7385,7 +7385,7 @@ BUILD: One a day, chosen by people's questions
 WATCH FOR: Chasing anger; choose useful ones
 DONE WHEN: no comment counts shown
 #### E-30 ExhibitFrame
-PATH: web/exhibits/js/frame.js; about 180 lines; step 19
+PATH: web/js/frame.js; about 180 lines; step 19
 NEEDS: V-07 V-26 E-01 E-02 E-03 E-04 E-05 E-06 E-07 E-08 E-09 E-10 E-11 E-12 E-13 E-14 E-15 E-16 E-17 E-18 E-19 E-20 E-21 E-22 E-23 E-24 E-25 E-26 E-27 E-28 E-29; CALLED BY: a person
 WHY: One frame, many exhibits
 BUILD: Title, text, picture, table, source line

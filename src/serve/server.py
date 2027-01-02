@@ -23,6 +23,12 @@ GUARD = {"Content-Security-Policy": "default-src 'self'; img-src 'self' data: bl
          "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", "Cross-Origin-Resource-Policy": "same-origin"}
 
 
+def _tell_where():
+    """Write down where a page broke, and never what was in it: this file is the one somebody may send along when they ask for help."""
+    fault = sys.exception()
+    print(f"{type(fault).__name__} at " + ", ".join(f"{os.path.relpath(at.filename, routes.WEB.parent)}:{at.lineno} {at.name}" for at in traceback.extract_tb(fault.__traceback__)), file=sys.stderr, flush=True)
+
+
 class Handler(http.server.BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
     timeout = 30
@@ -65,7 +71,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
             else:
                 found = routes.answer(self._held("db", lambda: connect(readonly=True)), path, asked)
         except Exception:  # one broken page must not leave the browser waiting
-            traceback.print_exc()
+            _tell_where()
             found = 500, "application/json; charset=utf-8", routes.as_json({"problem": "This page broke. The fault is in the program, not in what you typed."})
         return self._send(*found) if not callable(found[2]) else self._flow(*found)
 
@@ -97,7 +103,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
             run(write)
             write(b"")
         except Exception:  # half an answer is out already, so the connection is broken off for the browser to see
-            traceback.print_exc()
+            _tell_where()
             self.close_connection = True
 
     def _head(self, status, kind, more):
@@ -132,10 +138,12 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
 
 class Server(http.server.ThreadingHTTPServer):
+    request_queue_size = 128  # five, the usual, makes a sixth caller wait a second or more when they come at once
+
     def handle_error(self, request, client_address):
         """A browser that leaves in the middle of an answer is no fault."""
         if not isinstance(sys.exception(), ConnectionError):
-            super().handle_error(request, client_address)
+            _tell_where()
 
 
 def make(port=PORT):

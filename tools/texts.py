@@ -1,7 +1,7 @@
 """The reading texts around the Hebrew: King James, Latin, Greek New Testament, and verse-number maps."""
 import collections, csv, functools, re
 import xml.etree.ElementTree as ET
-from corpus import DATA, OSIS, M2O, BOOKS, NAMES, macula, verses, parts, strip_accents
+from corpus import DATA, OSIS, M2O, BOOKS, NAMES, macula, verses, strip_accents
 
 NT = ("Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm Heb Jas "
       "1Pet 2Pet 1John 2John 3John Jude Rev").split()
@@ -111,11 +111,11 @@ def hebrew_text():
 
 
 @functools.cache
-def rows():
-    """Verse -> MACULA word pieces, for word by word reading."""
+def macula_by(key):
+    """MACULA's word pieces gathered by one of their columns: "ref" for reading a verse word by word, "n" for every use of a word."""
     out = collections.defaultdict(list)
     for r in macula():
-        out[r["ref"]].append(r)
+        out[r[key]].append(r)
     return out
 
 

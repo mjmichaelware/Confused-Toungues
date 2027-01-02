@@ -36,11 +36,13 @@ def phone(command, *words):
             subprocess.run([command, *words], timeout=10, check=False, capture_output=True)
 
 
-def load():
-    """Download the texts, build the book, find the links. Safe to run again: what is finished is kept."""
+def load(place=""):
+    """Download the texts, build the book, find the links. Safe to run again: what is finished is kept. With a place, the finished book is taken from there instead."""
     phone("termux-wake-lock")  # without it Android puts the job to sleep
     try:
-        if python("src.data") or python("src.link"):
+        if place:
+            stop()
+        if python("release.data_release", "take", place) if place else python("src.data") or python("src.link"):
             return 1
         if shutil.which(ocr.COMMAND):
             python("src.serve.device.ocr")
@@ -123,7 +125,7 @@ def shared(words):
 
 def main(words):
     word, rest = (words[0], words[1:]) if words else ("", [])
-    does = {"load": load, "start": start, "stop": stop, "status": status, "doctor": check, "daily": lambda: python("src.agent", "once"), "share": lambda: shared(rest),
+    does = {"load": lambda: load(*rest[:1]), "start": start, "stop": stop, "status": status, "doctor": check, "daily": lambda: python("src.agent", "once"), "share": lambda: shared(rest),
             "receive": lambda: print(*share.hook(Path(__file__).resolve()), sep="\n")}
     if word not in does:
         print("hebrew load      download the texts and build the book\nhebrew start     open the book\nhebrew stop      close it\nhebrew status    what is running\n"

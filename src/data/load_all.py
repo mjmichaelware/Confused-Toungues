@@ -172,8 +172,17 @@ def load_versions(db):
     books = {book.osis for book in all_books()}  # the King James file also holds the Apocrypha
     texts = {code: {ref: re.sub(r"(?<=\[)\s+|\s+(?=\])", "", text) for ref, text in lines.items() if ref.split(".")[0] in books} for code, lines in texts.items()}
     done = sum(_put(db, "version", ((code, ref, text) for ref, text in lines.items())) for code, lines in texts.items())
-    _put(db, "search", ((fold(load_english.plain(text)), ref, code) for code, lines in texts.items() if code in SEARCHED for ref, text in lines.items()))
+    fill_search(db)
     return done
+
+
+def fill_search(db):
+    """The word index, from the versions in the tables: in Bible order, so that it comes out the same wherever it is made."""
+    place = {book.osis: n for n, book in enumerate(all_books())}
+    for code in SEARCHED:
+        rows = [tuple(r) for r in db.execute("SELECT verse, text FROM version WHERE plane = ?", (code,))]
+        rows.sort(key=lambda r: (place[r[0].split(".")[0]], *map(int, r[0].split(".")[1:])))
+        _put(db, "search", ((fold(load_english.plain(text)), ref, code) for ref, text in rows))
 
 
 def load_listed(db):

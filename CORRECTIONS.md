@@ -27,6 +27,9 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | 2027-01-02 | Atom E-24: the difference between Proverbs 26:4 and 26:5 is four words | Four words are the same in both | Counting them |
 | 2027-01-02 | Atom E-19: Daniel 7:13 and Mark 14:62 are found by the phrase score | Neither score joins the two directly. The page says they were put together by looking for the phrase | Asking both scores |
 | 2027-01-02 | On the very first start, two pages opened at the same moment could fail | Both open | A browser test that failed once. Now six are opened at once, fifteen times over, in the tests |
+| 2027-01-02 | The credits named the wrong copy of the cross-reference list, and the small Hebrew face as Noto Rashi | The copy is `scrollmapper/bible_databases`, and the face is Noto Serif Hebrew | Reading the name inside the font file, and each download address against the credits |
+| 2027-01-02 | A list sent where a verse belongs, or an address with a letter of the value nothing in it, broke the page that got it | Both are refused in one line | A hundred thousand odd requests, and five hundred odd addresses, thrown at the book |
+| 2027-01-02 | When a page broke, the file that says so could hold what you had typed | It holds where the page broke, and nothing else | A secret word planted everywhere, and every file and every line going out searched for it |
 
 ## Known and harmless
 

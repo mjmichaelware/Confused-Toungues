@@ -6,6 +6,7 @@ from pathlib import Path
 from src.claim.check import problems
 from src.claim.fill import fill
 from src.claim.read import claims
+from src.data.store import by_section
 
 WORDINGS = Path(__file__).with_name("wordings.json")
 
@@ -45,7 +46,4 @@ def get(db, number):
 
 def listing(db):
     """[[section, [[number, claim]]]]"""
-    out = {}
-    for r in db.execute("SELECT number, section, claim FROM claim ORDER BY number"):
-        out.setdefault(r["section"], []).append([r["number"], r["claim"]])
-    return [[name, rows] for name, rows in out.items()]
+    return by_section(db.execute("SELECT section, number, claim FROM claim ORDER BY number"))

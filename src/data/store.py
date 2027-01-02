@@ -108,6 +108,14 @@ def writing(db):
     db.execute("COMMIT")
 
 
+def by_section(rows):
+    """Rows of (section, number, name) as [[section, [[number, name]]]], for a page that lists them all."""
+    out = {}
+    for section, *rest in rows:
+        out.setdefault(section, []).append(rest)
+    return [[section, held] for section, held in out.items()]
+
+
 def setting(mine, name, default=""):
     """One choice of the person's, or the default when they never chose."""
     row = mine.execute("SELECT value FROM setting WHERE name = ?", (name,)).fetchone()

@@ -5,7 +5,7 @@ module.exports = ({ test, open, still }) => {
   const settled = (page) => page.waitForSelector(".hidden-share");
   const ask = (page, run, ...rest) => page.evaluate(`(${run})(document.querySelector(".stage").picture, ...${JSON.stringify(rest)})`);
   const rested = (page) => page.evaluate(() => new Promise((done) => { const look = () => { const now = JSON.stringify(document.querySelector(".stage").picture.view.kept()); setTimeout(() => (JSON.stringify(document.querySelector(".stage").picture.view.kept()) === now ? done() : look()), 260); }; look(); }));
-  const EVERY = ["", "?word=H2617", "?verse=Gen.1.1", "?verse=Gen.1", "?chapter=Gen.1", "?claim=16", "?claim=all", "?ask=", "?find=hesed", "?lesson=1", "?lesson=all", "?map=all", "?bridge=Gen.3.16-Gen.4.7", "?bridge=", "?visions=Ezek.1-Rev.4", "?visions=all", "?river=H2617", "how.html"];
+  const EVERY = ["", "?word=H2617", "?verse=Gen.1.1", "?verse=Gen.1", "?chapter=Gen.1", "?claim=16", "?claim=all", "?ask=", "?find=hesed", "?lesson=1", "?lesson=all", "?map=all", "?bridge=Gen.3.16-Gen.4.7", "?bridge=", "?visions=Ezek.1-Rev.4", "?visions=all", "?river=H2617", "how.html", "help.html"];
 
   test("V-01 words stand out from the page at least 7 to 1, in both lights", async (browser) => {
     const page = await open(browser, "");
@@ -165,10 +165,12 @@ module.exports = ({ test, open, still }) => {
     await page.waitForSelector(".pair .lost");
     assert.match(await page.textContent(".lost"), /In English this link is gone/);
     assert.deepEqual(await ask(page, (p) => p.state.mix), [["english", 1]]);
-    await page.click(".tongues button:first-child");
-    const seen = new Set();
-    for (let k = 0; k < 45; k += 1) { seen.add(JSON.stringify(await ask(page, (p) => p.state.mix.map(([name]) => name)))); await page.waitForTimeout(100); }
-    assert.ok(seen.size >= 5, [...seen].join(" ")); // three languages on the way, and the blends between them
+    const seen = await ask(page, (p) => new Promise((done) => { // watched from inside, at every drawing, so that a busy machine misses nothing
+      const held = new Set(), look = () => { held.add(p.state.mix.map(([name]) => name).join("+")); if (p.state.mix.length === 1 && p.state.mix[0][0] === "original") done([...held]); else requestAnimationFrame(look); };
+      document.querySelector(".tongues button:first-child").click();
+      look();
+    }));
+    assert.deepEqual(seen.filter((mix) => mix.includes("+")), ["latin+english", "greek+latin", "original+greek"]); // through the blends between them, one after the other
     await page.waitForFunction(() => document.querySelector(".slider input").value === "0");
     assert.ok(!page.url().includes("in="));
   });
@@ -269,7 +271,10 @@ module.exports = ({ test, open, still }) => {
     for (const address of ["?river=H2617", "?river=H2398+H5771+H6588", "?river=G40", "?river=H5315", "?river=H7307"]) {
       const page = await open(browser, address, { viewport: { width: 360, height: 780 } });
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), address);
-      const names = await page.$$eval(".river .bar", (all) => all.map((g) => { const box = [...g.querySelectorAll("text")].filter((t) => t.textContent).map((t) => t.getBoundingClientRect()); return { left: Math.min(...box.map((b) => b.left)), right: Math.max(...box.map((b) => b.right)), top: Math.min(...box.map((b) => b.top)) + 4, bottom: Math.max(...box.map((b) => b.bottom)) - 4, text: g.textContent }; }));
+      const names = await page.$$eval(".river .bar", (all) => all.map((g) => {
+        const box = [...g.querySelectorAll("text")].filter((t) => t.textContent).map((t) => t.getBoundingClientRect());
+        return { left: Math.min(...box.map((b) => b.left)), right: Math.max(...box.map((b) => b.right)), top: Math.min(...box.map((b) => b.top)) + 4, bottom: Math.max(...box.map((b) => b.bottom)) - 4, text: g.textContent };
+      }));
       for (const a of names) {
         assert.ok(a.right <= 361 && a.left >= 0, `${a.text} leaves the page`);
         for (const b of names) assert.ok(a === b || a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top, `${address}: ${a.text} touches ${b.text}`);
@@ -284,7 +289,11 @@ module.exports = ({ test, open, still }) => {
   test("V-22 threads run between the shared words, and a plain no is a whole page", async (browser) => {
     const page = await open(browser, "?bridge=Gen.3.16-Gen.4.7");
     await page.waitForSelector(".threads path");
-    const ends = await page.evaluate(() => { const box = document.querySelector(".bridge").getBoundingClientRect(), lit = [...document.querySelectorAll(".bridge .chosen")].map((el) => el.getBoundingClientRect()); return [...document.querySelectorAll(".threads path")].map((p) => [p.getPointAtLength(0), p.getPointAtLength(p.getTotalLength())].map((at) => lit.findIndex((b) => at.x + box.left > b.left - 3 && at.x + box.left < b.right + 3 && Math.min(Math.abs(at.y + box.top - b.top), Math.abs(at.y + box.top - b.bottom)) < 5))); });
+    const ends = await page.evaluate(() => {
+      const box = document.querySelector(".bridge").getBoundingClientRect(), lit = [...document.querySelectorAll(".bridge .chosen")].map((el) => el.getBoundingClientRect());
+      const near = (at) => lit.findIndex((b) => at.x + box.left > b.left - 3 && at.x + box.left < b.right + 3 && Math.min(Math.abs(at.y + box.top - b.top), Math.abs(at.y + box.top - b.bottom)) < 5);
+      return [...document.querySelectorAll(".threads path")].map((p) => [p.getPointAtLength(0), p.getPointAtLength(p.getTotalLength())].map(near));
+    });
     assert.equal(ends.length, 2);
     assert.ok(ends.flat().every((k) => k >= 0), JSON.stringify(ends));
     assert.deepEqual((await page.$$eval(".bridge .chosen .sound", (all) => all.map((x) => x.textContent))).sort(), ["teshuqatekh", "teshuqato", "timshal", "yimshal"]);
@@ -316,7 +325,16 @@ module.exports = ({ test, open, still }) => {
   test("V-24 Ezekiel beside John: two columns, threads for shared words, and no comment", async (browser) => {
     const page = await open(browser, "?visions=Ezek.1-Rev.4");
     const drawn = new Set();
-    for (let y = 0; y < 23000; y += 900) { await page.evaluate((to) => scrollTo(0, to), y); await page.waitForTimeout(90); for (const word of await page.evaluate(() => { const box = document.querySelector(".visions").getBoundingClientRect(), lit = [...document.querySelectorAll(".vision [data-word]")].map((el) => [el.dataset.word, el.getBoundingClientRect()]); return [...document.querySelectorAll(".threads path")].map((p) => [p.getPointAtLength(0), p.getPointAtLength(p.getTotalLength())].map((at) => lit.find(([, b]) => Math.abs(at.x + box.left - (b.left + b.right) / 2) < b.width / 2 + 5 && Math.abs(at.y + box.top - (b.top + b.bottom) / 2) < 3)?.[0]).join()); })) drawn.add(word); }
+    const joined = () => {
+      const box = document.querySelector(".visions").getBoundingClientRect(), lit = [...document.querySelectorAll(".vision [data-word]")].map((el) => [el.dataset.word, el.getBoundingClientRect()]);
+      const word = (at) => lit.find(([, b]) => Math.abs(at.x + box.left - (b.left + b.right) / 2) < b.width / 2 + 5 && Math.abs(at.y + box.top - (b.top + b.bottom) / 2) < 3)?.[0];
+      return [...document.querySelectorAll(".threads path")].map((p) => [p.getPointAtLength(0), p.getPointAtLength(p.getTotalLength())].map(word).join());
+    };
+    for (let y = 0; y < 23000; y += 900) {
+      await page.evaluate((to) => scrollTo(0, to), y);
+      await page.waitForTimeout(90);
+      for (const word of await page.evaluate(joined)) drawn.add(word);
+    }
     assert.ok(drawn.size >= 5, [...drawn].join(" "));
     for (const ends of drawn) { const [one, other] = ends.split(","); assert.ok(one && one === other, `a thread joins ${ends}`); }
     const [a, b] = await page.$$eval(".vision", (all) => all.map((x) => x.getBoundingClientRect().toJSON()));

@@ -1,0 +1,13 @@
+# Ten words counted by reading, not by running the app. The list of places came from a second edition of the Hebrew, the STEPBible text, which the app does not use for its counts.
+# The reader was the builder, which is a program. Nobody has done it with a printed Bible yet, and LEDGER.md says so.
+# word | sound | how many | places, in the numbering of the Hebrew Bible, with x for more than one in a verse and ? where the two editions read the word differently | what was left out
+H6763 | tsela | 41 | Gen.2.21 Gen.2.22 Exod.25.12x2 Exod.25.14 Exod.26.20 Exod.26.26 Exod.26.27x2 Exod.26.35x2 Exod.27.7 Exod.30.4 Exod.36.25 Exod.36.31 Exod.36.32 Exod.37.3x2 Exod.37.5 Exod.37.27 Exod.38.7 2Sam.16.13 1Kgs.6.5 1Kgs.6.8 1Kgs.6.15x2 1Kgs.6.16 1Kgs.6.34 1Kgs.7.3 Job.18.12? Ezek.41.5 Ezek.41.6x4 Ezek.41.7 Ezek.41.8 Ezek.41.9x2 Ezek.41.11 Ezek.41.26 | The town Zela in Josh 18:28 and 2 Sam 21:14, and the word for limping in Gen 32, Ps 35, Ps 38, Jer 20, Mic 4 and Zeph 3. In Job 18:12 the second edition takes the word as stumbling, not side
+H8669 | teshuqah | 3 | Gen.3.16 Gen.4.7 Song.7.11 | nothing
+H2830 | chashmal | 3 | Ezek.1.4 Ezek.1.27 Ezek.8.2 | nothing
+H922 | bohu | 3 | Gen.1.2 Isa.34.11 Jer.4.23 | nothing
+H8414 | tohu | 20 | Gen.1.2 Deut.32.10 1Sam.12.21x2 Job.6.18 Job.12.24 Job.26.7 Ps.107.40 Isa.24.10 Isa.29.21 Isa.34.11 Isa.40.17 Isa.40.23 Isa.41.29 Isa.44.9 Isa.45.18 Isa.45.19 Isa.49.4 Isa.59.4 Jer.4.23 | tehom, the deep, which begins with the same letters
+H6754 | tselem | 17 | Gen.1.26 Gen.1.27x2 Gen.5.3 Gen.9.6 Num.33.52 1Sam.6.5x2 1Sam.6.11 2Kgs.11.18 2Chr.23.17 Ps.39.7 Ps.73.20 Ezek.7.20 Ezek.16.17 Ezek.23.14 Amos.5.26 | The Aramaic word for the statue in Daniel 2 and 3, which has a number of its own, and the word for deep darkness
+H5799 | azazel | 4 | Lev.16.8 Lev.16.10x2 Lev.16.26 | nothing
+H5303 | nephilim | 3 | Gen.6.4 Num.13.33x2 | the fallen, as in Ezekiel 32, which has the same letters
+H5959 | almah | 7 | Gen.24.43 Exod.2.8 Ps.68.26 Prov.30.19 Song.1.3 Song.6.8 Isa.7.14 | alamot as a word for the singing, in 1 Chr 15:20 and the head of Psalm 46
+H3727 | kapporeth | 27 | Exod.25.17 Exod.25.18 Exod.25.19 Exod.25.20x2 Exod.25.21 Exod.25.22 Exod.26.34 Exod.30.6 Exod.31.7 Exod.35.12 Exod.37.6 Exod.37.7 Exod.37.8 Exod.37.9x2 Exod.39.35 Exod.40.20 Lev.16.2x2 Lev.16.13 Lev.16.14x2 Lev.16.15x2 Num.7.89 1Chr.28.11 | the verb, in Gen 6:14 and Ezek 43 and 45

@@ -24,11 +24,8 @@
 .places .refs { display: flex; flex-wrap: wrap; gap: 0 .8rem; max-width: none; }
 .places sup { font-size: .7em; line-height: 0; margin-left: .1em; }
 .places .refs a { min-width: 2.6rem; min-height: 2.5rem; display: inline-flex; align-items: center; font-variant-numeric: lining-nums; }
-.places summary { cursor: pointer; min-height: 2.75rem; display: flex; gap: .6rem; align-items: center; }
-.places summary::before { content: "+"; color: var(--chosen); width: 1ch; }
 .places.folded { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 0 1rem; }
 .places details[open] { grid-column: 1 / -1; padding-bottom: 1rem; }
-.places details[open] summary::before { content: "−"; }
 .places section:target h3 { color: var(--chosen); }
 
 table { border-collapse: collapse; width: 100%; }

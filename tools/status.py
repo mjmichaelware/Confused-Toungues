@@ -20,6 +20,12 @@ def atoms():
                 yield f.stem, cells[0], cells[1], os.path.normpath(os.path.join(folder, cells[2]))
 
 
+def people():
+    """The rows of tests/people.md, one list for each of its three tables"""
+    tables = re.split(r"(?m)^\| --- .*\n", (ROOT / "tests" / "people.md").read_text(encoding="utf-8"))[1:]
+    return [[[c.strip() for c in line.strip("| \n").split("|")] for line in re.match(r"(?:\|.*\n?)*", t)[0].splitlines()] for t in tables]
+
+
 def done():
     """Atom numbers named by a test, with their file present."""
     named = set()

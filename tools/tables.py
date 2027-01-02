@@ -1,12 +1,12 @@
 """Merges, look-alikes, mirrors, word-by-word readings and the verb forms the Bible really writes."""
-import collections, functools, math, random
-from corpus import macula, parts, strip_accents, strongs, verses
-from evidence import HSTEM, SHAPE, behind, greek_form, uses, _links
+import collections, functools, random
+from corpus import parts, strip_accents, strongs, verses
+from evidence import HSTEM, SHAPE, greek_form
 from linking import names
 from say import say
-from texts import english_ref, kjv, rows, title
-from translation import GREEK_SMALL, aligned, entropy
-from wordpages import TWINS, consonants, gloss, rank, ranked, spelled, tag
+from texts import english_ref, kjv, macula_by, title
+from translation import aligned, entropy
+from wordpages import TWINS, consonants, rank, ranked, spelled, tag
 
 C = collections.Counter
 
@@ -122,7 +122,7 @@ def readings():
         out.append(f"#### {name}, {title(f'{b}.{c}.{v1}')}" + (f" to {v2}" if v2 > v1 else ""))
         for v in range(v1, v2 + 1):
             ref, ws = f"{b}.{c}.{v}", collections.OrderedDict()
-            for r in rows()[ref]:
+            for r in macula_by("ref")[ref]:
                 ws.setdefault(r["word"], []).append(r)
             bits = []
             for ps in ws.values():

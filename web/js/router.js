@@ -16,7 +16,8 @@ export async function open(address = location.search, { back = null } = {}) {
   try {
     drawn = await (await views.get(name)(asked)).show(asked);
   } catch (err) {
-    drawn = { title: "Not found", body: [Object.assign(document.createElement("p"), { className: "problem", textContent: err.message })] };
+    const line = (tag, textContent, className = "") => Object.assign(document.createElement(tag), { textContent, className });
+    drawn = { title: "Not found", body: [line("h1", "This page did not open"), line("p", err.message, "problem")] };
   }
   if (mine !== turn) return; // another view was opened while this one was loading
   page.className = drawn.look ?? "";

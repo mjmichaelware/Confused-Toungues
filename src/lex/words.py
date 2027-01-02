@@ -14,6 +14,13 @@ HAND = {row["number"]: row["gloss"] for row in json.loads(Path(__file__).with_na
 C = collections.Counter
 
 
+def _gathered(pairs):
+    out = collections.defaultdict(list)
+    for key, value in pairs:
+        out[key].append(value)
+    return out
+
+
 class Words:
     def __init__(self, db):
         self.db = db
@@ -33,18 +40,13 @@ class Words:
 
     @functools.cached_property
     def greek_uses(self):
-        out = collections.defaultdict(list)
-        for n, verse in self.db.execute("SELECT lemma, u.verse FROM use u JOIN verse v ON v.id = u.verse WHERE language = 'G' ORDER BY place, position"):
-            out[n].append(verse)
-        return out
+        """number -> its verses in order, one for each use"""
+        return _gathered(self.db.execute("SELECT lemma, u.verse FROM use u JOIN verse v ON v.id = u.verse WHERE language = 'G' ORDER BY place, position"))
 
     @functools.cached_property
     def numbers(self):
         """verse -> its numbers in order"""
-        out = collections.defaultdict(list)
-        for verse, n in self.db.execute("SELECT u.verse, lemma FROM use u JOIN verse v ON v.id = u.verse WHERE language = 'H' ORDER BY place, position, part"):
-            out[verse].append(n)
-        return out
+        return _gathered(self.db.execute("SELECT u.verse, lemma FROM use u JOIN verse v ON v.id = u.verse WHERE language = 'H' ORDER BY place, position, part"))
 
     @functools.cached_property
     def length(self):

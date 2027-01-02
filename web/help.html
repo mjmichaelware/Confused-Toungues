@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12100e">
+<title>Help · Confused Tongues</title>
+<script src="js/early.js"></script>
+<link rel="stylesheet" href="css/colors.css">
+<link rel="stylesheet" href="css/type.css">
+<link rel="stylesheet" href="css/page.css">
+<link rel="stylesheet" href="css/read.css">
+</head>
+<body>
+<a class="skip" href="#page">Skip to the page</a>
+<header class="top">
+<form action="./" role="search" aria-label="Look up">
+<a class="home" href="./">Confused Tongues</a>
+<input type="search" name="find" aria-label="A word, a verse, or something you heard" placeholder="Ask or look up" autocomplete="off" autocapitalize="off" spellcheck="false">
+</form>
+</header>
+<main id="page">
+<section>
+<h1>Help</h1>
+<p>Ten questions. Touch the one that is yours.</p>
+<details><summary>Somebody told me the Bible says something. Is it there?</summary>
+<p>Type it in the box at the top the way they said it. <a href="./?find=eve%20ate%20an%20apple">Eve ate an apple</a>, for example. You get the verse, the Hebrew or Greek words, what they say, what they do not say, and a plain way to say it back.</p></details>
+<details><summary>I cannot read a single Hebrew letter.</summary>
+<p>You do not need to. Under every word stand its sound and its meaning. When you want to learn the letters, begin with <a href="./?lesson=1">lesson 1</a>. Hebrew runs from right to left, so the first word of a line is the one on the right.</p></details>
+<details><summary>I typed something and nothing was found.</summary>
+<p>Type less. One word is enough, in English, such as <a href="./?find=mercy">mercy</a>, or by its sound, such as <a href="./?find=chesed">chesed</a>. For a place, type the book and the numbers: <a href="./?find=Genesis%202%3A22">Genesis 2:22</a>. If it is still not there, the book does not hold it, and it does not guess.</p></details>
+<details><summary>The number of my verse is off by one.</summary>
+<p>Hebrew Bibles count some chapters differently. In many psalms the title is verse 1, so everything after it moves by one. The book uses the Hebrew numbers and says the English one beside them. If you type an English number, it finds the right verse.</p></details>
+<details><summary>What do gold, blue and red mean?</summary>
+<p>Gold is the word you chose, and Hebrew on the map. Blue is Greek. Red is luck: what the same words would make if they were dealt out at random. A count that is close to the red one is worth nothing.</p></details>
+<details><summary>The words under the Hebrew are too much, or too small.</summary>
+<p>In <a href="./?settings=all">Settings</a> you can turn off the sounds, the meanings or the vowel marks, make the letters larger, and choose dark or paper.</p></details>
+<details><summary>I want to hear a word, and there is no sound.</summary>
+<p>The voice is your phone's own, and not every phone has a Hebrew one. On Android it is in the phone's settings, under text to speech: add Hebrew there. Until then, read the sound that is written under the word.</p></details>
+<details><summary>The map is slow, or I do not understand it.</summary>
+<p>Each light is two verses that share rare words. Touch one and you read both. Nothing on the map is missing from the table under <a href="./?map=all">Show it as a table</a>. If it is slow, choose Flat, and keep only the strongest 484.</p></details>
+<details><summary>Who can see what I do here?</summary>
+<p>Nobody. There is no account, and nothing about you is sent anywhere. Your notes and lessons are kept on your phone. Two things can leave it, and only after you say yes to each: a question to a model, and your voice to the maker of the recognizer. Both are off until then.</p></details>
+<details><summary>Something is broken, or a page is wrong.</summary>
+<p>If the book on your own phone does not open, open Termux and type <code>hebrew start</code>. If that does not help, type <code>hebrew doctor</code>: it says what is wrong and what to type next. If a page says something wrong, <a href="how.html#mended">say so here</a>. Every mistake that is found is written down with its date.</p></details>
+</section>
+</main>
+<footer class="small"><nav class="row" aria-label="Yours"><a class="at-home" href="./?ask=">Ask</a><a class="at-home" href="./?learn=today">Today</a><a class="at-home" href="./?log=all">What it did</a><a href="./?settings=all">Settings</a><a href="how.html">How we know</a><a href="help.html">Help</a></nav><p>No account, no ads, no tracking. <!-- edition --></p></footer>
+</body>
+</html>

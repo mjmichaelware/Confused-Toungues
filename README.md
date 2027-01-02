@@ -1,11 +1,40 @@
 # Hebrew Book of Knowledge
 
-A course in ancient Hebrew from the first letter, a desk reference for what people say about the Bible, and the full build plan for an app and a public site that do both.
+Somebody says the Bible says something. This shows what the Hebrew and the Greek say, word by word, with every use of each word. It also teaches the Hebrew, from the first letter.
 
-- **Read it:** [`docs/Hebrew_Book_of_Knowledge.pdf`](docs/Hebrew_Book_of_Knowledge.pdf)
+There are two things here: a book, and an app built from it that runs on your own phone.
+
+- **Use the app:** [`INSTALL.md`](INSTALL.md), five lines to type on a phone. Anywhere else, `python3 bin/hebrew load` builds it and `python3 bin/hebrew start` opens it.
+- **Read the book:** [`docs/Hebrew_Book_of_Knowledge.pdf`](docs/Hebrew_Book_of_Knowledge.pdf)
 - **Give it to an AI:** [`docs/Hebrew_Book_of_Knowledge.txt`](docs/Hebrew_Book_of_Knowledge.txt). Same words, plain text.
 
-The book is finished. The app is being built from it, one gate at a time. An atom counts below only when its file is here and a test names it.
+## What works today
+
+Each line has a test that fails when the line stops being true. `python3 -m tests` runs them all.
+
+| What you can do | The test behind it |
+| --- | --- |
+| Open any verse with the sound and the meaning under each word | `tests/browser_read.js` |
+| Open any word and see every place it is used, and what the old translators made of it | `tests/words_test.py` |
+| Type what somebody said, and get the verse, what it says, what it does not say, and a plain way to say it back | `tests/claims_test.py` |
+| Learn to read in 55 lessons that start with the letters | `tests/learn_test.py` |
+| See which verses share rare words, beside how many would by luck | `tests/links_test.py` |
+| See every pair of verses on one map, and what is lost from one language to the next | `tests/land_test.py` |
+| Look at 29 single things, such as the rib, the Reed Sea and the basin of Solomon | `tests/exhibit_test.py` |
+| Let an agent answer and get the next day ready, with no model and no network | `tests/null_test.py` |
+| Use all of it with a screen reader, and with no network | `tests/access_test.js` |
+| Know that nothing you type leaves the phone | `tests/privacy_test.py` |
+
+## What it is not
+
+- It does not say which faith is right. It says what the words say.
+- It does not guess. When the book holds nothing, it says so.
+- It is not finished. Some things only a person can check, and they are listed in [`LEDGER.md`](LEDGER.md).
+- It has not been tried on a real phone yet, and the public site is not open yet.
+
+## How far it is
+
+An atom counts only when its file is here and a test names it.
 
 <!-- status: written by tools/status.py -->
 | Gate | Atoms built and tested | |
@@ -18,11 +47,11 @@ The book is finished. The app is being built from it, one gate at a time. An ato
 | The reading page | 30 of 30 | proved |
 | 6. The agent | 50 of 50 | proved |
 | 7. The land | 30 of 30 | waits for a three-year-old phone |
-| 8. The door opens | 30 of 62 | started |
-| **All** | **282 of 314** | |
+| 8. The door opens | 61 of 62 | started |
+| **All** | **313 of 314** | |
 <!-- end status -->
 
-**Run it:** [`INSTALL.md`](INSTALL.md), five lines to type on a phone. Anywhere else, `python3 bin/hebrew load` builds the book and `python3 bin/hebrew start` opens it. `python3 -m tests` proves it. `python3 -m src.serve.export FOLDER` writes the public site as plain files, about 330 MB, for any host that serves files.
+## The book in numbers
 
 <!-- numbers: written by tools/build_book.py -->
 **461,828 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.

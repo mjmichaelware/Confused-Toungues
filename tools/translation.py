@@ -1,6 +1,6 @@
 """What a translation splits and what it merges, measured word by word from the MACULA alignment."""
 import collections, functools, math, re
-from corpus import GREEK_SMALL, NUMERALS, macula
+from corpus import GREEK_SMALL, macula
 
 C = collections.Counter
 ENGLISH_SMALL = set("""the a an of to and his my your their her our its he she i they you it we will has had have having was were is are be been being

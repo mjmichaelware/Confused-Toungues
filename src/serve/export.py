@@ -80,9 +80,9 @@ def write(out, files):
 def pages(out):
     """The pages themselves, marked so that the scripts know there is no server behind them."""
     shutil.copytree(routes.WEB, out, dirs_exist_ok=True)
-    mark = f'<html lang="en" data-packs="{html.escape(json.dumps(PACKS), quote=True)}">'
-    for name, text in (("index.html", (routes.WEB / "index.html").read_text(encoding="utf-8")), ("how.html", how.page().decode())):
-        (out / name).write_text(text.replace('<html lang="en">', mark, 1), encoding="utf-8")
+    mark = f'<html lang="en" data-packs="{html.escape(json.dumps(PACKS), quote=True)}"'
+    for name, text in (("index.html", (routes.WEB / "index.html").read_text(encoding="utf-8")), ("how.html", how.page().decode()), ("help.html", (routes.WEB / "help.html").read_text(encoding="utf-8"))):
+        (out / name).write_text(shell.dress(text).replace('<html lang="en"', mark, 1), encoding="utf-8")
     (out / "sw.js").write_bytes(shell.worker())
 
 

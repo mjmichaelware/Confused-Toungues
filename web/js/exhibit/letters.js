@@ -12,7 +12,7 @@ export const letters = ({ pairs }) => make("div", { class: "letter-pairs" }, pai
     make("span", { class: "row-of-letters", lang: "he", dir: "rtl", style: { "--many": word.letters.length } }, word.letters.map(([letter, kept]) => make("span", { class: kept ? null : "changed" }, letter))), make("i", { class: "sound" }, word.sound), make("span", { class: "means" }, word.gloss))), aloud);
 }));
 
-const slider = (name, from, moved) => make("label", { class: "slider" }, make("span", { class: "label" }, name), make("input", { type: "range", min: 0, max: 100, step: 1, value: from, oninput: (event) => moved(Number(event.target.value)) }));
+const slider = (name, from, moved) => make("label", { class: "sliding" }, make("span", { class: "label" }, name), make("input", { type: "range", min: 0, max: 100, step: 1, value: from, oninput: (event) => moved(Number(event.target.value)) }));
 
 /** The yod and the vav are one stroke, short and long. */
 function stroke({ letters: all, at, say: said }) {

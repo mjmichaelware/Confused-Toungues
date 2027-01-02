@@ -7,9 +7,10 @@ import sys
 import urllib.error
 import urllib.request
 
+from release import version
 from src.agent import lock, log
 from src.agent.__main__ import WAITS, refusal
-from src.data import fetch
+from src.data import fetch, number
 from src.data.__main__ import ROOM
 from src.data.store import NUMBER, OldTables, book_path, mine, setting
 from src.serve import backup
@@ -62,8 +63,8 @@ def _book():
 def _network():
     """Asked only while something is still to be downloaded. A built book needs no network."""
     missing = _missing()
-    if not missing:
-        return True, "Every text is here. No network is needed."
+    if not missing or number.read(fetch.home() / "links") == version.DATA:  # a book that came in parcels has no texts beside it, and needs none
+        return True, "Everything is here. No network is needed."
     try:
         urllib.request.urlopen(urllib.request.Request(fetch.HOST, method="HEAD", headers={"User-Agent": "hebrew-book"}), timeout=8).close()
     except urllib.error.HTTPError:  # it answered, and that is all that was asked

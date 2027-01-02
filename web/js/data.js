@@ -4,7 +4,8 @@ const held = new Map();
 const packs = JSON.parse(document.documentElement.dataset.packs ?? "null"); // on the public site, where every record is a plain file: how many of a kind share one file
 /** True on the public site, where no server answers and nothing of yours is kept but in the browser. */
 export const AWAY = Boolean(packs);
-const SHELF = "book-8"; // change the number when the records change
+const SHELF = `book-${document.documentElement.dataset.book ?? ""}`; // src/serve/shell.py writes the mark of this program and its data into the page, so records of an older book are never shown
+globalThis.caches?.keys().then((names) => Promise.all(names.filter((name) => name.startsWith("book-") && name !== SHELF).map((name) => caches.delete(name)))).catch(() => null);
 
 async function bring(address, as) {
   const shelf = await globalThis.caches?.open(SHELF).catch(() => null);

@@ -2,11 +2,11 @@
 import collections, functools, json, re
 import unicodedata
 from pathlib import Path
-from corpus import consonants, strip_accents, strongs, verses
+from corpus import consonants, strip_accents, verses
 from evidence import count
 from say import say
 from texts import NT, english_ref, title, verse_text
-from wordpages import gloss, ranked, say_word, spoken, tag, uses, verse_info
+from wordpages import ranked, say_word, tag, uses, verse_info
 
 ROOT = Path(__file__).resolve().parent.parent
 PARTS = ROOT / "book" / "parts"

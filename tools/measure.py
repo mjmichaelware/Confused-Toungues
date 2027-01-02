@@ -1,6 +1,6 @@
 """Recompute every headline number in the book. Usage: CT_DATA=<sources> python3 tools/measure.py > book/measured.json"""
 import collections, json, math, multiprocessing, statistics
-from corpus import ATNAH, NAMES, POETIC, contents, crossrefs, macula, parts, strongs, verses
+from corpus import ATNAH, NAMES, POETIC, contents, crossrefs, macula, parts, verses
 from linking import names, score, sets, trial
 from translation import loss
 

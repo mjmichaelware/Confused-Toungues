@@ -70,5 +70,6 @@ async function bridge(asked) {
 export async function show({ bridge: asked }) {
   const pair = /^[\w.]+-[\w.]+$/.test(asked) ? asked : "", refs = pair ? pair.split("-") : [], names = await Promise.all(refs.map(title));
   return { title: pair ? names.join(" and ") : "Two verses", look: "narrow", body: [make("section", null, make("h1", null, pair ? [names[0], make("br"), names[1]] : "What holds two verses together"),
-    pair || AWAY ? null : make("p", null, "Name any two. You see the words that tie them, or that nothing does.")), ...(pair ? await bridge(pair) : []), AWAY ? make("p", { class: "label" }, "Any two verses can be set side by side in the book on your own phone. Here, the ", make("a", { href: "?map=all" }, "map"), " shows every pair that is tied.") : make("section", null, pair ? make("h2", null, "Two others") : null, picker(...refs))] };
+    pair || AWAY ? null : make("p", null, "Name any two. You see the words that tie them, or that nothing does.")), ...(pair ? await bridge(pair) : []),
+  AWAY ? make("p", { class: "label" }, "Any two verses can be set side by side in the book on your own phone. Here, the ", make("a", { href: "?map=all" }, "map"), " shows every pair that is tied.") : make("section", null, pair ? make("h2", null, "Two others") : null, picker(...refs))] };
 }

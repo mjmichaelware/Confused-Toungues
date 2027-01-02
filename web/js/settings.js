@@ -62,7 +62,7 @@ function copies(held, draw) {
 export async function show() {
   const place = make("div", { class: "side" }), other = make("div", { class: "side" }), said = note();
   const draw = (held) => {
-    place.replaceChildren(part("The page", ...looks(() => dress()).filter(Boolean)), part("Sound", ...listening(held.listening, held.listening_says)), copies(held, draw));
+    place.replaceChildren(part("The page", ...looks(() => dress()).filter(Boolean), make("p", null, make("a", { href: "?map=time" }, "See how smooth the map is on this phone"))), part("Sound", ...listening(held.listening, held.listening_says)), copies(held, draw));
     other.replaceChildren(models(held, draw), part("The agent", make("p", null, "It makes the next day ready, copies your part each night and checks the numbers. ", make("a", { href: "?log=all" }, "See what it did")), restDay(held.rest), ...limits(held.limits),
       box("One quiet line on the phone each day", held.notice, safe(said, (on) => change("notice", on))),
       held.daily === null ? make("p", { class: "label" }, "This phone has no timer the book can use, so the agent works only while Termux is open.") : box("Wake once a day, even when Termux is closed", held.daily, safe(said, (on) => change("daily", on))), said));

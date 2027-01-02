@@ -3,11 +3,11 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageFilter
 import linking
-from corpus import BOOKS, verses
+from corpus import NUMERALS, verses
 from evidence import greek_verse_sets
 from linkpages import across
-from texts import NT, greek_verses
-from translation import GREEK_SMALL, NUMERALS
+from texts import greek_verses
+from translation import GREEK_SMALL
 
 OUT = Path(__file__).resolve().parent.parent / "book" / "figures"
 FLOOR = 30.0

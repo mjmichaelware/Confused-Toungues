@@ -1,11 +1,11 @@
 """Two verses in, the shortest provable road between them out. At most one verse in the middle, or no bridge at all."""
 import collections, functools, math, random
-from corpus import macula, parts, strongs, verses, one_number
+from corpus import NUMERALS, macula, one_number, verses
 from evidence import greek_form
 from linkpages import g_tag
-from linking import names, sets
+from linking import sets
 from texts import NT, greek, title, verse_text
-from translation import GREEK_SMALL, NUMERALS
+from translation import GREEK_SMALL
 from wordpages import tag
 
 FLOOR = 24.0   # bits a step needs; below this, shuffled text gives links just as strong

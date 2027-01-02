@@ -118,7 +118,8 @@ for (const width of [320, 390, 768, 1280, 1600]) {
 }
 
 test("P-05 readable with scripts off", async (browser) => {
-  for (const [address, words] of [["", ["What did someone tell you", "tsela"]], ["?word=H6763", ["tsela", "41 uses", "πλευρά", "Ezekiel 41:5"]], ["?verse=Gen.2.22", ["Genesis 2:22", "hatsela", "And the rib"]], ["?find=hesed", ["chesed", "loyal love"]], ["?lesson=10", ["Read your first verse", "bereshit", "you can read the verse aloud".replace("y", "Y")]], ["?lesson=all", ["Letters that look alike"]]]) {
+  for (const [address, words] of [["", ["What did someone tell you", "tsela"]], ["?word=H6763", ["tsela", "41 uses", "πλευρά", "Ezekiel 41:5"]], ["?verse=Gen.2.22", ["Genesis 2:22", "hatsela", "And the rib"]],
+    ["?find=hesed", ["chesed", "loyal love"]], ["?lesson=10", ["Read your first verse", "bereshit", "you can read the verse aloud".replace("y", "Y")]], ["?lesson=all", ["Letters that look alike"]]]) {
     const page = await open(browser, address, { javaScriptEnabled: false }), text = await page.textContent("#page");
     for (const word of words) assert.ok(text.includes(word), `${address || "home"} does not show ${word}`);
     assert.ok(await page.$$eval("#page a[href]", (all) => all.length) > 0);
@@ -144,7 +145,7 @@ test("first screen under 300 KB", async (browser) => {
 
 async function main() {
   const server = await serve(PORT), browser = await chromium.launch();
-  for (const file of fs.readdirSync(__dirname).filter((f) => /^browser_.*\.js$/.test(f))) require(path.join(__dirname, file))({ test, open, still, serve });
+  for (const file of fs.readdirSync(__dirname).filter((f) => /^browser_.*\.js$|^map_speed\.js$|^access_test\.js$/.test(f))) require(path.join(__dirname, file))({ test, open, still, serve });
   const wanted = process.argv.slice(2), broken = [], queue = tests.filter(([name]) => !wanted.length || wanted.some((w) => name.includes(w))), all = queue.length;
   await Promise.all([0, 1, 2].map(async () => {
     while (queue.length) {

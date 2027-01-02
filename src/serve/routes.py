@@ -144,11 +144,11 @@ def record(db, path):
 def file(path):
     """A file of the site, and nothing outside its folder."""
     if path.lstrip("/") == "how.html":
-        return KINDS[".html"], how.page()
-    at = (WEB / path.lstrip("/")).resolve()
-    if not at.is_relative_to(WEB) or not at.is_file() or at.suffix not in KINDS:
+        return KINDS[".html"], shell.dress(how.page().decode()).encode()
+    at = (WEB / path.lstrip("/").replace("\0", "")).resolve()  # a letter that ends a name early is in no name of ours
+    if "\0" in path or not at.is_relative_to(WEB) or not at.is_file() or at.suffix not in KINDS:
         raise NotHere("There is nothing at this address.")
-    return KINDS[at.suffix], at.read_bytes()
+    return KINDS[at.suffix], shell.dress(at.read_text(encoding="utf-8")).encode() if at.suffix == ".html" else at.read_bytes()
 
 
 def first(db, asked):
@@ -158,7 +158,7 @@ def first(db, asked):
     if body:
         text = re.sub(r"(?s)<!-- home -->.*<!-- end home -->", lambda _: body, text)
         text = text.replace("<title>", f"<title>{html.escape(name)} · ", 1)
-    return text.encode()
+    return shell.dress(text).encode()
 
 
 def own(db, mine, path, asked, sent, date):

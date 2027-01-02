@@ -5,7 +5,8 @@ const { spawn } = require("node:child_process");
 
 const TYPED = ["Eve ate an apple", "money is the root of all evil", "the rib", "is hell eternal", "gays go to hell", "what does john 3:16 mean", "god helps those who help themselves", "Jesus wept", "hesed", "khesed", "ruach", "spirit", "holy ghost", "love", "H7307", "g26", "7307", "fear of the lord", "virgin",
   "בראשית", "חסד", "רוּחַ", "והאדם", "λόγος", "agape", "constructor", "__proto__", "qq", "a", "Gen 1:1", "genesis 1", "1 cor 13", "First Samuel 3 v 4", "Jude 5", "ps 23:1-3", "mal 4:5", "joel 2:28", "gen 31:55", "2 John", "exodus 20:2-17", "gen 1-2", "hezekiah 3:4", "song of songs 2:1", "isaiah 7 14"];
-const QUOTES = { "sin lieth at the door": "Gen.4.7", "the lord is my shepherd i shall not want": "Ps.23.1", "vanity of vanities": "Eccl.1.2", "a virgin shall conceive": "Isa.7.14", "swords into plowshares": "Mic.4.3 Isa.2.4 Joel.4.10", "deep calls to deep": "Ps.42.8", "am i my brothers keeper": "Gen.4.9", "the truth shall make you free": "John.8.32", "be still and know that i am god": "Ps.46.11", "for god so loved the world": "John.3.16" };
+const QUOTES = { "sin lieth at the door": "Gen.4.7", "the lord is my shepherd i shall not want": "Ps.23.1", "vanity of vanities": "Eccl.1.2", "a virgin shall conceive": "Isa.7.14", 
+  "swords into plowshares": "Mic.4.3 Isa.2.4 Joel.4.10", "deep calls to deep": "Ps.42.8", "am i my brothers keeper": "Gen.4.9", "the truth shall make you free": "John.8.32", "be still and know that i am god": "Ps.46.11", "for god so loved the world": "John.3.16" };
 
 module.exports = ({ test, still, serve }) => {
   let server = null, base = "";
@@ -52,6 +53,34 @@ module.exports = ({ test, still, serve }) => {
     assert.deepEqual(page.faults, []);
     assert.deepEqual(page.asked.filter(([status, at]) => status >= 400 || /^\/(mine|find|ask)\b/.test(at)), []);
     for (const [status, at, size] of page.asked) assert.ok(status === 304 || size <= 200_000 || at.endsWith(".woff2"), `${at} is ${size} bytes`);
+  });
+
+  test("R-11 ten questions, and every way out of them leads somewhere", async (browser) => {
+    const page = await site(browser, "help.html");
+    assert.equal(await page.$$eval("details", (all) => all.length), 10);
+    assert.equal(await page.$$eval("details[open]", (all) => all.length), 0);
+    await page.click("text=Somebody told me the Bible says something");
+    await page.click("text=Eve ate an apple");
+    await page.waitForFunction(() => /What the words say about it/.test(document.getElementById("page").textContent));
+    for (const from of ["", "how.html"]) { await page.goto(base + from); assert.equal(await page.getAttribute("footer >> text=Help", "href"), "help.html"); }
+    await page.goto(`${base}help.html`);
+    const ways = await page.$$eval("main a", (all) => all.map((a) => [a.getAttribute("href"), a.textContent]));
+    assert.ok(ways.length >= 8);
+    for (const [href, text] of ways) {
+      await page.goto(base + href.replace(/^\.\//, ""));
+      await still(page);
+      assert.doesNotMatch(await page.textContent("#page"), /did not open|Nothing was found/, text);
+      if (href.includes("#")) assert.ok(await page.$(href.slice(href.indexOf("#"))), href);
+    }
+    for (const [address, named] of [["?settings=all", ["Sounds", "Meanings", "Vowel marks", "Dark", "Paper"]], ["?map=all", ["Show it as a table", "Flat", "484"]]]) { // what the help calls by name is called that on the page
+      await page.goto(base + address);
+      await still(page);
+      for (const one of named) await page.waitForSelector(`#page >> text="${one}"`, { timeout: 8000 }).catch(() => { throw new Error(`${address} has no ${one}`); });
+    }
+    assert.deepEqual(page.faults, []);
+    const plain = await site(browser, "help.html", { javaScriptEnabled: false });
+    await plain.click("text=I cannot read a single Hebrew letter");
+    assert.ok(await plain.isVisible("text=so the first word of a line is the one on the right"));
   });
 
   test("V-05 what is not on the public site says where it is", async (browser) => {
