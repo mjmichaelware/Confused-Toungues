@@ -12,7 +12,7 @@ from src.data.fetch import opened
 from src.data.load_greek import ENDINGS, one_number, stems
 
 JOINED = ("suffix", "particle", "preposition", "conjunction")
-Row = collections.namedtuple("Row", "verse word text sound number greek greek_number gloss stem morph language pos")
+Row = collections.namedtuple("Row", "verse word text sound number greek greek_number gloss stem morph language pos key doers means")
 
 
 def _table():
@@ -55,7 +55,19 @@ def rows():
         verse, word = from_macula(row["ref"])
         yield Row(verse, word, row["text"], row["transliteration"] or "", None if not digits else 0 if joined else int(digits.group()), row["greek"],
                   greek_number(row["greek"], row["greekstrong"], row["pos"]) if digits else "",
-                  (row["gloss"] or "").replace(".", " ").replace("i(es)", "y").strip(), row["stem"] or "", row["morph"] or "", row["lang"] or "", row["pos"] or "")
+                  (row["gloss"] or "").replace(".", " ").replace("i(es)", "y").strip(), row["stem"] or "", row["morph"] or "", row["lang"] or "", row["pos"] or "",
+                  _key(row["xml:id"]), _doers(row["frame"]), [_key(x) for x in (row["participantref"] or row["subjref"] or "").split()])
+
+
+def _key(name):
+    """'o010010030021' -> 10010030021. The letter after some numbers marks a built-in the."""
+    return int(re.sub(r"\D", "", name) or 0)
+
+
+def _doers(frame):
+    """'A0:010010030022; A1:...' -> the rows that do what the verb says. A0 is the doer; often the source gives none."""
+    found = re.search(r"A0:([\d;]+)", frame or "")
+    return [int(x) for x in found[1].split(";") if x] if found else []
 
 
 def align(left, right):

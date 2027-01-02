@@ -56,6 +56,11 @@ class Words:
         return self.db.execute("SELECT count(*) FROM verse WHERE plane != 'greek'").fetchone()[0]
 
     @functools.cached_property
+    def chapters(self):
+        """Every Hebrew chapter, as the front of its verses' names."""
+        return {verse.rsplit(".", 1)[0] for verse in self.numbers}
+
+    @functools.cached_property
     def holding(self):
         """number with a rank -> the set of verses it is in"""
         out = collections.defaultdict(set)

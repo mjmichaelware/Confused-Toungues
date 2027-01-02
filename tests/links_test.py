@@ -21,7 +21,7 @@ DB = connect(readonly=True)
 HEBREW = sets.hebrew(DB)
 OLD, NEW = sets.greek(DB)
 FINDER = bridge.Finder(DB)
-NUMBERS = command.numbers()
+NUMBERS = chance.numbers()
 LINKS = home() / "links"
 MEASURED, MEASURED_LINKS = (json.loads((ROOT / "book" / f).read_text(encoding="utf-8")) for f in ("measured.json", "measured_links.json"))
 
@@ -378,10 +378,10 @@ class OneCommand(unittest.TestCase):
                 work.keeper.add("Gen.1.1", "Gen.1.2", "verse", "H", 30, ["H1", "H2"], "echo")
                 work.keeper.write()
                 raise OSError("No space left on device")
-            with mock.patch.object(command, "home", lambda: folder), mock.patch.object(command, "STEPS", (("breaks", fails),)):
+            with mock.patch.object(command, "home", lambda: folder), mock.patch.object(chance, "home", lambda: folder), mock.patch.object(command, "STEPS", (("breaks", fails),)):
                 with self.assertRaises(OSError):
                     command.build(path, say=lambda line: None)
-                self.assertEqual(command.numbers(), {"old": 1})
+                self.assertEqual(chance.numbers(), {"old": 1})
             with contextlib.closing(connect(path, readonly=True)) as after:
                 self.assertEqual(after.execute("SELECT count(*) FROM link").fetchone()[0], sum(NUMBERS["stored"].values()))
 

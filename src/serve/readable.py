@@ -5,8 +5,8 @@ import re
 
 from src.claim import plain
 from src.data.books import title
-from src.lex import chapter
 from src.lex.page import as_printed
+from src.read import chapter
 from src.serve.nothere import NotHere
 
 RUN = re.compile("([\u0590-\u05ff](?:[\u0590-\u05ff\\s]*[\u0590-\u05ff])?)|([\u0370-\u03ff\u1f00-\u1fff](?:[\u0370-\u03ff\u1f00-\u1fff\\s\u2019]*[\u0370-\u03ff\u1f00-\u1fff])?)")
@@ -45,6 +45,21 @@ def _verses(body, asked):
     said = [c for v in body["verses"] if v["id"] == asked for c in v.get("claims", ())]
     return rows[0][0], f"<h1>{safe(rows[0][0])}</h1><p>{near}</p>" + "".join(
         f'<h2>{safe(a)}</h2><p lang="{language}" dir="{way}">{html.escape(b)}</p><p><i>{safe(c)}</i></p><p>{safe(d)}</p>' for a, b, c, d in rows) + _lines(_link("claim", n, c) for n, c in said)
+
+
+def _before(body):
+    """What to know before a chapter."""
+    words = lambda rows: ", ".join(f"{w['word']} {w['sound']} ({w['gloss']})" for w in rows)  # noqa: E731
+    at = f"{body['book']}.{body['chapter']}"
+    rows = [f"{body['verses']} verses, {body['words']} words, {body['different']} of them different.", f"Number {body['place']} of {body['of']}, from the easiest chapter to the hardest.", f"Its own words: {words(body['own'])}.",
+            f"Worth learning first: {words(body['learn'])}."]
+    return f"Before you read {body['title']}", f"<h1>{safe(body['title'])}</h1>" + _lines(map(safe, rows)) + _lines([_link("verse", at, "Start reading")])
+
+
+def _uses(body):
+    """The first hundred uses, each with its line."""
+    line = lambda r: safe("".join(w[0] + w[1] for w in body["lines"][r["verse"]]).strip())  # noqa: E731
+    return f"Every use of {body['sound']}", f"<h1>{safe(body['form'] + ' ' + body['sound'])}</h1><p>{body['count']:,} uses</p>" + _lines(_link("verse", r["verse"], r["title"]) + " " + line(r) for r in body["rows"])
 
 
 def _claim(body):
@@ -89,11 +104,15 @@ def _found(got):
 
 def page(db, asked, get):
     """(title, HTML) for an address, or two empty texts for the first page. get holds the functions that bring each kind of record."""
-    kind = next((key for key in asked if key in ("word", "verse", "claim", "ask", "find", "lesson")), "")  # the first one named is the page; a word after a verse is only lit
+    kind = next((key for key in asked if key in ("word", "verse", "chapter", "uses", "claim", "ask", "find", "lesson")), "")  # the first one named is the page; a word after a verse is only lit
     if kind == "word":
         return _word(get["word"](db, asked["word"]))
     if kind == "verse":
         return _verses(get["chapter"](db, ".".join(asked["verse"].split(".")[:2])), asked["verse"])
+    if kind == "chapter":
+        return _before(get["about"](db, ".".join(asked["chapter"].split(".")[:2])))
+    if kind == "uses":
+        return _uses(get["uses"](db, f"{asked['uses']}.book.0"))
     if kind == "claim":
         return _claims(get["claims"](db)) if asked["claim"] == "all" else _claim(get["claim"](db, asked["claim"]))
     if kind == "lesson":

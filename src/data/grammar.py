@@ -25,6 +25,15 @@ TYPE = {"N": {"c": "common", "g": "people or place", "p": "name"},
               "o": "marks the object", "r": "relative"}}
 
 
+# What a stem does to a verb and what a form says, in the words of the lessons. Each is where to start, not a rule without exceptions.
+STEM_SAYS = {"niphal": "done to it", "piel": "done hard, often, or so as to make a state", "pual": "the piel, done to it", "hiphil": "making another do it", "hophal": "being made to do it", "hithpael": "done to oneself or about"}
+FORM_SAYS = {"perfect": "seen whole, as done", "sequential perfect": "what will or should follow", "imperfect": "open: will, would, may or used to", "sequential imperfect": "the next step of a story",
+             "cohortative": "let me, or let us", "jussive": "let it be", "imperative": "a command", "participle": "the one doing it", "passive participle": "the one it is done to",
+             "infinitive absolute": "the bare act, often put there for weight", "infinitive construct": "to do it, or the doing of it"}
+WHO_SAYS = {("first", "one"): "I", ("first", "many"): "we", ("second", "one"): "you, one person", ("second", "many"): "you, several people", ("third", "many"): "they",
+            ("third", "one", "masculine"): "he or it", ("third", "one", "feminine"): "she or it", ("third", "one"): "he, she or it"}
+
+
 def _shape(out, code, order):
     """Fill person, gender, number and state from the letters left over. x means the source does not say."""
     for field, names, letter in zip(*zip(*order), code):
@@ -70,3 +79,13 @@ def phrase(tag, language="H"):
         bits.append(f"{part['person']} person")
     bits += [part[key] for key in ("gender", "number", "state") if part.get(key)]
     return ", ".join(bits)
+
+
+def plainly(tag, language="H"):
+    """What a verb form is doing, for someone who has not learned the names yet. Empty for other words."""
+    part = decode(tag, language)
+    if part["kind"] != "verb" or part["unknown"]:
+        return ""
+    key = (part.get("person"), part.get("number"))
+    who = WHO_SAYS.get((*key, part.get("gender"))) or WHO_SAYS.get(key, "")
+    return ". ".join(x[0].upper() + x[1:] for x in (who, FORM_SAYS[part["form"]], STEM_SAYS.get(part["stem"], "")) if x) + "."

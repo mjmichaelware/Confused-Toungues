@@ -7,6 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 
 from src.data import usfx
+from src.data.books import all_books
 from src.data.fetch import checked
 from src.data.load_hebrew import OSIS
 
@@ -44,9 +45,20 @@ def plain(text):
     return text.replace("[", "").replace("]", "")
 
 
-MODERN = {"web": ("World English Bible", "eng-web.usfx.xml"), "bsb": ("Berean Standard Bible", "eng-bsb.usfx.xml")}
+ENGLISH = {"kjv": ("King James", "eng-kjv.osis.xml"), "asv": ("American Standard Version, 1901", "eng-asv.zefania.xml"),
+           "bbe": ("Bible in Basic English", "eng-bbe.usfx.xml"), "web": ("World English Bible", "eng-web.usfx.xml"),
+           "bsb": ("Berean Standard Bible", "eng-bsb.usfx.xml")}
 
 
-def modern(code):
-    """verse id -> text of a modern version anyone may copy"""
-    return usfx.verses(MODERN[code][1])
+def later(code):
+    """verse id -> text of a version after the King James that anyone may copy. A verse it leaves out is not there."""
+    found = zefania(ENGLISH[code][1]) if "zefania" in ENGLISH[code][1] else usfx.verses(ENGLISH[code][1])
+    return {ref: text for ref, text in found.items() if text != "[]"}
+
+
+@functools.cache
+def zefania(path):
+    """verse id -> text, from a file that numbers its books 1 to 66"""
+    names = {str(book.order): book.osis for book in all_books()}
+    return {f"{names[book.get('bnumber')]}.{chapter.get('cnumber')}.{verse.get('vnumber')}": " ".join("".join(verse.itertext()).split())
+            for book in ET.parse(checked(path)).iter("BIBLEBOOK") for chapter in book.iter("CHAPTER") for verse in chapter.iter("VERS")}

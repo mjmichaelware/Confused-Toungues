@@ -13,6 +13,21 @@
   --luck-ink: #e9a08c;
 }
 
+/* The same six jobs on paper: dark ink, and every ink dark enough to read at any size. */
+:root[data-light="paper"] {
+  color-scheme: light;
+  --ground: #f8f2e6;
+  --raised: #efe6d4;
+  --paper: #1d1812;
+  --quiet: #50473a;
+  --rule: #cdbfa5;
+  --chosen: #6a4c00;
+  --greek: #5b86a8;
+  --greek-ink: #1f4864;
+  --luck: #a8503c;
+  --luck-ink: #78301f;
+}
+
 @media (forced-colors: active) {
   :root { --rule: CanvasText; --chosen: Highlight; }
 }

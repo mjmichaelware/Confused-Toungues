@@ -7366,7 +7366,7 @@ DONE WHEN: taps open each level
 #### E-27 StepOrMirror
 PATH: web/exhibits/mirrors.json; about 60 lines; step 18
 NEEDS: K-26 V-26; CALLED BY: E-30
-WHY: 505 in step against 236 by luck; 149 turned against 250
+WHY: 599 in step against 318 by luck; 238 turned against 342
 BUILD: Two bars and their chance lines, then ten verses of each
 WATCH FOR: Selling mirrors; the number says otherwise
 DONE WHEN: luck always beside real

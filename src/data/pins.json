@@ -447,5 +447,29 @@
   "bytes": 17599832,
   "sha256": "7bf75004ecbc8901f179bd36078cf48fa4eb34cb2894791342ac840bcbf586fb",
   "licence": "public domain"
+ },
+ {
+  "repository": "seven1m/open-bibles",
+  "commit": "3c3298f0e12b14f279c3080851e07745d8403d0a",
+  "path": "eng-asv.zefania.xml",
+  "bytes": 5239191,
+  "sha256": "ef20ebf6b56bf1e3dfab949af55e83ff5887565ed24aeecd51da7a45210914bf",
+  "licence": "public domain"
+ },
+ {
+  "repository": "seven1m/open-bibles",
+  "commit": "3c3298f0e12b14f279c3080851e07745d8403d0a",
+  "path": "eng-bbe.usfx.xml",
+  "bytes": 4718009,
+  "sha256": "b1f080b2f1093a5ee42d956f1a8eea9ff4808ea25a171c4dfc36f77f633d9884",
+  "licence": "public domain"
+ },
+ {
+  "repository": "openbibleinfo/Bible-Geocoding-Data",
+  "commit": "7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f",
+  "path": "data/ancient.jsonl",
+  "bytes": 11550193,
+  "sha256": "b8187aa4737e8517ccc090f765d2be11da4c548cd2a59d3cdcb62e952cb8c0f2",
+  "licence": "CC BY 4.0"
  }
 ]

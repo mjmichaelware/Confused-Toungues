@@ -1,0 +1,61 @@
+"""Every use of a word, in Bible order, by form, or by who does it. To know a word, see every place it stands."""
+
+import collections
+import json
+import re
+
+from src.data.books import title
+from src.data.clean import greek_letters, letters, reading
+from src.data.grammar import decode
+
+PAGE = 100  # rows sent at a time; the longest list has eleven thousand
+ORDERS = ("book", "form", "doer")
+SILENT = "the source does not say"  # a verb whose doer MACULA leaves out
+
+
+def _form(row, code):
+    """What to sort a use under: 'qal perfect' for a verb, the written form without its vowels for any other word."""
+    if code[0] == "G":
+        return greek_letters(row["text"])
+    part = decode(row["tag"], row["tongue"])
+    return f"{part['stem']} {part['form']}" if part["kind"] == "verb" else letters(row["text"])
+
+
+def _doers(db, code):
+    """(verse, place of the written word) -> who does it there, as [number, gloss] pairs. Only where the source names someone."""
+    out = collections.defaultdict(list)
+    for r in db.execute("SELECT p.verse, p.position, w.lemma, CASE w.kind WHEN 'noun' THEN l.gloss ELSE w.gloss END AS name FROM piece p JOIN doer d ON d.verse = p.verse AND d.part = p.part JOIN piece w ON w.verse = d.who_verse AND w.part = d.who_part "
+                        "LEFT JOIN lemma l ON l.language = 'H' AND l.number = w.lemma WHERE p.lemma = ? AND p.kind = 'verb' ORDER BY p.verse, p.part, d.place", (int(code[1:]),)):
+        out[r["verse"], r["position"]].append([r["lemma"], re.sub(r"[][?]", "", (r["name"] or "").split(",")[0]).strip()])
+    return out
+
+
+def every(db, code):
+    """[{verse, at, text, form, doer}] in Bible order: one row for each use, as many as the count on the word's own page."""
+    rows = db.execute("SELECT u.verse, u.position, u.text, u.tag, u.tongue FROM use u JOIN verse v ON v.id = u.verse WHERE u.language = ? AND u.lemma = ? ORDER BY v.place, u.position, u.part", (code[0], int(code[1:]))).fetchall()
+    who = _doers(db, code) if code[0] == "H" else {}
+    verb = code[0] == "H" and any(r["tag"][:1] == "V" for r in rows)
+    return [{"verse": r["verse"], "at": r["position"], "text": reading(r["text"]), "form": _form(r, code),
+             "doer": ((", ".join(dict.fromkeys(name for _, name in who[r["verse"], r["position"]] if name)) or SILENT) if (r["verse"], r["position"]) in who else SILENT) if verb else ""} for r in rows]
+
+
+def page(db, code, order="book", start=0):
+    """A hundred rows from a place in the list, with the line each use stands in, and the sizes of the groups they fall into. None when the word is not used."""
+    rows = every(db, code)
+    if not rows or order not in ORDERS or not 0 <= start < len(rows):
+        return None
+    verb = bool(rows[0]["doer"])
+    group = {"book": lambda r: r["verse"].split(".")[0], "form": lambda r: r["form"], "doer": lambda r: r["doer"]}[order]
+    sizes = collections.Counter(map(group, rows))
+    if order != "book":
+        last = {SILENT: 1}
+        rows.sort(key=lambda r: (last.get(group(r), 0), -sizes[group(r)], group(r)))  # steady, so Bible order holds inside a group
+    shown, lines = rows[start:start + PAGE], collections.defaultdict(list)
+    for w in db.execute("SELECT verse, text, after, gloss FROM word WHERE verse IN (SELECT value FROM json_each(?)) ORDER BY verse, position", (json.dumps(sorted({r["verse"] for r in shown})),)):
+        lines[w["verse"]].append([reading(w["text"]), w["after"], w["gloss"]])
+    row = db.execute("SELECT form, sound, gloss, count FROM lemma WHERE language = ? AND number = ?", (code[0], int(code[1:]))).fetchone()
+    return {"word": code, "form": row["form"], "sound": row["sound"], "gloss": row["gloss"], "count": len(rows), "order": order, "start": start,
+            "orders": ["book", "form", "doer"] if verb else ["book", "form"], "silent": sum(r["doer"] == SILENT for r in rows) if verb else 0,
+            "groups": [[name, n] for name, n in sorted(sizes.items(), key=lambda x: (x[0] == SILENT, -x[1], x[0]))] if order != "book" else [[title(b), n] for b, n in sizes.items()],
+            "rows": [{"verse": r["verse"], "title": title(r["verse"]), "at": r["at"], "group": title(group(r)) if order == "book" else group(r)} for r in shown],
+            "lines": lines}

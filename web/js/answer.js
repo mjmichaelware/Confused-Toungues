@@ -1,6 +1,7 @@
 // Something people say about the Bible, and what the words say. One page for a checked claim, one for a new one, one list of them all.
 
 import { ask, record } from "./data.js";
+import { line } from "./line.js";
 import { added, make, number, times } from "./make.js";
 import { curly, hebrew, mixed, script } from "./rtl.js";
 
@@ -12,19 +13,13 @@ const MARKS = {
   proposed: "Proposed. It waits for your yes and is not part of the book.",
 };
 
-function oneWord([text, after, sound, n, gloss], verse, lit) {
-  const key = `${verse.language}${n}`, chosen = lit.has(key);
-  const inside = [script(verse.language, text + (after.startsWith("־") ? "־" : "")), make("span", { class: "sound" }, sound), make("span", { class: "means" }, gloss)];
-  return n === null ? make("span", { class: "one" }, inside) : make("a", { class: `one${chosen ? " chosen" : ""}`, href: `?word=${key}`, "aria-current": chosen ? "true" : null }, inside);
-}
-
 /** The first verse in full. Every other one is its words that matter and its English. */
 function passage(verse, lit, first) {
   const english = verse.versions.kjv ?? verse.versions.web, held = verse.words.filter((w) => lit.has(`${verse.language}${w[3]}`));
   const one = [...lit].find((key) => verse.words.some((w) => `${verse.language}${w[3]}` === key));
   return make("div", { class: "passage" },
     make("p", null, make("a", { href: `?verse=${verse.verse}${one ? `&word=${one}` : ""}` }, verse.title)),
-    first || held.length ? make("div", { class: `line${verse.language === "G" ? " ltr" : ""}` }, (first ? verse.words : held).map((w) => oneWord(w, verse, lit))) : null,
+    first || held.length ? line(verse.language, first ? verse.words : held, { lit: (w) => lit.has(`${verse.language}${w[3]}`) }) : null,
     english ? make("p", null, added(english)) : null);
 }
 

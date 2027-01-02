@@ -14,9 +14,10 @@ from src.data.load_lexicon import broken_roots, entries
 from src.data.names import names
 from src.data.store import Busy, OldTables, book_path, connect, writing
 from src.data.uses import coverage, uses
-from src.learn import contrast, plan
+from src.learn import contrast
 from src.learn import store as lessons
 from src.lex import page
+from src.read import chapter, graded
 
 ROOM = 700 * 1024 * 1024  # what the finished database and its log need at most
 
@@ -50,8 +51,8 @@ def build(path=None, say=print, need=ROOM):
         for name, step in (("verses", load_all.load_verses), ("gloss", load_all.load_hebrew_words), ("greek uses", load_all.load_greek_words),
                            ("hebrew uses", load_all.load_uses), ("words of the dictionary", load_all.load_lemmas), ("margin", load_all.load_margins),
                            ("King James and Latin", load_all.load_versions), ("public cross-references", load_all.load_listed),
-                           ("claims", claims.build), ("word pages", page.build), ("pairs", contrast.build),
-                           ("lessons", lessons.build), ("reading path", plan.build)):
+                           ("claims", claims.build), ("word pages", page.build), ("places", load_all.load_places), ("pairs", contrast.build),
+                           ("lessons", lessons.build), ("reading order", chapter.order), ("chapter pages", chapter.build), ("first hundred verses", graded.build)):
             start = time.time()
             out[name] = step(db)
             say(f"  {name}: {time.time() - start:.0f} s")

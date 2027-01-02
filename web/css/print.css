@@ -1,0 +1,22 @@
+/* On paper: black on white, a wide margin to write in, and a ruled line under each verse. */
+@page { margin: 16mm 14mm 16mm 14mm; }
+:root:root:root { color-scheme: light; --ground: #fff; --raised: #fff; --paper: #000; --quiet: #444; --rule: #bbb; --chosen: #000; --greek-ink: #000; --luck-ink: #000; }
+html:root:root:root { font-size: 10pt; }
+header.top, footer, nav, button, .panel, .ask, .sheet, .skip, .acts, .names, .head a, .notes textarea { display: none !important; }
+main { display: block; padding: 0; max-width: none; }
+main > * + * { margin-top: 1rem; }
+a { text-decoration: none; }
+.text { display: block; --side: 2.4; }
+.text .verse { break-inside: avoid; margin: 0 0 3mm; padding-inline-end: 22%; }
+.text .verse .lines { padding-bottom: 7mm; border-bottom: .3pt solid var(--rule); }
+.verse.gap-open { margin-bottom: 7mm !important; }
+.w :lang(he) { font-size: 15pt; line-height: 1.5; }
+.w :lang(grc) { font-size: 12.5pt; }
+.w .sound, .w .means { font-size: 7.5pt; line-height: 1.15; }
+.w.chosen :lang(he), .w.lit { color: inherit; border-color: transparent; }
+.rest { gap: 1mm 2.2mm; }
+.slides { display: block; overflow: visible; }
+.slides blockquote { margin-top: .6rem; }
+.still { position: static; }
+.still .line { max-height: none; overflow: visible; }
+h2, .uses li, .ties li { break-after: avoid; break-inside: avoid; }

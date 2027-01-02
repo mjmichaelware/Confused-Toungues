@@ -3,6 +3,8 @@
 from src.claim import packet
 from src.data.clean import reading
 from src.learn import answer_drill, bare, help, met, notes, phrase, pick, plan, ready, self_test, sound_out, speech_in, spot, store, turn
+from src.read import keeper, the_name
+from src.read import today as verse_of_today
 from src.serve.device import speech
 from src.serve.nothere import NotHere
 
@@ -76,7 +78,12 @@ def my_notes(db, mine, asked, date):
     return {"notes": notes.every(mine)}
 
 
-READ = {"today": today, "pairs": pairs, "mark": mark, "switches": switches, "reading": reading_now, "verse": verse, "drill": drill, "claims": claims, "sides": sides, "notes": my_notes}
+def kept(db, mine, asked, date):
+    """Where you left off, how you like the page, and how you say the Name."""
+    return keeper.get(mine) | {"help": help.get(mine), "name": the_name.get(mine), "today": verse_of_today.verse(db, mine)}
+
+
+READ = {"kept": kept, "today": today, "pairs": pairs, "mark": mark, "switches": switches, "reading": reading_now, "verse": verse, "drill": drill, "claims": claims, "sides": sides, "notes": my_notes}
 
 
 def did_pair(db, mine, sent, date):
@@ -130,6 +137,18 @@ def turned(db, mine, sent, date):
     return switches(db, mine, sent, date)
 
 
+def kept_page(db, mine, sent, date):
+    """One setting of the page: place, size, light or the Name."""
+    name, value = str(sent.get("name", "")), str(sent.get("value", ""))
+    if name == "name":
+        the_name.put(mine, value)
+    elif name == "place" and not db.execute("SELECT 1 FROM verse WHERE id = ?", (value,)).fetchone():
+        raise NotHere(f"No verse is called {value}.")
+    else:
+        keeper.put(mine, name, value)
+    return kept(db, mine, sent, date)
+
+
 def chose_rest(db, mine, sent, date):
     plan.choose_rest_day(mine, sent.get("day"))
     return {"rest": plan.rest_day(mine)}
@@ -151,7 +170,8 @@ def took_out(db, mine, sent, date):
 
 
 def say(db, mine, sent, date):
-    return sound_out.verse(db, _verse(db, sent["verse"])) if "verse" in sent else sound_out.word(reading(str(sent.get("form", "")))[:80], str(sent.get("sound", ""))[:80])
+    name = the_name.get(mine)
+    return sound_out.verse(db, _verse(db, sent["verse"]), name) if "verse" in sent else sound_out.word(reading(str(sent.get("form", "")))[:80], str(sent.get("sound", ""))[:80], name)
 
 
 def heard(db, mine, sent, date):
@@ -160,5 +180,5 @@ def heard(db, mine, sent, date):
     return speech_in.verse(db, ref, (str(sent["heard"]) if "heard" in sent else speech.listen(mine))[:500])
 
 
-CHANGE = {"pair": did_pair, "lesson": did_lesson, "read": did_verse, "chapter": did_chapter, "claim": did_claim, "switch": turned, "rest": chose_rest, "method": method,
+CHANGE = {"pair": did_pair, "lesson": did_lesson, "read": did_verse, "chapter": did_chapter, "claim": did_claim, "switch": turned, "page": kept_page, "rest": chose_rest, "method": method,
           "note": wrote, "note-out": took_out, "say": say, "heard": heard}

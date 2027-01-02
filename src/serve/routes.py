@@ -1,8 +1,8 @@
 """One address for each question. The names never change, so a link sent today still opens next year.
 
-Pages: /?word=H6763  /?verse=Exod.26.20  /?claim=16  /?claim=all  /?ask=Eve+ate+an+apple  /?find=hesed
-       /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all
-Records: /data/word/H6763.json  /data/chapter/Exod.26.json  /data/claim/16.json  /data/claims.json  /data/books.json  /data/lesson/1.json  /data/lessons.json  /data/letters/דר.json
+Pages: /?word=H6763  /?claim=16  /?claim=all  /?ask=Eve+ate+an+apple  /?find=hesed
+       /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all   and the reading pages, which are named in src/read/__init__.py
+Records: /data/word/H6763.json  /data/claim/16.json  /data/claims.json  /data/books.json  /data/lesson/1.json  /data/lessons.json  /data/letters/דר.json
 Answers: /find?q=hesed  /ask?q=Eve+ate+an+apple  and /mine/..., which is the person's own part and is in person.py
 """
 
@@ -16,14 +16,16 @@ from src.claim import packet, store
 from src.data.store import Busy
 from src.learn import letters
 from src.learn import store as lessons
-from src.lex import chapter, page, refs, search
+from src.lex import page, refs, search
+from src.read import RECORDS as RECORDS_TO_READ
+from src.read import chapter
 from src.serve import person, readable
 from src.serve.nothere import NotHere
 
 WEB = Path(__file__).resolve().parents[2] / "web"
 KINDS = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8",
          ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8", ".svg": "image/svg+xml", ".webmanifest": "application/manifest+json"}
-WORD, CHAPTER = re.compile(r"^([HG])(\d{1,5})$"), re.compile(r"^(\w{2,7})\.(\d{1,3})$")
+WORD = re.compile(r"^([HG])(\d{1,5})$")
 
 
 def word(db, name):
@@ -34,12 +36,16 @@ def word(db, name):
     return body
 
 
-def one_chapter(db, name):
-    found = CHAPTER.match(name)
-    body = found and chapter.chapter(db, found[1], int(found[2]))
-    if not body:
-        raise NotHere(f"No chapter is called {name}.")
-    return body
+def reading(kind):
+    """A record of the reading pages, by its kind."""
+    make, problem = RECORDS_TO_READ[kind]
+
+    def bring(db, name):
+        body = make(db, name)
+        if not body:
+            raise NotHere(problem.format(name))
+        return body
+    return bring
 
 
 def one_claim(db, name):
@@ -78,7 +84,7 @@ def find(db, text):
             "words": search.words(db, text) if len(text.split()) < 4 else [], "verses": [] if verses else search.verses(db, text)}
 
 
-RECORDS = {"word": word, "chapter": one_chapter, "claim": one_claim, "lesson": one_lesson, "letters": letter_drill}
+RECORDS = {"word": word, "claim": one_claim, "lesson": one_lesson, "letters": letter_drill} | {kind: reading(kind) for kind in RECORDS_TO_READ}
 LISTS = {"books": chapter.books, "claims": store.listing, "lessons": lessons.listing}
 
 

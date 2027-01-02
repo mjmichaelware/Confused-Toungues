@@ -1,12 +1,15 @@
 """Fill every table from the pinned files. One function for each table; the order is at the bottom."""
 
 import collections
+import json
+import re
 
 from src.data import load_crosslist, load_english, load_gloss, load_greek, load_latin
 from src.data.books import all_books
 from src.data.clean import fold, full, greek_letters, letters
 from src.data.load_hebrew import aramaic, margins, split_word, verses
 from src.data.load_lexicon import entries
+from src.data.load_places import join, places
 from src.data.names import names
 from src.data.uses import ranked, uses
 from src.data.versemap import english_of
@@ -54,6 +57,7 @@ def main_piece(word):
 def load_hebrew_words(db):
     """Words, and beside them the MACULA pieces that fall inside each one."""
     text, unmatched, pieces, matched = dict(verses()), [], 0, 0
+    at, refers, does = {}, {}, []  # where each row of the source stands; whom its pronouns mean; its verbs and who does them
 
     def piece_rows():
         nonlocal pieces, matched
@@ -64,6 +68,11 @@ def load_hebrew_words(db):
                 matched += position is not None
                 missed |= position is None
                 inside.setdefault(position, []).append(row)
+                at[row.key] = (ref, part)
+                if row.means and row.pos != "noun":
+                    refers[row.key] = row.means
+                if row.doers:
+                    does.append((ref, part, row.doers))
                 yield (ref, part, position, row.number, row.text, row.sound, row.gloss, row.greek,
                        int(row.greek_number) if row.greek_number else None, row.stem, row.morph, row.pos)
             if missed:
@@ -79,7 +88,17 @@ def load_hebrew_words(db):
         word_rows.extend(_word_rows(ref, words, {}))
     if word_rows:
         _flush(db, "word", word_rows)
+    _put(db, "doer", _doers(at, refers, does))
     return {"pieces": pieces, "matched": matched, "unmatched": unmatched}
+
+
+def _doers(at, refers, does):
+    """A doer that is only a he or a they is followed back to the one it means."""
+    def real(key, steps=6):
+        return [found for k in refers[key] for found in real(k, steps - 1)] if steps and key in refers else [key]
+    for ref, part, keys in does:
+        found = dict.fromkeys(at[k] for key in keys for k in real(key) if k in at)
+        yield from ((ref, part, place, *who) for place, who in enumerate(found, 1))
 
 
 def _gap(after):
@@ -125,7 +144,7 @@ def load_lemmas(db):
     def hebrew():
         for n, e in entries().items():
             yield ("H", n, e["word"], "", (e["senses"] or [""])[0], len(uses().get(n, ())), order.get(n), running.get(n),
-                   int(n in names()), e["root"], e["renderings"])
+                   int(n in names()), e["root"], e["renderings"], e["line"])
 
     def greek():
         seen = {}
@@ -136,7 +155,7 @@ def load_lemmas(db):
                 glosses[w.gloss.strip("[]. ")] += 1
         for n, (forms, glosses) in seen.items():
             form = forms.most_common(1)[0][0]
-            yield "G", n, form, say_greek(form), glosses.most_common(1)[0][0], forms.total(), None, None, 0, None, ""
+            yield "G", n, form, say_greek(form), glosses.most_common(1)[0][0], forms.total(), None, None, 0, None, "", ""
     return _put(db, "lemma", hebrew()) + _put(db, "lemma", greek())
 
 
@@ -144,13 +163,16 @@ def load_margins(db):
     return _put(db, "margin", ((ref, at, full(written), full(read)) for ref, at, written, read in margins()))
 
 
+SEARCHED = ("kjv", "web", "bsb")  # one old and two new; the other two say little that these do not
+
+
 def load_versions(db):
-    """Every version, and a word index over the English ones with old spellings folded to new."""
-    texts = {"kjv": load_english.verses(), "latin": load_latin.verses(), **{code: load_english.modern(code) for code in load_english.MODERN}}
+    """Every version, and a word index over three of the English ones with old spellings folded to new."""
+    texts = {"kjv": load_english.verses(), "latin": load_latin.verses(), **{code: load_english.later(code) for code in load_english.ENGLISH if code != "kjv"}}
     books = {book.osis for book in all_books()}  # the King James file also holds the Apocrypha
-    texts = {code: {ref: text for ref, text in lines.items() if ref.split(".")[0] in books} for code, lines in texts.items()}
+    texts = {code: {ref: re.sub(r"(?<=\[)\s+|\s+(?=\])", "", text) for ref, text in lines.items() if ref.split(".")[0] in books} for code, lines in texts.items()}
     done = sum(_put(db, "version", ((code, ref, text) for ref, text in lines.items())) for code, lines in texts.items())
-    _put(db, "search", ((fold(load_english.plain(text)), ref, code) for code, lines in texts.items() if code != "latin" for ref, text in lines.items()))
+    _put(db, "search", ((fold(load_english.plain(text)), ref, code) for code, lines in texts.items() if code in SEARCHED for ref, text in lines.items()))
     return done
 
 
@@ -158,4 +180,18 @@ def load_listed(db):
     return _put(db, "listed", ((a, b, c, votes) for (a, b, c), votes in load_crosslist.links().items()))
 
 
-TABLES = ("path", "lesson", "contrast", "claim_word", "claim_verse", "wording", "claim", "page", "search", "listed", "version", "margin", "piece", "use", "word", "held", "link", "lemma", "verse")  # children before parents, for emptying
+def load_places(db):
+    """Every place, and each word and verse that names it. Only words tagged as names are tried."""
+    found, here, held, lemma = list(places()), collections.defaultdict(list), collections.defaultdict(set), {}
+    for r in db.execute("SELECT id, english_id, plane FROM verse ORDER BY place"):
+        here[r["english_id"]].append((r["id"], "G" if r["plane"] == "greek" else "H"))
+    for r in db.execute("SELECT language, number, sound, gloss, renderings FROM lemma"):
+        lemma[r["language"], r["number"]] = r
+    for r in db.execute("SELECT u.language, lemma, verse, form FROM use u JOIN lemma l ON l.language = u.language AND l.number = u.lemma WHERE u.language = 'G' OR u.tag LIKE 'Np%'"):
+        if r["language"] == "H" or r["form"][:1].isupper():
+            held[r["verse"]].add((r["language"], r["lemma"]))
+    _put(db, "place", ((i, name, kind, json.dumps(spots, ensure_ascii=False)) for i, name, kind, spots, _, _ in found))
+    return _put(db, "place_at", ((language, number, verse, place) for place, language, number, verse in dict.fromkeys(join(found, here, held, lemma))))
+
+
+TABLES = ("graded", "about", "place_at", "place", "doer", "path", "lesson", "contrast", "claim_word", "claim_verse", "wording", "claim", "page", "search", "listed", "version", "margin", "piece", "use", "word", "held", "link", "lemma", "verse")  # children before parents, for emptying

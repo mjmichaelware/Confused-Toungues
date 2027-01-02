@@ -9,8 +9,9 @@ WHAT = {
     "openscriptures/HebrewLexicon": "Strong's 1890 Hebrew dictionary",
     "Clear-Bible/macula-hebrew": "A gloss and a Greek partner for each Hebrew word",
     "Clear-Bible/macula-greek": "The Greek New Testament, tagged",
-    "seven1m/open-bibles": "The King James and the Clementine Vulgate",
+    "seven1m/open-bibles": "Five English Bibles and the Clementine Vulgate",
     "scrollmapper/bible_databases": "The public cross-reference list",
+    "openbibleinfo/Bible-Geocoding-Data": "Where the places were, and how sure anyone is, from OpenBible.info. Points only, without its outlines",
 }
 
 # Read by hand for the notes on where the old copies differ. Nothing is downloaded from these, and a short quotation stands beside each note.

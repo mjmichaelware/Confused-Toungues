@@ -1,6 +1,7 @@
 // The lessons, each one page you can scroll, and the page of today. A rule, a look, a contrast, a try, and your own word that it is done.
 
 import { record } from "./data.js";
+import { line as wordsOf } from "./line.js";
 import { added, make, number } from "./make.js";
 import { mine, shown, tell } from "./mine.js";
 import { curly, hebrew, mixed } from "./rtl.js";
@@ -28,7 +29,7 @@ function table([head, ...rows]) {
 
 function whole(verse) {
   return make("div", { class: "passage" }, make("p", null, make("a", { href: `?read=${verse.verse}` }, verse.title)),
-    make("div", { class: "line" }, verse.words.map(([text, after, sound, n, gloss]) => make("a", { class: "one", href: n ? `?word=H${n}` : null }, hebrew(text + (after.startsWith("־") ? "־" : "")), make("span", { class: "sound" }, sound), make("span", { class: "means" }, gloss)))),
+    wordsOf("H", verse.words),
     make("p", null, added(verse.versions.kjv ?? verse.versions.web)));
 }
 

@@ -1,7 +1,7 @@
 // Fetch little and keep what came. One request for one record, and none at all the second time.
 
 const held = new Map();
-const SHELF = "book-2"; // change the number when the records change
+const SHELF = "book-3"; // change the number when the records change
 
 async function bring(address) {
   const shelf = await globalThis.caches?.open(SHELF).catch(() => null);

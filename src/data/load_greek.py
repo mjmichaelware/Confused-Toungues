@@ -31,7 +31,8 @@ def proper():
 
 
 def _case(gloss, lemma):
-    *before, last = gloss.strip().split(" ")
+    gloss = re.sub(r"^\*\s*|^[-?]$", "", gloss.strip())  # a star or a bare stroke stands where English has no word for it
+    *before, last = gloss.split(" ")
     if lemma not in proper():
         last = last.capitalize() if lemma[:1].isupper() else last.lower()
     return re.sub(r"\bi\b", "I", " ".join([w.lower() for w in before] + [last]))

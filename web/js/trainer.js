@@ -1,6 +1,7 @@
 // One question on the screen, answered with one thumb. You say what you see first; the book speaks second.
 
 import { record } from "./data.js";
+import { line } from "./line.js";
 import { make } from "./make.js";
 import { mine, shown, tell } from "./mine.js";
 import { curly, hebrew, mixed } from "./rtl.js";
@@ -16,7 +17,7 @@ const MARK = {
 };
 
 const button = (text, act, kind = "") => make("button", { type: "button", class: kind, onclick: act }, text);
-const verseLine = (verse, at) => make("div", { class: "line plainly" }, verse.words.map(([text, after], i) => make("span", { class: `one${i + 1 === at ? " chosen" : ""}` }, hebrew(text + (after.startsWith("־") ? "־" : "")))));
+const verseLine = (verse, at) => line("H", verse.words, { lit: (_, i) => i + 1 === at, link: false, sounds: false, glosses: false, look: "plainly" });
 
 /** Runs cards one after another in the same place. draw(item, place, next) fills the place and calls next when it is over. */
 function run(items, draw, ending) {

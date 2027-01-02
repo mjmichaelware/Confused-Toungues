@@ -3,7 +3,6 @@
 Nothing in a plan carries a date from before. It is made from what has been done, so a day that was missed simply comes next.
 """
 
-import collections
 import datetime
 
 from src.data.books import title
@@ -15,21 +14,6 @@ LAST = ("Hos", "Job")  # the hardest Hebrew in the Bible
 REST = 5  # Saturday; the person may choose another
 CLAIMS = (2, 2, 2, 2, 1, 1)  # ten a week
 READS_FROM = 10  # the lesson in which the first verse is read
-
-
-def build(db):
-    """Every chapter by how easy its words are: more common words first, shorter verses first, Aramaic last. The same order is printed in the book."""
-    known = collections.defaultdict(collections.Counter)
-    for r in db.execute("SELECT v.book || '.' || v.chapter AS at, sum(rank <= 300) AS early, sum(rank <= 800) AS later, count(rank) AS plain, count(*) AS every, sum(l.name) AS names "
-                        "FROM use u JOIN verse v ON v.id = u.verse JOIN lemma l ON l.language = 'H' AND l.number = u.lemma WHERE u.language = 'H' GROUP BY v.book, v.chapter"):
-        known[r["at"]] = r
-    rows = []
-    for r in db.execute("SELECT v.book, v.chapter, count(*) AS words, count(DISTINCT v.id) AS verses, avg(w.grammar LIKE 'A%') AS aramaic FROM word w JOIN verse v ON v.id = w.verse WHERE plane != 'greek' GROUP BY v.book, v.chapter"):
-        k = known[f"{r['book']}.{r['chapter']}"]
-        early, later, plain = 100 * (k["early"] or 0) / max(1, k["plain"]), 100 * (k["later"] or 0) / max(1, k["plain"]), 100 * k["names"] / max(1, k["every"])
-        rows.append((r["aramaic"] > .3, -(early + .5 * later - .8 * r["words"] / r["verses"] - plain), f"{r['book']}.{r['chapter']}", r["book"], r["chapter"], round(early, 1), r["words"]))
-    db.executemany("INSERT INTO path VALUES (?, ?, ?, ?, ?)", ((place, *row[3:]) for place, row in enumerate(sorted(rows), 1)))
-    return len(rows)
 
 
 def path(db):

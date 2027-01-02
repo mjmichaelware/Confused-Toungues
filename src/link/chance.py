@@ -1,7 +1,9 @@
 """The ground that links stand on: the same verses with their words dealt again, many times."""
 
+import json
 import random
 
+from src.data.fetch import home
 from src.link.score import pairs
 from src.link.sets import RARE, Verses
 
@@ -82,3 +84,9 @@ def odds(real, shuffled, runs=RUNS):
         return f"Luck made none in {runs} tries, so it explains fewer than one in {max(2, real * runs):,} of these."
     share = real / shuffled
     return f"About one in {share:,.0f} of these is luck." if share >= 1.5 else "Luck alone would make about as many."
+
+
+def numbers():
+    """The numbers of the last run, for a page to print beside its lists. Empty before the first run."""
+    path = home() / "links" / "numbers.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}

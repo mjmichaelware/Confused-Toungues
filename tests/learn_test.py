@@ -272,7 +272,7 @@ class Reading(Learning):
         self.assertFalse(quiet["spoke"])
         self.assertTrue(quiet["sound"].startswith("bereshit bara elohim"))
         said = []
-        loud = sound_out.word("שָׁלוֹם", "shalom", lambda text: said.append(text) or True)
+        loud = sound_out.word("שָׁלוֹם", "shalom", speak=lambda text: said.append(text) or True)
         self.assertTrue(loud["spoke"] and said)
         self.assertIn("modern Israeli", loud["line"])
 

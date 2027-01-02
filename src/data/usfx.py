@@ -1,4 +1,4 @@
-"""One reader for every Bible kept in the USFX format: the Vulgate and two modern English versions."""
+"""One reader for every Bible kept in the USFX format: the Vulgate and three English versions."""
 
 import collections
 import functools

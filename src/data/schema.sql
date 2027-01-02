@@ -3,7 +3,7 @@
 -- Foreign keys are off by default in SQLite; the opener turns them on.
 
 CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
-INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 6);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 7);
 
 -- plane is hebrew, aramaic or greek. mark says doubtful for verses the Greek edition prints in double brackets, and doubtful end where only the last words are.
 CREATE TABLE IF NOT EXISTS verse (
@@ -18,11 +18,11 @@ CREATE TABLE IF NOT EXISTS word (
   gloss TEXT NOT NULL DEFAULT '', greek_lemma INTEGER, PRIMARY KEY (verse, position)
 ) WITHOUT ROWID;
 
--- language is H for Hebrew and Aramaic numbers, G for Greek. rank and share are empty for names.
+-- language is H for Hebrew and Aramaic numbers, G for Greek. rank and share are empty for names. senses is the line of the 1890 dictionary, kept as it stands.
 CREATE TABLE IF NOT EXISTS lemma (
   language TEXT NOT NULL, number INTEGER NOT NULL, form TEXT NOT NULL, sound TEXT NOT NULL DEFAULT '', gloss TEXT NOT NULL DEFAULT '',
   count INTEGER NOT NULL DEFAULT 0, rank INTEGER, share REAL, name INTEGER NOT NULL DEFAULT 0, root INTEGER,
-  renderings TEXT NOT NULL DEFAULT '', PRIMARY KEY (language, number)
+  renderings TEXT NOT NULL DEFAULT '', senses TEXT NOT NULL DEFAULT '', PRIMARY KEY (language, number)
 ) WITHOUT ROWID;
 
 -- The only place counts come from: one row for each number, verse, word and piece.
@@ -73,11 +73,26 @@ CREATE TABLE IF NOT EXISTS piece (
   PRIMARY KEY (verse, part)
 ) WITHOUT ROWID;
 
+-- Who does what a verb says, where the source gives it: the verb's piece, and the piece or pieces that do it. A verb with no row here is one the source is silent about.
+CREATE TABLE IF NOT EXISTS doer (
+  verse TEXT NOT NULL, part INTEGER NOT NULL, place INTEGER NOT NULL, who_verse TEXT NOT NULL, who_part INTEGER NOT NULL, PRIMARY KEY (verse, part, place)
+) WITHOUT ROWID;
+
+-- Places, and the word and verse that names each. spots holds the guesses: [what it says, name on today's map, east, north, how sure out of 100].
+CREATE TABLE IF NOT EXISTS place (id TEXT PRIMARY KEY, name TEXT NOT NULL, kind TEXT NOT NULL, spots TEXT NOT NULL) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS place_at (
+  language TEXT NOT NULL, lemma INTEGER NOT NULL, verse TEXT NOT NULL REFERENCES verse (id), place TEXT NOT NULL REFERENCES place (id), PRIMARY KEY (language, lemma, verse, place)
+) WITHOUT ROWID;
+
+-- What to know before you read a chapter, and the first hundred verses with the words that are new in each.
+CREATE TABLE IF NOT EXISTS about (book TEXT NOT NULL, chapter INTEGER NOT NULL, body TEXT NOT NULL, PRIMARY KEY (book, chapter)) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS graded (place INTEGER PRIMARY KEY, verse TEXT NOT NULL REFERENCES verse (id), new TEXT NOT NULL);
+
 CREATE TABLE IF NOT EXISTS margin (
   verse TEXT NOT NULL REFERENCES verse (id), position INTEGER NOT NULL, written TEXT NOT NULL, read TEXT NOT NULL, PRIMARY KEY (verse, position)
 ) WITHOUT ROWID;
 
--- King James in English numbers, with added words in [brackets]; the Vulgate in its own numbers.
+-- Five English versions in English numbers, the King James with its added words in [brackets]; the Vulgate in its own numbers.
 CREATE TABLE IF NOT EXISTS version (plane TEXT NOT NULL, verse TEXT NOT NULL, text TEXT NOT NULL, PRIMARY KEY (plane, verse)) WITHOUT ROWID;
 
 -- The public cross-reference list, in English numbers.

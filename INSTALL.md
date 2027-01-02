@@ -16,4 +16,4 @@ The fifth command downloads the texts, checks them, and builds the book. If it s
 
 Next time, go to the folder and run only the last command.
 
-To learn from nothing, open http://127.0.0.1:8766/?lesson=1. What you do is kept in `~/hebrew-book/mine.db`, on the phone and nowhere else. Building the book again does not touch it. After a new build, run `python3 -m src.link` again too.
+To read a chapter, open http://127.0.0.1:8766/?verse=Gen.1 and tap any word. To learn from nothing, open http://127.0.0.1:8766/?lesson=1. What you do is kept in `~/hebrew-book/mine.db`, on the phone and nowhere else. Building the book again does not touch it. After a new build, run `python3 -m src.link` again too.

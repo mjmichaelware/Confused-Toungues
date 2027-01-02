@@ -1,6 +1,7 @@
 // One word: its uses around it, then its forms, its partners in translation, its neighbors, and last its root.
 
 import { books, record, title } from "./data.js";
+import { line } from "./line.js";
 import { added, make, number, times } from "./make.js";
 import { curly, greek, hebrew, mixed, script } from "./rtl.js";
 import { wheel } from "./wheel.js";
@@ -75,7 +76,7 @@ async function example(body) {
   const { verse, words, here, kjv } = body.example;
   return part("A verse to meet it in",
     make("p", null, make("a", { href: `?verse=${verse}&word=H${body.number}` }, await title(verse))),
-    make("p", { class: "line" }, words.map(([text, after, sound], i) => make("span", { class: `one${here.includes(i + 1) ? " chosen" : ""}` }, hebrew(text + (after.startsWith("־") ? "־" : "")), make("span", { class: "sound" }, sound)))),
+    line("H", words, { lit: (_, i) => here.includes(i + 1), link: false, glosses: false }),
     make("p", null, added(kjv)));
 }
 

@@ -3,7 +3,7 @@
 const views = new Map();
 let turn = 0;
 
-/** load brings the module of a view only when it is first opened; the module exports show(asked, page). */
+/** load is given the address and brings the module of a view only when it is first opened; the module exports show(asked). */
 export const view = (name, load) => views.set(name, load);
 
 export async function open(address = location.search, { back = null } = {}) {
@@ -14,7 +14,7 @@ export async function open(address = location.search, { back = null } = {}) {
   page.setAttribute("aria-busy", "true");
   let drawn;
   try {
-    drawn = await (await views.get(name)()).show(asked);
+    drawn = await (await views.get(name)(asked)).show(asked);
   } catch (err) {
     drawn = { title: "Not found", body: [Object.assign(document.createElement("p"), { className: "problem", textContent: err.message })] };
   }
@@ -23,9 +23,9 @@ export async function open(address = location.search, { back = null } = {}) {
   page.replaceChildren(...drawn.body);
   page.removeAttribute("aria-busy");
   document.title = drawn.title ? `${drawn.title} · Confused Tongues` : "Confused Tongues";
-  drawn.ready?.();
+  if (back === null && turn > 1) { scrollTo(0, 0); page.focus({ preventScroll: true }); }
+  drawn.ready?.(); // a view may go to a place of its own
   if (back !== null) scrollTo(0, back);
-  else if (turn > 1) { scrollTo(0, 0); page.focus({ preventScroll: true }); }
 }
 
 export function go(address) {

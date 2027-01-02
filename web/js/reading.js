@@ -1,5 +1,6 @@
 // A verse to read for yourself: to the rest and on, with as much help as you left switched on. And your notes.
 
+import { written } from "./line.js";
 import { added, make, number } from "./make.js";
 import { mine, tell } from "./mine.js";
 import { hebrew } from "./rtl.js";
@@ -67,8 +68,8 @@ async function one({ read, bare, find }) {
   const note = make("div", { class: "told", role: "status" }), told = make("p", { class: "label" }), acts = make("div", { class: "choices" }), text = make("div", { class: "halves" }), all = new Map(), state = { cut: "halves", bare: Boolean(bare) || !help.vowels, find };
 
   const word = (at) => {
-    const [form, after, sound, n, gloss] = body.words[at - 1], line = after.startsWith("־") ? "־" : "";
-    const inside = [hebrew((state.bare ? body.bare[at - 1] : form) + line), help.letters && !state.bare ? make("span", { class: "sound" }, sound) : null, help.glosses && !state.bare && !state.find ? make("span", { class: "means" }, gloss) : null];
+    const [form, after, sound, , gloss] = body.words[at - 1];
+    const inside = [hebrew(written(state.bare ? body.bare[at - 1] : form, after)), help.letters && !state.bare ? make("span", { class: "sound" }, sound) : null, help.glosses && !state.bare && !state.find ? make("span", { class: "means" }, gloss) : null];
     const el = make("button", { type: "button", class: "one word", onclick: () => tap(at, el) }, inside);
     all.set(at, el);
     return el;

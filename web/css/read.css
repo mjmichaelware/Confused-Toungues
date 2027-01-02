@@ -1,0 +1,101 @@
+/* The reading page. The Hebrew is the page; numbers, marks and help are quieter than it. */
+main.reader { max-width: 52rem; gap: 1.5rem; }
+.head { display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; align-items: baseline; justify-content: space-between; }
+.head a, .start { min-height: 2.75rem; display: inline-flex; align-items: center; }
+.start { font-size: var(--head); }
+
+.text { --side: 2.3; direction: rtl; display: grid; gap: 1.1rem; }
+.text.two-numbers { --side: 3.3; }
+.text.greek-text { direction: ltr; }
+.verse { position: relative; display: block; padding-inline-start: calc(var(--side) * 1rem); scroll-margin-top: 1rem; }
+main .verse > * + * { margin-top: .4rem; }
+.no { position: absolute; inset-inline-start: 0; top: .1rem; min-width: 2.75rem; min-height: 2.75rem; color: var(--quiet); text-decoration: none; font-size: var(--small); font-variant-numeric: lining-nums; line-height: 1.1; padding-top: .55rem; }
+.no .its { display: block; font-size: .8em; font-style: italic; }
+.verse .label { direction: ltr; }
+.verse.gap-closed { margin-bottom: 1.1rem; }
+.verse.gap-open { margin-bottom: 2.6rem; }
+.verse.aramaic .lines { border-inline-start: 2px solid var(--greek); padding-inline-start: .6rem; }
+
+.rest { max-width: none; display: flex; flex-wrap: wrap; gap: .5rem .8rem; align-items: flex-start; text-wrap: wrap; }
+.rest + .rest { margin-top: .5rem; }
+.rest.in { padding-inline-start: 2.2rem; }
+.w { position: relative; color: inherit; text-decoration: none; cursor: pointer; display: inline-grid; justify-items: center; text-align: center; max-width: 10rem; padding: .1rem; border-bottom: 2px solid transparent; }
+.w :lang(he) { font-size: 1.95rem; line-height: 1.6; }
+.w :lang(grc) { font-size: 1.6rem; line-height: 1.5; }
+.w .sound, .w .means { direction: ltr; font-size: var(--small); line-height: 1.25; }
+.w .means { color: var(--quiet); }
+.w .sign { position: absolute; top: -.1rem; inset-inline-end: -.3rem; color: var(--chosen); font-size: var(--small); line-height: 1; }
+.w.noted { padding-inline-end: .35rem; }
+.w.silent :lang(he) { color: var(--quiet); }
+.w.foreign { border-bottom-color: var(--greek); }
+.w:hover { border-bottom-color: var(--rule); }
+.w.chosen :lang(he), .w.chosen :lang(grc) { color: var(--chosen); }
+.w.lit { border-bottom-color: var(--chosen); }
+.w.probe { position: absolute; visibility: hidden; white-space: nowrap; max-width: none; padding: 0; }
+
+/* With the help off there are no boxes any more, only lines of text. */
+.plain { gap: .5rem; }
+.plain .rest { display: block; }
+.plain .rest + .rest { margin-top: 0; }
+.plain .w { display: inline; padding: 0; max-width: none; }
+.plain .w.noted { padding-inline-end: .35rem; }
+.plain .w .sign { top: -.5rem; }
+
+.panel summary, main > details > summary, section > details > summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; gap: .6rem; }
+summary::before { content: "+"; color: var(--chosen); width: 1ch; }
+details[open] > summary::before { content: "−"; }
+.panel .pick { padding: .3rem 0 .6rem; }
+legend.shown { position: static; width: auto; height: auto; clip-path: none; float: inline-start; margin-inline-end: 1.1rem; min-width: 7.5rem; color: var(--quiet); font-style: italic; line-height: 2.75rem; padding: 0; }
+.pick.tall { display: block; }
+.pick.tall legend { float: none; }
+.pick.tall label { display: flex; align-items: flex-start; padding: .5rem 0; }
+.pick.tall input { margin-top: .35rem; }
+.block { display: block; }
+.ask { border: 1px solid var(--rule); border-radius: 3px; padding: .8rem 1rem; max-width: 36rem; }
+
+/* The answer to a tap, at the foot of the page. */
+.tap { position: fixed; z-index: 1; inset: auto 0 0 0; max-height: 46vh; max-height: 46dvh; overflow-y: auto; overscroll-behavior: contain; background: var(--raised); border-top: 2px solid var(--chosen); padding: .9rem max(1.25rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) max(1.25rem, env(safe-area-inset-left)); display: grid; gap: .5rem; align-content: start; }
+.tap > *, .tap .more > * { max-width: 40rem; width: 100%; margin-inline: auto; }
+.tap:focus { outline: none; }
+.tap .more { display: grid; gap: .5rem; max-width: none; }
+.tap .first { font-size: var(--head); padding-inline-end: 4rem; }
+.tap .close { position: absolute; width: auto; inset-inline-end: max(1rem, env(safe-area-inset-right)); top: .5rem; margin: 0; }
+.tap a { display: inline-block; min-height: 1.9rem; }
+body.carded main { padding-bottom: 60vh; }
+@media (min-width: 60rem) { .tap { inset: auto 2rem 2rem auto; width: 26rem; max-height: 70vh; border: 1px solid var(--rule); border-top: 2px solid var(--chosen); } }
+
+.map { display: grid; gap: .3rem; }
+.map svg { width: 100%; max-width: 24rem; height: auto; background: var(--ground); border: 1px solid var(--rule); }
+.map .fixed { fill: var(--quiet); font-size: 12px; font-style: italic; }
+.map .ours { fill: var(--paper); font-size: 14px; }
+.map .sure { fill: var(--chosen); }
+.map .guess { fill: none; stroke: var(--chosen); stroke-width: 1.6; stroke-dasharray: 3 2.5; }
+
+/* One verse and what stands beside it. */
+main.one-verse { max-width: 52rem; }
+.held { position: relative; }
+.still { position: sticky; top: 0; background: var(--ground); padding: .5rem 0; }
+.still .line { max-height: 45vh; overflow-y: auto; }
+.beside { display: grid; gap: .4rem; min-width: 0; }
+.names { display: flex; flex-wrap: wrap; gap: 0 .9rem; max-width: none; }
+.names button { text-decoration-color: transparent; color: var(--quiet); text-align: start; }
+.names button[aria-current] { color: var(--paper); text-decoration-color: var(--chosen); }
+.slides { display: flex; gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: .5rem; }
+.slides blockquote { flex: 0 0 100%; margin: 0; scroll-snap-align: start; display: grid; gap: .3rem; align-content: start; }
+@media (min-width: 48rem) { .slides blockquote { flex-basis: calc(50% - .75rem); } }
+mark { background: none; color: inherit; text-decoration: underline; text-decoration-color: var(--chosen); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+.acts a, .ties a { min-height: 2.5rem; display: inline-flex; align-items: center; }
+.ties { display: grid; gap: 1.1rem; }
+.ties li + li { border-top: 1px solid var(--rule); padding-top: .8rem; }
+
+/* Every use of a word. */
+.uses-list { display: grid; gap: 1rem; }
+.uses { display: grid; gap: .9rem; }
+.uses a { min-height: 2rem; display: inline-flex; align-items: center; }
+.uses .means { color: var(--quiet); }
+.plain-line { direction: rtl; max-width: none; }
+.plain-line.ltr { direction: ltr; }
+nav.row a { min-height: 2.75rem; display: inline-flex; align-items: center; }
+nav.row a:not([aria-current]) { text-decoration-color: transparent; color: var(--quiet); }
+.five { display: grid; gap: .7rem; }
+.five li { max-width: 36rem; }

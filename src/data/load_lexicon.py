@@ -25,7 +25,7 @@ def entries():
         out[int(node.get("id")[1:])] = {
             "word": word.text or "", "xlit": word.get("xlit") or "", "language": word.get(LANG) or "",
             "senses": [s for x in (meaning.iter(LEX + "def") if meaning is not None else []) if (s := _flat(x))],
-            "renderings": _flat(node.find(LEX + "usage")).rstrip("."), "source": _flat(source),
+            "renderings": _flat(node.find(LEX + "usage")).rstrip("."), "source": _flat(source), "line": " ".join(x for x in (_flat(source), _flat(meaning)) if x),
             "root": int(root[1:]) if re.fullmatch(r"H\d+", root or "") else None}
     return out
 

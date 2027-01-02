@@ -133,12 +133,6 @@ STEPS = (("Hebrew links", Work.hebrew_links), ("Greek links", Work.greek_links),
          ("mirrors", Work.mirrors), ("opposites", Work.poles), ("maps", Work.maps), ("saving", Work.save), ("bridges", Work.bridges))
 
 
-def numbers():
-    """The numbers of the last run, for a page to print beside its lists. Empty before the first run."""
-    path = home() / "links" / "numbers.json"
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-
-
 def build(path=None, say=print):
     """Do every step in a new folder and one transaction. What was there before stays until all of it is done."""
     folder, new, old = (home() / name for name in ("links", "links.new", "links.old"))

@@ -8,6 +8,9 @@ export const hebrew = (text) => make("bdi", { lang: "he", dir: "rtl" }, text);
 export const greek = (text) => make("bdi", { lang: "grc", dir: "ltr" }, text);
 export const script = (language, text) => (language === "G" ? greek(text) : hebrew(text));
 
+/** The letters alone, as the scrolls have them. The stroke that joins two words is not a vowel, so it stays. */
+export const bare = (text) => text.replace(/[\u0591-\u05BD\u05BF-\u05C7]/g, "");
+
 /** Typed quotation marks as a printer sets them. */
 export const curly = (line) => line.replace(/(^|[\s([—])"/g, "$1“").replaceAll('"', "”").replace(/(^|[\s([“])'/g, "$1‘").replaceAll("'", "’");
 

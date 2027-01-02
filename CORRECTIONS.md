@@ -16,6 +16,7 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | 2027-01-02 | BR-13: no bridge between Isaiah 6:3 and Revelation 4:8 | The same five words in the same order, found in those two verses only | Holy is too common to prove a link alone. Holy, holy, holy is not |
 | 2027-01-02 | Atom G-08: 1 Samuel 1:11 holds both remember and forget | Job 11:16 does | "Do not forget" says remember |
 | 2027-01-02 | Atoms K-22 and K-23 in `axes.py` | `marker.py` | A file and a folder cannot both be called axes |
+| 2027-01-02 | Atom E-27: 505 in step against 236, 149 turned against 250 | 599 against 318, 238 against 342 | The mended search above. This line of the plan had been missed |
 
 ## Known and harmless
 

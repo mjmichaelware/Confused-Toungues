@@ -62,8 +62,11 @@ def _cuts(words, song):
 
 def tree(ref, words):
     """A tree of twos over word positions: an int, or (left, right, mark). The last word's own mark belongs to the cut above it."""
-    marks = _cuts(words, poetic(ref))
+    return split(_cuts(words, poetic(ref)))
 
+
+def split(marks):
+    """The same tree from [(strength, mark)], one for each word. Strength 0 joins."""
     def cut(start, end):
         if end - start == 1:
             return start + 1
@@ -73,7 +76,7 @@ def tree(ref, words):
         at = min(inner)[1]  # the hardest, and the first of its kind
         return cut(start, at + 1), cut(at + 1, end), marks[at][1]
 
-    return cut(0, len(words)) if words else None
+    return cut(0, len(marks)) if marks else None
 
 
 def leaves(node):
