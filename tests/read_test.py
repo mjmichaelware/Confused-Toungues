@@ -192,7 +192,7 @@ class Reading(unittest.TestCase):
 
     def test_B15_only_god_creates_where_the_source_names_a_doer(self):
         rows = [r for r in use_list.every(self.db, "H1254") if r["form"].startswith("qal ")]
-        god = {"God", "Yahweh", "my Lord", "the holy one", "who"}
+        god = {"God", "Yahweh", "Lord", "holy", "holy one", "who", "one"}
         named = [r for r in rows if r["doer"] != use_list.SILENT]
         self.assertEqual(len(rows), 38)
         self.assertEqual({r["verse"] for r in rows} - {r["verse"] for r in named}, {"Eccl.12.1", "Amos.4.13"})
@@ -200,6 +200,13 @@ class Reading(unittest.TestCase):
         body = use_list.page(self.db, "H1254", "doer")
         self.assertEqual(body["silent"], sum(r["doer"] == use_list.SILENT for r in use_list.every(self.db, "H1254")))  # the gaps are counted aloud
         self.assertEqual(body["groups"][-1][0], use_list.SILENT)
+
+    def test_B15_the_doer_of_a_causing_verb_is_the_one_who_causes_it(self):
+        """The source writes the one it is done to where other verbs have their doer. Checked by eye against the Hebrew."""
+        known = {("H5221", "Exod.12.12"): "Yahweh", ("H5221", "Exod.12.29"): "Yahweh", ("H5221", "1Sam.17.49"): "David", ("H914", "Gen.1.4"): "God", ("H914", "Deut.4.41"): "Moses", ("H914", "Deut.10.8"): "Yahweh",
+                 ("H3318", "Exod.20.2"): "Yahweh", ("H4191", "1Sam.17.50"): "David", ("H7725", "Gen.14.16"): "Abram", ("H935", "Gen.2.19"): "Yahweh", ("H2142", "Gen.40.14"): "chief"}
+        for (code, verse), who in known.items():
+            self.assertIn(who, [r["doer"] for r in use_list.every(self.db, code) if r["verse"] == verse], (code, verse))
 
     def test_B16_five_versions_and_where_they_part(self):
         beside = versions.beside(self.db, "Gen.2.22")

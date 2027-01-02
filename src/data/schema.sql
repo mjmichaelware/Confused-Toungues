@@ -3,7 +3,7 @@
 -- Foreign keys are off by default in SQLite; the opener turns them on.
 
 CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
-INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 8);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 9);
 
 -- plane is hebrew, aramaic or greek. mark says doubtful for verses the Greek edition prints in double brackets, and doubtful end where only the last words are.
 CREATE TABLE IF NOT EXISTS verse (
@@ -79,7 +79,7 @@ CREATE TABLE IF NOT EXISTS piece (
   PRIMARY KEY (verse, part)
 ) WITHOUT ROWID;
 
--- Who does what a verb says, where the source gives it: the verb's piece, and the piece or pieces that do it. A verb with no row here is one the source is silent about.
+-- Who does what a verb says, where the source gives it: the verb's piece, and the piece or pieces that do it. For a verb that causes something, the one who causes it. A verb with no row here is one the source is silent about.
 CREATE TABLE IF NOT EXISTS doer (
   verse TEXT NOT NULL, part INTEGER NOT NULL, place INTEGER NOT NULL, who_verse TEXT NOT NULL, who_part INTEGER NOT NULL, PRIMARY KEY (verse, part, place)
 ) WITHOUT ROWID;

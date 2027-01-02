@@ -7,7 +7,7 @@ from pathlib import Path
 
 from src.data.fetch import home
 
-SCHEMA, NUMBER = Path(__file__).with_name("schema.sql"), 8
+SCHEMA, NUMBER = Path(__file__).with_name("schema.sql"), 9
 MINE, MINE_NUMBER = Path(__file__).with_name("mine.sql"), 3
 STEPS = {1: ("ALTER TABLE met ADD COLUMN gap INTEGER NOT NULL DEFAULT 0",), 2: ("DROP TABLE IF EXISTS event",)}  # what turns each older version of the person's own file into the next one; nothing had written to event
 

@@ -22,6 +22,7 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | 2027-01-02 | Atom V-15: Genesis 3:16 and 4:7 sink on the English sheet of the map | They are not a dot on any sheet. The map needs two rare words, and they share one, teshuqah. The other, mashal, stands in 74 verses, past the limit of 60. The bridge page joins them by both. Ties that do vanish in English, by Hebrew numbering: Psalm 35:4 and 40:15, Ezekiel 17:24 and 21:31 | Looking the pairs up on all four sheets |
 | 2027-01-02 | 483,651,651 pairs of verses | The same, counted by English verse numbers. By the Hebrew numbers the map uses there are 31,152 verses and 485,207,976 pairs | Counting the places on the map |
 | 2027-01-02 | In the app, a bridge could come out wrong when several were asked for at the same moment | Each waits its turn | A test that asks for 64 at once |
+| 2027-01-02 | In the app, the list of a word by who does it named the wrong one for 6,753 of 62,943 verbs. In Exodus 12:12 it had the firstborn striking | The one who strikes: the LORD | For a verb that causes something, the source keeps the one who causes it in a field of its own, and the app read the next field. Found by reading Exodus 12 for an exhibit |
 
 ## Known and harmless
 

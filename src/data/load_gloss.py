@@ -65,8 +65,11 @@ def _key(name):
 
 
 def _doers(frame):
-    """'A0:010010030022; A1:...' -> the rows that do what the verb says. A0 is the doer; often the source gives none."""
-    found = re.search(r"A0:([\d;]+)", frame or "")
+    """'A0:010010030022; A1:...' -> the rows that do what the verb says; often the source gives none.
+
+    A0 is the doer, except where there is an AA. Then AA is the one who causes it, and A0 is the one it is done to: in Exodus 12:12 the LORD strikes (AA) the firstborn (A0).
+    """
+    found = re.search(r"AA:([\d;]+)", frame or "") or re.search(r"A0:([\d;]+)", frame or "")
     return [int(x) for x in found[1].split(";") if x] if found else []
 
 

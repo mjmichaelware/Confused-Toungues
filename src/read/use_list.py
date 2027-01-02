@@ -7,6 +7,7 @@ import re
 from src.data.books import title
 from src.data.clean import greek_letters, letters, reading
 from src.data.grammar import decode
+from src.lex.partner import plain
 
 PAGE = 100  # rows sent at a time; the longest list has eleven thousand
 AROUND = 6  # words shown on each side of a use in a long verse
@@ -25,9 +26,9 @@ def _form(row, code):
 def _doers(db, code):
     """(verse, place of the written word) -> who does it there, as [number, gloss] pairs. Only where the source names someone."""
     out = collections.defaultdict(list)
-    for r in db.execute("SELECT p.verse, p.position, w.lemma, CASE w.kind WHEN 'noun' THEN l.gloss ELSE w.gloss END AS name FROM piece p JOIN doer d ON d.verse = p.verse AND d.part = p.part JOIN piece w ON w.verse = d.who_verse AND w.part = d.who_part "
-                        "LEFT JOIN lemma l ON l.language = 'H' AND l.number = w.lemma WHERE p.lemma = ? AND p.kind = 'verb' ORDER BY p.verse, p.part, d.place", (int(code[1:]),)):
-        out[r["verse"], r["position"]].append([r["lemma"], re.sub(r"[][?]", "", (r["name"] or "").split(",")[0]).strip()])
+    for r in db.execute("SELECT p.verse, p.position, w.lemma, w.gloss FROM piece p JOIN doer d ON d.verse = p.verse AND d.part = p.part JOIN piece w ON w.verse = d.who_verse AND w.part = d.who_part "
+                        "WHERE p.lemma = ? AND p.kind = 'verb' ORDER BY p.verse, p.part, d.place", (int(code[1:]),)):
+        out[r["verse"], r["position"]].append([r["lemma"], re.sub("^O ", "", plain(r["gloss"], keep=True)) or re.sub(r"[][()?]", "", r["gloss"]).strip()])
     return out
 
 
