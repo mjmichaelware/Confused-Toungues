@@ -1,7 +1,9 @@
 """One address for each question. The names never change, so a link sent today still opens next year.
 
 Pages: /?word=H6763  /?verse=Exod.26.20  /?claim=16  /?claim=all  /?ask=Eve+ate+an+apple  /?find=hesed
-Records: /data/word/H6763.json  /data/chapter/Exod.26.json  /data/claim/16.json  /data/claims.json  /data/books.json  /find?q=hesed  /ask?q=Eve+ate+an+apple
+       /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all
+Records: /data/word/H6763.json  /data/chapter/Exod.26.json  /data/claim/16.json  /data/claims.json  /data/books.json  /data/lesson/1.json  /data/lessons.json  /data/letters/דר.json
+Answers: /find?q=hesed  /ask?q=Eve+ate+an+apple  and /mine/..., which is the person's own part and is in person.py
 """
 
 import html
@@ -11,8 +13,11 @@ from pathlib import Path
 
 from src.claim import find as claim_find
 from src.claim import packet, store
+from src.data.store import Busy
+from src.learn import letters
+from src.learn import store as lessons
 from src.lex import chapter, page, refs, search
-from src.serve import readable
+from src.serve import person, readable
 from src.serve.nothere import NotHere
 
 WEB = Path(__file__).resolve().parents[2] / "web"
@@ -44,6 +49,19 @@ def one_claim(db, name):
     return body
 
 
+def one_lesson(db, name):
+    body = lessons.get(db, int(name)) if name.isdecimal() and len(name) < 4 else None
+    if not body:
+        raise NotHere(f"No lesson has the number {name}.")
+    return body
+
+
+def letter_drill(db, pair):
+    if pair not in letters.PAIRS:
+        raise NotHere("There is no exercise for these letters.")
+    return letters.drill(db, pair)
+
+
 def ask(db, text):
     """The facts about something nobody has checked."""
     if not text.strip():
@@ -60,16 +78,15 @@ def find(db, text):
             "words": search.words(db, text) if len(text.split()) < 4 else [], "verses": [] if verses else search.verses(db, text)}
 
 
-RECORDS = {"word": word, "chapter": one_chapter, "claim": one_claim}
+RECORDS = {"word": word, "chapter": one_chapter, "claim": one_claim, "lesson": one_lesson, "letters": letter_drill}
+LISTS = {"books": chapter.books, "claims": store.listing, "lessons": lessons.listing}
 
 
 def record(db, path):
     """The record behind a /data/ address. The public site keeps the same records as files under the same names."""
     name = path.removesuffix(".json")
-    if name == "books":
-        return chapter.books(db)
-    if name == "claims":
-        return store.listing(db)
+    if name in LISTS:
+        return LISTS[name](db)
     kind, _, rest = name.partition("/")
     if kind not in RECORDS:
         raise NotHere("There is nothing at this address.")
@@ -87,11 +104,26 @@ def file(path):
 def shell(db, asked):
     """The one HTML page, with the readable form of the address already inside it."""
     text = (WEB / "index.html").read_text(encoding="utf-8")
-    name, body = readable.page(db, asked, RECORDS | {"find": find, "ask": ask, "claims": store.listing})
+    name, body = readable.page(db, asked, RECORDS | LISTS | {"find": find, "ask": ask})
     if body:
         text = re.sub(r"(?s)<!-- home -->.*<!-- end home -->", lambda _: body, text)
         text = text.replace("<title>", f"<title>{html.escape(name)} · ", 1)
     return text.encode()
+
+
+def own(db, mine, path, asked, sent, date):
+    """(status, kind, body) for the person's own part. sent is None for reading and a dictionary for a change."""
+    does = (person.READ if sent is None else person.CHANGE).get(path.removeprefix("/mine/"))
+    try:
+        if not does:
+            raise NotHere("There is nothing at this address.")
+        return 200, KINDS[".json"], as_json(does(db, mine, asked if sent is None else sent, date))
+    except NotHere as err:
+        return 404, KINDS[".json"], as_json({"problem": str(err)})
+    except ValueError as err:
+        return 400, KINDS[".json"], as_json({"problem": str(err)})
+    except Busy as err:
+        return 503, KINDS[".json"], as_json({"problem": str(err)})
 
 
 def answer(db, path, asked):

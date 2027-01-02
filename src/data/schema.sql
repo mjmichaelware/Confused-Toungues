@@ -3,7 +3,7 @@
 -- Foreign keys are off by default in SQLite; the opener turns them on.
 
 CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
-INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 4);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 5);
 
 -- plane is hebrew, aramaic or greek. mark says doubtful for verses the Greek edition prints in double brackets, and doubtful end where only the last words are.
 CREATE TABLE IF NOT EXISTS verse (
@@ -37,9 +37,16 @@ CREATE TABLE IF NOT EXISTS link (
   bits REAL NOT NULL, shared TEXT NOT NULL, PRIMARY KEY (verse_a, verse_b, plane, language)
 ) WITHOUT ROWID;
 
+-- Two forms a reader mixes up, each with a verse and a place in it. kind keeps like from following like; lesson is the one that explains the mark.
 CREATE TABLE IF NOT EXISTS contrast (
-  key TEXT PRIMARY KEY, pole_a TEXT NOT NULL, pole_b TEXT NOT NULL, mark TEXT NOT NULL, shows TEXT NOT NULL, example TEXT NOT NULL DEFAULT ''
-);
+  key TEXT PRIMARY KEY, place INTEGER NOT NULL, kind TEXT NOT NULL, lesson INTEGER NOT NULL, mark TEXT NOT NULL,
+  form_a TEXT NOT NULL, sound_a TEXT NOT NULL, shows_a TEXT NOT NULL, verse_a TEXT NOT NULL REFERENCES verse (id), at_a INTEGER NOT NULL, lemma_a INTEGER,
+  form_b TEXT NOT NULL, sound_b TEXT NOT NULL, shows_b TEXT NOT NULL, verse_b TEXT NOT NULL REFERENCES verse (id), at_b INTEGER NOT NULL, lemma_b INTEGER
+) WITHOUT ROWID;
+
+-- One finished record for each lesson, and the order in which to read the chapters. met is the share of a chapter's words that the 300 commonest cover.
+CREATE TABLE IF NOT EXISTS lesson (number INTEGER PRIMARY KEY, section TEXT NOT NULL, title TEXT NOT NULL, body TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS path (place INTEGER PRIMARY KEY, book TEXT NOT NULL, chapter INTEGER NOT NULL, met REAL NOT NULL, words INTEGER NOT NULL);
 
 -- A claim as people say it, with what the words say. role is word, compare or absent; inside is the place a word is absent from.
 CREATE TABLE IF NOT EXISTS claim (

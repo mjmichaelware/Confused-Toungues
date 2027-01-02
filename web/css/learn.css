@@ -1,0 +1,60 @@
+/* Lessons and practice. The Hebrew is large, the question is one, and the buttons sit where a thumb is. */
+@font-face { font-family: "Heebo"; src: url("../fonts/heebo.woff2") format("woff2"); font-display: swap; unicode-range: U+0590-05FF; }
+@font-face { font-family: "Noto Hebrew"; src: url("../fonts/noto.woff2") format("woff2"); font-display: swap; unicode-range: U+0590-05FF; }
+
+main.lesson, main.trainer { max-width: 42rem; }
+main.lesson > section > p { max-width: none; }
+.form { white-space: nowrap; }
+.form :lang(he) { font-size: 1.45em; line-height: 1.5; }
+
+.poles { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.3rem, 1fr)); gap: 1rem; direction: rtl; padding: .6rem 0; }
+.pole { direction: ltr; display: grid; justify-items: center; align-content: start; text-align: center; text-decoration: none; }
+.pole > * { direction: ltr; }
+.pole a { text-decoration: none; }
+.pole :lang(he) { font-size: 2.6rem; line-height: 1.7; }
+.pole + .pole { border-right: 1px solid var(--rule); }
+.poles.big { grid-template-columns: 1fr 1fr; padding: 1.5rem 0; }
+.poles.big :lang(he) { font-size: clamp(2.9rem, 14vw, 5rem); }
+.poles.one-word { grid-template-columns: 1fr; }
+.poles.one-word :lang(he) { font-size: clamp(4.5rem, 24vw, 7.5rem); line-height: 1.5; }
+.lit { color: var(--chosen); }
+
+.turn-card { min-height: 60vh; }
+.turn-card h2:focus-visible, .turn-card h1:focus-visible { outline: none; }
+textarea { width: 100%; resize: vertical; line-height: 1.4; }
+.choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .8rem; }
+.choices.three { grid-template-columns: repeat(3, 1fr); }
+.choices button, .wide-button { min-height: 3.5rem; }
+.wide-button { width: 100%; }
+.side-button { text-align: start; padding: .8rem 1rem; }
+button.plain { border: 0; padding: 0 .2rem; min-height: 2.75rem; color: var(--paper); text-decoration: underline; text-decoration-color: var(--chosen); text-underline-offset: .22em; }
+
+.line.plainly .one { padding: 0; }
+.line.plainly .one :lang(he) { font-size: 1.5rem; }
+.halves { display: grid; gap: 1.1rem; }
+.halves .line + .line { border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+.word { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; font: inherit; min-height: 2.75rem; }
+.halves .word :lang(he) { font-size: 2.1rem; }
+.word.tapped { border-bottom-color: var(--quiet); }
+.word.heard { border-bottom-color: var(--greek-ink); }
+.halves .word.chosen { border-bottom-color: var(--chosen); }
+.told { min-height: 3rem; display: grid; gap: .4rem; }
+
+.pick { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.1rem; align-items: center; position: relative; }
+.pick legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pick label, .check { display: inline-flex; gap: .5rem; align-items: center; min-height: 2.75rem; cursor: pointer; }
+input[type="radio"], input[type="checkbox"] { min-height: 0; width: 1.25rem; height: 1.25rem; accent-color: var(--chosen); margin: 0; flex: none; }
+
+.pad { display: block; width: 100%; max-width: 24rem; margin: 0 auto; background: var(--raised); border: 1px solid var(--rule); touch-action: none; cursor: crosshair; }
+.pad path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.pad .guide path { stroke: var(--quiet); stroke-width: 9; opacity: .45; }
+.pad .guide.faint path { opacity: .16; }
+.pad .guide text { font-size: 8px; fill: var(--paper); text-anchor: middle; }
+.pad .own path { stroke: var(--chosen); stroke-width: 3.5; }
+.pad .base { stroke: var(--rule); stroke-width: .6; }
+
+.week { display: grid; }
+.week li { display: grid; grid-template-columns: 7.5rem 1fr; gap: .5rem; padding: .35rem 0; border-bottom: 1px solid var(--rule); }
+.notes { display: grid; gap: 1rem; }
+.notes li { border-left: 3px solid var(--rule); padding-left: .9rem; }
+ol.claims li { display: flex; gap: .8rem; align-items: center; }

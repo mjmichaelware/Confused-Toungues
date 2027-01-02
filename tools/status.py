@@ -4,6 +4,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GATES = [("1", "The text stands", "S"), ("2", "One word, done right", "X"), ("3", "Answers", "C"), ("4", "Lessons", "T"),
          ("5", "Links", "K"), ("6", "The agent", "PA"), ("7", "The land", "V"), ("8", "The door opens", "EQR")]
+# What no test here can prove. A gate with a line here stays open until a person has done it, and then the line goes.
+PERSON = {"4": "waits for someone who knows no Hebrew to do lessons 1 to 10", "7": "waits for a three-year-old phone", "8": "waits for a stranger to try it"}
 
 
 def atoms():
@@ -37,7 +39,7 @@ def table():
     for gate, name, tracks in GATES:
         every = [n for t in tracks for n in by[t]]
         have = sum(n in ok for n in every)
-        rows.append(f"| {gate}. {name} | {have} of {len(every)} | {'proved' if have == len(every) else 'started' if have else 'not started'} |")
+        rows.append(f"| {gate}. {name} | {have} of {len(every)} | {PERSON.get(gate, 'proved') if have == len(every) else 'started' if have else 'not started'} |")
     total = sum(map(len, by.values()))
     return rows + [f"| **All** | **{sum(n in ok for ns in by.values() for n in ns)} of {total}** | |"]
 

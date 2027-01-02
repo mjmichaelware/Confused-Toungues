@@ -57,6 +57,28 @@ def _claims(sections):
     return "What people say", "<h1>What people say</h1>" + "".join(f"<h2>{safe(name)}</h2><ul>" + "".join(f"<li>{_link('claim', n, c)}</li>" for n, c in rows) + "</ul>" for name, rows in sections)
 
 
+def _piece(body, p):
+    if isinstance(p, str):
+        return safe(p)
+    return _link("verse", p[1], body["verses"][p[1]]["title"]) if p[0] == "verse" else safe(f"{p[1]} ({p[2]})")
+
+
+def _table(rows):
+    return "<table>" + "".join("<tr>" + "".join(f"<td>{safe(cell)}</td>" for cell in row) + "</tr>" for row in rows) + "</table>"
+
+
+def _lesson(body):
+    out = [f"<h1>Lesson {body['number']}. {safe(body['title'])}</h1>"]
+    for head, pieces in body["lines"]:
+        out.append(_table(pieces[0][1]) if pieces[0][0] == "table" else f"<h2>{safe(head.capitalize())}</h2><p>{''.join(_piece(body, p) for p in pieces)}</p>")
+        out += [f"<p>{safe(' '.join(w[0] for w in v['words']))}</p>{_lines(safe(f'{w[0]} {w[2]}, {w[4]}') for w in v['words'])}" for p in pieces if p[0] == "verse" and head == "READ" for v in [body["verses"][p[1]]]]
+    return body["title"], "".join(out) + _lines(_link("lesson", n, f"Lesson {n}") for n in (body["before"], body["after"]) if n)
+
+
+def _lessons(sections):
+    return "Lessons", "<h1>Lessons</h1>" + "".join(f"<h2>{safe(name)}</h2><ol>" + "".join(f'<li value="{n}">{_link("lesson", n, t)}</li>' for n, t in rows) + "</ol>" for name, rows in sections)
+
+
 def _found(got):
     rows = [_link("verse", v, title(v)) for v in (got["place"] or {"verses": []})["verses"][:12]]
     rows += [_link("claim", c["number"], c["claim"]) for c in got["claims"]]
@@ -67,13 +89,15 @@ def _found(got):
 
 def page(db, asked, get):
     """(title, HTML) for an address, or two empty texts for the first page. get holds the functions that bring each kind of record."""
-    kind = next((key for key in asked if key in ("word", "verse", "claim", "ask", "find")), "")  # the first one named is the page; a word after a verse is only lit
+    kind = next((key for key in asked if key in ("word", "verse", "claim", "ask", "find", "lesson")), "")  # the first one named is the page; a word after a verse is only lit
     if kind == "word":
         return _word(get["word"](db, asked["word"]))
     if kind == "verse":
         return _verses(get["chapter"](db, ".".join(asked["verse"].split(".")[:2])), asked["verse"])
     if kind == "claim":
         return _claims(get["claims"](db)) if asked["claim"] == "all" else _claim(get["claim"](db, asked["claim"]))
+    if kind == "lesson":
+        return _lessons(get["lessons"](db)) if asked["lesson"] == "all" else _lesson(get["lesson"](db, asked["lesson"]))
     if kind == "ask":
         return _claim(get["ask"](db, asked["ask"]))
     if kind == "find":

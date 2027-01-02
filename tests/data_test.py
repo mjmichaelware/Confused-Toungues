@@ -93,7 +93,7 @@ class Database(unittest.TestCase):
                     with store.writing(two):
                         pass
             with store.writing(two):
-                two.execute("INSERT INTO contrast VALUES ('a', '', '', '', '', '')")
+                two.execute("INSERT INTO lesson VALUES (1, '', '', '')")
 
     def test_S025_a_full_phone_is_refused_before_anything_is_written(self):
         with tempfile.TemporaryDirectory() as tmp:

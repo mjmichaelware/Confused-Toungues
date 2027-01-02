@@ -18,7 +18,7 @@ def load():
             head = line[2:]
         elif line.strip():
             f = [x.strip() for x in line.split(" | ")]
-            if len(f) != 6:
+            if len(f) != 7:
                 raise ValueError(f"contrasts.txt:{i} has {len(f)} fields")
             out.append((i, head, *f))
     return out
@@ -34,7 +34,7 @@ def pieces(ref):
 
 def problems():
     bad = []
-    for i, _, a, b, mark, _, ra, rb in load():
+    for i, _, a, b, mark, _, ra, rb, _ in load():
         for f, r in ((a, ra), (b, rb)):
             if key(f) not in pieces(r):
                 near = [strip_accents(w.text) for w in verse_info()[r][1] if set(key(f)) & set("אבגדהוזחטיכלמנסעפצקרשת") <= set(key(w.text))]
@@ -45,12 +45,12 @@ def problems():
 def render():
     out, now = [f"## {len(load())} contrast pairs", "HOW TO USE: cover the right side. Say what differs. Then look. Each line gives one pole, the other pole, the mark that parts them, and what you can now see",
                 "CHECKED BY CODE: each form stands in the verse beside it"], None
-    for k, (_, head, a, b, mark, shows, ra, rb) in enumerate(load(), 1):
+    for k, (_, head, a, b, mark, shows, ra, rb, lesson) in enumerate(load(), 1):
         if head != now:
             now = head
             out.append("### " + head)
         s = lambda f: attested().get(key(f)) or say(f)
-        out.append(f"CON-{k:03d}: {a} {s(a)}, {title(ra)}; {b} {s(b)}, {title(rb)}. MARK: {mark}. SHOWS: {shows}")
+        out.append(f"CON-{k:03d}: {a} {s(a)}, {title(ra)}; {b} {s(b)}, {title(rb)}. MARK: {mark}. SHOWS: {shows.replace(" / ", "; ")}. LESSON: {lesson}")
     return out
 
 

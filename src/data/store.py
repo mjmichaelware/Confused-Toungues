@@ -1,13 +1,15 @@
 """One way to open the database: write-ahead log, foreign keys on, rows by name, one writer."""
 
 import contextlib
+import os
 import sqlite3
 from pathlib import Path
 
 from src.data.fetch import home
 
-SCHEMA, NUMBER = Path(__file__).with_name("schema.sql"), 4
-MINE, MINE_NUMBER = Path(__file__).with_name("mine.sql"), 1
+SCHEMA, NUMBER = Path(__file__).with_name("schema.sql"), 5
+MINE, MINE_NUMBER = Path(__file__).with_name("mine.sql"), 2
+STEPS = {1: ("ALTER TABLE met ADD COLUMN gap INTEGER NOT NULL DEFAULT 0",)}  # what turns each older version of the person's own file into the next one
 
 
 WAIT = "Another program is already writing to the book. Wait for it to finish."
@@ -26,20 +28,39 @@ def book_path():
 
 
 def mine(path=None):
-    """What belongs to the person, in a file of its own. Building the book again never touches it."""
-    return connect(path or home() / "mine.db", tables=MINE, number=MINE_NUMBER)
+    """What belongs to the person, in a file of its own. Building the book again never touches it, and a newer program brings it along."""
+    path = Path(path or os.environ.get("HEBREW_BOOK_MINE") or home() / "mine.db")
+    if path.exists():
+        _bring_along(path)
+    return connect(path, tables=MINE, number=MINE_NUMBER, wait=3)  # two pages of one person may write close together
 
 
-def connect(path=None, readonly=False, tables=SCHEMA, number=NUMBER):
+def _bring_along(path):
+    """Change an older file of the person's step by step, all or nothing. It is never thrown away and made again."""
+    with contextlib.closing(sqlite3.connect(path, timeout=.2, isolation_level=None)) as db:
+        known = db.execute("SELECT count(*) FROM sqlite_master WHERE name = 'schema_meta'").fetchone()[0]
+        found = db.execute("SELECT number FROM schema_meta").fetchone()[0] if known else MINE_NUMBER
+        if found < MINE_NUMBER:
+            with writing(db):
+                for number in range(found, MINE_NUMBER):
+                    for step in STEPS[number]:
+                        db.execute(step)
+                db.execute("UPDATE schema_meta SET number = ?", (MINE_NUMBER,))
+
+
+def connect(path=None, readonly=False, tables=SCHEMA, number=NUMBER, wait=.2):
     path = Path(path or book_path())
     if readonly:
         if not path.exists():
             raise SystemExit("The book is not built yet. Run: python3 -m src.data")
         db = sqlite3.connect(f"{path.resolve().as_uri()}?mode=ro", uri=True, timeout=5, check_same_thread=False)
         db.row_factory = sqlite3.Row
+        if db.execute("SELECT number FROM schema_meta").fetchone()[0] != number:
+            db.close()
+            raise SystemExit("The book was built by an older version of this program. Run: python3 -m src.data")
         return db
     path.parent.mkdir(parents=True, exist_ok=True)
-    db = sqlite3.connect(path, timeout=.2, isolation_level=None)
+    db = sqlite3.connect(path, timeout=wait, isolation_level=None, check_same_thread=False)
     db.row_factory = sqlite3.Row
     db.execute("PRAGMA foreign_keys = ON")
     db.execute("PRAGMA journal_mode = WAL")

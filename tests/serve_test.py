@@ -2,8 +2,11 @@
 
 import http.client
 import json
+import os
+import tempfile
 import threading
 import unittest
+from pathlib import Path
 
 from src.serve import server
 
@@ -11,6 +14,8 @@ from src.serve import server
 class Served(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        cls.room = tempfile.TemporaryDirectory()
+        os.environ["HEBREW_BOOK_MINE"] = str(Path(cls.room.name) / "mine.db")  # never the person's own file
         cls.server = server.make(0)
         cls.port = cls.server.server_address[1]
         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
@@ -19,6 +24,7 @@ class Served(unittest.TestCase):
     def tearDownClass(cls):
         cls.server.shutdown()
         cls.server.server_close()
+        cls.room.cleanup()
 
     def ask(self, address, **headers):
         line = http.client.HTTPConnection("127.0.0.1", self.port, timeout=20)
@@ -37,6 +43,36 @@ class Served(unittest.TestCase):
             self.assertEqual(self.ask("/data/books.json", Host=host)[0].status, 403, host)
         self.assertEqual(self.ask("/data/books.json", Sec_Fetch_Site="cross-site")[0].status, 403)
         self.assertEqual(self.ask("/data/books.json")[0].status, 200)
+
+    def send(self, address, body, kind="application/json", **headers):
+        line = http.client.HTTPConnection("127.0.0.1", self.port, timeout=20)
+        line.request("POST", address, body if isinstance(body, (bytes, str)) else json.dumps(body), {"Content-Type": kind, **headers})
+        came = line.getresponse()
+        text = came.read()
+        line.close()
+        return came.status, json.loads(text) if text[:1] in b"{[" else text
+
+    def test_P03_only_the_books_own_page_can_change_anything(self):
+        good = {"verse": "Gen.1.1", "text": "mine"}
+        self.assertEqual(self.send("/mine/note", good)[0], 200)
+        own = f"http://127.0.0.1:{self.port}"
+        self.assertEqual(self.send("/mine/note", good, Origin=own)[0], 200)
+        for status, asked in ((403, {"Origin": "http://evil.example"}), (403, {"Origin": "null"}), (403, {"Host": "evil.example"}), (403, {"Sec-Fetch-Site": "cross-site"}), (403, {"kind": "text/plain"}), (403, {"kind": "application/x-www-form-urlencoded"})):
+            self.assertEqual(self.send("/mine/note", good, **asked)[0], status, asked)
+        self.assertEqual(self.send("/mine/note", "x" * (server.HEAVIEST + 1))[0], 403)
+        for body in ("", "[1]", "not json", '"text"'):
+            self.assertEqual(self.send("/mine/note", body)[0], 400, body)
+        for address in ("/data/books.json", "/", "/mine/", "/mine/nothing"):
+            self.assertEqual(self.send(address, good)[0], 404, address)
+        self.assertEqual(len(json.loads(self.ask("/mine/notes")[1])["notes"]), 2)
+        self.assertEqual(self.ask("/mine/note")[0].status, 404)  # an address that changes something does not answer to GET
+
+    def test_every_change_survives_nonsense(self):
+        from src.serve.person import CHANGE
+        for name in CHANGE:
+            for body in ({}, {"number": "x", "verse": "Nowhere.1.1", "key": "x", "name": "x", "day": "x", "chapter": 7}, {"number": -1, "verse": None, "text": None}):
+                status, said = self.send("/mine/" + name, body)
+                self.assertIn(status, (200, 400, 404), (name, body, said))
 
     def test_records(self):
         books = json.loads(self.ask("/data/books.json")[1])

@@ -309,7 +309,7 @@ DONE WHEN: you can read the five words with the English covered
 #### LES-03 Letters that look alike
 NEEDS: LES-02
 PAIRS: ב bet has a foot that sticks out at the lower right, כ kaf is round. ד dalet has a sharp corner, ר resh is a smooth bend. ה he has a gap in its left leg, ח chet is closed. ו vav is a straight stroke, ז zayin has a hat on both sides. ו vav reaches the line, י yod hangs in the air. ג gimel has a split foot, נ nun does not
-WHY IT MATTERS: אֶחָד echad is one, אַחֵר acher is other. The last letter is dalet or resh. In Deuteronomy 6:4 the scribes write that dalet extra large so that nobody can say the LORD is other
+CONTRAST: אֶחָד echad is one, אַחֵר acher is other. The last letter is dalet or resh. In Deuteronomy 6:4 the scribes write that dalet extra large so that nobody can say the LORD is other
 DONE WHEN: you can sort ten mixed ד and ר without a slip
 #### LES-04 The rest of the alphabet
 NEEDS: LES-03
@@ -386,6 +386,7 @@ NEEDS: LES-09
 READ: Genesis 1:1 בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ / bereshit bara elohim et hashamayim veet haarets / In the beginning God created the heaven and the earth.
 WORD BY WORD: in-beginning, created, God, marker, the-sky, and-marker, the-land
 NOTICE: the verb comes before the one who does it. The word את is never translated; it only points at what the verb lands on
+CONTRAST: אֵת et stands before the sky and וְאֵת veet before the land. The one letter in front, ו, is and
 NOTICE: the first word has no "the". It can be "in the beginning God created" or "when God began to create"
 DONE WHEN: you can read the verse aloud three times without the English letters
 #### LES-11 Reading without the vowels
@@ -449,6 +450,7 @@ DONE WHEN: you can tell the good man from the man is good
 #### LES-20 More than, most
 NEEDS: LES-19
 RULE: there is no -er or -est. More than is from: טוֹב tov ... מִן min. Most is done with the, or by saying a word twice: holy of holies, song of songs, breath of breaths
+CONTRAST: קָטָן qatan is small. הַקָּטָן haqqatan, with the, is the smallest of them: in 1 Samuel 17:14 it is David among his brothers
 THREE TIMES: Isaiah 6:3 וְקָרָא זֶה אֶל זֶה וְאָמַר קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ / veqara zeh el zeh veamar qadosh qadosh qadosh YHWH tsevaot melo khal haarets kevodo / And one cried unto another, and said, Holy, holy, holy, is the LORD of hosts: the whole earth is full of his glory. says holy three times, which is as strong as Hebrew gets
 DONE WHEN: you can explain the title Song of Songs
 
@@ -547,6 +549,7 @@ DONE WHEN: you can say what walking about has that walking does not
 #### LES-36 The seven on one page
 NEEDS: LES-35
 TABLE: qal does; niphal is done to; piel does hard, often, or makes a state; pual is the piel done to; hiphil makes another do; hophal is the hiphil done to; hithpael does to oneself or about
+CONTRAST: one root in three of them: וַיִּגְדַּל vayyigdal and he grew up, גִּדַּל giddal he brought up, הִגְדִּיל higdil he made great
 COUNTS: qal 50,179, hiphil 9,409, piel 6,484, niphal 4,144, hithpael 914, pual 459, hophal 407
 DONE WHEN: you can name the stem of נִשְׁבַּר nishbar, שִׁבֵּר shibber, הִמְלִיךְ himlikh and הִתְהַלֵּךְ hithallekh
 
@@ -581,6 +584,7 @@ NEEDS: LES-39
 | דָבַר davar (speak) | 1,142 | וַיְדַבֵּר vaydabber |
 | יָשַׁב yashav (sit) | 1,082 | וַיֵּשֶׁב vayyeshev |
 | יָצָא yatsa (go out) | 1,068 | וַיֵּצֵא vayyetse |
+CONTRAST: וַיָּבֹא vayyavo and he came, וַיָּבֵא vayyave and he brought. One vowel turns the simple verb into the one that makes it happen
 DO THIS: learn their story forms first. They open a great share of all verses
 DONE WHEN: you can read Genesis 1:3 to 1:5 and name every verb
 
@@ -639,17 +643,20 @@ NEEDS: LES-47
 RULE: pairs can come back in the same order, A B A B, or turned around, A B B A
 MEASURED: where two words each appear twice in a verse, they come back in the same order more often than turned: 5,034 against 3,105. For three words the same order is found 505 times, and shuffled text gives 236. Turned order is found 149 times, and shuffled text gives 250
 SO: inside a verse, Hebrew repeats in step far more than chance would. Three-deep mirrors are rarer than chance, so each one you find was worth someone's trouble
+CONTRAST: Isaiah 1:3 ends in step: Israel does not know, my people does not understand. Psalm 19:2 turns: the sky tells his glory, and his work is told by the dome
 READ: Genesis 9:6 שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת הָאָדָם / shofekh dam haadam baadam damo yishafekh ki betselem elohim asah et haadam / Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man. Shed, blood, human, human, blood, shed
 DONE WHEN: you can read Genesis 9:6 aloud and hear the turn
 #### LES-49 Sound that carries sense
 NEEDS: LES-47
-RULE: Hebrew writers pun in serious places. עֲרוּמִּים arummim naked and עָרוּם arum shrewd sit one verse apart in Genesis 2:25 and 3:1
+RULE: Hebrew writers pun in serious places, and the ear is meant to catch it
+CONTRAST: עֲרוּמִּים arummim naked and עָרוּם arum shrewd sit one verse apart in Genesis 2:25 and 3:1
 READ: Isaiah 5:7 כִּי כֶרֶם יְהוָה צְבָאוֹת בֵּית יִשְׂרָאֵל וְאִישׁ יְהוּדָה נְטַע שַׁעֲשׁוּעָיו וַיְקַו לְמִשְׁפָּט וְהִנֵּה מִשְׂפָּח לִצְדָקָה וְהִנֵּה צְעָקָה / ki kherem YHWH tsevaot bet yisrael veish yehudah neta shaashuav vayqav lemishpat vehinneh mispach litsdaqah vehinneh tseaqah / For the vineyard of the LORD of hosts is the house of Israel, and the men of Judah his pleasant plant: and he looked for judgment, but behold oppression; for righteousness, but behold a cry. He hoped for מִשְׁפָּט mishpat and got מִשְׂפָּח mispach; for צְדָקָה tsedaqah and got צְעָקָה tseaqah. Justice, bloodshed; right, a scream. One letter each time
 LOST: no translation can keep this. It is the best single answer to what is lost in English
 DONE WHEN: you can say the four words of Isaiah 5:7 from memory
 #### LES-50 The limping line
 NEEDS: LES-47
 RULE: a lament, קִינָה qinah, often has a long half and a short one, three beats and two. The line comes up short, like a person who cannot finish
+CONTRAST: in a proverb the two halves balance, like a scale. In a lament the second half is light, and the scale stays tipped
 READ: Lamentations 1:1 אֵיכָה יָשְׁבָה בָדָד הָעִיר רַבָּתִי עָם הָיְתָה כְּאַלְמָנָה רַּבָּתִי בַגּוֹיִם שָׂרָתִי בַּמְּדִינוֹת הָיְתָה לָמַס / ekhah yashvah vadad hair rabbati am haytah kealmanah rabbati vaggoyim sarati bammedinot haytah lamas / How doth the city sit solitary, that was full of people how is she become as a widow she that was great among the nations, and princess among the provinces, how is she become tributary
 DONE WHEN: you can hear the missing beat
 
@@ -678,11 +685,13 @@ FIRST: Genesis 22, Ruth, Jonah, 1 Samuel 3, Genesis 37 to 45. Mostly story forms
 NEXT: Deuteronomy 5 and 6, 1 Kings 17 to 19, Ecclesiastes 1 to 3, Psalms 23, 24, 121, 136
 THEN: Isaiah 6 and 40 to 55, Jeremiah 29 to 31, Ezekiel 1 and 37
 LAST: Hosea, Job. They are the hardest Hebrew in the Bible
+CONTRAST: easy words and an easy story are two things. Genesis 22 has simple Hebrew and is hard to read
 HOW FAR YOU ARE: the 300 commonest words outside of names cover 68.7% of the naming, doing and describing words; 500 cover 77.0%; 1,000 cover 87.0%. But with 1,000 words only 45.7% of verses have no new word at all, so expect to meet strangers for years
 DONE WHEN: you have read one chapter a day for a month
 #### LES-55 A word about Aramaic
 NEEDS: LES-54
 RULE: Daniel 2:4 to 7:28, Ezra 4:8 to 6:18 and 7:12 to 26, and Jeremiah 10:11 are in Aramaic, a sister language. The is at the end of the word, מַלְכָּא malka the king
+CONTRAST: Hebrew הַמֶּלֶךְ hammelekh and Aramaic מַלְכָּא malka both say the king. One puts the at the front, the other at the end
 NOT TAUGHT HERE: this book marks it and glosses it, and leaves it there
 DONE WHEN: you can tell that you have crossed over
 
@@ -691,132 +700,132 @@ HOW TO USE: cover the right side. Say what differs. Then look. Each line gives o
 CHECKED BY CODE: each form stands in the verse beside it
 
 ### Letters, lessons 1 to 5
-CON-001: אַחַת achat, Genesis 2:21; אַחֶרֶת acheret, Genesis 26:21. MARK: the last letters: tav alone, or resh and tav. SHOWS: one, and another
-CON-002: דָּבָר davar, Genesis 18:14; עֵדֶר eder, Genesis 32:17. MARK: dalet has a corner, resh is round. SHOWS: a word, a flock
-CON-003: הַבַּיִת habbayit, Genesis 19:4; חַטָּאת chattat, Genesis 4:7. MARK: he is open at the top left, chet is shut. SHOWS: the house, a sin
-CON-004: בֵּן ben, Genesis 4:25; כֵן khen, Genesis 1:7. MARK: bet has a tail, kaf is smooth. SHOWS: a son, so
-CON-005: נָתַן natan, Genesis 24:53; גָדַל gadal, Genesis 38:14. MARK: nun is straight at the foot, gimel has a heel. SHOWS: he gave, he grew up
-CON-006: יוֹם yom, Genesis 1:5; יָם yam, Job 38:8. MARK: a vav in the middle, or none. SHOWS: day, sea
-CON-007: עַם am, Genesis 11:6; עִם im, Genesis 18:23. MARK: one vowel. SHOWS: a people, with
-CON-008: שָׁם sham, Genesis 2:8; שֵׁם shem, Genesis 11:4. MARK: one vowel. SHOWS: there, a name
-CON-009: אִם im, Genesis 18:26; אֵם em, Genesis 3:20. MARK: one vowel. SHOWS: if, a mother
-CON-010: שָׂם sam, Psalms 78:43; שָׁם sham, Genesis 2:8. MARK: the dot moves from left to right. SHOWS: he put, there
+CON-001: אַחַת achat, Genesis 2:21; אַחֶרֶת acheret, Genesis 26:21. MARK: the last letters: tav alone, or resh and tav. SHOWS: one; and another. LESSON: 4
+CON-002: דָּבָר davar, Genesis 18:14; עֵדֶר eder, Genesis 32:17. MARK: dalet has a corner, resh is round. SHOWS: a word; a flock. LESSON: 3
+CON-003: הַבַּיִת habbayit, Genesis 19:4; חַטָּאת chattat, Genesis 4:7. MARK: he is open at the top left, chet is shut. SHOWS: the house; a sin. LESSON: 3
+CON-004: בֵּן ben, Genesis 4:25; כֵן khen, Genesis 1:7. MARK: bet has a tail, kaf is smooth. SHOWS: a son; so. LESSON: 3
+CON-005: נָתַן natan, Genesis 24:53; גָדַל gadal, Genesis 38:14. MARK: nun is straight at the foot, gimel has a heel. SHOWS: he gave; he grew up. LESSON: 3
+CON-006: יוֹם yom, Genesis 1:5; יָם yam, Job 38:8. MARK: a vav in the middle, or none. SHOWS: day; sea. LESSON: 6
+CON-007: עַם am, Genesis 11:6; עִם im, Genesis 18:23. MARK: one vowel. SHOWS: a people; with. LESSON: 4
+CON-008: שָׁם sham, Genesis 2:8; שֵׁם shem, Genesis 11:4. MARK: one vowel. SHOWS: there; a name. LESSON: 2
+CON-009: אִם im, Genesis 18:26; אֵם em, Genesis 3:20. MARK: one vowel. SHOWS: if; a mother. LESSON: 4
+CON-010: שָׂם sam, Psalms 78:43; שָׁם sham, Genesis 2:8. MARK: the dot moves from left to right. SHOWS: he put; there. LESSON: 4
 
 ### Vowels and the little dots, lessons 6 to 11
-CON-011: אָדָם adam, Genesis 2:5; אֱדוֹם edom, Genesis 36:1. MARK: the vowels, and a vav that only carries one. SHOWS: a human, the land of Edom
-CON-012: מֶלֶךְ melekh, Genesis 14:1; מָלַךְ malakh, 1 Kings 15:2. MARK: short e twice, or a twice. SHOWS: a king, he reigned
-CON-013: דָּבָר davar, Genesis 18:14; דֶּבֶר dever, Exodus 9:3. MARK: a twice, or e twice. SHOWS: a thing said, a plague
-CON-014: קֹדֶשׁ qodesh, Exodus 3:5; קָדֵשׁ qadesh, Deuteronomy 23:18. MARK: o then e, or a then e. SHOWS: holiness; a man set apart for a shrine, in what way is argued
-CON-015: חֹשֶׁךְ choshekh, Genesis 1:2; חָשַׂךְ chasakh, Genesis 39:9. MARK: the dot on the third letter and the vowels. SHOWS: darkness, he held back
-CON-016: עֵד ed, Exodus 20:16; עַד ad, Genesis 8:5. MARK: one vowel. SHOWS: a witness, until
-CON-017: חֵמָה chemah, Isaiah 27:4; חַמָּה chammah, Isaiah 30:26. MARK: a long e, or a short a and a doubled m. SHOWS: fury, sun
-CON-018: שִׁבְעָה shivah, Genesis 7:2; שְׁבֻעָה shevuah, Numbers 30:3. MARK: where the vowels sit. SHOWS: seven, an oath
-CON-019: אֲנִי ani, Genesis 6:17; אֳנִי oni, 1 Kings 10:11. MARK: one quick vowel. SHOWS: I, a fleet
-CON-020: חַיִּים chayyim, Genesis 2:7; מַיִם mayim, Genesis 1:6. MARK: the first letter. SHOWS: life, water
+CON-011: אָדָם adam, Genesis 2:5; אֱדוֹם edom, Genesis 36:1. MARK: the vowels, and a vav that only carries one. SHOWS: a human; the land of Edom. LESSON: 6
+CON-012: מֶלֶךְ melekh, Genesis 14:1; מָלַךְ malakh, 1 Kings 15:2. MARK: short e twice, or a twice. SHOWS: a king; he reigned. LESSON: 6
+CON-013: דָּבָר davar, Genesis 18:14; דֶּבֶר dever, Exodus 9:3. MARK: a twice, or e twice. SHOWS: a thing said; a plague. LESSON: 6
+CON-014: קֹדֶשׁ qodesh, Exodus 3:5; קָדֵשׁ qadesh, Deuteronomy 23:18. MARK: o then e, or a then e. SHOWS: holiness; a man set apart for a shrine, in what way is argued. LESSON: 6
+CON-015: חֹשֶׁךְ choshekh, Genesis 1:2; חָשַׂךְ chasakh, Genesis 39:9. MARK: the dot on the third letter and the vowels. SHOWS: darkness; he held back. LESSON: 6
+CON-016: עֵד ed, Exodus 20:16; עַד ad, Genesis 8:5. MARK: one vowel. SHOWS: a witness; until. LESSON: 6
+CON-017: חֵמָה chemah, Isaiah 27:4; חַמָּה chammah, Isaiah 30:26. MARK: a long e, or a short a and a doubled m. SHOWS: fury; sun. LESSON: 8
+CON-018: שִׁבְעָה shivah, Genesis 7:2; שְׁבֻעָה shevuah, Numbers 30:3. MARK: where the vowels sit. SHOWS: seven; an oath. LESSON: 7
+CON-019: אֲנִי ani, Genesis 6:17; אֳנִי oni, 1 Kings 10:11. MARK: one quick vowel. SHOWS: I; a fleet. LESSON: 7
+CON-020: חַיִּים chayyim, Genesis 2:7; מַיִם mayim, Genesis 1:6. MARK: the first letter. SHOWS: life; water. LESSON: 6
 
 ### On the front of a word, lessons 12 to 15
-CON-021: בְּבַיִת bevayit, Amos 6:9; בַּבַּיִת babbayit, 1 Samuel 28:24. MARK: a quick vowel under bet, or a full one and a dot in the next letter. SHOWS: in a house, in the house
-CON-022: לְמֶלֶךְ lemelekh, Psalms 72:1; לַמֶּלֶךְ lammelekh, 1 Kings 1:16. MARK: a quick vowel under lamed, or a full one and a dot in the next letter. SHOWS: to a king, to the king
-CON-023: לְאִישׁ leish, Genesis 29:19; לָאִישׁ laish, Genesis 43:6. MARK: alef takes no dot, so the vowel before it grows long instead. SHOWS: to a man, to the man
-CON-024: הָאָרֶץ haarets, Genesis 1:1; אָרֶץ arets, Genesis 2:4. MARK: he on the front. SHOWS: the land, land
-CON-025: אֵת et, Genesis 1:1; אִתּוֹ itto, Genesis 17:22. MARK: the same two letters, two different words. SHOWS: marks what receives the act, with him
-CON-026: מִן min, Genesis 2:7; מִמֶּנּוּ mimmennu, Genesis 2:17. MARK: alone, or joined to him. SHOWS: from, from him
-CON-027: אֶל el, Genesis 2:19; אֵל el, Genesis 14:18. MARK: short e, or long. SHOWS: to, God
-CON-028: אֶל el, Genesis 2:19; עַל al, Genesis 1:2. MARK: the first letter and the vowel. SHOWS: toward, upon
+CON-021: בְּבַיִת bevayit, Amos 6:9; בַּבַּיִת babbayit, 1 Samuel 28:24. MARK: a quick vowel under bet, or a full one and a dot in the next letter. SHOWS: in a house; in the house. LESSON: 13
+CON-022: לְמֶלֶךְ lemelekh, Psalms 72:1; לַמֶּלֶךְ lammelekh, 1 Kings 1:16. MARK: a quick vowel under lamed, or a full one and a dot in the next letter. SHOWS: to a king; to the king. LESSON: 13
+CON-023: לְאִישׁ leish, Genesis 29:19; לָאִישׁ laish, Genesis 43:6. MARK: alef takes no dot, so the vowel before it grows long instead. SHOWS: to a man; to the man. LESSON: 13
+CON-024: הָאָרֶץ haarets, Genesis 1:1; אָרֶץ arets, Genesis 2:4. MARK: he on the front. SHOWS: the land; land. LESSON: 12
+CON-025: אֵת et, Genesis 1:1; אִתּוֹ itto, Genesis 17:22. MARK: the same two letters, two different words. SHOWS: marks what receives the act; with him. LESSON: 15
+CON-026: מִן min, Genesis 2:7; מִמֶּנּוּ mimmennu, Genesis 2:17. MARK: alone, or joined to him. SHOWS: from; from him. LESSON: 13
+CON-027: אֶל el, Genesis 2:19; אֵל el, Genesis 14:18. MARK: short e, or long. SHOWS: to; God. LESSON: 13
+CON-028: אֶל el, Genesis 2:19; עַל al, Genesis 1:2. MARK: the first letter and the vowel. SHOWS: toward; upon. LESSON: 13
 
 ### Nouns, lessons 16 to 20
-CON-029: אִישׁ ish, Genesis 2:24; אִשָּׁה ishah, Genesis 2:22. MARK: the ending, and the yod that drops. SHOWS: a man, a woman
-CON-030: נָבִיא navi, Genesis 20:7; הַנְּבִיאָה hanneviah, Exodus 15:20. MARK: the ending a with he. SHOWS: a prophet, the woman prophet
-CON-031: יָד yad, Exodus 13:9; יָדַיִם yadayim, Genesis 34:21. MARK: the ending ayim. SHOWS: a hand, a pair of hands
-CON-032: דְּבַר devar, Zechariah 8:1; דָּבָר davar, Genesis 18:14. MARK: the first vowel shrinks when another noun follows. SHOWS: the word of, a word
-CON-033: בֵּית bet, Genesis 12:15; בַּיִת bayit, Exodus 12:30. MARK: two syllables shrink to one. SHOWS: the house of, a house
-CON-034: בְּנֵי bene, 1 Chronicles 1:28; בָּנִים banim, Psalms 127:3. MARK: the end is cut when another noun follows. SHOWS: the sons of, sons
-CON-035: הַטּוֹב hattov, Deuteronomy 3:25; טוֹב tov, Genesis 1:4. MARK: he on the front as on its noun. SHOWS: the good one, is good
-CON-036: אֲדֹנִי adoni, Genesis 24:39; אֲדֹנָי adonay, Genesis 18:27. MARK: the last vowel. SHOWS: my lord, said of a man; the Lord, said to God
+CON-029: אִישׁ ish, Genesis 2:24; אִשָּׁה ishah, Genesis 2:22. MARK: the ending, and the yod that drops. SHOWS: a man; a woman. LESSON: 16
+CON-030: נָבִיא navi, Genesis 20:7; הַנְּבִיאָה hanneviah, Exodus 15:20. MARK: the ending a with he. SHOWS: a prophet; the woman prophet. LESSON: 16
+CON-031: יָד yad, Exodus 13:9; יָדַיִם yadayim, Genesis 34:21. MARK: the ending ayim. SHOWS: a hand; a pair of hands. LESSON: 17
+CON-032: דְּבַר devar, Zechariah 8:1; דָּבָר davar, Genesis 18:14. MARK: the first vowel shrinks when another noun follows. SHOWS: the word of; a word. LESSON: 18
+CON-033: בֵּית bet, Genesis 12:15; בַּיִת bayit, Exodus 12:30. MARK: two syllables shrink to one. SHOWS: the house of; a house. LESSON: 18
+CON-034: בְּנֵי bene, 1 Chronicles 1:28; בָּנִים banim, Psalms 127:3. MARK: the end is cut when another noun follows. SHOWS: the sons of; sons. LESSON: 18
+CON-035: הַטּוֹב hattov, Deuteronomy 3:25; טוֹב tov, Genesis 1:4. MARK: he on the front as on its noun. SHOWS: the good one; is good. LESSON: 19
 
 ### Who, lessons 21 to 23
-CON-037: אַתָּה attah, Psalms 118:28; עַתָּה attah, Genesis 19:9. MARK: the first letter. SHOWS: you, now
-CON-038: הוּא hu, Genesis 2:11; הִיא hi, Job 32:8. MARK: vav or yod in the middle; the Torah nearly always writes both with vav. SHOWS: he, she
-CON-039: זֶה zeh, Genesis 5:1; זֹאת zot, Genesis 2:23. MARK: the whole word. SHOWS: this, of a he-word; this, of a she-word
-CON-040: בָּנוּ banu, Numbers 12:2; בָנוּ vanu, Joshua 22:11. MARK: only the verse decides. SHOWS: against us; they built
-CON-041: דְּבָרִי devari, Jeremiah 1:12; דְּבָרַי devaray, Proverbs 4:4. MARK: the last vowel. SHOWS: my word, my words
-CON-042: בְּנוֹ beno, Genesis 11:31; בָּנָיו banav, Genesis 9:1. MARK: the ending v with a yod that is not heard. SHOWS: his son, his sons
+CON-036: אֲדֹנִי adoni, Genesis 24:39; אֲדֹנָי adonay, Genesis 18:27. MARK: the last vowel. SHOWS: my lord, said of a man; the Lord, said to God. LESSON: 22
+CON-037: אַתָּה attah, Psalms 118:28; עַתָּה attah, Genesis 19:9. MARK: the first letter. SHOWS: you; now. LESSON: 21
+CON-038: הוּא hu, Genesis 2:11; הִיא hi, Job 32:8. MARK: vav or yod in the middle; the Torah nearly always writes both with vav. SHOWS: he; she. LESSON: 21
+CON-039: זֶה zeh, Genesis 5:1; זֹאת zot, Genesis 2:23. MARK: the whole word. SHOWS: this, of a he-word; this, of a she-word. LESSON: 23
+CON-040: בָּנוּ banu, Numbers 12:2; בָנוּ vanu, Joshua 22:11. MARK: only the verse decides. SHOWS: against us; they built. LESSON: 22
+CON-041: דְּבָרִי devari, Jeremiah 1:12; דְּבָרַי devaray, Proverbs 4:4. MARK: the last vowel. SHOWS: my word; my words. LESSON: 22
+CON-042: בְּנוֹ beno, Genesis 11:31; בָּנָיו banav, Genesis 9:1. MARK: the ending v with a yod that is not heard. SHOWS: his son; his sons. LESSON: 22
 
 ### Verbs: done, not done, and then, lessons 24 to 31
-CON-043: אָמַר amar, Psalms 105:31; אֹמֵר omer, 1 Kings 18:11. MARK: a and a, or o and e. SHOWS: he said, one who says
-CON-044: יֹאמַר yomar, Genesis 31:8; וַיֹּאמֶר vayyomer, Genesis 1:3. MARK: and with a dot after it turns will into did. SHOWS: he will say, and he said
-CON-045: וְהָיָה vehayah, Genesis 4:14; וַיְהִי vayhi, Genesis 1:3. MARK: the first looks ahead, the second looks back. SHOWS: and it shall be, and it was
-CON-046: יְהִי yehi, Genesis 1:3; יִהְיֶה yihyeh, Genesis 1:29. MARK: cut short, or full. SHOWS: let there be, there will be
-CON-047: נָתַתִּי natatti, Genesis 1:29; נָתַתָּ natatta, Psalms 61:6. MARK: the last vowel. SHOWS: I gave, you gave
-CON-048: שָׁמַר shamar, Genesis 37:11; שְׁמֹר shemor, Proverbs 7:1. MARK: a and a, or quick and o. SHOWS: he kept, keep!
-CON-049: לֵךְ lekh, Proverbs 6:6; הָלַךְ halakh, Genesis 32:2. MARK: the first letter drops when it is an order. SHOWS: go!, he went
-CON-050: שֹׁמֵר shomer, Genesis 4:9; שָׁמוּר shamur, 1 Samuel 9:24. MARK: who does it, or what it is done to. SHOWS: one who keeps, something kept
-CON-051: לֶאֱכֹל leekhol, Genesis 24:33; אָכֹל akhol, Genesis 2:16. MARK: with to, or bare. SHOWS: to eat, eating: doubles the verb
+CON-043: אָמַר amar, Psalms 105:31; אֹמֵר omer, 1 Kings 18:11. MARK: a and a, or o and e. SHOWS: he said; one who says. LESSON: 29
+CON-044: יֹאמַר yomar, Genesis 31:8; וַיֹּאמֶר vayyomer, Genesis 1:3. MARK: and with a dot after it turns will into did. SHOWS: he will say; and he said. LESSON: 27
+CON-045: וְהָיָה vehayah, Genesis 4:14; וַיְהִי vayhi, Genesis 1:3. MARK: the first looks ahead, the second looks back. SHOWS: and it shall be; and it was. LESSON: 28
+CON-046: יְהִי yehi, Genesis 1:3; יִהְיֶה yihyeh, Genesis 1:29. MARK: cut short, or full. SHOWS: let there be; there will be. LESSON: 30
+CON-047: נָתַתִּי natatti, Genesis 1:29; נָתַתָּ natatta, Psalms 61:6. MARK: the last vowel. SHOWS: I gave; you gave. LESSON: 25
+CON-048: שָׁמַר shamar, Genesis 37:11; שְׁמֹר shemor, Proverbs 7:1. MARK: a and a, or quick and o. SHOWS: he kept; keep!. LESSON: 30
+CON-049: לֵךְ lekh, Proverbs 6:6; הָלַךְ halakh, Genesis 32:2. MARK: the first letter drops when it is an order. SHOWS: go!; he went. LESSON: 30
+CON-050: שֹׁמֵר shomer, Genesis 4:9; שָׁמוּר shamur, 1 Samuel 9:24. MARK: who does it, or what it is done to. SHOWS: one who keeps; something kept. LESSON: 29
+CON-051: לֶאֱכֹל leekhol, Genesis 24:33; אָכֹל akhol, Genesis 2:16. MARK: with to, or bare. SHOWS: to eat; eating: doubles the verb. LESSON: 31
 
 ### Stems, lessons 32 to 36
-CON-052: שָׁבַר shavar, Isaiah 14:5; שִׁבֵּר shibber, Exodus 9:25. MARK: a dot in the middle letter and other vowels. SHOWS: he broke, he smashed
-CON-053: רָאָה raah, Proverbs 22:3; נִרְאָה nirah, Genesis 48:3. MARK: nun on the front. SHOWS: he saw, he was seen
-CON-054: בָּא ba, Genesis 6:13; הֵבִיא hevi, Genesis 4:4. MARK: he on the front and i inside. SHOWS: he came, he brought
-CON-055: יָלַד yalad, Genesis 4:18; הוֹלִיד holid, Genesis 11:27. MARK: ho on the front and i inside. SHOWS: he fathered, he caused to be born; both are used of fathers
-CON-056: הִגִּיד higgid, Genesis 3:11; נֶגֶד neged, Genesis 31:32. MARK: the same root, as far as anyone can tell. SHOWS: he told, before someone's face
-CON-057: קָדוֹשׁ qadosh, Exodus 19:6; יִתְקַדְּשׁוּ yitqaddeshu, 2 Chronicles 31:18. MARK: a state, or an act toward oneself. SHOWS: holy, they made themselves holy
-CON-058: וַיְכַל vaykhal, Genesis 2:2; וַיְכֻלּוּ vaykhullu, Genesis 2:1. MARK: the vowel u turns doing into being done. SHOWS: he finished, they were finished
-CON-059: כָּתַב katav, Joshua 8:32; כָּתוּב katuv, Nehemiah 8:14. MARK: he did it, or it stands done. SHOWS: he wrote, written
+CON-052: שָׁבַר shavar, Isaiah 14:5; שִׁבֵּר shibber, Exodus 9:25. MARK: a dot in the middle letter and other vowels. SHOWS: he broke; he smashed. LESSON: 33
+CON-053: רָאָה raah, Proverbs 22:3; נִרְאָה nirah, Genesis 48:3. MARK: nun on the front. SHOWS: he saw; he was seen. LESSON: 32
+CON-054: בָּא ba, Genesis 6:13; הֵבִיא hevi, Genesis 4:4. MARK: he on the front and i inside. SHOWS: he came; he brought. LESSON: 34
+CON-055: יָלַד yalad, Genesis 4:18; הוֹלִיד holid, Genesis 11:27. MARK: ho on the front and i inside. SHOWS: he fathered; he caused to be born; both are used of fathers. LESSON: 34
+CON-056: הִגִּיד higgid, Genesis 3:11; נֶגֶד neged, Genesis 31:32. MARK: the same root, as far as anyone can tell. SHOWS: he told; before someone's face. LESSON: 34
+CON-057: קָדוֹשׁ qadosh, Exodus 19:6; יִתְקַדְּשׁוּ yitqaddeshu, 2 Chronicles 31:18. MARK: a state, or an act toward oneself. SHOWS: holy; they made themselves holy. LESSON: 35
+CON-058: וַיְכַל vaykhal, Genesis 2:2; וַיְכֻלּוּ vaykhullu, Genesis 2:1. MARK: the vowel u turns doing into being done. SHOWS: he finished; they were finished. LESSON: 33
+CON-059: כָּתַב katav, Joshua 8:32; כָּתוּב katuv, Nehemiah 8:14. MARK: he did it, or it stands done. SHOWS: he wrote; written. LESSON: 32
 
 ### Weak letters, lessons 37 to 40
-CON-060: וַיַּרְא vayyar, Genesis 1:4; וַיִּירָא vayyira, Genesis 28:17. MARK: a yod more. SHOWS: he saw, he was afraid
-CON-061: וַיֵּשֶׁב vayyeshev, Genesis 4:16; וַיָּשָׁב vayyashav, Genesis 33:16. MARK: the vowels. SHOWS: he sat down and stayed, he went back
-CON-062: וַיִּקְרָא vayyiqra, Genesis 1:5; וַיִּקֶר vayyiqer, Ruth 2:3. MARK: the ending. SHOWS: he called, it happened
-CON-063: וַיָּקָם vayyaqam, Genesis 4:8; וַיִּקַּח vayyiqqach, Genesis 2:15. MARK: the last letters. SHOWS: he rose, he took
-CON-064: וַיָּמָת vayyamat, Job 42:17; וַיְמִתֵהוּ vaymitehu, Genesis 38:7. MARK: the ending hu, him. SHOWS: he died, he put him to death
-CON-065: שָׁב shav, Genesis 18:33; יָשַׁב yashav, Genesis 19:29. MARK: the yod. SHOWS: he went back, he lived there
-CON-066: נָשָׂא nasa, Genesis 13:6; נָסַע nasa, Genesis 33:17. MARK: the last two letters. SHOWS: he lifted, he set out
-CON-067: יָדַע yada, Genesis 4:1; יֵרַע yera, 2 Samuel 20:6. MARK: dalet or resh, and the first vowel. SHOWS: he knew, he will do harm
+CON-060: וַיַּרְא vayyar, Genesis 1:4; וַיִּירָא vayyira, Genesis 28:17. MARK: a yod more. SHOWS: he saw; he was afraid. LESSON: 39
+CON-061: וַיֵּשֶׁב vayyeshev, Genesis 4:16; וַיָּשָׁב vayyashav, Genesis 33:16. MARK: the vowels. SHOWS: he sat down and stayed; he went back. LESSON: 38
+CON-062: וַיִּקְרָא vayyiqra, Genesis 1:5; וַיִּקֶר vayyiqer, Ruth 2:3. MARK: the ending. SHOWS: he called; it happened. LESSON: 39
+CON-063: וַיָּקָם vayyaqam, Genesis 4:8; וַיִּקַּח vayyiqqach, Genesis 2:15. MARK: the last letters. SHOWS: he rose; he took. LESSON: 38
+CON-064: וַיָּמָת vayyamat, Job 42:17; וַיְמִתֵהוּ vaymitehu, Genesis 38:7. MARK: the ending hu, him. SHOWS: he died; he put him to death. LESSON: 38
+CON-065: שָׁב shav, Genesis 18:33; יָשַׁב yashav, Genesis 19:29. MARK: the yod. SHOWS: he went back; he lived there. LESSON: 38
+CON-066: נָשָׂא nasa, Genesis 13:6; נָסַע nasa, Genesis 33:17. MARK: the last two letters. SHOWS: he lifted; he set out. LESSON: 37
+CON-067: יָדַע yada, Genesis 4:1; יֵרַע yera, 2 Samuel 20:6. MARK: dalet or resh, and the first vowel. SHOWS: he knew; he will do harm. LESSON: 37
 
 ### Same letters, lessons 11 and 49
-CON-068: עֲרוּמִּים arummim, Genesis 2:25; עָרוּם arum, Genesis 3:1. MARK: the ending; the sound is made to echo. SHOWS: naked, of the two; shrewd, of the snake
-CON-069: לְמִשְׁפָּט lemishpat, Isaiah 5:7; מִשְׂפָּח mispach, Isaiah 5:7. MARK: one letter. SHOWS: for justice, bloodshed
-CON-070: לִצְדָקָה litsdaqah, Isaiah 5:7; צְעָקָה tseaqah, Isaiah 5:7. MARK: one letter. SHOWS: for righteousness, a scream
-CON-071: שָׁקֵד shaqed, Jeremiah 1:11; שֹׁקֵד shoqed, Jeremiah 1:12. MARK: one vowel. SHOWS: an almond tree, watching
-CON-072: קָיִץ qayits, Amos 8:1; הַקֵּץ haqqets, Amos 8:2. MARK: a yod in the middle. SHOWS: summer fruit, the end
-CON-073: הָאָדָם haadam, Genesis 2:7; הָאֲדָמָה haadamah, Genesis 2:7. MARK: the ending. SHOWS: the human, the soil
-CON-074: בָּבֶל bavel, Genesis 11:9; בָּלַל balal, Genesis 11:9. MARK: the order of the letters. SHOWS: Babylon, he mixed
-CON-075: עֵשֶׂב esev, Genesis 1:11; עֵשָׂו esav, Genesis 25:25. MARK: the last letter. SHOWS: green plants, Esau
-CON-076: יִשְׂרָאֵל yisrael, Hosea 1:4; יִזְרְעֶאל yizreel, Hosea 1:4. MARK: two letters. SHOWS: Israel, Jezreel
-CON-077: תֵּיטִיב tetiv, Genesis 4:7; חַטָּאת chattat, Genesis 4:7. MARK: the first letter and the order. SHOWS: you do well, sin
+CON-068: עֲרוּמִּים arummim, Genesis 2:25; עָרוּם arum, Genesis 3:1. MARK: the ending; the sound is made to echo. SHOWS: naked, of the two; shrewd, of the snake. LESSON: 49
+CON-069: לְמִשְׁפָּט lemishpat, Isaiah 5:7; מִשְׂפָּח mispach, Isaiah 5:7. MARK: one letter. SHOWS: for justice; bloodshed. LESSON: 49
+CON-070: לִצְדָקָה litsdaqah, Isaiah 5:7; צְעָקָה tseaqah, Isaiah 5:7. MARK: one letter. SHOWS: for righteousness; a scream. LESSON: 49
+CON-071: שָׁקֵד shaqed, Jeremiah 1:11; שֹׁקֵד shoqed, Jeremiah 1:12. MARK: one vowel. SHOWS: an almond tree; watching. LESSON: 49
+CON-072: קָיִץ qayits, Amos 8:1; הַקֵּץ haqqets, Amos 8:2. MARK: a yod in the middle. SHOWS: summer fruit; the end. LESSON: 49
+CON-073: הָאָדָם haadam, Genesis 2:7; הָאֲדָמָה haadamah, Genesis 2:7. MARK: the ending. SHOWS: the human; the soil. LESSON: 49
+CON-074: בָּבֶל bavel, Genesis 11:9; בָּלַל balal, Genesis 11:9. MARK: the order of the letters. SHOWS: Babylon; he mixed. LESSON: 49
+CON-075: עֵשֶׂב esev, Genesis 1:11; עֵשָׂו esav, Genesis 25:25. MARK: the last letter. SHOWS: green plants; Esau. LESSON: 49
+CON-076: יִשְׂרָאֵל yisrael, Hosea 1:4; יִזְרְעֶאל yizreel, Hosea 1:4. MARK: two letters. SHOWS: Israel; Jezreel. LESSON: 49
+CON-077: תֵּיטִיב tetiv, Genesis 4:7; חַטָּאת chattat, Genesis 4:7. MARK: the first letter and the order. SHOWS: you do well; sin. LESSON: 49
 
 ### Near in meaning
-CON-078: רֵאשִׁית reshit, Genesis 10:10; תְּחִלָּה techillah, Genesis 13:3. MARK: which part of first. SHOWS: the first and best part; the start in time
-CON-079: בָּרָא bara, Genesis 1:1; עָשָׂה asah, Genesis 1:31. MARK: who does it: the first has only God as its doer. SHOWS: he created, he made
-CON-080: יָצָר yatsar, Genesis 2:8; בָּרָא bara, Genesis 1:27. MARK: what is in the hand. SHOWS: he shaped, as a potter; he created
-CON-081: עָוֺן avon, Psalms 59:5; פֶּשַׁע pesha, Proverbs 17:9. MARK: bent, or broken away. SHOWS: guilt and what follows it, a breach
-CON-082: חֶסֶד chesed, Genesis 24:12; אַהֲבַת ahavat, 1 Samuel 20:17. MARK: kept faith, or love. SHOWS: loyal love, the love of
-CON-083: גּוֹי goy, Proverbs 14:34; עַם am, Genesis 11:6. MARK: seen from outside, or from within; a habit, not a law. SHOWS: a nation, a people
-CON-084: אֲדָמָה adamah, Genesis 4:2; אֶרֶץ erets, Genesis 4:16. MARK: soil, or country. SHOWS: ground you can plow; land, earth
-CON-085: נֶפֶשׁ nefesh, Genesis 2:7; רוּחַ ruach, Genesis 8:1. MARK: throat and life, or wind and breath. SHOWS: a living being, a wind
-CON-086: בָּשָׂר basar, Genesis 2:21; גּוּפַת gufat, 1 Chronicles 10:12. MARK: flesh, or a body: the Bible has no everyday word for body. SHOWS: flesh; the dead body of Saul
-CON-087: עוֹלָם olam, Genesis 9:12; עַד ad, Psalms 19:10. MARK: as far as one can see, or on and on. SHOWS: long time out of sight, for ever
-CON-088: עֶבֶד eved, Genesis 9:25; נַעַר naar, Hosea 11:1. MARK: bound, or young. SHOWS: a slave or a king's minister; a boy or a servant lad
-CON-089: מִזְבֵּחַ mizbeach, Genesis 8:20; מַצֵּבָה matsevah, Genesis 28:18. MARK: killed on, or stood up. SHOWS: an altar, a standing stone
-CON-090: שְׁאוֹל sheol, 1 Samuel 2:6; קֶבֶר qever, Genesis 23:4. MARK: one place for all, or one hole for one. SHOWS: Sheol, a grave
-CON-091: נָבִיא navi, Genesis 20:7; רֹאֶה roeh, 1 Samuel 9:9. MARK: later word, older word, as the text itself says. SHOWS: a prophet, a seer
-CON-092: טָמֵא tame, Leviticus 5:2; חֹל chol, Leviticus 10:10. MARK: unfit, or ordinary: the opposite of each is a different word. SHOWS: unclean, common
-CON-093: טָהוֹר tahor, Leviticus 4:12; הַקֹּדֶשׁ haqqodesh, Leviticus 10:10. MARK: fit, or set apart. SHOWS: clean, the holy
+CON-078: רֵאשִׁית reshit, Genesis 10:10; תְּחִלָּה techillah, Genesis 13:3. MARK: which part of first. SHOWS: the first and best part; the start in time. LESSON: 52
+CON-079: בָּרָא bara, Genesis 1:1; עָשָׂה asah, Genesis 1:31. MARK: who does it: the first has only God as its doer. SHOWS: he created; he made. LESSON: 52
+CON-080: יָצָר yatsar, Genesis 2:8; בָּרָא bara, Genesis 1:27. MARK: what is in the hand. SHOWS: he shaped, as a potter; he created. LESSON: 52
+CON-081: עָוֺן avon, Psalms 59:5; פֶּשַׁע pesha, Proverbs 17:9. MARK: bent, or broken away. SHOWS: guilt and what follows it; a breach. LESSON: 52
+CON-082: חֶסֶד chesed, Genesis 24:12; אַהֲבַת ahavat, 1 Samuel 20:17. MARK: kept faith, or love. SHOWS: loyal love; the love of. LESSON: 52
+CON-083: גּוֹי goy, Proverbs 14:34; עַם am, Genesis 11:6. MARK: seen from outside, or from within; a habit, not a law. SHOWS: a nation; a people. LESSON: 52
+CON-084: אֲדָמָה adamah, Genesis 4:2; אֶרֶץ erets, Genesis 4:16. MARK: soil, or country. SHOWS: ground you can plow; land, earth. LESSON: 52
+CON-085: נֶפֶשׁ nefesh, Genesis 2:7; רוּחַ ruach, Genesis 8:1. MARK: throat and life, or wind and breath. SHOWS: a living being; a wind. LESSON: 52
+CON-086: בָּשָׂר basar, Genesis 2:21; גּוּפַת gufat, 1 Chronicles 10:12. MARK: flesh, or a body: the Bible has no everyday word for body. SHOWS: flesh; the dead body of Saul. LESSON: 52
+CON-087: עוֹלָם olam, Genesis 9:12; עַד ad, Psalms 19:10. MARK: as far as one can see, or on and on. SHOWS: long time out of sight; for ever. LESSON: 52
+CON-088: עֶבֶד eved, Genesis 9:25; נַעַר naar, Hosea 11:1. MARK: bound, or young. SHOWS: a slave or a king's minister; a boy or a servant lad. LESSON: 52
+CON-089: מִזְבֵּחַ mizbeach, Genesis 8:20; מַצֵּבָה matsevah, Genesis 28:18. MARK: killed on, or stood up. SHOWS: an altar; a standing stone. LESSON: 52
+CON-090: שְׁאוֹל sheol, 1 Samuel 2:6; קֶבֶר qever, Genesis 23:4. MARK: one place for all, or one hole for one. SHOWS: Sheol; a grave. LESSON: 52
+CON-091: נָבִיא navi, Genesis 20:7; רֹאֶה roeh, 1 Samuel 9:9. MARK: later word, older word, as the text itself says. SHOWS: a prophet; a seer. LESSON: 52
+CON-092: טָמֵא tame, Leviticus 5:2; חֹל chol, Leviticus 10:10. MARK: unfit, or ordinary: the opposite of each is a different word. SHOWS: unclean; common. LESSON: 52
+CON-093: טָהוֹר tahor, Leviticus 4:12; הַקֹּדֶשׁ haqqodesh, Leviticus 10:10. MARK: fit, or set apart. SHOWS: clean; the holy. LESSON: 52
 
 ### Order and weight, lessons 41 to 46
-CON-094: לֹא lo, Exodus 20:13; אַל al, Genesis 15:1. MARK: always, or right now. SHOWS: never do it, do not do it now
-CON-095: יֵשׁ yesh, Genesis 18:24; אֵין en, Genesis 11:30. MARK: the two little words that carry is. SHOWS: there is, there is not
-CON-096: כִּי ki, Genesis 1:4; אִם im, Genesis 4:7. MARK: because and that, or if. SHOWS: for, if
-CON-097: אֲשֶׁר asher, Genesis 1:7; לְמַעַן lemaan, Genesis 12:13. MARK: which, or so that. SHOWS: that which, in order that
-CON-098: לָמָּה lammah, Genesis 4:6; מַדּוּעַ maddua, Genesis 26:27. MARK: what for, or how come. SHOWS: why, often a complaint; why, wanting the reason
-CON-099: שְׁנַיִם shenayim, Genesis 6:19; שְׁנֵי shene, Genesis 1:16. MARK: alone, or leaning on a noun. SHOWS: two, the two of
-CON-100: עֶשֶׂר eser, Genesis 5:14; עֲשָׂרָה asarah, Genesis 18:32. MARK: with she-words, or with he-words: upside down from other nouns. SHOWS: ten and ten
+CON-094: לֹא lo, Exodus 20:13; אַל al, Genesis 15:1. MARK: always, or right now. SHOWS: never do it; do not do it now. LESSON: 42
+CON-095: יֵשׁ yesh, Genesis 18:24; אֵין en, Genesis 11:30. MARK: the two little words that carry is. SHOWS: there is; there is not. LESSON: 42
+CON-096: כִּי ki, Genesis 1:4; אִם im, Genesis 4:7. MARK: because and that, or if. SHOWS: for; if. LESSON: 43
+CON-097: אֲשֶׁר asher, Genesis 1:7; לְמַעַן lemaan, Genesis 12:13. MARK: which, or so that. SHOWS: that which; in order that. LESSON: 43
+CON-098: לָמָּה lammah, Genesis 4:6; מַדּוּעַ maddua, Genesis 26:27. MARK: what for, or how come. SHOWS: why, often a complaint; why, wanting the reason. LESSON: 43
+CON-099: שְׁנַיִם shenayim, Genesis 6:19; שְׁנֵי shene, Genesis 1:16. MARK: alone, or leaning on a noun. SHOWS: two; the two of. LESSON: 44
+CON-100: עֶשֶׂר eser, Genesis 5:14; עֲשָׂרָה asarah, Genesis 18:32. MARK: with she-words, or with he-words: upside down from other nouns. SHOWS: ten, with she-words; ten, with he-words. LESSON: 44
 
 ### Two ways to say it twice, lessons 47 to 50
-CON-101: יְשׁוּפְךָ yeshufkha, Genesis 3:15; תְּשׁוּפֶנּוּ teshufennu, Genesis 3:15. MARK: who acts; the verb is one and the same. SHOWS: he will strike you, you will strike him
-CON-102: תְּשׁוּקָתֵךְ teshuqatekh, Genesis 3:16; תְּשׁוּקָתוֹ teshuqato, Genesis 4:7. MARK: whose longing. SHOWS: your longing, its longing
-CON-103: יִמְשָׁל yimshal, Genesis 3:16; תִּמְשָׁל timshal, Genesis 4:7. MARK: who rules. SHOWS: he will rule, you will rule
-CON-104: שֹׁפֵךְ shofekh, Genesis 9:6; יִשָּׁפֵךְ yishafekh, Genesis 9:6. MARK: doing, or having done to one. SHOWS: who sheds, will be shed
+CON-101: יְשׁוּפְךָ yeshufkha, Genesis 3:15; תְּשׁוּפֶנּוּ teshufennu, Genesis 3:15. MARK: who acts; the verb is one and the same. SHOWS: he will strike you; you will strike him. LESSON: 47
+CON-102: תְּשׁוּקָתֵךְ teshuqatekh, Genesis 3:16; תְּשׁוּקָתוֹ teshuqato, Genesis 4:7. MARK: whose longing. SHOWS: your longing; its longing. LESSON: 47
+CON-103: יִמְשָׁל yimshal, Genesis 3:16; תִּמְשָׁל timshal, Genesis 4:7. MARK: who rules. SHOWS: he will rule; you will rule. LESSON: 47
+CON-104: שֹׁפֵךְ shofekh, Genesis 9:6; יִשָּׁפֵךְ yishafekh, Genesis 9:6. MARK: doing, or having done to one. SHOWS: who sheds; will be shed. LESSON: 48
 
 ## The first hundred verses, easiest first
 HOW THEY WERE CHOSEN: by code. You are taken to know the 120 commonest words. Each verse brings as few new words as it can, is 4 to 11 words long, and comes from a chapter not used before
@@ -6126,7 +6135,7 @@ BUILD: Build pairs from twins, forms and stems; store the mark between
 WATCH FOR: Pairs nobody confuses waste time
 DONE WHEN: 600 pairs, each with an example verse
 #### T-07 HandContrasts
-PATH: src/learn/contrasts.json; about 320 lines; step 2
+PATH: book/contrasts.txt; about 320 lines; step 2
 NEEDS: T-01; CALLED BY: T-08
 WHY: The best pairs are chosen by a person
 BUILD: Load the contrast pairs printed in this book: saw and feared, in and in the, in us and they built

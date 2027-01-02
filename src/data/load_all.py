@@ -158,4 +158,4 @@ def load_listed(db):
     return _put(db, "listed", ((a, b, c, votes) for (a, b, c), votes in load_crosslist.links().items()))
 
 
-TABLES = ("claim_word", "claim_verse", "wording", "claim", "page", "search", "listed", "version", "margin", "piece", "use", "word", "link", "lemma", "verse")  # children before parents, for emptying
+TABLES = ("path", "lesson", "contrast", "claim_word", "claim_verse", "wording", "claim", "page", "search", "listed", "version", "margin", "piece", "use", "word", "link", "lemma", "verse")  # children before parents, for emptying

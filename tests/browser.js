@@ -3,9 +3,11 @@ const { chromium } = require("playwright");
 const { spawn } = require("node:child_process");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
+const os = require("node:os");
 const path = require("node:path");
 
 const ROOT = path.resolve(__dirname, ".."), PORT = 8700 + (process.pid % 200), BASE = `http://127.0.0.1:${PORT}/`;
+const MINE = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "hebrew-book-")), "mine.db"); // never the person's own file
 const tests = [];
 const test = (name, run) => tests.push([name, run]);
 module.exports = { test, BASE, PORT, ROOT, assert };
@@ -42,7 +44,7 @@ test("X-23 tsela: 41 uses, 19 in Exodus, each opens its verse", async (browser) 
 });
 
 test("V-04 every Hebrew run says it is Hebrew and is set apart", async (browser) => {
-  for (const address of ["?word=H2617", "?word=G4102", "?verse=Ezek.1.4", "?find=hesed", "?claim=16", "?claim=122", "?ask=jesus%20wept%20because%20he%20was%20sad", ""]) {
+  for (const address of ["?word=H2617", "?word=G4102", "?verse=Ezek.1.4", "?find=hesed", "?claim=16", "?claim=122", "?ask=jesus%20wept%20because%20he%20was%20sad", "?lesson=3", "?lesson=10", "?train=pairs&lesson=6", "?read=Gen.1.1", ""]) {
     const page = await open(browser, address);
     const loose = await page.evaluate(() => {
       const out = [], walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -88,20 +90,20 @@ test("V-07 each view has an address, and back returns to the same place", async 
   await page.waitForFunction(() => location.search === "?find=gen%202%3A22" && /Genesis 2:22/.test(document.getElementById("page").textContent));
 });
 
-test("V-03 nothing is wider than the screen, from 320 to 1600", async (browser) => {
-  for (const width of [320, 390, 768, 1280, 1600]) {
-    for (const address of ["", "?word=H6763", "?word=H430", "?word=H3068", "?word=G2316", "?verse=Exod.26.20&word=H6763", "?verse=Ps.23", "?find=mercy", "?claim=16", "?claim=all"]) {
+for (const width of [320, 390, 768, 1280, 1600]) {
+  test(`V-03 nothing is wider than a screen of ${width}`, async (browser) => {
+    for (const address of ["", "?word=H6763", "?word=H430", "?word=H3068", "?word=G2316", "?verse=Exod.26.20&word=H6763", "?verse=Ps.23", "?find=mercy", "?claim=16", "?claim=all", "?lesson=4", "?lesson=38", "?lesson=all", "?learn=today", "?train=pairs&lesson=4", "?read=Gen.1.2"]) {
       const page = await open(browser, address, { viewport: { width, height: 800 } });
       const [wide, screen] = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
       assert.ok(wide <= screen, `${address} is ${wide} wide on a screen of ${screen}`);
       assert.deepEqual(page.faults, [], address);
       await page.context().close();
     }
-  }
-});
+  });
+}
 
 test("P-05 readable with scripts off", async (browser) => {
-  for (const [address, words] of [["", ["What the words say", "tsela"]], ["?word=H6763", ["tsela", "41 uses", "πλευρά", "Ezekiel 41:5"]], ["?verse=Gen.2.22", ["Genesis 2:22", "hatsela", "And the rib"]], ["?find=hesed", ["chesed", "loyal love"]]]) {
+  for (const [address, words] of [["", ["What the words say", "tsela"]], ["?word=H6763", ["tsela", "41 uses", "πλευρά", "Ezekiel 41:5"]], ["?verse=Gen.2.22", ["Genesis 2:22", "hatsela", "And the rib"]], ["?find=hesed", ["chesed", "loyal love"]], ["?lesson=10", ["Read your first verse", "bereshit", "you can read the verse aloud".replace("y", "Y")]], ["?lesson=all", ["Letters that look alike"]]]) {
     const page = await open(browser, address, { javaScriptEnabled: false }), text = await page.textContent("#page");
     for (const word of words) assert.ok(text.includes(word), `${address || "home"} does not show ${word}`);
     assert.ok(await page.$$eval("#page a[href]", (all) => all.length) > 0);
@@ -126,7 +128,7 @@ test("first screen under 300 KB", async (browser) => {
 });
 
 async function main() {
-  const server = spawn(process.env.PYTHON ?? "python3", ["-m", "src.serve.server"], { cwd: ROOT, env: { ...process.env, HEBREW_BOOK_PORT: String(PORT) }, stdio: ["ignore", "pipe", "inherit"] });
+  const server = spawn(process.env.PYTHON ?? "python3", ["-m", "src.serve.server"], { cwd: ROOT, env: { ...process.env, HEBREW_BOOK_PORT: String(PORT), HEBREW_BOOK_MINE: MINE }, stdio: ["ignore", "pipe", "inherit"] });
   await new Promise((ready, fail) => { server.stdout.once("data", ready); server.once("exit", () => fail(new Error("The server did not start."))); });
   const browser = await chromium.launch();
   for (const file of fs.readdirSync(__dirname).filter((f) => /^browser_.*\.js$/.test(f))) require(path.join(__dirname, file))({ test, open, still });

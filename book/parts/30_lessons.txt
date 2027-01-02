@@ -22,7 +22,7 @@ DONE WHEN: you can read the five words with the English covered
 #### LES-03 Letters that look alike
 NEEDS: LES-02
 PAIRS: ב bet has a foot that sticks out at the lower right, כ kaf is round. ד dalet has a sharp corner, ר resh is a smooth bend. ה he has a gap in its left leg, ח chet is closed. ו vav is a straight stroke, ז zayin has a hat on both sides. ו vav reaches the line, י yod hangs in the air. ג gimel has a split foot, נ nun does not
-WHY IT MATTERS: {f:אֶחָד} is one, {f:אַחֵר} is other. The last letter is dalet or resh. In Deuteronomy 6:4 the scribes write that dalet extra large so that nobody can say the LORD is other
+CONTRAST: {f:אֶחָד} is one, {f:אַחֵר} is other. The last letter is dalet or resh. In Deuteronomy 6:4 the scribes write that dalet extra large so that nobody can say the LORD is other
 DONE WHEN: you can sort ten mixed ד and ר without a slip
 #### LES-04 The rest of the alphabet
 NEEDS: LES-03
@@ -77,6 +77,7 @@ NEEDS: LES-09
 READ: {v:Gen.1.1}
 WORD BY WORD: in-beginning, created, God, marker, the-sky, and-marker, the-land
 NOTICE: the verb comes before the one who does it. The word את is never translated; it only points at what the verb lands on
+CONTRAST: {f:אֵת} stands before the sky and {f:וְאֵת} before the land. The one letter in front, ו, is and
 NOTICE: the first word has no "the". It can be "in the beginning God created" or "when God began to create"
 DONE WHEN: you can read the verse aloud three times without the English letters
 #### LES-11 Reading without the vowels
@@ -138,6 +139,7 @@ DONE WHEN: you can tell the good man from the man is good
 #### LES-20 More than, most
 NEEDS: LES-19
 RULE: there is no -er or -est. More than is from: {f:טוֹב} ... {f:מִן}. Most is done with the, or by saying a word twice: holy of holies, song of songs, breath of breaths
+CONTRAST: {f:קָטָן} is small. {f:הַקָּטָן}, with the, is the smallest of them: in 1 Samuel 17:14 it is David among his brothers
 THREE TIMES: {v:Isa.6.3} says holy three times, which is as strong as Hebrew gets
 DONE WHEN: you can explain the title Song of Songs
 ## Who
@@ -233,6 +235,7 @@ DONE WHEN: you can say what walking about has that walking does not
 #### LES-36 The seven on one page
 NEEDS: LES-35
 TABLE: qal does; niphal is done to; piel does hard, often, or makes a state; pual is the piel done to; hiphil makes another do; hophal is the hiphil done to; hithpael does to oneself or about
+CONTRAST: one root in three of them: {f:וַיִּגְדַּל} and he grew up, {f:גִּדַּל} he brought up, {f:הִגְדִּיל} he made great
 COUNTS: {stems}
 DONE WHEN: you can name the stem of {f:נִשְׁבַּר}, {f:שִׁבֵּר}, {f:הִמְלִיךְ} and {f:הִתְהַלֵּךְ}
 ## Verbs with a weak letter
@@ -256,6 +259,7 @@ DONE WHEN: you can name the verb behind {f:וַיְהִי}, {f:וַיַּעַל}
 #### LES-40 Ten verbs carry the Bible
 NEEDS: LES-39
 {topverbs}
+CONTRAST: {f:וַיָּבֹא} and he came, {f:וַיָּבֵא} and he brought. One vowel turns the simple verb into the one that makes it happen
 DO THIS: learn their story forms first. They open a great share of all verses
 DONE WHEN: you can read Genesis 1:3 to 1:5 and name every verb
 ## Sentences
@@ -311,17 +315,20 @@ NEEDS: LES-47
 RULE: pairs can come back in the same order, A B A B, or turned around, A B B A
 MEASURED: where two words each appear twice in a verse, they come back in the same order more often than turned: {m:mirrors.verse.ABAB} against {m:mirrors.verse.ABBA}. For three words the same order is found {l:same_order.real} times, and shuffled text gives {l:same_order.shuffled}. Turned order is found {l:deep_mirrors.real} times, and shuffled text gives {l:deep_mirrors.shuffled}
 SO: inside a verse, Hebrew repeats in step far more than chance would. Three-deep mirrors are rarer than chance, so each one you find was worth someone's trouble
+CONTRAST: Isaiah 1:3 ends in step: Israel does not know, my people does not understand. Psalm 19:2 turns: the sky tells his glory, and his work is told by the dome
 READ: {v:Gen.9.6} Shed, blood, human, human, blood, shed
 DONE WHEN: you can read Genesis 9:6 aloud and hear the turn
 #### LES-49 Sound that carries sense
 NEEDS: LES-47
-RULE: Hebrew writers pun in serious places. {f:עֲרוּמִּים} naked and {f:עָרוּם} shrewd sit one verse apart in Genesis 2:25 and 3:1
+RULE: Hebrew writers pun in serious places, and the ear is meant to catch it
+CONTRAST: {f:עֲרוּמִּים} naked and {f:עָרוּם} shrewd sit one verse apart in Genesis 2:25 and 3:1
 READ: {v:Isa.5.7} He hoped for {f:מִשְׁפָּט} and got {f:מִשְׂפָּח}; for {f:צְדָקָה} and got {f:צְעָקָה}. Justice, bloodshed; right, a scream. One letter each time
 LOST: no translation can keep this. It is the best single answer to what is lost in English
 DONE WHEN: you can say the four words of Isaiah 5:7 from memory
 #### LES-50 The limping line
 NEEDS: LES-47
 RULE: a lament, {f:קִינָה}, often has a long half and a short one, three beats and two. The line comes up short, like a person who cannot finish
+CONTRAST: in a proverb the two halves balance, like a scale. In a lament the second half is light, and the scale stays tipped
 READ: {v:Lam.1.1}
 DONE WHEN: you can hear the missing beat
 ## Reading on your own
@@ -349,10 +356,12 @@ FIRST: Genesis 22, Ruth, Jonah, 1 Samuel 3, Genesis 37 to 45. Mostly story forms
 NEXT: Deuteronomy 5 and 6, 1 Kings 17 to 19, Ecclesiastes 1 to 3, Psalms 23, 24, 121, 136
 THEN: Isaiah 6 and 40 to 55, Jeremiah 29 to 31, Ezekiel 1 and 37
 LAST: Hosea, Job. They are the hardest Hebrew in the Bible
+CONTRAST: easy words and an easy story are two things. Genesis 22 has simple Hebrew and is hard to read
 HOW FAR YOU ARE: the 300 commonest words outside of names cover {m:coverage.table.300.words}% of the naming, doing and describing words; 500 cover {m:coverage.table.500.words}%; 1,000 cover {m:coverage.table.1000.words}%. But with 1,000 words only {m:coverage.table.1000.verses}% of verses have no new word at all, so expect to meet strangers for years
 DONE WHEN: you have read one chapter a day for a month
 #### LES-55 A word about Aramaic
 NEEDS: LES-54
 RULE: Daniel 2:4 to 7:28, Ezra 4:8 to 6:18 and 7:12 to 26, and Jeremiah 10:11 are in Aramaic, a sister language. The is at the end of the word, {f:מַלְכָּא} the king
+CONTRAST: Hebrew {f:הַמֶּלֶךְ} and Aramaic {f:מַלְכָּא} both say the king. One puts the at the front, the other at the end
 NOT TAUGHT HERE: this book marks it and glosses it, and leaves it there
 DONE WHEN: you can tell that you have crossed over
