@@ -48,23 +48,37 @@ def look_alikes(top=300):
 
 
 def nested(seq, mirrored):
-    """Longest run of different words that comes back in reverse order (or in the same order)."""
-    first, last = {}, {}
-    for i, x in enumerate(seq):
-        first.setdefault(x, i)
-        last[x] = i
-    tw = sorted((first[x], last[x], x) for x in first if first[x] < last[x])
-    best = []
-    chain = [[t] for t in tw]
-    for i, t in enumerate(tw):
-        for j in range(i):
-            p = chain[j][-1]
-            ok = p[1] > t[1] if mirrored else p[1] < t[1] and t[0] < chain[j][0][1]
-            if ok and len(chain[j]) + 1 > len(chain[i]):
-                chain[i] = chain[j] + [t]
-        if len(chain[i]) > len(best):
-            best = chain[i]
-    return [x for *_, x in best]
+    """Longest run of different words that comes back in reverse order (or in the same order), over every way to pair a word's places."""
+    if not mirrored:
+        return max((steps(seq, cut) for cut in range(1, len(seq))), key=len, default=[])
+
+    def longest(used, low, high):
+        best = []
+        for i in range(low, high):
+            if seq[i] not in used:
+                for j in range(high - 1, i, -1):
+                    if seq[j] == seq[i]:  # the widest pair leaves the most room inside
+                        rest = longest(used | {seq[i]}, i + 1, j)
+                        best = max(best, [seq[i]] + rest, key=len)
+                        break
+        return best
+    return longest(frozenset(), 0, len(seq))
+
+
+def steps(seq, cut):
+    """Longest run of different words that stands in one order both before and after this place."""
+    def longest(used, i, j):
+        best = []
+        for p in range(i, cut):
+            if seq[p] not in used:
+                for q in range(j, len(seq)):
+                    if seq[q] == seq[p]:
+                        rest = longest(used | {seq[p]}, p + 1, q + 1)
+                        if len(rest) + 1 > len(best):
+                            best = [seq[p]] + rest
+                        break
+        return best
+    return longest(frozenset(), 0, cut)
 
 
 @functools.cache

@@ -1,0 +1,28 @@
+{
+ "axis": "open_shut",
+ "poles": [
+  {
+   "name": "open",
+   "words": [
+    {"word": 6605, "never": ["engrave", "engraved", "engraving", "engravings", "loosen"], "proof": "Gen.44.11"},
+    {"word": 6491, "proof": "Job.14.3"},
+    {"word": 6475, "only": ["open", "opened", "opens"], "proof": "Job.35.16"}
+   ]
+  },
+  {
+   "name": "shut",
+   "words": [
+    {"word": 5462, "stems": ["qal", "niphal", "pual", "piel"], "never": ["pure", "gold", "lance"], "proof": "2Kgs.4.21"},
+    {"word": 6113, "only": ["shut", "closed", "close"], "proof": "Jer.33.1"},
+    {"word": 2856, "proof": "Job.24.16"},
+    {"word": 5640, "only": ["stop", "stopped", "stopping", "shut", "closed"], "proof": "Gen.26.15"},
+    {"word": 331, "proof": "Prov.21.13"}
+   ]
+  }
+ ],
+ "both": "Isa.22.22",
+ "notes": [
+  "Eyes take another verb for open (6491).",
+  "In the causing form, shut (5462) means hand over to an enemy. Those uses are left out."
+ ]
+}

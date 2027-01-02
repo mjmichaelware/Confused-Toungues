@@ -208,13 +208,13 @@ Whether they kept their own rule can be counted. Of 18,701 verses outside the th
 It is a fact about the reading tradition, written down between about 600 and 900 AD. How much older the reading is can be argued. That it is a tree of twos cannot.
 
 ## Parallel, and mirror
-The text is often called a book of mirrors. The numbers say something more exact. When two words each appear twice in one verse, they can come back in the same order or turned around. Same order happens 5,034 times and turned 3,105 times. With three words the contrast is sharper. Three words repeated in step are found in 505 verses, and the same verses with their words shuffled give about 236. Three words turned around are found in 149, and shuffling gives about 250.
-So within a verse Hebrew is strongly parallel, twice as much as chance, and mirrored less than chance. The writers said a thing and then walked beside it again. When they did turn a sentence around three words deep, as in Genesis 9:6, they were going against the grain of their own style.
-Across whole chapters the balance tips the other way: of pairs that return, 60.3% are turned. That could be design, or it could be only that words on one topic cluster and the clusters nest. No shuffle test fair to chapters has been run, so this book claims nothing from it. The site shows mirrors one at a time, each with its odds, and lets people look.
+The text is often called a book of mirrors. The numbers say something more exact. When two words each appear twice in one verse, they can come back in the same order or turned around. Same order happens 5,034 times and turned 3,105 times. With three words the contrast is sharper. Three words repeated in step are found in 599 verses, and the same verses with their words shuffled give about 318. Three words turned around are found in 238, and shuffling gives about 342.
+So within a verse Hebrew is strongly parallel, nearly twice as much as chance, and mirrored less than chance. The writers said a thing and then walked beside it again. When they did turn a sentence around three words deep, as in Genesis 9:6, they were going against the grain of their own style.
+Across whole chapters the balance tips the other way: of pairs that return, 60.3% are turned. That could be design, or it could be only that words on one topic cluster and the clusters nest. So whole chapters were put to a fair test: fold the chapter in the middle, first verse on last, second on second to last, count the rare words that meet, and do the same with its verses put in 200 other orders. Of 895 chapters with eight verses or more, 0 did better than all but one in a hundred of those orders, and luck alone would give about 9. This test sees no folded chapters. A looser kind of mirror, by theme and not by word, could still be there, and the test would not see it. The site shows mirrors one at a time, each with its odds, and lets people look.
 
 ## Ezekiel to John
-It is an old remark that Revelation never quotes the Hebrew Bible and is made of nothing else. Count it. Take the links of 45 bits or more between Hebrew verses, through their Greek, and New Testament verses. In the real text there are 722; dealing the New Testament's words out at random gives about 32.0. Then ask, book by book, what share of verses is reached by at least one.
-Four books stand apart from the rest: Jude with 16.0%, which is only 4 links in 25 verses, Hebrews with 15.5%, and Revelation and 1 Peter with 14.3% and 14.3%. Romans has 6.0%, Matthew 4.8%, the Gospel of John 1.6%. Small changes in how words are numbered shuffle the first four, so nothing should be hung on who is first. What does not move is the plain number of links: Revelation has 213, and the next book 77. Hebrews says when it is quoting. Revelation does not.
+It is an old remark that Revelation never quotes the Hebrew Bible and is made of nothing else. Count it. Take the links of 45 bits or more between Hebrew verses, through their Greek, and New Testament verses. In the real text there are 724; dealing the New Testament's words out at random gives about 39.0. Then ask, book by book, what share of verses is reached by at least one.
+Four books stand apart from the rest: Jude with 16.0%, which is only 4 links in 25 verses, Hebrews with 15.2%, and Revelation and 1 Peter with 14.3% and 14.3%. Romans has 6.0%, Matthew 4.8%, the Gospel of John 1.6%. Small changes in how words are numbered shuffle the first four, so nothing should be hung on who is first. What does not move is the plain number of links: Revelation has 213, and the next book 76. Hebrews says when it is quoting. Revelation does not.
 Revelation's two largest sources are 2 Chronicles with 26 links and Ezekiel with 25, and the pair shows what such a count can and cannot do. The Chronicles links are shopping lists: wheat, barley, oil and wine, gold, purple and precious stones, which any two royal inventories would share. The Ezekiel links are scenes: the throne, the four creatures, the lamps, the river with trees whose leaves heal, the four deadly plagues. The score cannot tell a list from a scene. A reader can, in a minute, and the site must put both on the screen.
 So a person who opens Revelation first, and asks what the locusts will be made of, is reading the last chapter of a long conversation and guessing at the beginning. John expected hearers who knew Ezekiel's words when they heard them. The pictures are not code for the news. They are quotations with the quotation marks left off.
 One caution. This runs through the Greek Old Testament, and the alignment used here is a modern one. John may have known other wording, or the Hebrew itself.
@@ -641,7 +641,7 @@ DONE WHEN: you can label five proverbs: again, against, further
 #### LES-48 Same order, turned order
 NEEDS: LES-47
 RULE: pairs can come back in the same order, A B A B, or turned around, A B B A
-MEASURED: where two words each appear twice in a verse, they come back in the same order more often than turned: 5,034 against 3,105. For three words the same order is found 505 times, and shuffled text gives 236. Turned order is found 149 times, and shuffled text gives 250
+MEASURED: where two words each appear twice in a verse, they come back in the same order more often than turned: 5,034 against 3,105. For three words the same order is found 599 times, and shuffled text gives 318. Turned order is found 238 times, and shuffled text gives 342
 SO: inside a verse, Hebrew repeats in step far more than chance would. Three-deep mirrors are rarer than chance, so each one you find was worth someone's trouble
 CONTRAST: Isaiah 1:3 ends in step: Israel does not know, my people does not understand. Psalm 19:2 turns: the sky tells his glory, and his work is told by the dome
 READ: Genesis 9:6 שֹׁפֵךְ דַּם הָאָדָם בָּאָדָם דָּמוֹ יִשָּׁפֵךְ כִּי בְּצֶלֶם אֱלֹהִים עָשָׂה אֶת הָאָדָם / shofekh dam haadam baadam damo yishafekh ki betselem elohim asah et haadam / Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man. Shed, blood, human, human, blood, shed
@@ -5183,10 +5183,10 @@ SHUFFLE: keep every verse's size and every word's count; deal the words again in
 | 40 bits or more | 5,877 | 180.5 |
 | 60 bits or more | 1,432 | 1.1 |
 | Hebrew to New Testament, bits at least | Real | Shuffled |
-| 35 | 4,117 | 867.3 |
-| 45 | 722 | 32.0 |
-| 50 | 440 | 5.0 |
-| 60 | 137 | 0.3 |
+| 35 | 4,149 | 886.0 |
+| 45 | 724 | 39.0 |
+| 50 | 441 | 6.7 |
+| 60 | 138 | 0.3 |
 ODDS: for any cut-off, the share of links that luck explains is about shuffled divided by real. Print it beside every list
 
 ## Loss
@@ -5509,7 +5509,7 @@ DONE WHEN: every Hebrew verse finds an English one; none missing
 #### S-018 CrossListReader
 PATH: src/data/load_crosslist.py; about 80 lines; step 4
 NEEDS: S-003 S-006; CALLED BY: S-025 K-12
-WHY: The public list is split in seven files and every row is there twice
+WHY: The public list is split in seven files, and a range is there as two rows, its first verse and its last
 BUILD: Keep each directed row once with its votes
 WATCH FOR: Counting rows doubles the total
 DONE WHEN: 432,949 rows, 381,069 pairs
@@ -6360,7 +6360,7 @@ NEEDS: K-09 K-05; CALLED BY: K-32
 WHY: Cross links need their own ground
 BUILD: Shuffle inside New Testament books, three runs or more
 WATCH FOR: Shuffling the Hebrew side too hides the effect of book style
-DONE WHEN: 722 real, 32.0 shuffled at 45 bits
+DONE WHEN: 724 real, 39.0 shuffled at 45 bits
 #### K-11 LinkStore
 PATH: src/link/keep.py; about 80 lines; step 12
 NEEDS: S-005 K-04 K-09; CALLED BY: B-04 B-18 C-019 K-12 K-13 K-17 K-28 K-29 V-05
@@ -6372,8 +6372,8 @@ DONE WHEN: no pair twice
 PATH: src/link/keep.py; about 50 lines; step 13
 NEEDS: K-11 S-018 S-017; CALLED BY: B-18 K-29
 WHY: New links are the interesting ones
-BUILD: Mark if the public list has the pair, in English numbers
-WATCH FOR: Ranges in the list cover many verses
+BUILD: Mark if the public list has the pair, in English numbers: yes, no, or cannot tell
+WATCH FOR: The list kept only the ends of each range, so a middle verse may be listed and not show
 DONE WHEN: 2 Kings 19 and Isaiah 37 marked listed
 #### K-13 TwiceTold
 PATH: src/link/sort.py; about 60 lines; step 13
@@ -6439,14 +6439,14 @@ BUILD: Two poles; for each, lemma numbers and verses that prove the use; notes
 WATCH FOR: Words that serve both poles go in the notes
 DONE WHEN: the program reads the shape and no names
 #### K-22 AxisMarker
-PATH: src/link/axes.py; about 100 lines; step 7
+PATH: src/link/marker.py; about 100 lines; step 7
 NEEDS: G-13 S-020; CALLED BY: K-23 K-24 E-04
 WHY: Two bits an axis: absent, A, B, both
 BUILD: Set by words; store the span
 WATCH FOR: Not before the verb turns the pole around
 DONE WHEN: Genesis 1:4 holds light and dark
 #### K-23 AxisCalibration
-PATH: src/link/axes.py; about 70 lines; step 8
+PATH: src/link/marker.py; about 70 lines; step 8
 NEEDS: K-22; CALLED BY: K-32
 WHY: An axis is used only if it agrees with a person
 BUILD: Compare with 60 hand-marked verses
@@ -6472,7 +6472,7 @@ NEEDS: K-25; CALLED BY: K-32 E-27
 WHY: Mirrors need a ground too
 BUILD: Shuffle the words inside each verse
 WATCH FOR: Using another verse's words tests the wrong thing
-DONE WHEN: 149 real, about 250 shuffled
+DONE WHEN: 238 real, about 342 shuffled
 #### K-27 ChapterMirror
 PATH: src/link/mirror.py; about 90 lines; step 8
 NEEDS: K-25; CALLED BY: K-32
@@ -6573,7 +6573,7 @@ NEEDS: K-21; CALLED BY: G-13
 WHY: זָכַר zakhar (remember) and שָׁכַח shakhach (forget)
 BUILD: To remember is to act on it
 WATCH FOR: God remembered Noah does not mean he had forgotten
-DONE WHEN: 1 Samuel 1:11 holds both
+DONE WHEN: Job 11:16 holds both
 #### G-09 OneMany
 PATH: src/link/axes/one_many.json; about 30 lines; step 2
 NEEDS: K-21; CALLED BY: G-13
@@ -27694,337 +27694,337 @@ COUNT: 500 strongest links, at most three from any verse; 296 of them are not in
 - N-0167 Isaiah 1:11 = Hebrews 9:13; 56 bits; not listed; ταῦρος (oxen), τράγος (goats), αἷμα (blood)
 - N-0168 Psalms 50:13 = Hebrews 10:4; 56 bits; not listed; ταῦρος (oxen), τράγος (goats), αἷμα (blood)
 - N-0169 Psalms 50:13 = Hebrews 9:13; 56 bits; not listed; ταῦρος (oxen), τράγος (goats), αἷμα (blood)
-- N-0170 Joshua 4:23 = Hebrews 11:29; 55 bits; not listed; Ἐρυθρός (red), διαβαίνω (pass), θάλασσα (sea)
-- N-0171 Isaiah 18:5 = Mark 4:29; 55 bits; not listed; δρέπανον (sickle), θερισμός (harvest), ὅταν (when)
-- N-0172 Leviticus 2:1 = Matthew 2:11; 55 bits; listed; λίβανος (frankincense), δῶρον (gift), προσφέρω (brought)
-- N-0173 Numbers 5:15 = Matthew 2:11; 55 bits; not listed; λίβανος (frankincense), δῶρον (gift), προσφέρω (brought)
-- N-0174 Joshua 18:6 = Acts 8:21; 55 bits; not listed; ἔναντι (before), μερίς (part), κλῆρος (lots)
-- N-0175 Isaiah 53:1 = John 12:38; 55 bits; listed; βραχίων (arm), ἀκοή (hearing), ἀποκαλύπτω (revealed)
-- N-0176 Deuteronomy 4:6 = James 3:13; 55 bits; listed; ἐπιστήμων (understanding), σοφός (wise), σοφία (wisdom)
-- N-0177 Exodus 36:1 = James 3:13; 55 bits; not listed; ἐπιστήμων (understanding), σοφός (wise), σοφία (wisdom)
-- N-0178 1 Samuel 13:6 = Revelation 6:15; 55 bits; listed; σπήλαιον (den), πέτρα (rock), κρύπτω (hidden)
-- N-0179 2 Chronicles 29:31 = Hebrews 13:15; 55 bits; listed; αἴνεσις (praise), ἀναφέρω (led ~ up), θυσία (sacrifice)
-- N-0180 Leviticus 1:13 = Ephesians 5:2; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
-- N-0181 Leviticus 1:13 = Philippians 4:18; 55 bits; not listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
-- N-0182 Leviticus 1:17 = Ephesians 5:2; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
-- N-0183 Leviticus 1:17 = Philippians 4:18; 55 bits; not listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
-- N-0184 Leviticus 1:9 = Ephesians 5:2; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
-- N-0185 Leviticus 1:9 = Philippians 4:18; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
-- N-0186 Leviticus 10:9 = Luke 1:15; 55 bits; listed; σίκερα (strong drink), οἶνος (wine), πίνω (drink)
-- N-0187 Numbers 6:3 = Luke 1:15; 55 bits; listed; σίκερα (strong drink), οἶνος (wine), πίνω (drink)
-- N-0188 Genesis 24:11 = Mark 11:19; 55 bits; not listed; ὀψέ (after), ἐκπορεύομαι (came), ἔξω (outside)
-- N-0189 Ezekiel 32:7 = Revelation 21:23; 55 bits; not listed; σελήνη (moon), φαίνω (appeared), ἥλιος (sun)
-- N-0190 Ezekiel 32:7 = Revelation 8:12; 55 bits; listed; σελήνη (moon), φαίνω (appeared), ἥλιος (sun)
-- N-0191 Deuteronomy 4:19 = 1 Corinthians 15:41; 55 bits; listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0192 Deuteronomy 4:19 = Matthew 24:29; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0193 Ecclesiastes 12:2 = 1 Corinthians 15:41; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0194 Ecclesiastes 12:2 = Matthew 24:29; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0195 Ecclesiastes 12:2 = Revelation 12:1; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0196 Genesis 37:9 = 1 Corinthians 15:41; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0197 Genesis 37:9 = Revelation 12:1; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0198 Genesis 37:9 = Revelation 8:12; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
-- N-0199 Joshua 9:13 = Luke 5:38; 54 bits; not listed; ἀσκός (wineskins), καινός (new), οἶνος (wine)
-- N-0200 Joshua 9:13 = Mark 2:22; 54 bits; listed; ἀσκός (wineskins), καινός (new), οἶνος (wine)
-- N-0201 Joshua 9:13 = Matthew 9:17; 54 bits; not listed; ἀσκός (wineskins), καινός (new), οἶνος (wine)
-- N-0202 Deuteronomy 7:19 = Acts 13:17; 54 bits; listed; βραχίων (arm), ὑψηλός (high), ἐξάγω (led ~ out)
-- N-0203 Psalms 40:8 = Hebrews 10:7; 54 bits; listed; κεφαλίς (scroll), βιβλίον (book), ἥκω (come)
-- N-0204 Ezekiel 45:21 = Luke 22:1; 54 bits; not listed; ἄζυμος (unleavened bread), πάσχα (passover), ἑορτή (feast)
-- N-0205 Isaiah 59:17 = Ephesians 6:14; 54 bits; listed; θώραξ (breastplates), ἐνδύω (put on), δικαιοσύνη (righteousness)
-- N-0206 2 Chronicles 28:15 = Matthew 25:36; 54 bits; not listed; γυμνός (naked), περιβάλλω (clothed), ἀσθενέω (sick)
-- N-0207 Jeremiah 31:35 = Jude 1:13; 54 bits; not listed; κῦμα (waves), ἀστήρ (stars), θάλασσα (sea)
-- N-0208 Ezekiel 38:20 = Acts 11:6; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
-- N-0209 Ezekiel 38:20 = James 3:7; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
-- N-0210 Genesis 7:14 = Acts 11:6; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
-- N-0211 Genesis 7:14 = James 3:7; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
-- N-0212 Genesis 7:21 = Acts 11:6; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
-- N-0213 Genesis 7:21 = James 3:7; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
-- N-0214 Daniel 2:45 = 1 Corinthians 3:12; 54 bits; not listed; χρυσός (gold), ἄργυρος (silver), λίθος (stone)
-- N-0215 Daniel 2:45 = Acts 17:29; 54 bits; not listed; χρυσός (gold), ἄργυρος (silver), λίθος (stone)
-- N-0216 Exodus 3:5 = Acts 13:25; 54 bits; not listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
-- N-0217 Exodus 3:5 = Acts 7:33; 54 bits; listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
-- N-0218 Joshua 5:15 = Acts 13:25; 54 bits; not listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
-- N-0219 Joshua 5:15 = Acts 7:33; 54 bits; listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
+- N-0170 Isaiah 18:5 = Mark 4:29; 55 bits; not listed; δρέπανον (sickle), θερισμός (harvest), ὅταν (when)
+- N-0171 Leviticus 2:1 = Matthew 2:11; 55 bits; listed; λίβανος (frankincense), δῶρον (gift), προσφέρω (brought)
+- N-0172 Numbers 5:15 = Matthew 2:11; 55 bits; not listed; λίβανος (frankincense), δῶρον (gift), προσφέρω (brought)
+- N-0173 Joshua 18:6 = Acts 8:21; 55 bits; not listed; ἔναντι (before), μερίς (part), κλῆρος (lots)
+- N-0174 Isaiah 53:1 = John 12:38; 55 bits; listed; βραχίων (arm), ἀκοή (hearing), ἀποκαλύπτω (revealed)
+- N-0175 Deuteronomy 4:6 = James 3:13; 55 bits; listed; ἐπιστήμων (understanding), σοφός (wise), σοφία (wisdom)
+- N-0176 Exodus 36:1 = James 3:13; 55 bits; not listed; ἐπιστήμων (understanding), σοφός (wise), σοφία (wisdom)
+- N-0177 1 Samuel 13:6 = Revelation 6:15; 55 bits; listed; σπήλαιον (den), πέτρα (rock), κρύπτω (hidden)
+- N-0178 2 Chronicles 29:31 = Hebrews 13:15; 55 bits; listed; αἴνεσις (praise), ἀναφέρω (led ~ up), θυσία (sacrifice)
+- N-0179 Leviticus 1:13 = Ephesians 5:2; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
+- N-0180 Leviticus 1:13 = Philippians 4:18; 55 bits; not listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
+- N-0181 Leviticus 1:17 = Ephesians 5:2; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
+- N-0182 Leviticus 1:17 = Philippians 4:18; 55 bits; not listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
+- N-0183 Leviticus 1:9 = Ephesians 5:2; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
+- N-0184 Leviticus 1:9 = Philippians 4:18; 55 bits; listed; εὐωδία (aroma), ὀσμή (fragrance), θυσία (sacrifice)
+- N-0185 Leviticus 10:9 = Luke 1:15; 55 bits; listed; σίκερα (strong drink), οἶνος (wine), πίνω (drink)
+- N-0186 Numbers 6:3 = Luke 1:15; 55 bits; listed; σίκερα (strong drink), οἶνος (wine), πίνω (drink)
+- N-0187 Genesis 24:11 = Mark 11:19; 55 bits; not listed; ὀψέ (after), ἐκπορεύομαι (came), ἔξω (outside)
+- N-0188 Ezekiel 32:7 = Revelation 21:23; 55 bits; not listed; σελήνη (moon), φαίνω (appeared), ἥλιος (sun)
+- N-0189 Ezekiel 32:7 = Revelation 8:12; 55 bits; listed; σελήνη (moon), φαίνω (appeared), ἥλιος (sun)
+- N-0190 Deuteronomy 4:19 = 1 Corinthians 15:41; 55 bits; listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0191 Deuteronomy 4:19 = Matthew 24:29; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0192 Ecclesiastes 12:2 = 1 Corinthians 15:41; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0193 Ecclesiastes 12:2 = Matthew 24:29; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0194 Ecclesiastes 12:2 = Revelation 12:1; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0195 Genesis 37:9 = 1 Corinthians 15:41; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0196 Genesis 37:9 = Revelation 12:1; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0197 Genesis 37:9 = Revelation 8:12; 55 bits; not listed; σελήνη (moon), ἀστήρ (stars), ἥλιος (sun)
+- N-0198 Joshua 9:13 = Luke 5:38; 54 bits; not listed; ἀσκός (wineskins), καινός (new), οἶνος (wine)
+- N-0199 Joshua 9:13 = Mark 2:22; 54 bits; listed; ἀσκός (wineskins), καινός (new), οἶνος (wine)
+- N-0200 Joshua 9:13 = Matthew 9:17; 54 bits; not listed; ἀσκός (wineskins), καινός (new), οἶνος (wine)
+- N-0201 Deuteronomy 7:19 = Acts 13:17; 54 bits; listed; βραχίων (arm), ὑψηλός (high), ἐξάγω (led ~ out)
+- N-0202 Psalms 40:8 = Hebrews 10:7; 54 bits; listed; κεφαλίς (scroll), βιβλίον (book), ἥκω (come)
+- N-0203 Ezekiel 45:21 = Luke 22:1; 54 bits; not listed; ἄζυμος (unleavened bread), πάσχα (passover), ἑορτή (feast)
+- N-0204 Isaiah 59:17 = Ephesians 6:14; 54 bits; listed; θώραξ (breastplates), ἐνδύω (put on), δικαιοσύνη (righteousness)
+- N-0205 2 Chronicles 28:15 = Matthew 25:36; 54 bits; not listed; γυμνός (naked), περιβάλλω (clothed), ἀσθενέω (sick)
+- N-0206 Jeremiah 31:35 = Jude 1:13; 54 bits; not listed; κῦμα (waves), ἀστήρ (stars), θάλασσα (sea)
+- N-0207 Ezekiel 38:20 = Acts 11:6; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
+- N-0208 Ezekiel 38:20 = James 3:7; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
+- N-0209 Genesis 7:14 = Acts 11:6; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
+- N-0210 Genesis 7:14 = James 3:7; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
+- N-0211 Genesis 7:21 = Acts 11:6; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
+- N-0212 Genesis 7:21 = James 3:7; 54 bits; not listed; ἑρπετόν (reptiles), πετεινόν (birds), θηρίον (beast)
+- N-0213 Daniel 2:45 = 1 Corinthians 3:12; 54 bits; not listed; χρυσός (gold), ἄργυρος (silver), λίθος (stone)
+- N-0214 Daniel 2:45 = Acts 17:29; 54 bits; not listed; χρυσός (gold), ἄργυρος (silver), λίθος (stone)
+- N-0215 Exodus 3:5 = Acts 13:25; 54 bits; not listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
+- N-0216 Exodus 3:5 = Acts 7:33; 54 bits; listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
+- N-0217 Joshua 5:15 = Acts 13:25; 54 bits; not listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
+- N-0218 Joshua 5:15 = Acts 7:33; 54 bits; listed; ὑπόδημα (sandals), λύω (untie), πούς (feet)
+- N-0219 Proverbs 27:4 = Revelation 19:15; 54 bits; not listed; ὀξύς (sharp), θυμός (wrath), ὀργή (wrath)
 - N-0220 Deuteronomy 30:13 = Mark 5:21; 54 bits; not listed; διαπεράω (crossed over), πέραν (other side), θάλασσα (sea)
-- N-0221 Proverbs 27:4 = Revelation 19:15; 54 bits; not listed; ὀξύς (sharp), θυμός (wrath), ὀργή (wrath)
-- N-0222 2 Samuel 13:18 = Luke 13:25; 53 bits; not listed; ἀποκλείω (shut), ἔξω (outside), θύρα (door)
-- N-0223 Psalms 113:9 = Galatians 4:27; 53 bits; listed; στεῖρα (barren), εὐφραίνω (celebrate), τέκνον (children)
-- N-0224 Genesis 29:10 = Matthew 28:2; 53 bits; not listed; ἀποκυλίω (rolled away), προσέρχομαι (came), λίθος (stone)
-- N-0225 Isaiah 33:16 = Revelation 6:15; 53 bits; not listed; σπήλαιον (den), πέτρα (rock), ἰσχυρός (strong)
-- N-0226 2 Samuel 5:6 = Luke 14:21; 53 bits; not listed; χωλός (lame), τυφλός (blind), ὧδε (here)
-- N-0227 Joel 3:2 = Acts 2:18; 53 bits; not listed; δούλη (servant), ἐκχέω (poured out), δοῦλος (servant)
-- N-0228 Jeremiah 13:16 = Matthew 6:23; 53 bits; not listed; σκοτεινός (full of darkness), σκότος (darkness), φῶς (light)
-- N-0229 1 Kings 10:2 = 1 Corinthians 3:12; 53 bits; not listed; χρυσός (gold), τίμιος (precious), λίθος (stone)
-- N-0230 2 Kings 7:8 = Acts 20:33; 53 bits; not listed; ἱματισμός (clothing), χρυσίον (gold), ἀργύριον (money)
-- N-0231 Joshua 22:8 = Acts 20:33; 53 bits; not listed; ἱματισμός (clothing), χρυσίον (gold), ἀργύριον (money)
-- N-0232 Zechariah 14:14 = Acts 20:33; 53 bits; not listed; ἱματισμός (clothing), χρυσίον (gold), ἀργύριον (money)
-- N-0233 Daniel 7:5 = Revelation 13:2; 53 bits; not listed; ἄρκος (bear’s), θηρίον (beast), στόμα (mouth)
-- N-0234 Psalms 95:11 = Hebrews 3:11; 53 bits; listed; κατάπαυσις (rest), ὀμνύω (swears), ὀργή (wrath)
-- N-0235 Psalms 95:11 = Hebrews 4:3; 53 bits; listed; κατάπαυσις (rest), ὀμνύω (swears), ὀργή (wrath)
-- N-0236 Daniel 3:15 = Revelation 19:20; 53 bits; not listed; καίω (burning), εἰκών (image), προσκυνέω (worship)
-- N-0237 1 Samuel 2:5 = Galatians 4:27; 53 bits; listed; στεῖρα (barren), τίκτω (bear), τέκνον (children)
-- N-0238 2 Kings 3:22 = Mark 16:2; 53 bits; not listed; ἀνατέλλω (rose), πρωΐ (in the morning), ἥλιος (sun)
-- N-0239 Exodus 4:11 = Matthew 12:22; 53 bits; not listed; κωφός (mute), τυφλός (blind), βλέπω (see)
-- N-0240 Exodus 4:11 = Matthew 15:31; 53 bits; not listed; κωφός (mute), τυφλός (blind), βλέπω (see)
-- N-0241 Isaiah 29:18 = Matthew 12:22; 53 bits; listed; κωφός (mute), τυφλός (blind), βλέπω (see)
-- N-0242 Isaiah 29:18 = Matthew 15:31; 53 bits; not listed; κωφός (mute), τυφλός (blind), βλέπω (see)
-- N-0243 Exodus 39:37 = Luke 8:16; 53 bits; not listed; λυχνία (lampstand), λύχνος (lamp), φῶς (light)
-- N-0244 Leviticus 15:13 = Hebrews 10:22; 53 bits; not listed; λούω (washed), καθαρός (pure), σῶμα (body)
-- N-0245 1 Chronicles 18:10 = 2 Timothy 2:20; 53 bits; not listed; ἀργυροῦς (silver), χρυσοῦς (golden), σκεῦος (vessels)
-- N-0246 1 Kings 15:15 = 2 Timothy 2:20; 53 bits; not listed; ἀργυροῦς (silver), χρυσοῦς (golden), σκεῦος (vessels)
-- N-0247 Isaiah 1:9 = Romans 9:29; 52 bits; listed; ὁμοιόω (compare), ἐγκαταλείπω (forsaken), σπέρμα (descendants)
-- N-0248 Zechariah 4:2 = Luke 11:33; 52 bits; not listed; λυχνία (lampstand), λύχνος (lamp), βλέπω (see)
-- N-0249 Zechariah 4:2 = Luke 8:16; 52 bits; not listed; λυχνία (lampstand), λύχνος (lamp), βλέπω (see)
-- N-0250 Proverbs 29:13 = Luke 7:41; 52 bits; not listed; χρεοφειλέτης (debtors), δανιστής (creditor)
-- N-0251 Genesis 9:20 = Luke 20:9; 52 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), ἄρχω (began)
-- N-0252 Genesis 9:20 = Mark 12:1; 52 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), ἄρχω (began)
-- N-0253 2 Chronicles 4:19 = Hebrews 9:2; 52 bits; not listed; πρόθεσις (purpose), τράπεζα (table), ἄρτος (bread)
-- N-0254 1 Kings 22:36 = Luke 4:40; 52 bits; not listed; δύνω (set), ἥλιος (sun), ἕκαστος (each)
-- N-0255 Numbers 14:29 = Hebrews 3:17; 52 bits; listed; κῶλον (bodies), ἔρημος (wilderness), πίπτω (fell)
-- N-0256 Numbers 14:32 = Hebrews 3:17; 52 bits; listed; κῶλον (bodies), ἔρημος (wilderness), πίπτω (fell)
-- N-0257 Isaiah 59:19 = Matthew 8:11; 52 bits; listed; δυσμή (west), ἀνατολή (east), ἥκω (come)
-- N-0258 Exodus 26:35 = Hebrews 9:2; 52 bits; listed; λυχνία (lampstand), τράπεζα (table), σκηνή (tabernacle)
-- N-0259 Isaiah 61:1 = Luke 7:22; 52 bits; listed; εὐαγγελίζω (preached), τυφλός (blind), πτωχός (poor)
-- N-0260 Isaiah 61:1 = Matthew 11:5; 52 bits; listed; εὐαγγελίζω (preached), τυφλός (blind), πτωχός (poor)
-- N-0261 1 Kings 5:31 = 1 Corinthians 3:12; 52 bits; listed; τίμιος (precious), θεμέλιος (foundation), λίθος (stone)
-- N-0262 1 Kings 5:31 = Revelation 21:19; 52 bits; not listed; τίμιος (precious), θεμέλιος (foundation), λίθος (stone)
-- N-0263 1 Kings 7:9 = Revelation 21:19; 52 bits; not listed; τίμιος (precious), θεμέλιος (foundation), λίθος (stone)
-- N-0264 2 Chronicles 26:9 = Matthew 16:18; 52 bits; not listed; κατισχύω (prevail against), πύλη (gate), οἰκοδομέω (build)
-- N-0265 Isaiah 2:20 = Revelation 9:20; 52 bits; not listed; ἀργυροῦς (silver), χρυσοῦς (golden), προσκυνέω (worship)
-- N-0266 Isaiah 56:6 = Luke 16:13; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
-- N-0267 Isaiah 56:6 = Matthew 6:24; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
-- N-0268 Jeremiah 8:2 = Luke 16:13; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
-- N-0269 Jeremiah 8:2 = Matthew 6:24; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
-- N-0270 Ecclesiastes 2:4 = Mark 12:1; 51 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), οἰκοδομέω (build)
-- N-0271 Ecclesiastes 2:4 = Matthew 21:33; 51 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), οἰκοδομέω (build)
-- N-0272 Deuteronomy 20:6 = Matthew 21:33; 51 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), ὅστις (who)
-- N-0273 Ezekiel 46:12 = John 20:19; 51 bits; not listed; κλείω (shut), σάββατον (sabbath), θύρα (door)
-- N-0274 Genesis 22:17 = Hebrews 11:12; 51 bits; listed; ἄμμος (sand), χεῖλος (lips), θάλασσα (sea)
-- N-0275 1 Kings 8:54 = Ephesians 6:18; 51 bits; listed; δέησις (prayer), προσευχή (prayer), προσεύχομαι (pray)
-- N-0276 Jeremiah 23:1 = Mark 14:27; 51 bits; not listed; διασκορπίζω (scattered), ποιμήν (shepherd), πρόβατον (sheep)
-- N-0277 Jeremiah 23:1 = Matthew 26:31; 51 bits; not listed; διασκορπίζω (scattered), ποιμήν (shepherd), πρόβατον (sheep)
-- N-0278 Deuteronomy 32:35 = John 7:6; 51 bits; not listed; πάρειμι (present), ἕτοιμος (ready), καιρός (time)
-- N-0279 Isaiah 55:10 = 2 Corinthians 9:10; 51 bits; listed; βρῶσις (food), σπείρω (sown), ἄρτος (bread)
-- N-0280 Isaiah 11:10 = Romans 15:12; 51 bits; listed; ῥίζα (root), ἐλπίζω (hope), ἄρχω (began)
-- N-0281 Job 29:15 = Matthew 15:30; 51 bits; not listed; χωλός (lame), τυφλός (blind), πούς (feet)
-- N-0282 Exodus 19:6 = 1 Peter 2:9; 51 bits; listed; ἱεράτευμα (priesthood), βασίλειος (royal)
-- N-0283 Genesis 2:9 = Revelation 2:7; 51 bits; listed; παράδεισος (paradise), ξύλον (tree), ζωή (life)
-- N-0284 Genesis 3:24 = Revelation 2:7; 51 bits; listed; παράδεισος (paradise), ξύλον (tree), ζωή (life)
-- N-0285 Psalms 102:27 = Hebrews 1:12; 51 bits; listed; ἀλλάσσω (changed), ὡσεί (about), ἱμάτιον (clothes)
-- N-0286 Deuteronomy 26:8 = Acts 7:36; 51 bits; not listed; τέρας (wonders), ἐξάγω (led ~ out), σημεῖον (signs)
-- N-0287 Deuteronomy 7:19 = Acts 7:36; 51 bits; not listed; τέρας (wonders), ἐξάγω (led ~ out), σημεῖον (signs)
-- N-0288 Ecclesiastes 3:11 = Hebrews 3:14; 51 bits; not listed; μέχρι(ς) (until), τέλος (end), ἀρχή (beginning)
-- N-0289 Isaiah 9:1 = Matthew 4:16; 51 bits; listed; σκιά (shadow), χώρα (country), φῶς (light)
-- N-0290 Leviticus 16:27 = Hebrews 13:11; 51 bits; listed; κατακαίω (burned up), παρεμβολή (barracks), ἔξω (outside)
-- N-0291 Leviticus 4:12 = Hebrews 13:11; 51 bits; listed; κατακαίω (burned up), παρεμβολή (barracks), ἔξω (outside)
-- N-0292 Leviticus 4:21 = Hebrews 13:11; 51 bits; listed; κατακαίω (burned up), παρεμβολή (barracks), ἔξω (outside)
-- N-0293 Daniel 3:5 = Revelation 5:8; 51 bits; not listed; κιθάρα (harp), χρυσοῦς (golden), πίπτω (fell)
-- N-0294 Psalms 8:7 = Hebrews 2:8; 51 bits; listed; ὑποτάσσω (subjected), ὑποκάτω (under), πούς (feet)
-- N-0295 Genesis 30:40 = Acts 8:32; 51 bits; not listed; ἀμνός (lamb), ἐναντίον (before), πρόβατον (sheep)
-- N-0296 Genesis 41:49 = Romans 9:27; 50 bits; not listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
-- N-0297 Hosea 2:1 = Revelation 20:8; 50 bits; not listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
-- N-0298 Hosea 2:1 = Romans 9:27; 50 bits; listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
-- N-0299 Judges 7:12 = Romans 9:27; 50 bits; not listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
-- N-0300 2 Chronicles 31:5 = Revelation 6:6; 50 bits; not listed; σῖτος (wheat), ἔλαιον (oil), οἶνος (wine)
-- N-0301 Ezekiel 32:2 = Revelation 13:2; 50 bits; not listed; δράκων (dragon), λέων (lion), πούς (feet)
-- N-0302 Genesis 21:10 = Galatians 4:30; 50 bits; listed; παιδίσκη (servant girl), κληρονομέω (inherit), ἐκβάλλω (cast out)
-- N-0303 Ezekiel 46:12 = Matthew 6:6; 50 bits; not listed; κλείω (shut), θύρα (door), βλέπω (see)
-- N-0304 Deuteronomy 4:6 = 1 Corinthians 1:19; 50 bits; not listed; σύνεσις (understanding), σοφός (wise), σοφία (wisdom)
-- N-0305 Isaiah 22:13 = Romans 14:21; 50 bits; not listed; κρέας (meat), οἶνος (wine), πίνω (drink)
-- N-0306 Daniel 4:27 = Revelation 5:13; 50 bits; not listed; κράτος (power), τιμή (honor), δόξα (glory)
-- N-0307 2 Chronicles 13:11 = Hebrews 9:2; 50 bits; not listed; λυχνία (lampstand), τράπεζα (table), ἄρτος (bread)
-- N-0308 Micah 7:18 = Romans 1:18; 50 bits; not listed; ἀσέβεια (ungodliness), ἀδικία (unrighteousness), ὀργή (wrath)
-- N-0309 Ezekiel 44:15 = Hebrews 10:11; 50 bits; not listed; λειτουργέω (worshiping), προσφέρω (brought), ὅστις (who)
-- N-0310 1 Kings 7:49 = Revelation 1:20; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
-- N-0311 1 Kings 7:49 = Revelation 2:1; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
-- N-0312 2 Chronicles 4:7 = Revelation 1:20; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
-- N-0313 2 Chronicles 4:7 = Revelation 2:1; 50 bits; not listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
-- N-0314 Deuteronomy 28:51 = Luke 10:34; 50 bits; not listed; κτῆνος (animal), ἔλαιον (oil), οἶνος (wine)
-- N-0315 Haggai 1:11 = Luke 10:34; 50 bits; not listed; κτῆνος (animal), ἔλαιον (oil), οἶνος (wine)
-- N-0316 Daniel 4:27 = 1 Peter 4:11; 50 bits; not listed; κράτος (power), ἰσχύς (strength), δόξα (glory)
-- N-0317 Isaiah 40:26 = 1 Peter 4:11; 50 bits; not listed; κράτος (power), ἰσχύς (strength), δόξα (glory)
-- N-0318 Isaiah 43:5 = Mark 16:8; 50 bits; not listed; δυσμή (west), ἀνατολή (east), φοβέομαι (afraid)
-- N-0319 Isaiah 59:19 = Mark 16:8; 50 bits; not listed; δυσμή (west), ἀνατολή (east), φοβέομαι (afraid)
-- N-0320 1 Kings 21:8 = Revelation 5:5; 50 bits; not listed; σφραγίς (seal), βιβλίον (book), πρεσβύτερος (elders)
-- N-0321 Deuteronomy 11:14 = James 5:7; 50 bits; listed; ὄψιμος (late rains), πρόϊμος (early)
-- N-0322 Jeremiah 5:24 = James 5:7; 50 bits; listed; ὄψιμος (late rains), πρόϊμος (early)
-- N-0323 Joel 2:23 = James 5:7; 50 bits; listed; ὄψιμος (late rains), πρόϊμος (early)
-- N-0324 Numbers 21:13 = Mark 10:1; 50 bits; not listed; ὅριον (region), πέραν (other side), ἐκεῖθεν (from there)
-- N-0325 Zechariah 4:2 = Revelation 1:12; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), βλέπω (see)
-- N-0326 2 Chronicles 2:13 = Revelation 17:4; 50 bits; not listed; κόκκινος (scarlet), χρυσίον (gold), λίθος (stone)
-- N-0327 2 Chronicles 2:13 = Revelation 18:16; 50 bits; not listed; κόκκινος (scarlet), χρυσίον (gold), λίθος (stone)
-- N-0328 Exodus 16:18 = 2 Corinthians 8:15; 50 bits; listed; ἐλαττονέω (have too little), πλεονάζω (increasing)
-- N-0329 Psalms 107:10 = Luke 1:79; 50 bits; listed; σκιά (shadow), σκότος (darkness), κάθημαι (sitting)
-- N-0330 Jeremiah 6:11 = Acts 2:17; 50 bits; not listed; νεανίσκος (young man), ἐκχέω (poured out), πρεσβύτερος (elders)
-- N-0331 Exodus 12:21 = Mark 14:12; 50 bits; listed; πάσχα (passover), θύω (kill), ἀπέρχομαι (went)
-- N-0332 Jeremiah 14:12 = Hebrews 5:7; 50 bits; not listed; δέησις (prayer), εἰσακούω (heard), θάνατος (death)
-- N-0333 2 Chronicles 4:5 = John 2:6; 50 bits; not listed; μετρητής (measures), χωρέω (accept)
-- N-0334 Jonah 2:7 = Galatians 6:8; 50 bits; not listed; φθορά (corruption), αἰώνιος (eternal), ζωή (life)
-- N-0335 Jeremiah 49:7 = 1 Corinthians 1:19; 50 bits; not listed; συνετός (intelligent), σοφία (wisdom), ἀπόλλυμι (destroy)
-- N-0336 Exodus 28:17 = Revelation 21:20; 50 bits; not listed; τοπάζιον (topaz), σάρδιον (carnelian)
-- N-0337 Exodus 39:10 = Revelation 21:20; 50 bits; not listed; τοπάζιον (topaz), σάρδιον (carnelian)
-- N-0338 Ezekiel 28:13 = Revelation 21:20; 50 bits; listed; τοπάζιον (topaz), σάρδιον (carnelian)
-- N-0339 Leviticus 2:13 = Matthew 5:13; 50 bits; listed; ἁλίζω (made salty), ἅλας (salt)
-- N-0340 Ruth 2:14 = Mark 6:35; 49 bits; not listed; ἤδη (already), ὥρα (hour), προσέρχομαι (came)
-- N-0341 Ruth 2:14 = Matthew 14:15; 49 bits; not listed; ἤδη (already), ὥρα (hour), προσέρχομαι (came)
-- N-0342 1 Chronicles 20:2 = Revelation 18:16; 49 bits; not listed; τίμιος (precious), χρυσίον (gold), λίθος (stone)
-- N-0343 1 Kings 10:10 = Revelation 18:16; 49 bits; not listed; τίμιος (precious), χρυσίον (gold), λίθος (stone)
-- N-0344 1 Kings 4:20 = Hebrews 11:12; 49 bits; listed; ἄμμος (sand), πλῆθος (crowd), θάλασσα (sea)
-- N-0345 Isaiah 6:9 = Acts 28:26; 49 bits; listed; ἀκοή (hearing), συνίημι (understand), βλέπω (see)
-- N-0346 Isaiah 6:9 = Matthew 13:14; 49 bits; listed; ἀκοή (hearing), συνίημι (understand), βλέπω (see)
-- N-0347 Ezekiel 1:26 = Revelation 4:3; 49 bits; listed; ὅρασις (appearance), θρόνος (throne), λίθος (stone)
-- N-0348 1 Samuel 19:5 = Matthew 27:4; 49 bits; listed; ἀθῷος (innocent), ἁμαρτάνω (sin), αἷμα (blood)
+- N-0221 2 Samuel 13:18 = Luke 13:25; 53 bits; not listed; ἀποκλείω (shut), ἔξω (outside), θύρα (door)
+- N-0222 Psalms 113:9 = Galatians 4:27; 53 bits; listed; στεῖρα (barren), εὐφραίνω (celebrate), τέκνον (children)
+- N-0223 Genesis 29:10 = Matthew 28:2; 53 bits; not listed; ἀποκυλίω (rolled away), προσέρχομαι (came), λίθος (stone)
+- N-0224 Isaiah 33:16 = Revelation 6:15; 53 bits; not listed; σπήλαιον (den), πέτρα (rock), ἰσχυρός (strong)
+- N-0225 2 Samuel 5:6 = Luke 14:21; 53 bits; not listed; χωλός (lame), τυφλός (blind), ὧδε (here)
+- N-0226 Joel 3:2 = Acts 2:18; 53 bits; not listed; δούλη (servant), ἐκχέω (poured out), δοῦλος (servant)
+- N-0227 Jeremiah 13:16 = Matthew 6:23; 53 bits; not listed; σκοτεινός (full of darkness), σκότος (darkness), φῶς (light)
+- N-0228 1 Kings 10:2 = 1 Corinthians 3:12; 53 bits; not listed; χρυσός (gold), τίμιος (precious), λίθος (stone)
+- N-0229 2 Kings 7:8 = Acts 20:33; 53 bits; not listed; ἱματισμός (clothing), χρυσίον (gold), ἀργύριον (money)
+- N-0230 Joshua 22:8 = Acts 20:33; 53 bits; not listed; ἱματισμός (clothing), χρυσίον (gold), ἀργύριον (money)
+- N-0231 Zechariah 14:14 = Acts 20:33; 53 bits; not listed; ἱματισμός (clothing), χρυσίον (gold), ἀργύριον (money)
+- N-0232 Daniel 7:5 = Revelation 13:2; 53 bits; not listed; ἄρκος (bear’s), θηρίον (beast), στόμα (mouth)
+- N-0233 Psalms 95:11 = Hebrews 3:11; 53 bits; listed; κατάπαυσις (rest), ὀμνύω (swears), ὀργή (wrath)
+- N-0234 Psalms 95:11 = Hebrews 4:3; 53 bits; listed; κατάπαυσις (rest), ὀμνύω (swears), ὀργή (wrath)
+- N-0235 Daniel 3:15 = Revelation 19:20; 53 bits; not listed; καίω (burning), εἰκών (image), προσκυνέω (worship)
+- N-0236 1 Samuel 2:5 = Galatians 4:27; 53 bits; listed; στεῖρα (barren), τίκτω (bear), τέκνον (children)
+- N-0237 2 Kings 3:22 = Mark 16:2; 53 bits; not listed; ἀνατέλλω (rose), πρωΐ (in the morning), ἥλιος (sun)
+- N-0238 Exodus 4:11 = Matthew 12:22; 53 bits; not listed; κωφός (mute), τυφλός (blind), βλέπω (see)
+- N-0239 Exodus 4:11 = Matthew 15:31; 53 bits; not listed; κωφός (mute), τυφλός (blind), βλέπω (see)
+- N-0240 Isaiah 29:18 = Matthew 12:22; 53 bits; listed; κωφός (mute), τυφλός (blind), βλέπω (see)
+- N-0241 Isaiah 29:18 = Matthew 15:31; 53 bits; not listed; κωφός (mute), τυφλός (blind), βλέπω (see)
+- N-0242 Exodus 39:37 = Luke 8:16; 53 bits; not listed; λυχνία (lampstand), λύχνος (lamp), φῶς (light)
+- N-0243 Leviticus 15:13 = Hebrews 10:22; 53 bits; not listed; λούω (washed), καθαρός (pure), σῶμα (body)
+- N-0244 1 Chronicles 18:10 = 2 Timothy 2:20; 53 bits; not listed; ἀργυροῦς (silver), χρυσοῦς (golden), σκεῦος (vessels)
+- N-0245 1 Kings 15:15 = 2 Timothy 2:20; 53 bits; not listed; ἀργυροῦς (silver), χρυσοῦς (golden), σκεῦος (vessels)
+- N-0246 Isaiah 1:9 = Romans 9:29; 52 bits; listed; ὁμοιόω (compare), ἐγκαταλείπω (forsaken), σπέρμα (descendants)
+- N-0247 Zechariah 4:2 = Luke 11:33; 52 bits; not listed; λυχνία (lampstand), λύχνος (lamp), βλέπω (see)
+- N-0248 Zechariah 4:2 = Luke 8:16; 52 bits; not listed; λυχνία (lampstand), λύχνος (lamp), βλέπω (see)
+- N-0249 Proverbs 29:13 = Luke 7:41; 52 bits; not listed; χρεοφειλέτης (debtors), δανιστής (creditor)
+- N-0250 Genesis 9:20 = Luke 20:9; 52 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), ἄρχω (began)
+- N-0251 Genesis 9:20 = Mark 12:1; 52 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), ἄρχω (began)
+- N-0252 2 Chronicles 4:19 = Hebrews 9:2; 52 bits; not listed; πρόθεσις (purpose), τράπεζα (table), ἄρτος (bread)
+- N-0253 1 Kings 22:36 = Luke 4:40; 52 bits; not listed; δύνω (set), ἥλιος (sun), ἕκαστος (each)
+- N-0254 Numbers 14:29 = Hebrews 3:17; 52 bits; listed; κῶλον (bodies), ἔρημος (wilderness), πίπτω (fell)
+- N-0255 Numbers 14:32 = Hebrews 3:17; 52 bits; listed; κῶλον (bodies), ἔρημος (wilderness), πίπτω (fell)
+- N-0256 Isaiah 59:19 = Matthew 8:11; 52 bits; listed; δυσμή (west), ἀνατολή (east), ἥκω (come)
+- N-0257 Exodus 26:35 = Hebrews 9:2; 52 bits; listed; λυχνία (lampstand), τράπεζα (table), σκηνή (tabernacle)
+- N-0258 Isaiah 61:1 = Luke 7:22; 52 bits; listed; εὐαγγελίζω (preached), τυφλός (blind), πτωχός (poor)
+- N-0259 Isaiah 61:1 = Matthew 11:5; 52 bits; listed; εὐαγγελίζω (preached), τυφλός (blind), πτωχός (poor)
+- N-0260 1 Kings 5:31 = 1 Corinthians 3:12; 52 bits; listed; τίμιος (precious), θεμέλιος (foundation), λίθος (stone)
+- N-0261 1 Kings 5:31 = Revelation 21:19; 52 bits; not listed; τίμιος (precious), θεμέλιος (foundation), λίθος (stone)
+- N-0262 1 Kings 7:9 = Revelation 21:19; 52 bits; not listed; τίμιος (precious), θεμέλιος (foundation), λίθος (stone)
+- N-0263 2 Chronicles 26:9 = Matthew 16:18; 52 bits; not listed; κατισχύω (prevail against), πύλη (gate), οἰκοδομέω (build)
+- N-0264 Isaiah 2:20 = Revelation 9:20; 52 bits; not listed; ἀργυροῦς (silver), χρυσοῦς (golden), προσκυνέω (worship)
+- N-0265 Isaiah 56:6 = Luke 16:13; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
+- N-0266 Isaiah 56:6 = Matthew 6:24; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
+- N-0267 Jeremiah 8:2 = Luke 16:13; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
+- N-0268 Jeremiah 8:2 = Matthew 6:24; 52 bits; not listed; ἀντέχομαι (devoted to), δουλεύω (serve), ἀγαπάω (love)
+- N-0269 Ecclesiastes 2:4 = Mark 12:1; 51 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), οἰκοδομέω (build)
+- N-0270 Ecclesiastes 2:4 = Matthew 21:33; 51 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), οἰκοδομέω (build)
+- N-0271 Deuteronomy 20:6 = Matthew 21:33; 51 bits; not listed; φυτεύω (planted), ἀμπελών (vineyard), ὅστις (who)
+- N-0272 Ezekiel 46:12 = John 20:19; 51 bits; not listed; κλείω (shut), σάββατον (sabbath), θύρα (door)
+- N-0273 Genesis 22:17 = Hebrews 11:12; 51 bits; listed; ἄμμος (sand), χεῖλος (lips), θάλασσα (sea)
+- N-0274 1 Kings 8:54 = Ephesians 6:18; 51 bits; listed; δέησις (prayer), προσευχή (prayer), προσεύχομαι (pray)
+- N-0275 Jeremiah 23:1 = Mark 14:27; 51 bits; not listed; διασκορπίζω (scattered), ποιμήν (shepherd), πρόβατον (sheep)
+- N-0276 Jeremiah 23:1 = Matthew 26:31; 51 bits; not listed; διασκορπίζω (scattered), ποιμήν (shepherd), πρόβατον (sheep)
+- N-0277 Deuteronomy 32:35 = John 7:6; 51 bits; not listed; πάρειμι (present), ἕτοιμος (ready), καιρός (time)
+- N-0278 Isaiah 55:10 = 2 Corinthians 9:10; 51 bits; listed; βρῶσις (food), σπείρω (sown), ἄρτος (bread)
+- N-0279 Isaiah 11:10 = Romans 15:12; 51 bits; listed; ῥίζα (root), ἐλπίζω (hope), ἄρχω (began)
+- N-0280 Job 29:15 = Matthew 15:30; 51 bits; not listed; χωλός (lame), τυφλός (blind), πούς (feet)
+- N-0281 Exodus 19:6 = 1 Peter 2:9; 51 bits; listed; ἱεράτευμα (priesthood), βασίλειος (royal)
+- N-0282 Genesis 2:9 = Revelation 2:7; 51 bits; listed; παράδεισος (paradise), ξύλον (tree), ζωή (life)
+- N-0283 Genesis 3:24 = Revelation 2:7; 51 bits; listed; παράδεισος (paradise), ξύλον (tree), ζωή (life)
+- N-0284 Psalms 102:27 = Hebrews 1:12; 51 bits; listed; ἀλλάσσω (changed), ὡσεί (about), ἱμάτιον (clothes)
+- N-0285 Deuteronomy 26:8 = Acts 7:36; 51 bits; not listed; τέρας (wonders), ἐξάγω (led ~ out), σημεῖον (signs)
+- N-0286 Deuteronomy 7:19 = Acts 7:36; 51 bits; not listed; τέρας (wonders), ἐξάγω (led ~ out), σημεῖον (signs)
+- N-0287 Ecclesiastes 3:11 = Hebrews 3:14; 51 bits; not listed; μέχρι(ς) (until), τέλος (end), ἀρχή (beginning)
+- N-0288 Isaiah 9:1 = Matthew 4:16; 51 bits; listed; σκιά (shadow), χώρα (country), φῶς (light)
+- N-0289 Leviticus 16:27 = Hebrews 13:11; 51 bits; listed; κατακαίω (burned up), παρεμβολή (barracks), ἔξω (outside)
+- N-0290 Leviticus 4:12 = Hebrews 13:11; 51 bits; listed; κατακαίω (burned up), παρεμβολή (barracks), ἔξω (outside)
+- N-0291 Leviticus 4:21 = Hebrews 13:11; 51 bits; listed; κατακαίω (burned up), παρεμβολή (barracks), ἔξω (outside)
+- N-0292 Daniel 3:5 = Revelation 5:8; 51 bits; not listed; κιθάρα (harp), χρυσοῦς (golden), πίπτω (fell)
+- N-0293 Psalms 8:7 = Hebrews 2:8; 51 bits; listed; ὑποτάσσω (subjected), ὑποκάτω (under), πούς (feet)
+- N-0294 Genesis 30:40 = Acts 8:32; 51 bits; not listed; ἀμνός (lamb), ἐναντίον (before), πρόβατον (sheep)
+- N-0295 Genesis 41:49 = Romans 9:27; 50 bits; not listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
+- N-0296 Hosea 2:1 = Revelation 20:8; 50 bits; not listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
+- N-0297 Hosea 2:1 = Romans 9:27; 50 bits; listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
+- N-0298 Judges 7:12 = Romans 9:27; 50 bits; not listed; ἄμμος (sand), ἀριθμός (number), θάλασσα (sea)
+- N-0299 2 Chronicles 31:5 = Revelation 6:6; 50 bits; not listed; σῖτος (wheat), ἔλαιον (oil), οἶνος (wine)
+- N-0300 Ezekiel 32:2 = Revelation 13:2; 50 bits; not listed; δράκων (dragon), λέων (lion), πούς (feet)
+- N-0301 Genesis 21:10 = Galatians 4:30; 50 bits; listed; παιδίσκη (servant girl), κληρονομέω (inherit), ἐκβάλλω (cast out)
+- N-0302 Ezekiel 46:12 = Matthew 6:6; 50 bits; not listed; κλείω (shut), θύρα (door), βλέπω (see)
+- N-0303 Deuteronomy 4:6 = 1 Corinthians 1:19; 50 bits; not listed; σύνεσις (understanding), σοφός (wise), σοφία (wisdom)
+- N-0304 Isaiah 22:13 = Romans 14:21; 50 bits; not listed; κρέας (meat), οἶνος (wine), πίνω (drink)
+- N-0305 Daniel 4:27 = Revelation 5:13; 50 bits; not listed; κράτος (power), τιμή (honor), δόξα (glory)
+- N-0306 2 Chronicles 13:11 = Hebrews 9:2; 50 bits; not listed; λυχνία (lampstand), τράπεζα (table), ἄρτος (bread)
+- N-0307 Micah 7:18 = Romans 1:18; 50 bits; not listed; ἀσέβεια (ungodliness), ἀδικία (unrighteousness), ὀργή (wrath)
+- N-0308 Ezekiel 44:15 = Hebrews 10:11; 50 bits; not listed; λειτουργέω (worshiping), προσφέρω (brought), ὅστις (who)
+- N-0309 1 Kings 7:49 = Revelation 1:20; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
+- N-0310 1 Kings 7:49 = Revelation 2:1; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
+- N-0311 2 Chronicles 4:7 = Revelation 1:20; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
+- N-0312 2 Chronicles 4:7 = Revelation 2:1; 50 bits; not listed; λυχνία (lampstand), χρυσοῦς (golden), δεξιός (right hand)
+- N-0313 Deuteronomy 28:51 = Luke 10:34; 50 bits; not listed; κτῆνος (animal), ἔλαιον (oil), οἶνος (wine)
+- N-0314 Haggai 1:11 = Luke 10:34; 50 bits; not listed; κτῆνος (animal), ἔλαιον (oil), οἶνος (wine)
+- N-0315 Daniel 4:27 = 1 Peter 4:11; 50 bits; not listed; κράτος (power), ἰσχύς (strength), δόξα (glory)
+- N-0316 Isaiah 40:26 = 1 Peter 4:11; 50 bits; not listed; κράτος (power), ἰσχύς (strength), δόξα (glory)
+- N-0317 Isaiah 43:5 = Mark 16:8; 50 bits; not listed; δυσμή (west), ἀνατολή (east), φοβέομαι (afraid)
+- N-0318 Isaiah 59:19 = Mark 16:8; 50 bits; not listed; δυσμή (west), ἀνατολή (east), φοβέομαι (afraid)
+- N-0319 1 Kings 21:8 = Revelation 5:5; 50 bits; not listed; σφραγίς (seal), βιβλίον (book), πρεσβύτερος (elders)
+- N-0320 Deuteronomy 11:14 = James 5:7; 50 bits; listed; ὄψιμος (late rains), πρόϊμος (early)
+- N-0321 Jeremiah 5:24 = James 5:7; 50 bits; listed; ὄψιμος (late rains), πρόϊμος (early)
+- N-0322 Joel 2:23 = James 5:7; 50 bits; listed; ὄψιμος (late rains), πρόϊμος (early)
+- N-0323 Numbers 21:13 = Mark 10:1; 50 bits; not listed; ὅριον (region), πέραν (other side), ἐκεῖθεν (from there)
+- N-0324 Zechariah 4:2 = Revelation 1:12; 50 bits; listed; λυχνία (lampstand), χρυσοῦς (golden), βλέπω (see)
+- N-0325 2 Chronicles 2:13 = Revelation 17:4; 50 bits; not listed; κόκκινος (scarlet), χρυσίον (gold), λίθος (stone)
+- N-0326 2 Chronicles 2:13 = Revelation 18:16; 50 bits; not listed; κόκκινος (scarlet), χρυσίον (gold), λίθος (stone)
+- N-0327 Exodus 16:18 = 2 Corinthians 8:15; 50 bits; listed; ἐλαττονέω (have too little), πλεονάζω (increasing)
+- N-0328 Psalms 107:10 = Luke 1:79; 50 bits; listed; σκιά (shadow), σκότος (darkness), κάθημαι (sitting)
+- N-0329 Jeremiah 6:11 = Acts 2:17; 50 bits; not listed; νεανίσκος (young man), ἐκχέω (poured out), πρεσβύτερος (elders)
+- N-0330 Exodus 12:21 = Mark 14:12; 50 bits; listed; πάσχα (passover), θύω (kill), ἀπέρχομαι (went)
+- N-0331 Jeremiah 14:12 = Hebrews 5:7; 50 bits; not listed; δέησις (prayer), εἰσακούω (heard), θάνατος (death)
+- N-0332 2 Chronicles 4:5 = John 2:6; 50 bits; not listed; μετρητής (measures), χωρέω (accept)
+- N-0333 Jonah 2:7 = Galatians 6:8; 50 bits; not listed; φθορά (corruption), αἰώνιος (eternal), ζωή (life)
+- N-0334 Jeremiah 49:7 = 1 Corinthians 1:19; 50 bits; not listed; συνετός (intelligent), σοφία (wisdom), ἀπόλλυμι (destroy)
+- N-0335 Exodus 28:17 = Revelation 21:20; 50 bits; not listed; τοπάζιον (topaz), σάρδιον (carnelian)
+- N-0336 Exodus 39:10 = Revelation 21:20; 50 bits; not listed; τοπάζιον (topaz), σάρδιον (carnelian)
+- N-0337 Ezekiel 28:13 = Revelation 21:20; 50 bits; listed; τοπάζιον (topaz), σάρδιον (carnelian)
+- N-0338 Leviticus 2:13 = Matthew 5:13; 50 bits; listed; ἁλίζω (made salty), ἅλας (salt)
+- N-0339 Ruth 2:14 = Mark 6:35; 49 bits; not listed; ἤδη (already), ὥρα (hour), προσέρχομαι (came)
+- N-0340 Ruth 2:14 = Matthew 14:15; 49 bits; not listed; ἤδη (already), ὥρα (hour), προσέρχομαι (came)
+- N-0341 1 Chronicles 20:2 = Revelation 18:16; 49 bits; not listed; τίμιος (precious), χρυσίον (gold), λίθος (stone)
+- N-0342 1 Kings 10:10 = Revelation 18:16; 49 bits; not listed; τίμιος (precious), χρυσίον (gold), λίθος (stone)
+- N-0343 Isaiah 6:9 = Acts 28:26; 49 bits; listed; ἀκοή (hearing), συνίημι (understand), βλέπω (see)
+- N-0344 Isaiah 6:9 = Matthew 13:14; 49 bits; listed; ἀκοή (hearing), συνίημι (understand), βλέπω (see)
+- N-0345 1 Kings 4:20 = Hebrews 11:12; 49 bits; listed; ἄμμος (sand), πλῆθος (crowd), θάλασσα (sea)
+- N-0346 Ezekiel 1:26 = Revelation 4:3; 49 bits; listed; ὅρασις (appearance), θρόνος (throne), λίθος (stone)
+- N-0347 1 Samuel 19:5 = Matthew 27:4; 49 bits; listed; ἀθῷος (innocent), ἁμαρτάνω (sin), αἷμα (blood)
+- N-0348 Exodus 30:10 = Hebrews 9:7; 49 bits; listed; ἅπαξ (once), ἐνιαυτός (year), αἷμα (blood)
 - N-0349 Joshua 17:9 = Mark 7:31; 49 bits; not listed; ἀνά (each), ὅριον (region), θάλασσα (sea)
-- N-0350 Exodus 30:10 = Hebrews 9:7; 49 bits; listed; ἅπαξ (once), ἐνιαυτός (year), αἷμα (blood)
-- N-0351 2 Kings 3:7 = Revelation 9:7; 49 bits; not listed; ὅμοιος (like), ἵππος (horses), πόλεμος (battle)
-- N-0352 2 Chronicles 1:11 = Colossians 1:9; 49 bits; not listed; σύνεσις (understanding), αἰτέω (ask), σοφία (wisdom)
-- N-0353 Psalms 80:15 = Acts 15:36; 49 bits; not listed; δή (now), ἐπισκέπτομαι (visit), ἐπιστρέφω (turn)
-- N-0354 Genesis 4:24 = Matthew 18:22; 49 bits; listed; ἑβδομηκοντάκις (seventy times), ἑπτάκις (seven times)
-- N-0355 Genesis 44:13 = Matthew 21:7; 49 bits; not listed; ὄνος (donkey), ἐπιτίθημι (lay), ἱμάτιον (clothes)
-- N-0356 Proverbs 22:21 = Mark 12:14; 49 bits; not listed; ἀληθής (true), διδάσκω (teaching), ἀλήθεια (truth)
-- N-0357 Proverbs 22:21 = Matthew 22:16; 49 bits; not listed; ἀληθής (true), διδάσκω (teaching), ἀλήθεια (truth)
-- N-0358 Deuteronomy 31:15 = Revelation 10:1; 49 bits; not listed; στῦλος (pillars), νεφέλη (cloud), καταβαίνω (come down)
-- N-0359 Exodus 33:9 = Revelation 10:1; 49 bits; not listed; στῦλος (pillars), νεφέλη (cloud), καταβαίνω (come down)
-- N-0360 Numbers 12:5 = Revelation 10:1; 49 bits; not listed; στῦλος (pillars), νεφέλη (cloud), καταβαίνω (come down)
-- N-0361 Isaiah 10:5 = Revelation 19:15; 49 bits; not listed; ῥάβδος (staff), θυμός (wrath), ὀργή (wrath)
-- N-0362 Jonah 1:5 = Matthew 8:24; 49 bits; listed; καθεύδω (sleeping), πλοῖον (boat), θάλασσα (sea)
-- N-0363 Isaiah 59:19 = Revelation 16:12; 49 bits; not listed; ἀνατολή (east), ποταμός (river), ἥλιος (sun)
-- N-0364 Leviticus 23:37 = Hebrews 10:8; 49 bits; not listed; ὁλοκαύτωμα (burnt offerings), προσφέρω (brought), θυσία (sacrifice)
-- N-0365 Exodus 32:12 = Colossians 3:8; 49 bits; not listed; κακία (malice), θυμός (wrath), ὀργή (wrath)
-- N-0366 Exodus 32:12 = Ephesians 4:31; 49 bits; not listed; κακία (malice), θυμός (wrath), ὀργή (wrath)
-- N-0367 Deuteronomy 12:12 = Acts 8:21; 49 bits; not listed; μερίς (part), κλῆρος (lots), οὐδέ (nor)
-- N-0368 Deuteronomy 14:27 = Acts 8:21; 49 bits; not listed; μερίς (part), κλῆρος (lots), οὐδέ (nor)
-- N-0369 Deuteronomy 11:6 = Revelation 12:16; 49 bits; not listed; καταπίνω (swallowed up), ἀνοίγω (opened), στόμα (mouth)
-- N-0370 Numbers 26:10 = Revelation 12:16; 49 bits; not listed; καταπίνω (swallowed up), ἀνοίγω (opened), στόμα (mouth)
-- N-0371 Deuteronomy 2:5 = Acts 7:5; 48 bits; listed; βῆμα (tribunal), πούς (feet), οὐδέ (nor)
-- N-0372 Amos 5:27 = Acts 7:43; 48 bits; listed; μετοικίζω (move), ἐπέκεινα (beyond)
-- N-0373 Ezekiel 16:61 = 1 Timothy 5:2; 48 bits; not listed; νέος (new), ἀδελφή (sister), πρεσβύτερος (elders)
-- N-0374 2 Chronicles 19:10 = Romans 5:16; 48 bits; not listed; δικαίωμα (regulations), κρίμα (judgment), ἁμαρτάνω (sin)
-- N-0375 Joel 3:4 = Revelation 6:12; 48 bits; listed; σελήνη (moon), ἥλιος (sun), αἷμα (blood)
-- N-0376 Isaiah 51:17 = Revelation 14:10; 48 bits; listed; ποτήριον (cup), θυμός (wrath), πίνω (drink)
+- N-0350 2 Kings 3:7 = Revelation 9:7; 49 bits; not listed; ὅμοιος (like), ἵππος (horses), πόλεμος (battle)
+- N-0351 2 Chronicles 1:11 = Colossians 1:9; 49 bits; not listed; σύνεσις (understanding), αἰτέω (ask), σοφία (wisdom)
+- N-0352 Psalms 80:15 = Acts 15:36; 49 bits; not listed; δή (now), ἐπισκέπτομαι (visit), ἐπιστρέφω (turn)
+- N-0353 Genesis 4:24 = Matthew 18:22; 49 bits; listed; ἑβδομηκοντάκις (seventy times), ἑπτάκις (seven times)
+- N-0354 Genesis 44:13 = Matthew 21:7; 49 bits; not listed; ὄνος (donkey), ἐπιτίθημι (lay), ἱμάτιον (clothes)
+- N-0355 Proverbs 22:21 = Mark 12:14; 49 bits; not listed; ἀληθής (true), διδάσκω (teaching), ἀλήθεια (truth)
+- N-0356 Proverbs 22:21 = Matthew 22:16; 49 bits; not listed; ἀληθής (true), διδάσκω (teaching), ἀλήθεια (truth)
+- N-0357 Deuteronomy 31:15 = Revelation 10:1; 49 bits; not listed; στῦλος (pillars), νεφέλη (cloud), καταβαίνω (come down)
+- N-0358 Exodus 33:9 = Revelation 10:1; 49 bits; not listed; στῦλος (pillars), νεφέλη (cloud), καταβαίνω (come down)
+- N-0359 Numbers 12:5 = Revelation 10:1; 49 bits; not listed; στῦλος (pillars), νεφέλη (cloud), καταβαίνω (come down)
+- N-0360 Isaiah 10:5 = Revelation 19:15; 49 bits; not listed; ῥάβδος (staff), θυμός (wrath), ὀργή (wrath)
+- N-0361 Jonah 1:5 = Matthew 8:24; 49 bits; listed; καθεύδω (sleeping), πλοῖον (boat), θάλασσα (sea)
+- N-0362 Isaiah 59:19 = Revelation 16:12; 49 bits; not listed; ἀνατολή (east), ποταμός (river), ἥλιος (sun)
+- N-0363 Leviticus 23:37 = Hebrews 10:8; 49 bits; not listed; ὁλοκαύτωμα (burnt offerings), προσφέρω (brought), θυσία (sacrifice)
+- N-0364 Exodus 32:12 = Colossians 3:8; 49 bits; not listed; κακία (malice), θυμός (wrath), ὀργή (wrath)
+- N-0365 Exodus 32:12 = Ephesians 4:31; 49 bits; not listed; κακία (malice), θυμός (wrath), ὀργή (wrath)
+- N-0366 Deuteronomy 12:12 = Acts 8:21; 49 bits; not listed; μερίς (part), κλῆρος (lots), οὐδέ (nor)
+- N-0367 Deuteronomy 14:27 = Acts 8:21; 49 bits; not listed; μερίς (part), κλῆρος (lots), οὐδέ (nor)
+- N-0368 Deuteronomy 11:6 = Revelation 12:16; 49 bits; not listed; καταπίνω (swallowed up), ἀνοίγω (opened), στόμα (mouth)
+- N-0369 Numbers 26:10 = Revelation 12:16; 49 bits; not listed; καταπίνω (swallowed up), ἀνοίγω (opened), στόμα (mouth)
+- N-0370 Deuteronomy 2:5 = Acts 7:5; 48 bits; listed; βῆμα (tribunal), πούς (feet), οὐδέ (nor)
+- N-0371 Amos 5:27 = Acts 7:43; 48 bits; listed; μετοικίζω (move), ἐπέκεινα (beyond)
+- N-0372 Ezekiel 16:61 = 1 Timothy 5:2; 48 bits; not listed; νέος (new), ἀδελφή (sister), πρεσβύτερος (elders)
+- N-0373 2 Chronicles 19:10 = Romans 5:16; 48 bits; not listed; δικαίωμα (regulations), κρίμα (judgment), ἁμαρτάνω (sin)
+- N-0374 Joel 3:4 = Revelation 6:12; 48 bits; listed; σελήνη (moon), ἥλιος (sun), αἷμα (blood)
+- N-0375 Isaiah 51:17 = Revelation 14:10; 48 bits; listed; ποτήριον (cup), θυμός (wrath), πίνω (drink)
+- N-0376 1 Chronicles 28:18 = Hebrews 9:4; 48 bits; not listed; κιβωτός (ark), χρυσίον (gold), διαθήκη (covenant)
 - N-0377 Jeremiah 31:35 = Luke 21:25; 48 bits; not listed; σελήνη (moon), ἥλιος (sun), θάλασσα (sea)
-- N-0378 1 Chronicles 28:18 = Hebrews 9:4; 48 bits; not listed; κιβωτός (ark), χρυσίον (gold), διαθήκη (covenant)
-- N-0379 2 Chronicles 22:10 = Matthew 2:20; 48 bits; not listed; θνῄσκω (dead), ἐγείρω (raised), μήτηρ (mother)
-- N-0380 Isaiah 6:10 = Mark 4:12; 48 bits; listed; συνίημι (understand), μήποτε (lest), ἐπιστρέφω (turn)
-- N-0381 Zechariah 6:11 = John 19:2; 48 bits; not listed; στέφανος (crown), ἐπιτίθημι (lay), κεφαλή (head)
-- N-0382 Zechariah 6:11 = Matthew 27:29; 48 bits; not listed; στέφανος (crown), ἐπιτίθημι (lay), κεφαλή (head)
-- N-0383 Micah 3:2 = Jude 1:23; 48 bits; not listed; ἁρπάζω (caught up), μισέω (hate), σάρξ (flesh)
-- N-0384 Numbers 27:17 = Matthew 9:36; 48 bits; listed; ποιμήν (shepherd), ὡσεί (about), πρόβατον (sheep)
-- N-0385 Nehemiah 7:3 = Colossians 4:3; 48 bits; not listed; ἅμα (at the same time), θύρα (door), ἀνοίγω (opened)
-- N-0386 Ezekiel 17:13 = Acts 3:25; 48 bits; not listed; διατίθεμαι (made), σπέρμα (descendants), διαθήκη (covenant)
-- N-0387 Genesis 15:18 = Acts 3:25; 48 bits; not listed; διατίθεμαι (made), σπέρμα (descendants), διαθήκη (covenant)
-- N-0388 Ezekiel 17:8 = John 15:4; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
-- N-0389 Ezekiel 17:8 = John 15:5; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
-- N-0390 Joel 2:22 = John 15:4; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
-- N-0391 Joel 2:22 = John 15:5; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
-- N-0392 2 Chronicles 6:28 = Revelation 18:8; 48 bits; not listed; λιμός (famine), πληγή (plagues), θάνατος (death)
-- N-0393 2 Chronicles 14:10 = Acts 17:4; 48 bits; not listed; ὀλίγος (a few), πλῆθος (crowd), πείθω (convinced)
-- N-0394 Judges 2:14 = Matthew 18:34; 48 bits; not listed; ὀργίζομαι (angry), ἀποδίδωμι (give), παραδίδωμι (betray)
-- N-0395 Genesis 24:49 = 2 Corinthians 6:7; 48 bits; not listed; ἀριστερός (left), δεξιός (right hand), δικαιοσύνη (righteousness)
-- N-0396 Exodus 14:22 = Revelation 10:2; 48 bits; not listed; εὐώνυμος (left), δεξιός (right hand), θάλασσα (sea)
-- N-0397 Exodus 14:29 = Revelation 10:2; 48 bits; not listed; εὐώνυμος (left), δεξιός (right hand), θάλασσα (sea)
-- N-0398 Genesis 49:27 = Matthew 7:15; 48 bits; listed; ἅρπαξ (swindlers), λύκος (wolves)
-- N-0399 Judges 19:25 = Acts 21:30; 48 bits; not listed; ἐπιλαμβάνομαι (took), ἔξω (outside), ὅλος (whole)
-- N-0400 1 Samuel 14:45 = Acts 27:34; 48 bits; listed; θρίξ (hair), σωτηρία (salvation), κεφαλή (head)
-- N-0401 Leviticus 2:1 = Hebrews 11:4; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0402 Leviticus 2:1 = Hebrews 5:1; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0403 Leviticus 2:4 = Hebrews 11:4; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0404 Leviticus 2:4 = Hebrews 5:1; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0405 Leviticus 2:4 = Hebrews 8:3; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0406 Leviticus 21:6 = Hebrews 11:4; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0407 Leviticus 21:6 = Hebrews 5:1; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0408 Leviticus 21:6 = Hebrews 8:3; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0409 Numbers 5:15 = Hebrews 8:3; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0410 Numbers 5:15 = Hebrews 9:9; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
-- N-0411 Isaiah 27:1 = Hebrews 11:34; 47 bits; not listed; ἰσχυρός (strong), φεύγω (flee), μάχαιρα (sword)
-- N-0412 Jeremiah 13:16 = Matthew 4:16; 47 bits; listed; σκιά (shadow), φῶς (light), θάνατος (death)
-- N-0413 Psalms 34:16 = 1 Peter 3:12; 47 bits; listed; δέησις (prayer), οὖς (ears), δίκαιος (righteous)
-- N-0414 Jeremiah 16:10 = John 4:25; 47 bits; not listed; ἅπας (all), ἀναγγέλλω (declare), ὅταν (when)
-- N-0415 Psalms 6:7 = Acts 20:31; 47 bits; not listed; δάκρυον (tears), νύξ (night), ἕκαστος (each)
-- N-0416 Psalms 1:5 = Jude 1:15; 47 bits; listed; ἀσεβής (ungodly), ἁμαρτωλός (sinners), κρίσις (judgment)
-- N-0417 Isaiah 42:7 = Acts 5:19; 47 bits; not listed; ἐξάγω (led ~ out), φυλακή (prison), ἀνοίγω (opened)
-- N-0418 Proverbs 17:4 = 1 Peter 3:10; 47 bits; not listed; χεῖλος (lips), γλῶσσα (tongue), κακός (evil)
-- N-0419 Ezekiel 8:11 = Revelation 5:8; 47 bits; not listed; θυμίαμα (incense), πρεσβύτερος (elders), ἕκαστος (each)
-- N-0420 2 Chronicles 18:18 = 2 Corinthians 6:7; 47 bits; not listed; ἀριστερός (left), δεξιός (right hand), δύναμις (power)
-- N-0421 Isaiah 49:18 = John 1:29; 47 bits; not listed; ἴδε (look), κόσμος (world), αἴρω (take)
-- N-0422 Haggai 2:3 = Galatians 2:14; 47 bits; not listed; ἔμπροσθεν (before), ὑπάρχω (was), πῶς (how)
-- N-0423 Leviticus 4:26 = Hebrews 7:27; 47 bits; not listed; ἀναφέρω (led ~ up), ὥσπερ (as), θυσία (sacrifice)
-- N-0424 Isaiah 40:3 = Luke 3:4; 47 bits; listed; βοάω (crying out), ἑτοιμάζω (prepared), ἔρημος (wilderness)
-- N-0425 Isaiah 40:3 = Mark 1:3; 47 bits; listed; βοάω (crying out), ἑτοιμάζω (prepared), ἔρημος (wilderness)
-- N-0426 Isaiah 40:3 = Matthew 3:3; 47 bits; listed; βοάω (crying out), ἑτοιμάζω (prepared), ἔρημος (wilderness)
-- N-0427 Song of Solomon 2:13 = Revelation 6:13; 47 bits; not listed; ὄλυνθος (unripe figs), συκῆ (fig tree)
-- N-0428 Jeremiah 25:28 = 1 Corinthians 11:27; 47 bits; not listed; ποτήριον (cup), ὥστε (so that), πίνω (drink)
-- N-0429 Jeremiah 25:34 = Matthew 25:32; 47 bits; not listed; ποιμήν (shepherd), ὥσπερ (as), πρόβατον (sheep)
-- N-0430 Judges 16:22 = Luke 7:38; 47 bits; not listed; θρίξ (hair), ἄρχω (began), κεφαλή (head)
-- N-0431 Genesis 23:4 = 1 Peter 2:11; 47 bits; listed; παρεπίδημος (exiles), πάροικος (aliens)
-- N-0432 Leviticus 2:13 = Mark 9:50; 47 bits; listed; ἅλα (salt), ἅλας (salt)
-- N-0433 Isaiah 1:18 = Revelation 1:14; 47 bits; not listed; ἔριον (wool), χιών (snow)
-- N-0434 Psalms 147:16 = Revelation 1:14; 47 bits; not listed; ἔριον (wool), χιών (snow)
-- N-0435 Habakkuk 2:16 = Matthew 20:23; 47 bits; not listed; ποτήριον (cup), δεξιός (right hand), πίνω (drink)
-- N-0436 1 Chronicles 29:12 = Revelation 5:12; 47 bits; not listed; πλοῦτος (riches), ἰσχύς (strength), δόξα (glory)
-- N-0437 Ezekiel 44:2 = Acts 12:10; 47 bits; not listed; πύλη (gate), διέρχομαι (passed through), ἀνοίγω (opened)
-- N-0438 Isaiah 8:12 = 1 Peter 3:14; 47 bits; listed; ταράσσω (troubled), φόβος (fear), φοβέομαι (afraid)
-- N-0439 Psalms 51:6 = Romans 3:4; 47 bits; listed; δικαιόω (justified), ὅπως (so that), κρίνω (judge)
+- N-0378 2 Chronicles 22:10 = Matthew 2:20; 48 bits; not listed; θνῄσκω (dead), ἐγείρω (raised), μήτηρ (mother)
+- N-0379 Isaiah 6:10 = Mark 4:12; 48 bits; listed; συνίημι (understand), μήποτε (lest), ἐπιστρέφω (turn)
+- N-0380 Zechariah 6:11 = John 19:2; 48 bits; not listed; στέφανος (crown), ἐπιτίθημι (lay), κεφαλή (head)
+- N-0381 Zechariah 6:11 = Matthew 27:29; 48 bits; not listed; στέφανος (crown), ἐπιτίθημι (lay), κεφαλή (head)
+- N-0382 Micah 3:2 = Jude 1:23; 48 bits; not listed; ἁρπάζω (caught up), μισέω (hate), σάρξ (flesh)
+- N-0383 Numbers 27:17 = Matthew 9:36; 48 bits; listed; ποιμήν (shepherd), ὡσεί (about), πρόβατον (sheep)
+- N-0384 Nehemiah 7:3 = Colossians 4:3; 48 bits; not listed; ἅμα (at the same time), θύρα (door), ἀνοίγω (opened)
+- N-0385 Ezekiel 17:13 = Acts 3:25; 48 bits; not listed; διατίθεμαι (made), σπέρμα (descendants), διαθήκη (covenant)
+- N-0386 Genesis 15:18 = Acts 3:25; 48 bits; not listed; διατίθεμαι (made), σπέρμα (descendants), διαθήκη (covenant)
+- N-0387 Ezekiel 17:8 = John 15:4; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
+- N-0388 Ezekiel 17:8 = John 15:5; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
+- N-0389 Joel 2:22 = John 15:4; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
+- N-0390 Joel 2:22 = John 15:5; 48 bits; not listed; ἄμπελος (vine), καρπός (fruit), φέρω (brought)
+- N-0391 2 Chronicles 6:28 = Revelation 18:8; 48 bits; not listed; λιμός (famine), πληγή (plagues), θάνατος (death)
+- N-0392 2 Chronicles 14:10 = Acts 17:4; 48 bits; not listed; ὀλίγος (a few), πλῆθος (crowd), πείθω (convinced)
+- N-0393 Judges 2:14 = Matthew 18:34; 48 bits; not listed; ὀργίζομαι (angry), ἀποδίδωμι (give), παραδίδωμι (betray)
+- N-0394 Genesis 24:49 = 2 Corinthians 6:7; 48 bits; not listed; ἀριστερός (left), δεξιός (right hand), δικαιοσύνη (righteousness)
+- N-0395 Exodus 14:22 = Revelation 10:2; 48 bits; not listed; εὐώνυμος (left), δεξιός (right hand), θάλασσα (sea)
+- N-0396 Exodus 14:29 = Revelation 10:2; 48 bits; not listed; εὐώνυμος (left), δεξιός (right hand), θάλασσα (sea)
+- N-0397 Genesis 49:27 = Matthew 7:15; 48 bits; listed; ἅρπαξ (swindlers), λύκος (wolves)
+- N-0398 Judges 19:25 = Acts 21:30; 48 bits; not listed; ἐπιλαμβάνομαι (took), ἔξω (outside), ὅλος (whole)
+- N-0399 1 Samuel 14:45 = Acts 27:34; 48 bits; listed; θρίξ (hair), σωτηρία (salvation), κεφαλή (head)
+- N-0400 Leviticus 2:1 = Hebrews 11:4; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0401 Leviticus 2:1 = Hebrews 5:1; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0402 Leviticus 2:4 = Hebrews 11:4; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0403 Leviticus 2:4 = Hebrews 5:1; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0404 Leviticus 2:4 = Hebrews 8:3; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0405 Leviticus 21:6 = Hebrews 11:4; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0406 Leviticus 21:6 = Hebrews 5:1; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0407 Leviticus 21:6 = Hebrews 8:3; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0408 Numbers 5:15 = Hebrews 8:3; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0409 Numbers 5:15 = Hebrews 9:9; 48 bits; not listed; δῶρον (gift), προσφέρω (brought), θυσία (sacrifice)
+- N-0410 Isaiah 27:1 = Hebrews 11:34; 47 bits; not listed; ἰσχυρός (strong), φεύγω (flee), μάχαιρα (sword)
+- N-0411 Jeremiah 13:16 = Matthew 4:16; 47 bits; listed; σκιά (shadow), φῶς (light), θάνατος (death)
+- N-0412 Psalms 34:16 = 1 Peter 3:12; 47 bits; listed; δέησις (prayer), οὖς (ears), δίκαιος (righteous)
+- N-0413 Jeremiah 16:10 = John 4:25; 47 bits; not listed; ἅπας (all), ἀναγγέλλω (declare), ὅταν (when)
+- N-0414 Psalms 6:7 = Acts 20:31; 47 bits; not listed; δάκρυον (tears), νύξ (night), ἕκαστος (each)
+- N-0415 Psalms 1:5 = Jude 1:15; 47 bits; listed; ἀσεβής (ungodly), ἁμαρτωλός (sinners), κρίσις (judgment)
+- N-0416 Isaiah 42:7 = Acts 5:19; 47 bits; not listed; ἐξάγω (led ~ out), φυλακή (prison), ἀνοίγω (opened)
+- N-0417 Proverbs 17:4 = 1 Peter 3:10; 47 bits; not listed; χεῖλος (lips), γλῶσσα (tongue), κακός (evil)
+- N-0418 Ezekiel 8:11 = Revelation 5:8; 47 bits; not listed; θυμίαμα (incense), πρεσβύτερος (elders), ἕκαστος (each)
+- N-0419 2 Chronicles 18:18 = 2 Corinthians 6:7; 47 bits; not listed; ἀριστερός (left), δεξιός (right hand), δύναμις (power)
+- N-0420 Isaiah 49:18 = John 1:29; 47 bits; not listed; ἴδε (look), κόσμος (world), αἴρω (take)
+- N-0421 Haggai 2:3 = Galatians 2:14; 47 bits; not listed; ἔμπροσθεν (before), ὑπάρχω (was), πῶς (how)
+- N-0422 Leviticus 4:26 = Hebrews 7:27; 47 bits; not listed; ἀναφέρω (led ~ up), ὥσπερ (as), θυσία (sacrifice)
+- N-0423 Isaiah 40:3 = Luke 3:4; 47 bits; listed; βοάω (crying out), ἑτοιμάζω (prepared), ἔρημος (wilderness)
+- N-0424 Isaiah 40:3 = Mark 1:3; 47 bits; listed; βοάω (crying out), ἑτοιμάζω (prepared), ἔρημος (wilderness)
+- N-0425 Isaiah 40:3 = Matthew 3:3; 47 bits; listed; βοάω (crying out), ἑτοιμάζω (prepared), ἔρημος (wilderness)
+- N-0426 Song of Solomon 2:13 = Revelation 6:13; 47 bits; not listed; ὄλυνθος (unripe figs), συκῆ (fig tree)
+- N-0427 Jeremiah 25:28 = 1 Corinthians 11:27; 47 bits; not listed; ποτήριον (cup), ὥστε (so that), πίνω (drink)
+- N-0428 Jeremiah 25:34 = Matthew 25:32; 47 bits; not listed; ποιμήν (shepherd), ὥσπερ (as), πρόβατον (sheep)
+- N-0429 Judges 16:22 = Luke 7:38; 47 bits; not listed; θρίξ (hair), ἄρχω (began), κεφαλή (head)
+- N-0430 Genesis 23:4 = 1 Peter 2:11; 47 bits; listed; παρεπίδημος (exiles), πάροικος (aliens)
+- N-0431 Leviticus 2:13 = Mark 9:50; 47 bits; listed; ἅλα (salt), ἅλας (salt)
+- N-0432 Isaiah 1:18 = Revelation 1:14; 47 bits; not listed; ἔριον (wool), χιών (snow)
+- N-0433 Psalms 147:16 = Revelation 1:14; 47 bits; not listed; ἔριον (wool), χιών (snow)
+- N-0434 Habakkuk 2:16 = Matthew 20:23; 47 bits; not listed; ποτήριον (cup), δεξιός (right hand), πίνω (drink)
+- N-0435 1 Chronicles 29:12 = Revelation 5:12; 47 bits; not listed; πλοῦτος (riches), ἰσχύς (strength), δόξα (glory)
+- N-0436 Ezekiel 44:2 = Acts 12:10; 47 bits; not listed; πύλη (gate), διέρχομαι (passed through), ἀνοίγω (opened)
+- N-0437 Isaiah 8:12 = 1 Peter 3:14; 47 bits; listed; ταράσσω (troubled), φόβος (fear), φοβέομαι (afraid)
+- N-0438 Psalms 51:6 = Romans 3:4; 47 bits; listed; δικαιόω (justified), ὅπως (so that), κρίνω (judge)
+- N-0439 Psalms 132:11 = Acts 2:30; 47 bits; listed; ὀμνύω (swears), καρπός (fruit), θρόνος (throne)
 - N-0440 Judges 5:17 = John 6:17; 47 bits; not listed; πέραν (other side), πλοῖον (boat), θάλασσα (sea)
 - N-0441 Judges 5:17 = John 6:22; 47 bits; not listed; πέραν (other side), πλοῖον (boat), θάλασσα (sea)
 - N-0442 Judges 5:17 = Mark 5:21; 47 bits; not listed; πέραν (other side), πλοῖον (boat), θάλασσα (sea)
-- N-0443 Psalms 132:11 = Acts 2:30; 47 bits; listed; ὀμνύω (swears), καρπός (fruit), θρόνος (throne)
-- N-0444 Proverbs 15:26 = Philippians 4:8; 47 bits; not listed; σεμνός (worthy of respect), ἁγνός (pure)
-- N-0445 Isaiah 5:20 = James 3:11; 46 bits; not listed; γλυκύς (fresh), πικρός (bitter)
-- N-0446 Deuteronomy 7:13 = Luke 1:42; 46 bits; not listed; κοιλία (womb), καρπός (fruit), εὐλογέω (blessed)
-- N-0447 Daniel 4:27 = Revelation 5:12; 46 bits; not listed; τιμή (honor), ἰσχύς (strength), δόξα (glory)
-- N-0448 Leviticus 25:44 = Luke 12:45; 46 bits; not listed; παιδίσκη (servant girl), παῖς (servant), δοῦλος (servant)
+- N-0443 Proverbs 15:26 = Philippians 4:8; 47 bits; not listed; σεμνός (worthy of respect), ἁγνός (pure)
+- N-0444 Isaiah 5:20 = James 3:11; 46 bits; not listed; γλυκύς (fresh), πικρός (bitter)
+- N-0445 Deuteronomy 7:13 = Luke 1:42; 46 bits; not listed; κοιλία (womb), καρπός (fruit), εὐλογέω (blessed)
+- N-0446 Daniel 4:27 = Revelation 5:12; 46 bits; not listed; τιμή (honor), ἰσχύς (strength), δόξα (glory)
+- N-0447 Leviticus 25:44 = Luke 12:45; 46 bits; not listed; παιδίσκη (servant girl), παῖς (servant), δοῦλος (servant)
+- N-0448 Ezekiel 28:25 = Matthew 25:26; 46 bits; not listed; διασκορπίζω (scattered), συνάγω (gathered), δοῦλος (servant)
 - N-0449 Exodus 14:27 = Acts 27:30; 46 bits; not listed; ἐκτείνω (stretched out), φεύγω (flee), θάλασσα (sea)
-- N-0450 Ezekiel 28:25 = Matthew 25:26; 46 bits; not listed; διασκορπίζω (scattered), συνάγω (gathered), δοῦλος (servant)
-- N-0451 Jeremiah 32:37 = Romans 2:8; 46 bits; not listed; θυμός (wrath), πείθω (convinced), ὀργή (wrath)
-- N-0452 Numbers 13:23 = Revelation 14:18; 46 bits; not listed; βότρυς (clusters), σταφυλή (grapes)
-- N-0453 Genesis 8:12 = Luke 20:11; 46 bits; not listed; προστίθημι (added), ἐξαποστέλλω (sent), ἕτερος (another)
-- N-0454 2 Kings 19:32 = Ephesians 6:16; 46 bits; not listed; θυρεός (shield), βέλος (arrows)
-- N-0455 Isaiah 37:33 = Ephesians 6:16; 46 bits; not listed; θυρεός (shield), βέλος (arrows)
-- N-0456 Isaiah 11:5 = Ephesians 6:14; 46 bits; listed; ὀσφῦς (waist), ἀλήθεια (truth), δικαιοσύνη (righteousness)
-- N-0457 Judges 7:13 = Acts 15:16; 46 bits; not listed; ἀναστρέφω (conduct), σκηνή (tabernacle), πίπτω (fell)
-- N-0458 Psalms 1:5 = 1 Peter 4:18; 46 bits; listed; ἀσεβής (ungodly), ἁμαρτωλός (sinners), δίκαιος (righteous)
-- N-0459 Psalms 1:5 = 1 Timothy 1:9; 46 bits; not listed; ἀσεβής (ungodly), ἁμαρτωλός (sinners), δίκαιος (righteous)
-- N-0460 Deuteronomy 32:4 = Revelation 16:7; 46 bits; not listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
-- N-0461 Deuteronomy 32:4 = Revelation 19:2; 46 bits; listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
-- N-0462 Isaiah 59:4 = Revelation 16:7; 46 bits; not listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
-- N-0463 Isaiah 59:4 = Revelation 19:2; 46 bits; not listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
-- N-0464 Judges 4:15 = Hebrews 11:34; 46 bits; not listed; παρεμβολή (barracks), φεύγω (flee), στόμα (mouth)
-- N-0465 1 Samuel 6:15 = 1 Peter 2:5; 46 bits; not listed; ἀναφέρω (led ~ up), θυσία (sacrifice), λίθος (stone)
-- N-0466 Isaiah 11:6 = Luke 10:3; 46 bits; not listed; ἀρήν (lambs), λύκος (wolves)
-- N-0467 Psalms 106:45 = Luke 1:72; 46 bits; listed; μιμνῄσκομαι (remember), ἔλεος (mercy), διαθήκη (covenant)
-- N-0468 Leviticus 4:18 = Revelation 9:13; 46 bits; not listed; κέρας (horns), θυσιαστήριον (altar), ἐνώπιον (before)
-- N-0469 1 Samuel 17:5 = 1 Thessalonians 5:8; 46 bits; not listed; περικεφαλαία (helmet), θώραξ (breastplates)
-- N-0470 2 Chronicles 26:14 = 1 Thessalonians 5:8; 46 bits; not listed; περικεφαλαία (helmet), θώραξ (breastplates)
-- N-0471 Jeremiah 2:6 = Jude 1:12; 46 bits; not listed; ἄκαρπος (unfruitful), ἄνυδρος (waterless)
-- N-0472 Jeremiah 9:4 = Ephesians 4:25; 46 bits; listed; ψεῦδος (lie), ἀλήθεια (truth), ἕκαστος (each)
-- N-0473 1 Kings 8:20 = Hebrews 12:2; 46 bits; not listed; ἀντί (for), θρόνος (throne), καθίζω (sat down)
-- N-0474 2 Chronicles 6:10 = Hebrews 12:2; 46 bits; not listed; ἀντί (for), θρόνος (throne), καθίζω (sat down)
-- N-0475 Ecclesiastes 9:8 = Revelation 4:4; 46 bits; not listed; λευκός (white), ἱμάτιον (clothes), κεφαλή (head)
-- N-0476 Genesis 29:8 = Matthew 25:32; 46 bits; not listed; ποιμήν (shepherd), πρόβατον (sheep), συνάγω (gathered)
-- N-0477 Isaiah 45:23 = Ephesians 3:14; 46 bits; listed; κάμπτω (bow), γόνυ (knees)
-- N-0478 Malachi 3:23 = Acts 2:20; 46 bits; listed; ἐπιφανής (glorious), πρίν (before)
-- N-0479 2 Chronicles 3:6 = Revelation 21:11; 46 bits; not listed; τίμιος (precious), λίθος (stone), δόξα (glory)
-- N-0480 Ezekiel 11:19 = 2 Corinthians 3:3; 46 bits; listed; σάρκινος (flesh), λίθινος (stone)
-- N-0481 Ezekiel 36:26 = 2 Corinthians 3:3; 46 bits; listed; σάρκινος (flesh), λίθινος (stone)
-- N-0482 Isaiah 49:6 = Acts 13:47; 46 bits; listed; σωτηρία (salvation), ἔσχατος (last), φῶς (light)
-- N-0483 2 Chronicles 18:16 = Hebrews 13:20; 46 bits; not listed; ποιμήν (shepherd), πρόβατον (sheep), εἰρήνη (peace)
-- N-0484 Judges 16:3 = Acts 12:6; 46 bits; not listed; κοιμάομαι (fallen asleep), θύρα (door), νύξ (night)
-- N-0485 Ezekiel 9:11 = Revelation 1:13; 46 bits; not listed; ποδήρης (long robe), ζώνη (belt)
-- N-0486 Ezekiel 9:2 = Revelation 1:13; 46 bits; not listed; ποδήρης (long robe), ζώνη (belt)
-- N-0487 Isaiah 59:9 = John 3:19; 45 bits; not listed; σκότος (darkness), φῶς (light), κρίσις (judgment)
-- N-0488 Isaiah 59:17 = John 19:2; 45 bits; not listed; περιβάλλω (clothed), ἱμάτιον (clothes), κεφαλή (head)
-- N-0489 Isaiah 7:20 = Luke 7:38; 45 bits; not listed; θρίξ (hair), πούς (feet), κεφαλή (head)
-- N-0490 Numbers 26:10 = Revelation 10:10; 45 bits; not listed; κατεσθίω (devoured), ὅτε (when), στόμα (mouth)
-- N-0491 Joel 2:11 = Hebrews 11:34; 45 bits; not listed; παρεμβολή (barracks), ἰσχυρός (strong), δύναμις (power)
-- N-0492 Amos 5:9 = Romans 3:16; 45 bits; not listed; σύντριμμα (ruin), ταλαιπωρία (misery)
-- N-0493 Isaiah 59:7 = Romans 3:16; 45 bits; not listed; σύντριμμα (ruin), ταλαιπωρία (misery)
-- N-0494 Isaiah 60:18 = Romans 3:16; 45 bits; not listed; σύντριμμα (ruin), ταλαιπωρία (misery)
-- N-0495 Job 19:22 = Galatians 4:29; 45 bits; not listed; διώκω (persecuted), ὥσπερ (as), σάρξ (flesh)
-- N-0496 Isaiah 1:17 = Acts 25:10; 45 bits; not listed; ἀδικέω (harm), καλός (good), κρίνω (judge)
-- N-0497 Leviticus 26:4 = Revelation 22:2; 45 bits; not listed; ξύλον (tree), καρπός (fruit), ἀποδίδωμι (give)
-- N-0498 Genesis 44:20 = 1 Timothy 5:2; 45 bits; not listed; νέος (new), πρεσβύτερος (elders), μήτηρ (mother)
-- N-0499 Isaiah 33:15 = Hebrews 1:9; 45 bits; not listed; ἀνομία (lawlessness), μισέω (hate), δικαιοσύνη (righteousness)
-- N-0500 Song of Solomon 6:4 = Acts 3:10; 45 bits; not listed; θάμβος (amazement), ὡραῖος (beautiful)
+- N-0450 Jeremiah 32:37 = Romans 2:8; 46 bits; not listed; θυμός (wrath), πείθω (convinced), ὀργή (wrath)
+- N-0451 Numbers 13:23 = Revelation 14:18; 46 bits; not listed; βότρυς (clusters), σταφυλή (grapes)
+- N-0452 Genesis 8:12 = Luke 20:11; 46 bits; not listed; προστίθημι (added), ἐξαποστέλλω (sent), ἕτερος (another)
+- N-0453 2 Kings 19:32 = Ephesians 6:16; 46 bits; not listed; θυρεός (shield), βέλος (arrows)
+- N-0454 Isaiah 37:33 = Ephesians 6:16; 46 bits; not listed; θυρεός (shield), βέλος (arrows)
+- N-0455 Isaiah 11:5 = Ephesians 6:14; 46 bits; listed; ὀσφῦς (waist), ἀλήθεια (truth), δικαιοσύνη (righteousness)
+- N-0456 Judges 7:13 = Acts 15:16; 46 bits; not listed; ἀναστρέφω (conduct), σκηνή (tabernacle), πίπτω (fell)
+- N-0457 Psalms 1:5 = 1 Peter 4:18; 46 bits; listed; ἀσεβής (ungodly), ἁμαρτωλός (sinners), δίκαιος (righteous)
+- N-0458 Psalms 1:5 = 1 Timothy 1:9; 46 bits; not listed; ἀσεβής (ungodly), ἁμαρτωλός (sinners), δίκαιος (righteous)
+- N-0459 Deuteronomy 32:4 = Revelation 16:7; 46 bits; not listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
+- N-0460 Deuteronomy 32:4 = Revelation 19:2; 46 bits; listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
+- N-0461 Isaiah 59:4 = Revelation 16:7; 46 bits; not listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
+- N-0462 Isaiah 59:4 = Revelation 19:2; 46 bits; not listed; ἀληθινός (true), κρίσις (judgment), δίκαιος (righteous)
+- N-0463 Judges 4:15 = Hebrews 11:34; 46 bits; not listed; παρεμβολή (barracks), φεύγω (flee), στόμα (mouth)
+- N-0464 1 Samuel 6:15 = 1 Peter 2:5; 46 bits; not listed; ἀναφέρω (led ~ up), θυσία (sacrifice), λίθος (stone)
+- N-0465 Isaiah 11:6 = Luke 10:3; 46 bits; not listed; ἀρήν (lambs), λύκος (wolves)
+- N-0466 Psalms 106:45 = Luke 1:72; 46 bits; listed; μιμνῄσκομαι (remember), ἔλεος (mercy), διαθήκη (covenant)
+- N-0467 Leviticus 4:18 = Revelation 9:13; 46 bits; not listed; κέρας (horns), θυσιαστήριον (altar), ἐνώπιον (before)
+- N-0468 1 Samuel 17:5 = 1 Thessalonians 5:8; 46 bits; not listed; περικεφαλαία (helmet), θώραξ (breastplates)
+- N-0469 2 Chronicles 26:14 = 1 Thessalonians 5:8; 46 bits; not listed; περικεφαλαία (helmet), θώραξ (breastplates)
+- N-0470 Jeremiah 2:6 = Jude 1:12; 46 bits; not listed; ἄκαρπος (unfruitful), ἄνυδρος (waterless)
+- N-0471 Jeremiah 9:4 = Ephesians 4:25; 46 bits; listed; ψεῦδος (lie), ἀλήθεια (truth), ἕκαστος (each)
+- N-0472 1 Kings 8:20 = Hebrews 12:2; 46 bits; not listed; ἀντί (for), θρόνος (throne), καθίζω (sat down)
+- N-0473 2 Chronicles 6:10 = Hebrews 12:2; 46 bits; not listed; ἀντί (for), θρόνος (throne), καθίζω (sat down)
+- N-0474 Ecclesiastes 9:8 = Revelation 4:4; 46 bits; not listed; λευκός (white), ἱμάτιον (clothes), κεφαλή (head)
+- N-0475 Genesis 29:8 = Matthew 25:32; 46 bits; not listed; ποιμήν (shepherd), πρόβατον (sheep), συνάγω (gathered)
+- N-0476 Isaiah 45:23 = Ephesians 3:14; 46 bits; listed; κάμπτω (bow), γόνυ (knees)
+- N-0477 Malachi 3:23 = Acts 2:20; 46 bits; listed; ἐπιφανής (glorious), πρίν (before)
+- N-0478 2 Chronicles 3:6 = Revelation 21:11; 46 bits; not listed; τίμιος (precious), λίθος (stone), δόξα (glory)
+- N-0479 Ezekiel 11:19 = 2 Corinthians 3:3; 46 bits; listed; σάρκινος (flesh), λίθινος (stone)
+- N-0480 Ezekiel 36:26 = 2 Corinthians 3:3; 46 bits; listed; σάρκινος (flesh), λίθινος (stone)
+- N-0481 Isaiah 49:6 = Acts 13:47; 46 bits; listed; σωτηρία (salvation), ἔσχατος (last), φῶς (light)
+- N-0482 2 Chronicles 18:16 = Hebrews 13:20; 46 bits; not listed; ποιμήν (shepherd), πρόβατον (sheep), εἰρήνη (peace)
+- N-0483 Judges 16:3 = Acts 12:6; 46 bits; not listed; κοιμάομαι (fallen asleep), θύρα (door), νύξ (night)
+- N-0484 Ezekiel 9:11 = Revelation 1:13; 46 bits; not listed; ποδήρης (long robe), ζώνη (belt)
+- N-0485 Ezekiel 9:2 = Revelation 1:13; 46 bits; not listed; ποδήρης (long robe), ζώνη (belt)
+- N-0486 Isaiah 59:9 = John 3:19; 45 bits; not listed; σκότος (darkness), φῶς (light), κρίσις (judgment)
+- N-0487 Isaiah 59:17 = John 19:2; 45 bits; not listed; περιβάλλω (clothed), ἱμάτιον (clothes), κεφαλή (head)
+- N-0488 Isaiah 7:20 = Luke 7:38; 45 bits; not listed; θρίξ (hair), πούς (feet), κεφαλή (head)
+- N-0489 Numbers 26:10 = Revelation 10:10; 45 bits; not listed; κατεσθίω (devoured), ὅτε (when), στόμα (mouth)
+- N-0490 Joel 2:11 = Hebrews 11:34; 45 bits; not listed; παρεμβολή (barracks), ἰσχυρός (strong), δύναμις (power)
+- N-0491 Amos 5:9 = Romans 3:16; 45 bits; not listed; σύντριμμα (ruin), ταλαιπωρία (misery)
+- N-0492 Isaiah 59:7 = Romans 3:16; 45 bits; not listed; σύντριμμα (ruin), ταλαιπωρία (misery)
+- N-0493 Isaiah 60:18 = Romans 3:16; 45 bits; not listed; σύντριμμα (ruin), ταλαιπωρία (misery)
+- N-0494 Job 19:22 = Galatians 4:29; 45 bits; not listed; διώκω (persecuted), ὥσπερ (as), σάρξ (flesh)
+- N-0495 Isaiah 1:17 = Acts 25:10; 45 bits; not listed; ἀδικέω (harm), καλός (good), κρίνω (judge)
+- N-0496 Leviticus 26:4 = Revelation 22:2; 45 bits; not listed; ξύλον (tree), καρπός (fruit), ἀποδίδωμι (give)
+- N-0497 Genesis 44:20 = 1 Timothy 5:2; 45 bits; not listed; νέος (new), πρεσβύτερος (elders), μήτηρ (mother)
+- N-0498 Isaiah 33:15 = Hebrews 1:9; 45 bits; not listed; ἀνομία (lawlessness), μισέω (hate), δικαιοσύνη (righteousness)
+- N-0499 Song of Solomon 6:4 = Acts 3:10; 45 bits; not listed; θάμβος (amazement), ὡραῖος (beautiful)
+- N-0500 Deuteronomy 27:6 = 1 Peter 2:5; 45 bits; not listed; ἀναφέρω (led ~ up), οἰκοδομέω (build), λίθος (stone)
 #### BR-01 Genesis 3:16 and Genesis 4:7
 WHY ASK: a wife's longing and sin at the door use one sentence
 FROM: Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
@@ -28098,7 +28098,8 @@ NO STRUCTURAL BRIDGE. SHARED: no telling word; too common to prove anything: ἄ
 WHY ASK: holy, holy, holy
 FROM: And one cried unto another, and said, Holy, holy, holy, is the LORD of hosts: the whole earth is full of his glory.
 TO: And the four beasts had each of them six wings about him; and they were full of eyes within: and they rest not day and night, saying, Holy, holy, holy, Lord God Almighty, which was, and is, and is to come.
-NO STRUCTURAL BRIDGE. SHARED: no telling word; too common to prove anything: λέγω (said), ἅγιος (holy)
+THE SAME WORDS IN THE SAME ORDER: λέγω (said), ἅγιος (holy), ἅγιος (holy), ἅγιος (holy), κύριος (lord); only in Isaiah 6:3 and Revelation 4:8
+NO BRIDGE BY RARE WORDS ALONE. SHARED: no telling word; too common to prove anything: λέγω (said), ἅγιος (holy)
 #### BR-14 Exodus 12:13 and Revelation 7:14
 WHY ASK: blood that marks a door and blood that washes
 FROM: And the blood shall be to you for a token upon the houses where ye are: and when I see the blood, I will pass over you, and the plague shall not be upon you to destroy you, when I smite the land of Egypt.
@@ -29997,13 +29998,19 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - עוּר ur (awake) and עִוֵּר ivver (blind); differ by vowels only
 
 ### Mirrors inside one verse
-COUNT: 149 verses turn three or more words around in reverse order; 505 repeat three or more in the same order; the same verses with their words shuffled give 252 and 231
-- Exodus 10:15; 4 deep; כֹּל kol (all) עֶשֶׂב esev (vegetation) עֵץ ets (tree) יָתַר yatar (be left over) | יָתַר עֵץ עֶשֶׂב כֹּל
+COUNT: 238 verses turn three or more words around in reverse order; 599 repeat three or more in the same order; the same verses with their words shuffled give 344 and 320
+- Exodus 10:15; 5 deep; אֶרֶץ erets (land) כֹּל kol (all) עֶשֶׂב esev (vegetation) עֵץ ets (tree) יָתַר yatar (be left over) | יָתַר עֵץ עֶשֶׂב כֹּל אֶרֶץ
+- Ezekiel 46:9; 5 deep; בּוֹא bo (come) דֶּרֶךְ derekh (road) שַׁעַר shaar (gate) יָצָא yatsa (go out) נֶגֶב negev (south) | נֶגֶב יָצָא שַׁעַר דֶּרֶךְ בּוֹא
 - Leviticus 20:25; 4 deep; בָּדַל badal (separate) בְּהֵמָה behemah (cattle) טָהוֹר tahor (clean) טָמֵא tame (unclean) | טָמֵא טָהוֹר בְּהֵמָה בָּדַל
+- Numbers 35:5; 4 deep; עִיר ir (town) פֵּאָה peah (side) אֶלֶף elef (thousand) אַמָּה ammah (cubit) | אַמָּה אֶלֶף פֵּאָה עִיר
+- 2 Samuel 9:10; 4 deep; עֶבֶד eved (servant) בֵּן ben (son) לֶחֶם lechem (bread) אָכַל akhal (eat) | אָכַל לֶחֶם בֵּן עֶבֶד
 - 2 Kings 5:18; 4 deep; דָּבָר davar (word) סָלַח salach (forgive) בַּיִת bayit (house) שָׁחָה shachah (bow down) | שָׁחָה בַּיִת סָלַח דָּבָר
 - 2 Chronicles 4:22; 4 deep; זָהָב zahav (gold) בַּיִת bayit (house) דֶּלֶת delet (door) קֹדֶשׁ qodesh (holiness) | קֹדֶשׁ דֶּלֶת בַּיִת זָהָב
+- Esther 3:12; 4 deep; מֶלֶךְ melekh (king) כָּתַב katav (write) מְדִינָה medinah (province) עַם am (people) | עַם מְדִינָה כָּתַב מֶלֶךְ
 - Ecclesiastes 8:14; 4 deep; הֶבֶל hevel (breath) צַדִּיק tsaddiq (righteous) נָגַע naga (touch) רָשָׁע rasha (wicked) | רָשָׁע נָגַע צַדִּיק הֶבֶל
-- Ezekiel 46:9; 4 deep; בּוֹא bo (come) דֶּרֶךְ derekh (road) צָפוֹן tsafon (north) נֶגֶב negev (south) | נֶגֶב צָפוֹן דֶּרֶךְ בּוֹא
+- Ezekiel 43:11; 4 deep; עָשָׂה asah (do) חֻקָּה chuqqah (rule) כֹּל kol (all) צוּרָה tsurah (design) | צוּרָה כֹּל חֻקָּה עָשָׂה
+- Ezekiel 48:10; 4 deep; הָיָה hayah (be) חָמֵשׁ chamesh (five) אֶלֶף elef (thousand) רֹחַב rochav (width) | רֹחַב אֶלֶף חָמֵשׁ הָיָה
+- Ezekiel 48:16; 4 deep; פֵּאָה peah (side) מֵאָה meah (hundred) אַרְבַּע arba (four) חָמֵשׁ chamesh (five) | חָמֵשׁ אַרְבַּע מֵאָה פֵּאָה
 - Exodus 32:16; 3 deep; לוּחַ luach (tablets) אֱלֹהִים elohim (God) מִכְתָּב mikhtav (writing) | מִכְתָּב אֱלֹהִים לוּחַ
 - Leviticus 7:8; 3 deep; כֹּהֵן kohen (priest) קָרַב qarav (come near) עֹלָה olah (burnt offering) | עֹלָה קָרַב כֹּהֵן
 - Deuteronomy 24:16; 3 deep; מוּת mut (die) אָב av (father) בֵּן ben (son) | בֵּן אָב מוּת
@@ -30011,9 +30018,12 @@ COUNT: 149 verses turn three or more words around in reverse order; 505 repeat t
 - 1 Samuel 26:14; 3 deep; קָרָא qara (call) אָמַר amar (say) עָנָה anah (answer) | עָנָה אָמַר קָרָא
 - Isaiah 29:12; 3 deep; סֵפֶר sefer (scroll) יָדַע yada (know) אָמַר amar (say) | אָמַר יָדַע סֵפֶר
 - Genesis 1:27; 3 deep; בָּרָא bara (create) אֱלֹהִים elohim (God) צֶלֶם tselem (image) | צֶלֶם אֱלֹהִים בָּרָא
+- Genesis 9:6; 3 deep; שָׁפַךְ shafakh (pour out) דָּם dam (blood) אָדָם adam (human) | אָדָם דָּם שָׁפַךְ
+- Exodus 36:10; 3 deep; חָבַר chavar (joined) חָמֵשׁ chamesh (five) אֶחָד echad (one) | אֶחָד חָמֵשׁ חָבַר
 - Leviticus 15:3; 3 deep; טֻמְאָה tumah (uncleanness) זוֹב zov (discharge) בָּשָׂר basar (flesh) | בָּשָׂר זוֹב טֻמְאָה
 - Deuteronomy 16:9; 3 deep; שֶׁבַע sheva (seven) סָפַר safar (count) חָלַל chalal (begin) | חָלַל סָפַר שֶׁבַע
 - 1 Kings 11:20; 3 deep; בֵּן ben (son) תָּוֶךְ tavekh (middle) בַּיִת bayit (house) | בַּיִת תָּוֶךְ בֵּן
+- Ezekiel 18:29; 3 deep; בַּיִת bayit (house) תָּכַן takhan (correct) דֶּרֶךְ derekh (road) | דֶּרֶךְ תָּכַן בַּיִת
 - Exodus 28:23; 3 deep; חֹשֶׁן choshen (breastpiece) שְׁנַיִם shenayim (two) טַבַּעַת tabbaat (rings) | טַבַּעַת שְׁנַיִם חֹשֶׁן
 - Exodus 36:4; 3 deep; עָשָׂה asah (do) מְלָאכָה melakhah (work) אִישׁ ish (man) | אִישׁ מְלָאכָה עָשָׂה
 - Leviticus 20:9; 3 deep; קָלַל qalal (curse) אָב av (father) מוּת mut (die) | מוּת אָב קָלַל
@@ -30021,37 +30031,54 @@ COUNT: 149 verses turn three or more words around in reverse order; 505 repeat t
 - Joshua 22:32; 3 deep; שׁוּב shuv (turn back) בֵּן ben (son) אֶרֶץ erets (land) | אֶרֶץ בֵּן שׁוּב
 - 2 Samuel 13:15; 3 deep; שָׂנֵא sane (hate) שִׂנְאָה sinah (hatred) גָּדוֹל gadol (big) | גָּדוֹל שִׂנְאָה שָׂנֵא
 - 2 Kings 25:9; 3 deep; שָׂרַף saraf (burn) בַּיִת bayit (house) כֹּל kol (all) | כֹּל בַּיִת שָׂרַף
+- Nehemiah 3:4; 3 deep; יָד yad (hand) חָזַק chazaq (be strong) בֵּן ben (son) | בֵּן חָזַק יָד
 - Jeremiah 52:13; 3 deep; שָׂרַף saraf (burn) בַּיִת bayit (house) כֹּל kol (all) | כֹּל בַּיִת שָׂרַף
 - Ezekiel 16:34; 3 deep; הָיָה hayah (be) נָתַן natan (give) אֶתְנַן etnan (hire) | אֶתְנַן נָתַן הָיָה
 - Ezekiel 44:2; 3 deep; סָגַר sagar (shut) הָיָה hayah (be) בּוֹא bo (come) | בּוֹא הָיָה סָגַר
 - Zechariah 8:6; 3 deep; צָבָא tsava (army) פָּלָא pala (wonders) עַיִן ayin (eye) | עַיִן פָּלָא צָבָא
 - Numbers 35:30; 3 deep; נֶפֶשׁ nefesh (life) עֵד ed (witness) רָצַח ratsach (killer) | רָצַח עֵד נֶפֶשׁ
+- 1 Samuel 17:37; 3 deep; אָמַר amar (say) נָצַל natsal (rescue) יָד yad (hand) | יָד נָצַל אָמַר
 - 1 Samuel 20:25; 3 deep; יָשַׁב yashav (sit) מוֹשָׁב moshav (dwelling) פַּעַם paam (time) | פַּעַם מוֹשָׁב יָשַׁב
+- 1 Kings 3:23; 3 deep; חַי chay (alive) בֵּן ben (son) מוּת mut (die) | מוּת בֵּן חַי
+- 1 Kings 16:29; 3 deep; בֵּן ben (son) מָלַךְ malakh (be king) שָׁנֶה shaneh (year) | שָׁנֶה מָלַךְ בֵּן
 - 1 Chronicles 14:8; 3 deep; שָׁמַע shama (hear) פְּלִשְׁתִּי pelishti (Philistine) כֹּל kol (all) | כֹּל פְּלִשְׁתִּי שָׁמַע
 - Isaiah 29:16; 3 deep; יָצַר yatsar (formed) אָמַר amar (say) עָשָׂה asah (do) | עָשָׂה אָמַר יָצַר
 - Isaiah 50:1; 3 deep; אֵם em (mother) שָׁלַח shalach (send) מָכַר makhar (sold) | מָכַר שָׁלַח אֵם
 - Ezekiel 1:26; 3 deep; מַרְאֶה mareh (sight) דְּמוּת demut (likeness) כִּסֵּא kisse (throne) | כִּסֵּא דְּמוּת מַרְאֶה
+- Joel 1:4; 3 deep; יֶתֶר yeter (rest) אָכַל akhal (eat) אַרְבֶּה arbeh (locust) | אַרְבֶּה אָכַל יֶתֶר
 - Exodus 19:18; 3 deep; הַר har (hill) כֹּל kol (all) עָשָׁן ashan (smoke) | עָשָׁן כֹּל הַר
+- Exodus 29:37; 3 deep; קָדַשׁ qadash (be holy) מִזְבֵּחַ mizbeach (altar) קֹדֶשׁ qodesh (holiness) | קֹדֶשׁ מִזְבֵּחַ קָדַשׁ
+- Exodus 38:31; 3 deep; סָבִיב saviv (around) חָצֵר chatser (courtyard) כֹּל kol (all) | כֹּל חָצֵר סָבִיב
+- Leviticus 18:17; 3 deep; עֶרְוָה ervah (nakedness) גָּלָה galah (uncover) בַּת bat (daughter) | בַּת גָּלָה עֶרְוָה
+- Deuteronomy 18:20; 3 deep; נָבִיא navi (prophet) שֵׁם shem (name) דָבַר davar (speak) | דָבַר שֵׁם נָבִיא
 - Joshua 10:1; 3 deep; הָיָה hayah (be) מֶלֶךְ melekh (king) עָשָׂה asah (do) | עָשָׂה מֶלֶךְ הָיָה
+- 1 Samuel 10:24; 3 deep; אָמַר amar (say) כֹּל kol (all) עַם am (people) | עַם כֹּל אָמַר
+- Esther 6:4; 3 deep; אָמַר amar (say) מֶלֶךְ melekh (king) חָצֵר chatser (courtyard) | חָצֵר מֶלֶךְ אָמַר
 - Jeremiah 32:4; 3 deep; מֶלֶךְ melekh (king) יָד yad (hand) נָתַן natan (give) | נָתַן יָד מֶלֶךְ
 - Ezekiel 47:8; 3 deep; מַיִם mayim (water) יָצָא yatsa (go out) יָם yam (sea) | יָם יָצָא מַיִם
+- Daniel 10:11; 3 deep; דָּבָר davar (word) דָבַר davar (speak) עָמַד amad (stand) | עָמַד דָבַר דָּבָר
 - Genesis 26:7; 3 deep; אִישׁ ish (man) אִשָּׁה ishah (woman) אָמַר amar (say) | אָמַר אִשָּׁה אִישׁ
 - Exodus 20:18; 3 deep; עַם am (people) רָאָה raah (see) קוֹל qol (voice) | קוֹל רָאָה עַם
 - Exodus 36:17; 3 deep; עָשָׂה asah (do) לֻלָאָה lulaah (loops) חֲמִשִּׁים chamishim (fifty) | חֲמִשִּׁים לֻלָאָה עָשָׂה
 - Exodus 36:30; 3 deep; קֶרֶשׁ qeresh (frames) אֶדֶן eden (bases) שְׁנַיִם shenayim (two) | שְׁנַיִם אֶדֶן קֶרֶשׁ
+- Leviticus 2:13; 3 deep; כֹּל kol (all) מִנְחָה minchah (gift) מֶלַח melach (salt) | מֶלַח מִנְחָה כֹּל
 - Leviticus 27:10; 3 deep; מוּר mur (exchange) טוֹב tov (good) רַע ra (bad) | רַע טוֹב מוּר
 - Numbers 9:14; 3 deep; גֵּר ger (stranger) עָשָׂה asah (do) פֶּסַח pesach (passover) | פֶּסַח עָשָׂה גֵּר
 - Numbers 30:15; 3 deep; חָרַשׁ charash (silent) קוּם qum (stand up) כֹּל kol (all) | כֹּל קוּם חָרַשׁ
 - Deuteronomy 4:26; 3 deep; יוֹם yom (day) אֶרֶץ erets (land) אָבַד avad (perish) | אָבַד אֶרֶץ יוֹם
 - Deuteronomy 28:67; 3 deep; בֹּקֶר boqer (morning) אָמַר amar (say) עֶרֶב erev (evening) | עֶרֶב אָמַר בֹּקֶר
+- 2 Samuel 19:42; 3 deep; כֹּל kol (all) אִישׁ ish (man) מֶלֶךְ melekh (king) | מֶלֶךְ אִישׁ כֹּל
 - 1 Chronicles 11:19; 3 deep; עָשָׂה asah (do) שָׁתָה shatah (drink) נֶפֶשׁ nefesh (life) | נֶפֶשׁ שָׁתָה עָשָׂה
 - Nehemiah 2:1; 3 deep; הָיָה hayah (be) מֶלֶךְ melekh (king) יַיִן yayin (wine) | יַיִן מֶלֶךְ הָיָה
+- Isaiah 38:8; 3 deep; יָרַד yarad (go down) מַעֲלָה maalah (steps) שֶׁמֶשׁ shemesh (sun) | שֶׁמֶשׁ מַעֲלָה יָרַד
 - Jeremiah 9:3; 3 deep; רֵעַ rea (friend) כֹּל kol (all) אָח ach (brother) | אָח כֹּל רֵעַ
 - Jeremiah 26:21; 3 deep; שָׁמַע shama (hear) מֶלֶךְ melekh (king) כֹּל kol (all) | כֹּל מֶלֶךְ שָׁמַע
 - Ezekiel 5:10; 3 deep; אָב av (father) אָכַל akhal (eat) בֵּן ben (son) | בֵּן אָכַל אָב
 - Ezekiel 16:45; 3 deep; אֵם em (mother) גָּעַל gaal (abhor) אָחוֹת achot (sister) | אָחוֹת גָּעַל אֵם
 - Ezekiel 34:14; 3 deep; מִרְעֶה mireh (pasture) טוֹב tov (good) נָוֶה naveh (habitation) | נָוֶה טוֹב מִרְעֶה
+- Ezekiel 36:26; 3 deep; נָתַן natan (give) לֵב lev (heart) חָדָשׁ chadash (new) | חָדָשׁ לֵב נָתַן
 - Daniel 2:24; 3 deep; עֲלַל alal (went) אֲבַד avad (destroy) חַכִּים chakkim (wise men) | חַכִּים אֲבַד עֲלַל
+- Daniel 2:43; 3 deep; חֲסַף chasaf (clay) עֲרַב arav (mixed) הָוָא hava (became) | הָוָא עֲרַב חֲסַף
 - Genesis 9:5; 3 deep; נֶפֶשׁ nefesh (life) דָּרַשׁ darash (seek) יָד yad (hand) | יָד דָּרַשׁ נֶפֶשׁ
 - Genesis 26:18; 3 deep; אָב av (father) קָרָא qara (call) שֵׁם shem (name) | שֵׁם קָרָא אָב
 - Genesis 39:14; 3 deep; קָרָא qara (call) אִישׁ ish (man) אָמַר amar (say) | אָמַר אִישׁ קָרָא
@@ -30060,12 +30087,21 @@ COUNT: 149 verses turn three or more words around in reverse order; 505 repeat t
 - Exodus 36:9; 3 deep; יְרִיעָה yeriah (curtains) אֶחָד echad (one) אַמָּה ammah (cubit) | אַמָּה אֶחָד יְרִיעָה
 - Exodus 36:15; 3 deep; יְרִיעָה yeriah (curtains) אֶחָד echad (one) אַמָּה ammah (cubit) | אַמָּה אֶחָד יְרִיעָה
 - Leviticus 16:14; 3 deep; דָּם dam (blood) נָזָה nazah (spatter) פָּנִים panim (face) | פָּנִים נָזָה דָּם
+- Numbers 1:50; 3 deep; מִשְׁכָּן mishkan (dwelling) כְּלִי keli (tool) כֹּל kol (all) | כֹּל כְּלִי מִשְׁכָּן
 - Numbers 34:14; 3 deep; לָקַח laqach (take) מַטֶּה matteh (staff) בֵּן ben (son) | בֵּן מַטֶּה לָקַח
+- 1 Kings 3:22; 3 deep; חַי chay (alive) בֵּן ben (son) מוּת mut (die) | מוּת בֵּן חַי
+- 1 Kings 6:3; 3 deep; בַּיִת bayit (house) פָּנִים panim (face) רֹחַב rochav (width) | רֹחַב פָּנִים בַּיִת
+- 1 Kings 7:41; 3 deep; עַמּוּד ammud (pillar) גֻּלָּה gullah (springs) שְׁנַיִם shenayim (two) | שְׁנַיִם גֻּלָּה עַמּוּד
 - 2 Kings 11:9; 3 deep; כֹּהֵן kohen (priest) בּוֹא bo (come) שַׁבָּת shabbat (sabbath) | שַׁבָּת בּוֹא כֹּהֵן
 - 2 Kings 12:14; 3 deep; בַּיִת bayit (house) כֶּסֶף kesef (silver) כְּלִי keli (tool) | כְּלִי כֶּסֶף בַּיִת
+- 1 Chronicles 28:14; 3 deep; מִשְׁקָל mishqal (weight) כֹּל kol (all) עֲבֹדָה avodah (work) | עֲבֹדָה כֹּל מִשְׁקָל
+- 2 Chronicles 4:12; 3 deep; עַמּוּד ammud (pillar) גֻּלָּה gullah (springs) שְׁנַיִם shenayim (two) | שְׁנַיִם גֻּלָּה עַמּוּד
+- Ezra 3:13; 3 deep; קוֹל qol (voice) תְּרוּעָה teruah (shout) עַם am (people) | עַם תְּרוּעָה קוֹל
+- Esther 6:6; 3 deep; עָשָׂה asah (do) מֶלֶךְ melekh (king) חָפֵץ chafets (delights) | חָפֵץ מֶלֶךְ עָשָׂה
 - Isaiah 5:20; 3 deep; שׂוּם sum (put) חֹשֶׁךְ choshekh (darkness) אוֹר or (light) | אוֹר חֹשֶׁךְ שׂוּם
 - Isaiah 50:4; 3 deep; לִמּוּד limmud (disciples) עוּר ur (awake) בֹּקֶר boqer (morning) | בֹּקֶר עוּר לִמּוּד
 - Jeremiah 23:32; 3 deep; נְאֻם neum (says (of God)) עַם am (people) יָעַל yaal (profit) | יָעַל עַם נְאֻם
+- Ezekiel 16:37; 3 deep; קָבַץ qavats (collect) כֹּל kol (all) אָהַב ahav (love) | אָהַב כֹּל קָבַץ
 - Genesis 1:11; 3 deep; אֶרֶץ erets (land) זֶרַע zera (seed) פְּרִי peri (fruit) | פְּרִי זֶרַע אֶרֶץ
 - Genesis 1:30; 3 deep; כֹּל kol (all) חַי chay (alive) אֶרֶץ erets (land) | אֶרֶץ חַי כֹּל
 - Genesis 3:1; 3 deep; כֹּל kol (all) אֱלֹהִים elohim (God) אָמַר amar (say) | אָמַר אֱלֹהִים כֹּל
@@ -30073,41 +30109,6 @@ COUNT: 149 verses turn three or more words around in reverse order; 505 repeat t
 - Exodus 26:25; 3 deep; קֶרֶשׁ qeresh (frames) אֶדֶן eden (bases) שְׁנַיִם shenayim (two) | שְׁנַיִם אֶדֶן קֶרֶשׁ
 - Numbers 7:86; 3 deep; כַּף kaf (palm) זָהָב zahav (gold) עֶשֶׂר eser (ten) | עֶשֶׂר זָהָב כַּף
 - Numbers 20:8; 3 deep; עֵדָה edah (gathering) סֶלַע sela (rock) מַיִם mayim (water) | מַיִם סֶלַע עֵדָה
-- Numbers 33:54; 3 deep; נָחַל nachal (inherit) גּוֹרָל goral (lot) נַחֲלָה nachalah (inheritance) | נַחֲלָה גּוֹרָל נָחַל
-- Joshua 7:14; 3 deep; קָרַב qarav (come near) לָכַד lakhad (capture) מִשְׁפָּחָה mishpachah (clan) | מִשְׁפָּחָה לָכַד קָרַב
-- Judges 7:20; 3 deep; תָּקַע taqa (give blast) שׁוֹפָר shofar (trumpet) יָד yad (hand) | יָד שׁוֹפָר תָּקַע
-- Judges 9:51; 3 deep; מִגְדָּל migdal (tower) עִיר ir (town) כֹּל kol (all) | כֹּל עִיר מִגְדָּל
-- Judges 17:3; 3 deep; שׁוּב shuv (turn back) כֶּסֶף kesef (silver) אֵם em (mother) | אֵם כֶּסֶף שׁוּב
-- 1 Samuel 9:13; 3 deep; מָצָא matsa (find) עָלָה alah (go up) אָכַל akhal (eat) | אָכַל עָלָה מָצָא
-- 1 Samuel 14:28; 3 deep; אִישׁ ish (man) אָמַר amar (say) שָׁבַע shava (swear) | שָׁבַע אָמַר אִישׁ
-- 1 Kings 10:26; 3 deep; רֶכֶב rekhev (chariots) פָּרָשׁ parash (horsemen) אֶלֶף elef (thousand) | אֶלֶף פָּרָשׁ רֶכֶב
-- 1 Chronicles 23:24; 3 deep; בֵּן ben (son) בַּיִת bayit (house) אָב av (father) | אָב בַּיִת בֵּן
-- 1 Chronicles 24:31; 3 deep; עֻמָּה ummah (near) רֹאשׁ rosh (head) אָב av (father) | אָב רֹאשׁ עֻמָּה
-- 2 Chronicles 1:14; 3 deep; רֶכֶב rekhev (chariots) פָּרָשׁ parash (horsemen) אֶלֶף elef (thousand) | אֶלֶף פָּרָשׁ רֶכֶב
-- 2 Chronicles 33:7; 3 deep; שׂוּם sum (put) בַּיִת bayit (house) אֱלֹהִים elohim (God) | אֱלֹהִים בַּיִת שׂוּם
-- 2 Chronicles 34:33; 3 deep; סוּר sur (turn aside) כֹּל kol (all) עָבַד avad (work) | עָבַד כֹּל סוּר
-- Nehemiah 13:26; 3 deep; חָטָא chata (miss) מֶלֶךְ melekh (king) הָיָה hayah (be) | הָיָה מֶלֶךְ חָטָא
-- Isaiah 28:7; 3 deep; שָׁגָה shagah (go astray) שֵׁכָר shekhar (strong drink) תָּעָה taah (went astray) | תָּעָה שֵׁכָר שָׁגָה
-- Ezekiel 44:9; 3 deep; בֵּן ben (son) נֵכָר nekhar (foreignness) עָרֵל arel (uncircumcised) | עָרֵל נֵכָר בֵּן
-- Leviticus 8:24; 3 deep; דָּם dam (blood) יְמָנִי yemani (right) בֹּהֶן bohen (thumb) | בֹּהֶן יְמָנִי דָּם
-- 1 Samuel 29:6; 3 deep; טוֹב tov (good) עַיִן ayin (eye) בּוֹא bo (come) | בּוֹא עַיִן טוֹב
-- 2 Samuel 15:30; 3 deep; עָלָה alah (go up) רֹאשׁ rosh (head) חָפָה chafah (covered) | חָפָה רֹאשׁ עָלָה
-- 1 Kings 7:50; 3 deep; זָהָב zahav (gold) דֶּלֶת delet (door) קֹדֶשׁ qodesh (holiness) | קֹדֶשׁ דֶּלֶת זָהָב
-- 1 Kings 12:33; 3 deep; עָלָה alah (go up) עָשָׂה asah (do) חֹדֶשׁ chodesh (new moon) | חֹדֶשׁ עָשָׂה עָלָה
-- 2 Kings 4:29; 3 deep; מִשְׁעֵנָה mishenah (staff) אִישׁ ish (man) בָּרַךְ barakh (bless) | בָּרַךְ אִישׁ מִשְׁעֵנָה
-- 2 Kings 5:1; 3 deep; הָיָה hayah (be) אִישׁ ish (man) פָּנִים panim (face) | פָּנִים אִישׁ הָיָה
-- Esther 1:19; 3 deep; מֶלֶךְ melekh (king) מַלְכוּת malkhut (kingship) פָּנִים panim (face) | פָּנִים מַלְכוּת מֶלֶךְ
-- Esther 3:7; 3 deep; חֹדֶשׁ chodesh (new moon) שְׁנַיִם shenayim (two) יוֹם yom (day) | יוֹם שְׁנַיִם חֹדֶשׁ
-- Ecclesiastes 3:19; 3 deep; אָדָם adam (human) אֶחָד echad (one) מָוֶת mavet (death) | מָוֶת אֶחָד אָדָם
-- Ezekiel 18:20; 3 deep; בֵּן ben (son) נָשָׂא nasa (lift) אָב av (father) | אָב נָשָׂא בֵּן
-- Daniel 2:41; 3 deep; חֲסַף chasaf (clay) פַּרְזֶל parzel (iron) הָוָא hava (became) | הָוָא פַּרְזֶל חֲסַף
-- Daniel 6:27; 3 deep; שׇׁלְטָן sholtan (dominion) מַלְכוּ malkhu (kingdom) אֱלָהּ elah (god) | אֱלָהּ מַלְכוּ שׇׁלְטָן
-- 2 Samuel 12:4; 3 deep; בּוֹא bo (come) אִישׁ ish (man) לָקַח laqach (take) | לָקַח אִישׁ בּוֹא
-- 1 Kings 6:15; 3 deep; בַּיִת bayit (house) קַרְקַע qarqa (floor) צָפָה tsafah (overlaid) | צָפָה קַרְקַע בַּיִת
-- 2 Kings 12:19; 3 deep; מֶלֶךְ melekh (king) כֹּל kol (all) קֹדֶשׁ qodesh (holiness) | קֹדֶשׁ כֹּל מֶלֶךְ
-- Ezekiel 9:6; 3 deep; זָקֵן zaqen (old) אִישׁ ish (man) חָלַל chalal (begin) | חָלַל אִישׁ זָקֵן
-- Ezekiel 29:12; 3 deep; אֶרֶץ erets (land) שְׁמָמָה shemamah (desolation) תָּוֶךְ tavekh (middle) | תָּוֶךְ שְׁמָמָה אֶרֶץ
-- Ezekiel 29:18; 3 deep; עָבַד avad (work) חַיִל chayil (strength) כֹּל kol (all) | כֹּל חַיִל עָבַד
 
 === PART M | The ledger ===
 What was not checked, and where everything came from. Written
@@ -30153,6 +30154,6 @@ HEBREW DICTIONARY: openscriptures/HebrewLexicon at 21c9add13bc727d3a951361778e97
 HEBREW GLOSSES AND GREEK PARTNERS: Clear-Bible/macula-hebrew at 47db250bd55d0d8577f2a94fba114ef16c35b23c, CC BY 4.0. File hash 965cb0599beed2fe31283b615bcc369178141c0e718a66d97518d94309cfc124
 GREEK NEW TESTAMENT: Clear-Bible/macula-greek at 8423afe47b9e8f24b7772e808af45c7159a6fe7e, built on the SBL Greek New Testament, CC BY 4.0. File hash 7f71504fdee8659bdd9f85342e4103d645864c2851b8205915bb298f0c004cc5
 ENGLISH AND LATIN: seven1m/open-bibles at 3c3298f0e12b14f279c3080851e07745d8403d0a. King James and Clementine Vulgate, public domain
-CROSS-REFERENCES: OpenBible.info, CC BY, as stored in scrollmapper/bible_databases at 59b18c5af5845728c275d5b7178ad0d024172b1f, where every row appears twice
+CROSS-REFERENCES: OpenBible.info, CC BY, as stored in scrollmapper/bible_databases at 59b18c5af5845728c275d5b7178ad0d024172b1f, whose database copies hold every row twice. A range is there only as its first and its last verse, so a verse in the middle of one cannot be called missing from the list
 CHANGES MADE: words were joined to numbers, counted, sounded out by rule and glossed. None of the sources endorses this book
 LETTERS IN THE PDF: Frank Ruhl Libre and EB Garamond, SIL Open Font License

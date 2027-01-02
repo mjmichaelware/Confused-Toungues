@@ -8,11 +8,12 @@ git clone -b claude/gracious-gauss-qm3xwm https://github.com/mjmichaelware/Confu
 cd Confused-Toungues
 termux-wake-lock
 python3 -m src.data
+python3 -m src.link
 python3 -m src.serve.server
 ```
 
-The fifth command downloads the texts, checks them, and builds the book. If it stops, run it again: what is finished is kept. The last one opens the book at http://127.0.0.1:8766 in the phone's own browser. Nobody else on the network can reach it. `termux-wake-lock` keeps Android from putting the job to sleep.
+The fifth command downloads the texts, checks them, and builds the book. If it stops, run it again: what is finished is kept. The sixth finds the links between verses and tests them against luck. The last one opens the book at http://127.0.0.1:8766 in the phone's own browser. Nobody else on the network can reach it. `termux-wake-lock` keeps Android from putting the job to sleep.
 
 Next time, go to the folder and run only the last command.
 
-To learn from nothing, open http://127.0.0.1:8766/?lesson=1. What you do is kept in `~/hebrew-book/mine.db`, on the phone and nowhere else. Building the book again does not touch it.
+To learn from nothing, open http://127.0.0.1:8766/?lesson=1. What you do is kept in `~/hebrew-book/mine.db`, on the phone and nowhere else. Building the book again does not touch it. After a new build, run `python3 -m src.link` again too.

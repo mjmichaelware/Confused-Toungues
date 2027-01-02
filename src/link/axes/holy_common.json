@@ -1,0 +1,26 @@
+{
+ "axis": "holy_common",
+ "poles": [
+  {
+   "name": "holy",
+   "words": [
+    {"word": 6944, "proof": "Exod.3.5"},
+    {"word": 6942, "proof": "Exod.30.29"},
+    {"word": 6918, "proof": "1Sam.2.2"},
+    {"word": 4720, "proof": "Ezek.43.21"}
+   ]
+  },
+  {
+   "name": "common",
+   "words": [
+    {"word": 2455, "proof": "Lev.10.10"},
+    {"word": 2490, "stems": ["piel", "pual", "niphal"], "proof": "Zeph.3.4"}
+   ]
+  }
+ ],
+ "both": "Lev.10.10",
+ "notes": [
+  "Common is not dirty. Ordinary bread is common. To profane is to treat a holy thing as an ordinary one.",
+  "The same verb (2490) in its causing form means begin; only the forms that mean profane are counted."
+ ]
+}

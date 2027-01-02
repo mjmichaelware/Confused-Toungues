@@ -1,0 +1,29 @@
+{
+ "axis": "near_far",
+ "poles": [
+  {
+   "name": "near",
+   "words": [
+    {"word": 7138, "proof": "Ezek.11.3"},
+    {"word": 7126, "stems": ["qal", "niphal"], "proof": "Gen.37.18"},
+    {"word": 5066, "stems": ["qal", "niphal"], "proof": "Gen.27.26"},
+    {"word": 7131, "proof": "1Sam.17.41"}
+   ]
+  },
+  {
+   "name": "far",
+   "words": [
+    {"word": 7350, "proof": "Gen.37.18"},
+    {"word": 7368, "proof": "Ps.22.12"},
+    {"word": 4801, "proof": "Prov.25.25"},
+    {"word": 1644, "proof": "Gen.3.24"},
+    {"word": 5080, "proof": "Deut.30.4"}
+   ]
+  }
+ ],
+ "both": "Isa.57.19",
+ "notes": [
+  "Distance in place and in trust use the same words, and so does distance in time.",
+  "In the causing form, come near (7126, 5066) means bring an offering. Those uses are left out."
+ ]
+}

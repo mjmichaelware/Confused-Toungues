@@ -55,7 +55,7 @@ def greek_sides():
             old[r["ref"]].add(int(r["gs"]))
     for g in greek():
         n = one_number().get(str(g.n), str(g.n))
-        if n not in GREEK_SMALL | NUMERALS and not g.lemma[:1].isupper():
+        if n not in GREEK_SMALL | NUMERALS and not greek_form(int(n))[:1].isupper():
             new[g.ref].add(int(n))
     return old, new
 

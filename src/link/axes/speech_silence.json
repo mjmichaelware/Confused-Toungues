@@ -1,0 +1,37 @@
+{
+ "axis": "speech_silence",
+ "poles": [
+  {
+   "name": "speech",
+   "words": [
+    {"word": 1696, "proof": "1Kgs.2.18"},
+    {"word": 1697, "only": ["word", "words"], "proof": "1Sam.17.31"},
+    {"word": 6030, "only": ["answer", "answered", "answers", "answering", "respond", "responded", "reply", "replied"], "proof": "1Kgs.20.11"},
+    {"word": 5046, "proof": "Gen.37.5"},
+    {"word": 5608, "only": ["tell", "told", "recount", "recounted", "declare", "declared", "proclaim"], "proof": "Ps.66.16"},
+    {"word": 7121, "only": ["proclaim", "proclaimed", "proclaiming"], "proof": "Deut.20.10"},
+    {"word": 3956, "proof": "Jer.23.31"},
+    {"word": 8193, "only": ["lips", "lip"], "proof": "Isa.28.11"}
+   ]
+  },
+  {
+   "name": "silence",
+   "words": [
+    {"word": 2790, "only": ["silent", "silence", "still", "quiet", "deaf"], "proof": "Isa.42.14"},
+    {"word": 1826, "proof": "Amos.5.13"},
+    {"word": 1827, "proof": "Job.4.16"},
+    {"word": 2814, "proof": "Isa.42.14"},
+    {"word": 481, "proof": "Ps.31.19"},
+    {"word": 1747, "proof": "Ps.22.3"},
+    {"word": 1748, "proof": "Isa.47.5"},
+    {"word": 2013, "proof": "Zech.2.17"}
+   ]
+  }
+ ],
+ "both": "Job.13.13",
+ "notes": [
+  "To say (559) opens nearly every quotation. It marks who speaks and not a choice to speak, and is left out.",
+  "The verb for silence (2790) has the letters of plow. The gloss tells them apart.",
+  "The mouth (6310) eats, and wells and caves have one. It is left out."
+ ]
+}

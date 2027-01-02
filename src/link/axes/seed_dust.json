@@ -1,0 +1,27 @@
+{
+ "axis": "seed_dust",
+ "poles": [
+  {
+   "name": "seed",
+   "words": [
+    {"word": 2233, "proof": "Gen.9.9"},
+    {"word": 6779, "proof": "Gen.3.18"},
+    {"word": 6780, "proof": "Ps.65.11"},
+    {"word": 6631, "proof": "Isa.48.19"}
+   ]
+  },
+  {
+   "name": "dust",
+   "words": [
+    {"word": 6083, "proof": "Isa.2.10"},
+    {"word": 80, "proof": "Isa.29.5"},
+    {"word": 665, "proof": "Job.2.8"}
+   ]
+  }
+ ],
+ "both": "Gen.13.16",
+ "notes": [
+  "In Genesis 13:16 seed is as many as dust: one picture, both poles.",
+  "Seed is grain, a child and all who come after. All three are what will be."
+ ]
+}

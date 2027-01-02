@@ -1,0 +1,41 @@
+{
+ "axis": "light_dark",
+ "poles": [
+  {
+   "name": "light",
+   "words": [
+    {"word": 216, "proof": "Isa.60.1"},
+    {"word": 215, "proof": "Gen.1.15"},
+    {"word": 3974, "proof": "Gen.1.16"},
+    {"word": 5216, "proof": "Ps.119.105"},
+    {"word": 5050, "proof": "Ps.18.29"},
+    {"word": 5051, "proof": "Hab.3.4"},
+    {"word": 5105, "proof": "Job.3.4"},
+    {"word": 3313, "proof": "Ps.80.2"},
+    {"word": 2224, "proof": "Gen.32.32"},
+    {"word": 3119, "proof": "Ps.22.3"}
+   ]
+  },
+  {
+   "name": "dark",
+   "words": [
+    {"word": 2822, "proof": "Eccl.5.16"},
+    {"word": 2821, "proof": "Ps.139.12"},
+    {"word": 2825, "proof": "Isa.8.22"},
+    {"word": 652, "proof": "Job.30.26"},
+    {"word": 653, "proof": "Isa.8.22"},
+    {"word": 6205, "proof": "Exod.20.21"},
+    {"word": 6757, "proof": "Job.24.17"},
+    {"word": 4285, "proof": "Ps.74.20"},
+    {"word": 5939, "proof": "Gen.15.17"},
+    {"word": 3915, "proof": "Gen.1.5"}
+   ]
+  }
+ ],
+ "both": "Gen.1.4",
+ "notes": [
+  "Dark is where God is in Exodus 20:21. Dark is not evil here, and light is not good: only Genesis 1:4 says good, and it says it of the light.",
+  "The word for day (3117) mostly counts time and is left out; by day (3119) is kept.",
+  "Shade (6738) shelters from the sun as often as it frightens. It serves both poles and is left out."
+ ]
+}

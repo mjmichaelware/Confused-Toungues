@@ -1,0 +1,25 @@
+{
+ "axis": "remember_forget",
+ "poles": [
+  {
+   "name": "remember",
+   "words": [
+    {"word": 2142, "proof": "Deut.25.17"},
+    {"word": 2146, "proof": "Zech.6.14"},
+    {"word": 2143, "proof": "Isa.26.8"}
+   ]
+  },
+  {
+   "name": "forget",
+   "words": [
+    {"word": 7911, "proof": "Amos.8.7"},
+    {"word": 5382, "proof": "Lam.3.17"}
+   ]
+  }
+ ],
+ "both": "Job.11.16",
+ "notes": [
+  "To remember is to act on it. God remembered Noah does not say that God had forgotten.",
+  "First Samuel 1:11 names both verbs, and says one thing: remember me and do not forget."
+ ]
+}

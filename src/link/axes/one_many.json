@@ -1,0 +1,34 @@
+{
+ "axis": "one_many",
+ "poles": [
+  {
+   "name": "one",
+   "words": [
+    {"word": 259, "not_after": "Nc", "proof": "Deut.6.4"},
+    {"word": 3162, "proof": "Deut.33.5"},
+    {"word": 3173, "proof": "Prov.4.3"},
+    {"word": 910, "proof": "Ps.4.9"},
+    {"word": 905, "only": ["alone", "only"], "proof": "Gen.2.18"},
+    {"word": 6908, "proof": "2Chr.15.10"}
+   ]
+  },
+  {
+   "name": "many",
+   "words": [
+    {"word": 7227, "never": ["enough"], "proof": "2Kgs.6.16"},
+    {"word": 7235, "never": ["greatly"], "proof": "Gen.1.28"},
+    {"word": 7231, "proof": "Ps.104.24"},
+    {"word": 7230, "proof": "Deut.1.10"},
+    {"word": 7233, "proof": "Ps.3.7"},
+    {"word": 1995, "only": ["multitude", "multitudes"], "proof": "1Sam.14.16"},
+    {"word": 6327, "proof": "Ezek.34.5"},
+    {"word": 6340, "proof": "Ps.112.9"}
+   ]
+  }
+ ],
+ "both": "Ezek.33.24",
+ "notes": [
+  "One (259) also counts days and bulls. Right after a common noun it is a number, and is left out.",
+  "Thousand (505) is nearly always a count, and is left out."
+ ]
+}

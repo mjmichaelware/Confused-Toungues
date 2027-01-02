@@ -1,0 +1,39 @@
+{
+ "axis": "free_bound",
+ "poles": [
+  {
+   "name": "free",
+   "words": [
+    {"word": 2670, "proof": "Job.39.5"},
+    {"word": 2666, "proof": "Lev.19.20"},
+    {"word": 1865, "only": ["liberty"], "proof": "Isa.61.1"},
+    {"word": 1350, "never": ["avenger"], "proof": "Isa.52.3"},
+    {"word": 6299, "proof": "Ps.34.23"},
+    {"word": 8058, "only": ["release"], "proof": "Deut.15.3"},
+    {"word": 8059, "proof": "Deut.31.10"},
+    {"word": 5425, "only": ["free", "released"], "proof": "Ps.146.7"},
+    {"word": 7971, "stems": ["piel"], "only": ["go", "free"], "proof": "Exod.7.14"}
+   ]
+  },
+  {
+   "name": "bound",
+   "words": [
+    {"word": 5650, "only": ["slave", "slaves", "slavery"], "proof": "Exod.20.2"},
+    {"word": 519, "only": ["slave", "slaves"], "proof": "Gen.21.13"},
+    {"word": 8198, "only": ["slave", "slaves"], "proof": "Jer.34.11"},
+    {"word": 4376, "proof": "Gen.37.36"},
+    {"word": 631, "never": ["harness", "harnessed", "join", "joined"], "proof": "Ps.146.7"},
+    {"word": 615, "proof": "Isa.14.17"},
+    {"word": 616, "proof": "Ps.79.11"},
+    {"word": 7617, "proof": "Num.24.22"},
+    {"word": 7633, "proof": "2Chr.28.14"},
+    {"word": 3608, "proof": "Isa.42.7"}
+   ]
+  }
+ ],
+ "both": "Exod.21.5",
+ "notes": [
+  "Servant (5650) is also a title of honor, and your servant is good manners. Only places glossed slave are counted.",
+  "To let go (7971) is counted only where the gloss says let go, as in let my people go."
+ ]
+}

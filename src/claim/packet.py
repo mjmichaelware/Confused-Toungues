@@ -49,8 +49,11 @@ def _telling(db, text, verses):
 def _near(db, verses, top=4):
     """The nearest verses by shared words, once the link table is filled."""
     marks, out = ",".join("?" * len(verses)), []
-    for r in db.execute(f"SELECT * FROM link WHERE verse_a IN ({marks}) OR verse_b IN ({marks}) ORDER BY bits DESC LIMIT ?", (*verses, *verses, top)):
-        out.append({"id": f"link:{r['verse_a']}:{r['verse_b']}", "a": r["verse_a"], "b": r["verse_b"], "bits": r["bits"], "shared": json.loads(r["shared"]), "source": SOURCE["link"]})
+    for r in db.execute(f"SELECT * FROM link WHERE plane != 'passage' AND (verse_a IN ({marks}) OR verse_b IN ({marks})) ORDER BY bits DESC, verse_a, verse_b LIMIT ?", (*verses, *verses, 3 * top)):
+        pair = (r["verse_a"], r["verse_b"])
+        if len(out) < top and pair not in {(x["a"], x["b"]) for x in out}:  # a pair can be joined by its words and by a phrase; the stronger speaks for it
+            out.append({"id": f"link:{pair[0]}:{pair[1]}", "a": pair[0], "b": pair[1], "bits": r["bits"], "plane": r["plane"], "listed": r["listed"],
+                        "shared": json.loads(r["shared"]), "source": SOURCE["link"]})
     return out
 
 

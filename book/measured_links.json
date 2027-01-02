@@ -5,12 +5,17 @@
   "floor_bits": 24.0
  },
  "deep_mirrors": {
-  "real": 149,
-  "shuffled": 250
+  "real": 238,
+  "shuffled": 342
  },
  "same_order": {
-  "real": 505,
-  "shuffled": 236
+  "real": 599,
+  "shuffled": 318
+ },
+ "chapters": {
+  "tested": 895,
+  "found": 0,
+  "by_luck": 9
  },
  "sources": {
   "Jude": {
@@ -32,8 +37,8 @@
    ]
   },
   "Heb": {
-   "links": 77,
-   "verses_reached": 15.5,
+   "links": 76,
+   "verses_reached": 15.2,
    "top": [
     [
      "Lev",
@@ -242,8 +247,8 @@
    ]
   },
   "Acts": {
-   "links": 70,
-   "verses_reached": 4.5,
+   "links": 71,
+   "verses_reached": 4.6,
    "top": [
     [
      "Ps",
@@ -406,8 +411,8 @@
    ]
   },
   "Luke": {
-   "links": 61,
-   "verses_reached": 2.8,
+   "links": 62,
+   "verses_reached": 2.9,
    "top": [
     [
      "Lev",
@@ -510,12 +515,16 @@
    ]
   },
   "2Tim": {
-   "links": 11,
+   "links": 12,
    "verses_reached": 1.2,
    "top": [
     [
      "Exod",
      3
+    ],
+    [
+     "Lev",
+     1
     ],
     [
      "1Chr",
@@ -531,10 +540,6 @@
     ],
     [
      "2Kgs",
-     1
-    ],
-    [
-     "2Sam",
      1
     ]
    ]
@@ -582,23 +587,23 @@
  },
  "across": {
   "35": {
-   "real": 4117,
-   "shuffled": 867.3
+   "real": 4149,
+   "shuffled": 886.0
   },
   "40": {
-   "real": 1374,
-   "shuffled": 140.3
+   "real": 1385,
+   "shuffled": 155.0
   },
   "45": {
-   "real": 722,
-   "shuffled": 32.0
+   "real": 724,
+   "shuffled": 39.0
   },
   "50": {
-   "real": 440,
-   "shuffled": 5.0
+   "real": 441,
+   "shuffled": 6.7
   },
   "60": {
-   "real": 137,
+   "real": 138,
    "shuffled": 0.3
   },
   "70": {

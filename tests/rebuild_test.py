@@ -12,9 +12,12 @@ from src.data.load_all import TABLES
 from src.data.store import book_path
 
 
+FROM_SOURCES = [t for t in TABLES if t not in ("link", "held")]  # those two are filled later, by python3 -m src.link, and tested in links_test
+
+
 def _prints(path):
     db = sqlite3.connect(f"{Path(path).resolve().as_uri()}?mode=ro", uri=True)
-    wide = {t: len(db.execute(f"SELECT * FROM {t} LIMIT 0").description) for t in TABLES}
+    wide = {t: len(db.execute(f"SELECT * FROM {t} LIMIT 0").description) for t in FROM_SOURCES}
     return {t: hashlib.sha256(repr(db.execute(f"SELECT * FROM {t} ORDER BY {', '.join(map(str, range(1, min(n, 3) + 1)))}").fetchall()).encode()).hexdigest() for t, n in wide.items()}
 
 

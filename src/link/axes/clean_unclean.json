@@ -1,0 +1,26 @@
+{
+ "axis": "clean_unclean",
+ "poles": [
+  {
+   "name": "clean",
+   "words": [
+    {"word": 2889, "proof": "Lev.10.10"},
+    {"word": 2891, "proof": "Ezek.39.12"},
+    {"word": 2893, "proof": "Lev.14.2"}
+   ]
+  },
+  {
+   "name": "unclean",
+   "words": [
+    {"word": 2931, "proof": "Ezek.22.5"},
+    {"word": 2930, "proof": "Hos.6.10"},
+    {"word": 2932, "proof": "Ezek.22.15"}
+   ]
+  }
+ ],
+ "both": "Lev.10.10",
+ "notes": [
+  "Unclean is not sin. Birth, a burial and an illness make a person unclean.",
+  "Pure gold is called by the word for clean (2889), and is counted."
+ ]
+}

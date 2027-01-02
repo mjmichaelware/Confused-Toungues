@@ -1,0 +1,32 @@
+{
+ "axis": "bless_curse",
+ "poles": [
+  {
+   "name": "blessing",
+   "words": [
+    {"word": 1293, "proof": "Deut.16.17"},
+    {"word": 1288, "never": ["kneel", "knelt", "curse", "cursed", "curses"], "proof": "Gen.12.3"},
+    {"word": 835, "proof": "Dan.12.12"},
+    {"word": 833, "only": ["blessed", "happy"], "proof": "Ps.41.3"}
+   ]
+  },
+  {
+   "name": "curse",
+   "words": [
+    {"word": 7045, "proof": "Prov.26.2"},
+    {"word": 7043, "only": ["curse", "cursed", "curses", "cursing"], "proof": "Job.3.1"},
+    {"word": 779, "proof": "Deut.27.21"},
+    {"word": 6895, "proof": "Num.23.8"},
+    {"word": 3994, "proof": "Mal.3.9"},
+    {"word": 2194, "proof": "Num.23.8"},
+    {"word": 5344, "only": ["curse", "cursed", "blaspheme", "blasphemed", "blasphemes"], "proof": "Num.23.8"},
+    {"word": 423, "only": ["curse", "curses"], "proof": "Num.5.23"}
+   ]
+  }
+ ],
+ "both": "Deut.11.26",
+ "notes": [
+  "Hebrew has three main verbs for curse, 7043, 779 and 6895, and each is listed.",
+  "In Job 1 and 2 and in 1 Kings 21 bless stands where curse is meant. The gloss shows it, and the word is not counted there."
+ ]
+}

@@ -1,4 +1,4 @@
-"""The public cross-reference list: seven files, every row there twice, each directed row kept once with its votes."""
+"""The public cross-reference list: seven files, each directed row with its votes. A range comes as two rows, its first verse and its last."""
 
 import functools
 import re

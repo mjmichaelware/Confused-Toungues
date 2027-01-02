@@ -1,0 +1,7 @@
+{
+ "file": {"axis": "its name, the same as the file's", "poles": "two, pole A first", "both": "a verse that holds both poles", "notes": "what would mislead, and each word left out because it serves both poles"},
+ "pole": {"name": "one word", "words": "the words that set this pole, at least one"},
+ "word": {"word": "its number in Strong's list", "proof": "a verse where it is used in this sense"},
+ "may": {"only": "count it where its English gloss holds one of these", "never": "leave it out where its gloss holds one of these", "stems": "count only these verb patterns", "not_after": "leave it out right after a word whose grammar tag starts so"},
+ "bits": ["absent", "pole A", "pole B", "both"]
+}

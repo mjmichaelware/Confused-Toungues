@@ -3,7 +3,7 @@
 -- Foreign keys are off by default in SQLite; the opener turns them on.
 
 CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
-INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 5);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 6);
 
 -- plane is hebrew, aramaic or greek. mark says doubtful for verses the Greek edition prints in double brackets, and doubtful end where only the last words are.
 CREATE TABLE IF NOT EXISTS verse (
@@ -32,9 +32,17 @@ CREATE TABLE IF NOT EXISTS use (
   PRIMARY KEY (language, lemma, verse, position, part)
 ) WITHOUT ROWID;
 
+-- Filled by python3 -m src.link. plane is word, verse or passage. shared holds the proof: words, or pairs of verses for a passage.
+-- listed is 1 when the public list has the pair, 0 when not, 2 when it may have been inside a range that the list's copy cut down to its ends. sort is twice told, shared phrase or echo.
 CREATE TABLE IF NOT EXISTS link (
   verse_a TEXT NOT NULL REFERENCES verse (id), verse_b TEXT NOT NULL REFERENCES verse (id), plane TEXT NOT NULL, language TEXT NOT NULL,
-  bits REAL NOT NULL, shared TEXT NOT NULL, PRIMARY KEY (verse_a, verse_b, plane, language)
+  bits REAL NOT NULL, shared TEXT NOT NULL, listed INTEGER NOT NULL, sort TEXT NOT NULL, PRIMARY KEY (verse_a, verse_b, plane, language)
+) WITHOUT ROWID;
+
+-- One row for each word that sets a pole of an axis. pole is 0 for A and 1 for B after a not in front of a verb is read; named is the word's own pole.
+CREATE TABLE IF NOT EXISTS held (
+  axis TEXT NOT NULL, verse TEXT NOT NULL REFERENCES verse (id), position INTEGER NOT NULL, pole INTEGER NOT NULL, named INTEGER NOT NULL,
+  PRIMARY KEY (verse, axis, position, named)
 ) WITHOUT ROWID;
 
 -- Two forms a reader mixes up, each with a verse and a place in it. kind keeps like from following like; lesson is the one that explains the mark.

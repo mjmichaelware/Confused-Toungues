@@ -14,33 +14,34 @@ The book is finished. The app is being built from it, one gate at a time. An ato
 | 2. One word, done right | 23 of 23 | proved |
 | 3. Answers | 20 of 20 | proved |
 | 4. Lessons | 28 of 28 | waits for someone who knows no Hebrew to do lessons 1 to 10 |
-| 5. Links | 0 of 32 | not started |
+| 5. Links | 45 of 45 | waits for someone who reads Hebrew to check the 60 verses marked by hand |
+| The reading page | 0 of 30 | not started |
 | 6. The agent | 4 of 50 | started |
 | 7. The land | 4 of 30 | started |
 | 8. The door opens | 1 of 62 | started |
-| **All** | **106 of 314** | |
+| **All** | **151 of 314** | |
 <!-- end status -->
 
-**Run it:** [`INSTALL.md`](INSTALL.md) for a phone. `python3 -m src.data` builds the book, `python3 -m src.serve.server` opens it in your browser, `python3 -m tests` proves it.
+**Run it:** [`INSTALL.md`](INSTALL.md) for a phone. `python3 -m src.data` builds the book, `python3 -m src.link` finds the links between verses, `python3 -m src.serve.server` opens it in your browser, `python3 -m tests` proves it.
 
 <!-- numbers: written by tools/build_book.py -->
-**461,631 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.
+**461,816 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.
 
 | Part | What it is | Words | Lines in the text file |
 |---|---|---|---|
 | A | Before you start | 687 | 3 to 46 |
 | B | The ontology as rules | 2,836 | 48 to 179 |
-| C | Research | 2,703 | 181 to 281 |
+| C | Research | 2,786 | 181 to 281 |
 | D | Hebrew from nothing | 13,430 | 283 to 1,332 |
 | E | The answer desk | 93,569 | 1,334 to 5,135 |
 | F | Data and math | 1,025 | 5,137 to 5,227 |
 | G | The system | 1,706 | 5,229 to 5,356 |
-| H | The build atoms | 16,352 | 5,358 to 7,623 |
+| H | The build atoms | 16,376 | 5,358 to 7,623 |
 | I | Word pages | 133,323 | 7,625 to 18,337 |
 | J | Chapter pages | 115,484 | 18,339 to 26,418 |
-| K | Links and bridges | 38,831 | 26,420 to 28,192 |
-| L | Tables | 41,055 | 28,194 to 30,110 |
-| M | The ledger | 630 | 30,112 to 30,158 |
+| K | Links and bridges | 38,860 | 26,420 to 28,193 |
+| L | Tables | 41,075 | 28,195 to 30,111 |
+| M | The ledger | 659 | 30,113 to 30,159 |
 <!-- end of numbers -->
 
 ## If you are an AI building the app

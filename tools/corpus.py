@@ -162,7 +162,7 @@ def bare(greek):
 
 @functools.cache
 def crossrefs():
-    """Distinct directed links: (book, ch, v, book, ch, v) -> votes. The mirror stores every row twice."""
+    """Distinct directed links: (book, ch, v, book, ch, v) -> votes. The database copies hold every row twice, the SQL files once, and a range only as its first and its last verse."""
     out = {}
     for i in range(7):
         c = sqlite3.connect(DATA / "xr" / f"{i}.db")

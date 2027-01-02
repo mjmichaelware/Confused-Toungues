@@ -21,9 +21,34 @@ def tokens():
             out[r["ref"]].add("G" + r["gs"])
     for g in greek():
         n = one_number().get(str(g.n), str(g.n))
-        if n not in GREEK_SMALL | NUMERALS and not g.lemma[:1].isupper():
+        if n not in GREEK_SMALL | NUMERALS and not greek_form(int(n))[:1].isupper():
             out.setdefault(g.ref, set()).add(f"G{n}")
     return out
+
+
+@functools.cache
+def in_order():
+    """verse -> its Greek words in order, small words and numbers left out"""
+    out = {}
+    for r in macula():
+        if r["gs"] and r["gs"] not in GREEK_SMALL | NUMERALS:
+            out.setdefault(r["ref"], []).append(int(r["gs"]))
+    for g in greek():
+        n = one_number().get(str(g.n), str(g.n))
+        if n not in GREEK_SMALL | NUMERALS:
+            out.setdefault(g.ref, []).append(int(n))
+    return out
+
+
+def same_run(a, b, least=4, most=3):
+    """The longest run of words two verses share in order, and the verses that hold it. None when it is short or stands in more places than this."""
+    def runs(words):
+        return {tuple(words[i:i + k]) for k in range(least, len(words) + 1) for i in range(len(words) - k + 1)}
+    for run in sorted(runs(in_order().get(a, [])) & runs(in_order().get(b, [])), key=lambda r: (-len(r), r)):
+        held = [v for v, words in in_order().items() if run in {tuple(words[i:i + len(run)]) for i in range(len(words) - len(run) + 1)}]
+        if len(held) <= most:
+            return run, held
+    return None
 
 
 def side(ref):
@@ -97,10 +122,13 @@ def entry(i, a, b, why):
         _, m, x, px, y, py = middle
         o.append(f"BY WAY OF {title(m)}: {x:.0f} bits by {', '.join(name(t) for t in px[:4])}; then {y:.0f} bits by {', '.join(name(t) for t in py[:4])}")
         o.append(f"THE MIDDLE VERSE: {verse_text(m)[1]}")
+    run = same_run(a, b)
+    if run:
+        o.append(f"THE SAME WORDS IN THE SAME ORDER: {', '.join(g_tag(n) for n in run[0])}; only in {' and '.join(title(v) for v in run[1])}")
     if not direct and not middle:
         s, p = step(a, b)
         plain = sorted(t for t in tokens()[a] & tokens()[b] if t not in p and t[0] == ("H" if side(a) == side(b) == "old" else "G"))
-        o.append("NO STRUCTURAL BRIDGE. SHARED: " + (", ".join(f"{name(t)} {bits(t, side(a), side(b)):.0f} bits" for t in p) or "no telling word")
+        o.append(("NO BRIDGE BY RARE WORDS ALONE. SHARED: " if run else "NO STRUCTURAL BRIDGE. SHARED: ") + (", ".join(f"{name(t)} {bits(t, side(a), side(b)):.0f} bits" for t in p) or "no telling word")
                  + ("; too common to prove anything: " + ", ".join(name(t) for t in plain[:5]) if plain else ""))
     return o
 

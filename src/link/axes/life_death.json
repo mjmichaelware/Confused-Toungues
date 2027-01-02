@@ -1,0 +1,32 @@
+{
+ "axis": "life_death",
+ "poles": [
+  {
+   "name": "life",
+   "words": [
+    {"word": 2416, "only": ["life", "live", "alive", "living", "lifetime"], "never": ["creature", "creatures", "animal", "animals", "beast", "water"], "proof": "Deut.30.19"},
+    {"word": 2421, "proof": "Ezek.33.19"},
+    {"word": 2425, "proof": "Exod.33.20"},
+    {"word": 5397, "proof": "Gen.7.22"}
+   ]
+  },
+  {
+   "name": "death",
+   "words": [
+    {"word": 4194, "proof": "Ps.116.3"},
+    {"word": 4191, "proof": "1Kgs.2.1"},
+    {"word": 2026, "proof": "1Kgs.18.14"},
+    {"word": 7523, "proof": "Hos.4.2"},
+    {"word": 1478, "proof": "Ps.104.29"},
+    {"word": 7585, "proof": "Prov.15.11"},
+    {"word": 6913, "proof": "1Kgs.13.30"}
+   ]
+  }
+ ],
+ "both": "Deut.30.19",
+ "notes": [
+  "The word for living (2416) also means animal, raw and running water. Those uses are left out by their gloss.",
+  "Blood (1818) is life in Leviticus 17:11 and killing in Genesis 4:10. It serves both poles and is left out.",
+  "Throat, breath and self (5315) is the whole person more often than it is life, and is left out."
+ ]
+}

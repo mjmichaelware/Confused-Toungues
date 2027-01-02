@@ -95,6 +95,7 @@ def run():
     page = report.write(found)
     print("\n".join(f"{name}: {value:,}" if isinstance(value, int) else f"{name}: {value}" for name, value in found.items()))
     print(f"Done in {(time.time() - start) / 60:.1f} minutes. Database: {book_path()}. Sources: {page}")
+    print("Next, find the links between verses. Run: python3 -m src.link")
 
 
 if __name__ == "__main__":

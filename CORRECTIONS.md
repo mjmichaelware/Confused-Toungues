@@ -9,6 +9,13 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | 2027-01-02 | In the Greek words printed without a number, chi and xi were swapped: ξαμ for χαμ | The right letters, 309 more places matched to a Greek word, and "lost in translation" moves from 0.92 to 0.93 bits | One source has the two letters the wrong way round in its whole Greek column |
 | 2027-01-02 | Glosses such as "loyalti" and "virginiti" | loyalty, virginity | The source writes loyalti(es), and the end was cut off |
 | 2027-01-02 | In the app, the oldest copies were said not to have Mark 16:8 | They do not have its last words | The source marks words, not verses, and the app had marked the whole verse |
+| 2027-01-02 | 149 verses turn three words around, 505 repeat three in step | 238 and 599. Shuffled text gives 342 and 318, so the finding stands: in step more than luck, turned around less | The old search paired only a word's first and last place, so it missed Genesis 9:6, the book's own example. Two programs written apart now agree on every verse |
+| 2027-01-02 | No fair test of whole chapters as mirrors had been run | It has been run on 895 chapters. None folds on itself better than luck; luck alone would give about 9 | Chapters folded in the middle, against the same verses in 200 other orders |
+| 2027-01-02 | The public list of cross-references has every row twice | Only its database copies do. And it keeps just the first and last verse of a range, so a link to a middle verse is marked "cannot tell", never "new" | Counting the rows of the source files |
+| 2027-01-02 | 4,117 strong links from the Hebrew Bible to the New Testament, 867 by luck | 4,149 and about 885 | The swapped letters above, and Greek names now told by the dictionary form |
+| 2027-01-02 | BR-13: no bridge between Isaiah 6:3 and Revelation 4:8 | The same five words in the same order, found in those two verses only | Holy is too common to prove a link alone. Holy, holy, holy is not |
+| 2027-01-02 | Atom G-08: 1 Samuel 1:11 holds both remember and forget | Job 11:16 does | "Do not forget" says remember |
+| 2027-01-02 | Atoms K-22 and K-23 in `axes.py` | `marker.py` | A file and a folder cannot both be called axes |
 
 ## Known and harmless
 
