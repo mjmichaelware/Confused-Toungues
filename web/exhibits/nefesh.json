@@ -1,0 +1,18 @@
+{
+ "number": 6,
+ "title": "Soul, throat, life",
+ "line": "One word that hungers, bleeds, dies and longs",
+ "say": [
+  "Where the King James Old Testament has soul, the Hebrew nearly always has {w:H5315}. It is used {H5315} times. Here is what it does in some of those places."
+ ],
+ "show": [
+  {"kind": "groups", "word": "H5315", "groups": [["It hungers, and water reaches it: throat and appetite", ["Ps.69.2", "Isa.5.14", "Ps.107.9", "Prov.16.26", "Prov.27.7"]], ["It is in the blood: life", ["Gen.9.4", "Lev.17.11", "Deut.12.23"]], ["It is dead: a body", ["Lev.19.28", "Lev.21.11", "Num.6.6", "Num.19.13", "Hag.2.13"]], ["It is counted: a person, or any living thing", ["Gen.1.20", "Gen.2.7", "Gen.12.5", "Gen.14.21", "Lev.4.2"]], ["It longs, and it speaks for I and me: the self", ["Gen.27.25", "Exod.15.9", "Ps.42.2", "Ps.63.2", "Jer.51.14"]]]}
+ ],
+ "not": "These groups were picked by hand to show how far the word reaches. None of them is the real one, and in many verses more than one fits.",
+ "go": [
+  ["Every use", "?uses=H5315"],
+  ["People say God put a soul into Adam", "?claim=14"],
+  ["People say you have an immortal soul", "?claim=83"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

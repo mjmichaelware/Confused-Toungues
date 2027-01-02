@@ -1,0 +1,19 @@
+{
+ "number": 3,
+ "title": "Empty and waste",
+ "line": "The second verse of the Bible, heard twice more",
+ "say": [
+  "The earth in {v:Gen.1.2} is {w:H8414} and {w:H922}. The second word is used only {H922} times, and every time the first stands near it.",
+  "Jeremiah looks at the land and sees it again, with the light gone. Isaiah sees it stretched over Edom like a builder's line."
+ ],
+ "show": [
+  {"kind": "verses", "lay": "triangle", "threads": true, "lit": ["H8414", "H922"], "verses": [{"verse": "Jer.4.23", "name": "the land undone"}, {"verse": "Isa.34.11", "name": "Edom undone"}, {"verse": "Gen.1.2", "name": "the beginning"}]}
+ ],
+ "not": "No verse here says that a world came before this one.",
+ "go": [
+  ["Genesis 1:2 and Jeremiah 4:23", "?bridge=Gen.1.2-Jer.4.23"],
+  ["People say the earth was formless and void", "?claim=2"],
+  ["Every use of tohu", "?uses=H8414"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

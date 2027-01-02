@@ -23,6 +23,10 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | 2027-01-02 | 483,651,651 pairs of verses | The same, counted by English verse numbers. By the Hebrew numbers the map uses there are 31,152 verses and 485,207,976 pairs | Counting the places on the map |
 | 2027-01-02 | In the app, a bridge could come out wrong when several were asked for at the same moment | Each waits its turn | A test that asks for 64 at once |
 | 2027-01-02 | In the app, the list of a word by who does it named the wrong one for 6,753 of 62,943 verbs. In Exodus 12:12 it had the firstborn striking | The one who strikes: the LORD | For a verb that causes something, the source keeps the one who causes it in a field of its own, and the app read the next field. Found by reading Exodus 12 for an exhibit |
+| 2027-01-02 | אַתְּ was written att, הַלְלוּ hallu and הִנְנִי hinni | at, halelu, hineni | A last letter with nothing after it is heard once, and the short vowel between two of the same letter is always heard. Found by reading the exhibits |
+| 2027-01-02 | Atom E-24: the difference between Proverbs 26:4 and 26:5 is four words | Four words are the same in both | Counting them |
+| 2027-01-02 | Atom E-19: Daniel 7:13 and Mark 14:62 are found by the phrase score | Neither score joins the two directly. The page says they were put together by looking for the phrase | Asking both scores |
+| 2027-01-02 | On the very first start, two pages opened at the same moment could fail | Both open | A browser test that failed once. Now six are opened at once, fifteen times over, in the tests |
 
 ## Known and harmless
 

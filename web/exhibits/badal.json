@@ -1,0 +1,20 @@
+{
+ "number": 4,
+ "title": "Who divides what",
+ "line": "The verb that makes light and dark two, followed to the end",
+ "say": [
+  "God divides: {w:H914}. The verb is used {H914} times, {H914 Gen} of them in Genesis 1. Then it goes to the priests, who divide clean from unclean, and to people who part from people.",
+  "Here is every use, sorted by who divides what."
+ ],
+ "show": [
+  {"kind": "groups", "word": "H914", "groups": [["God, in the first week", ["Gen.1.4", "Gen.1.7"]], ["What God made for dividing: the firmament and the lights", ["Gen.1.6", "Gen.1.14", "Gen.1.18"]], ["God, parting a people or a person from the rest", ["Lev.20.24", "Lev.20.25#2", "Lev.20.26", "Num.16.9", "Deut.10.8", "Deut.29.20", "1Kgs.8.53", "Isa.56.3"]], ["Priests and people, clean from unclean", ["Lev.10.10", "Lev.11.47", "Lev.20.25#1", "Ezek.22.26"]], ["Someone or some place set apart for a task", ["Num.8.14", "Deut.4.41", "Deut.19", "1Chr.23.13", "1Chr.25.1", "2Chr.25.10", "Ezra.8.24", "Ezra.10.16", "Ezek.39.14"]], ["People parting from people", ["Num.16.21", "1Chr.12.9", "Ezra.6.21", "Ezra.9.1", "Ezra.10.8", "Ezra.10.11", "Neh"]], ["A thing that stands between: a curtain, a wall, wrongs", ["Exod.26.33", "Ezek.42.20", "Isa.59.2"]], ["A bird that is not cut through", ["Lev.1.17", "Lev.5.8"]]]},
+  {"kind": "verses", "head": "What is called good", "lit": ["H2896", "H216", "H2822"], "verses": ["Gen.1.4"]}
+ ],
+ "not": "Genesis 1:4 calls the light good. It does not call the dark bad. It says nothing of the dark but that it was divided from the light.",
+ "go": [
+  ["Who does it, as the source has it", "?uses=H914&by=doer"],
+  ["Genesis 1", "?verse=Gen.1"],
+  ["The word itself", "?word=H914"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

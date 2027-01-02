@@ -28,14 +28,14 @@ def _twice(words):
     return sorted((p, q, word) for word, places in at.items() for k, p in enumerate(places) for q in places[k + 1:])
 
 
-def returns(words, mirrored=True):
-    """The longest run of different words that comes back in reverse, or in the same order. Every pairing is tried, since a word used three times has several."""
+def chain(words, mirrored=True):
+    """[(place, later place, word)] for the longest run of different words that comes back in reverse, or in the same order. Every pairing is tried, since a word used three times has several."""
     twice, best = _twice(words), []
 
     def grow(chain, used, start):
         nonlocal best
         if len(chain) > len(best):
-            best = [word for *_, word in chain]
+            best = chain
         for k in range(start, len(twice)):
             p, q, word = twice[k]
             if word not in used and (not chain or chain[-1][0] < p and (q < chain[-1][1] if mirrored else chain[-1][1] < q and p < chain[0][1])):
@@ -43,6 +43,11 @@ def returns(words, mirrored=True):
 
     grow([], frozenset(), 0)
     return best
+
+
+def returns(words, mirrored=True):
+    """The same run as words alone"""
+    return [word for *_, word in chain(words, mirrored)]
 
 
 def tally(runs, seed=None):

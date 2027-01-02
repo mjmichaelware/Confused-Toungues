@@ -3,6 +3,7 @@
 import contextlib
 import os
 import sqlite3
+import time
 from pathlib import Path
 
 from src.data.fetch import home
@@ -48,6 +49,18 @@ def _bring_along(path):
                 db.execute("UPDATE schema_meta SET number = ?", (MINE_NUMBER,))
 
 
+def _write_ahead(db, wait):
+    """Turn the write-ahead log on. SQLite does not wait its turn for this one step, so it is waited for here."""
+    until = time.monotonic() + wait
+    while True:
+        try:
+            return db.execute("PRAGMA journal_mode = WAL")
+        except sqlite3.OperationalError as err:
+            if time.monotonic() > until:
+                raise Busy(WAIT) from err
+            time.sleep(.01)
+
+
 def connect(path=None, readonly=False, tables=SCHEMA, number=NUMBER, wait=.2):
     path = Path(path or book_path())
     if readonly:
@@ -63,15 +76,17 @@ def connect(path=None, readonly=False, tables=SCHEMA, number=NUMBER, wait=.2):
     db = sqlite3.connect(path, timeout=wait, isolation_level=None, check_same_thread=False)
     db.row_factory = sqlite3.Row
     db.execute("PRAGMA foreign_keys = ON")
-    db.execute("PRAGMA journal_mode = WAL")
+    _write_ahead(db, wait)
     if db.execute("SELECT count(*) FROM sqlite_master WHERE name = 'schema_meta'").fetchone()[0]:
         found = db.execute("SELECT number FROM schema_meta").fetchone()[0]
         if found != number:
             db.close()
             raise OldTables(f"{path} has tables of version {found}; this program needs {number}")
     try:
-        db.executescript(tables.read_text(encoding="utf-8"))
+        db.executescript(f"BEGIN IMMEDIATE;\n{tables.read_text(encoding='utf-8')}\nCOMMIT;")  # all at once, so that nobody who opens the file at the same moment finds half of it
     except sqlite3.OperationalError as err:
+        if db.in_transaction:
+            db.execute("ROLLBACK")
         if "locked" not in str(err):
             raise
         raise Busy(WAIT) from err

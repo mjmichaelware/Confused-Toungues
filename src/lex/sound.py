@@ -63,6 +63,11 @@ def _is_vowel_vav(pairs, i, prev_vowel):
     return "o" if own_vowel(marks) in ("\u05B9", "\u05BA") and DAGESH not in marks else ""
 
 
+def _before_its_twin(ch, marks, after):
+    """A shewa between two of the same letter is always heard: halelu, hineni."""
+    return bool(after) and SHEWA in marks and after[0] == ch and DAGESH not in after[1]
+
+
 def _say(pairs, past=False):
     out, prev_vowel, prev_shewa = [], False, False
     for i, (ch, marks) in enumerate(pairs):
@@ -83,7 +88,7 @@ def _say(pairs, past=False):
             sound = "h" if out and out[-1][-1:] in "aeo" else ""
         hard = DAGESH in marks
         sound = HARD.get(ch, sound) if hard else sound
-        if hard and prev_vowel and sound not in ONCE and ch != "ה":
+        if hard and prev_vowel and sound not in ONCE and ch != "ה" and not (last and not vowel):  # nothing follows at, so its t is heard once
             sound += sound
         if last and vowel == PATACH and ch in "חעה" and i:
             out.append("a" + sound)
@@ -93,7 +98,7 @@ def _say(pairs, past=False):
                 and not CHANT.search(marks) and i + 1 < len(pairs) - 1):
             spoken = "o"
         if SHEWA in marks and not last:
-            vocal = not i or prev_shewa or (hard and prev_vowel)
+            vocal = not i or prev_shewa or (hard and prev_vowel) or _before_its_twin(ch, marks, after)
             spoken = "e" if vocal else ""
             prev_vowel, prev_shewa = False, not vocal
         elif vowel:
@@ -119,11 +124,11 @@ def syllables(word):
             groups[-1]["text"] += text
             groups[-1]["full"] = prev_vowel = True
             continue
-        double = DAGESH in marks and prev_vowel and ch not in "אהחער"
+        double = DAGESH in marks and prev_vowel and ch not in "אהחער" and not (last and not vowel)
         if double:
             groups[-1]["closed"] = True
         starts = (vowel and not quick) or bool(sign) or (after and _is_vowel_vav(pairs, i + 1, False) and not vowel and not quick)
-        vocal = quick and (marks.find(SHEWA) < 0 or not i or double or (groups and groups[-1]["closed"]))
+        vocal = quick and not last and (marks.find(SHEWA) < 0 or not i or double or (groups and groups[-1]["closed"]) or _before_its_twin(ch, marks, after))
         furtive = last and vowel == PATACH and ch in "חעה" and i
         if (starts and not furtive) or vocal:
             if groups and not groups[-1]["full"]:  # a quick vowel waiting for its syllable

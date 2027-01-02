@@ -1,0 +1,19 @@
+{
+ "number": 13,
+ "title": "Who passed through Egypt",
+ "line": "Exodus 12, with every verb given its doer",
+ "say": [
+  "People speak of the angel of death. Here are the five verses that tell of that night, and who does each thing in them."
+ ],
+ "show": [
+  {"kind": "counted", "rows": [["Angel, messenger (malakh) in Exodus 12", "H4397", "Exod.12"], ["Destroyer, or destruction (mashchit) in Exodus 12", "H7843 H4889", "Exod.12"], ["Angel, messenger in the whole Hebrew Bible", "H4397", ""]]},
+  {"kind": "doers", "head": "Every verb and its doer", "verses": ["Exod.12.12", "Exod.12.13", "Exod.12.23", "Exod.12.27", "Exod.12.29"]}
+ ],
+ "not": "Exodus 12 has no angel. It has the LORD, and a destroyer whom he does not let in. Psalm 78:49, looking back on Egypt, does speak of messengers.",
+ "go": [
+  ["Exodus 12", "?verse=Exod.12"],
+  ["People say an angel of death did it", "?claim=62"],
+  ["Psalm 78:49", "?verse=Ps.78.49"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

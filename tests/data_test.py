@@ -1,5 +1,6 @@
 """Atoms S-001 to S-026: the sources and the database."""
 
+import concurrent.futures
 import hashlib
 import http.server
 import re
@@ -93,6 +94,17 @@ class Database(unittest.TestCase):
                         pass
             with store.writing(two):
                 two.execute("INSERT INTO lesson VALUES (1, '', '', '')")
+
+    def test_S005_six_first_openings_at_once(self):
+        for _ in range(15):
+            with tempfile.TemporaryDirectory() as tmp, concurrent.futures.ThreadPoolExecutor(6) as pool:
+                together = threading.Barrier(6)
+
+                def first():
+                    together.wait()
+                    store.mine(Path(tmp) / "m.db").close()
+                for done in [pool.submit(first) for _ in range(6)]:
+                    done.result()
 
     def test_S025_a_full_phone_is_refused_before_anything_is_written(self):
         with tempfile.TemporaryDirectory() as tmp:

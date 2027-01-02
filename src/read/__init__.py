@@ -4,11 +4,12 @@
 /?verse=Gen.22.1         one verse and what stands beside it    data/verse/Gen.22.1.json
 /?chapter=Gen.22         what to know before you read it        data/about/Gen.22.json
 /?uses=H1254&by=doer    every use of a word                      data/uses/doer.0.H1254.json
+/?exhibit=tsela          one question and one picture             data/exhibit/tsela.json
 """
 
 import re
 
-from src.read import chapter, names_card, places_card, use_list, verse
+from src.read import chapter, exhibit, names_card, places_card, use_list, verse
 
 WORD, CHAPTER = re.compile(r"([HG])(\d{1,5})"), re.compile(r"(\w{2,7})\.(\d{1,3})")
 
@@ -36,4 +37,4 @@ def _card(db, name):
 
 # kind of record -> (how to make it, what to say when there is none)
 RECORDS = {"chapter": (_chapter, "No chapter is called {}."), "about": (_about, "There is no page of facts for {}. They are made for the Hebrew chapters."), "verse": (verse.verse, "No verse is called {}."),
-           "uses": (_uses, "There is no such list of uses."), "card": (_card, "No word has the number {}.")}
+           "uses": (_uses, "There is no such list of uses."), "card": (_card, "No word has the number {}."), "exhibit": (exhibit.get, "No exhibit is called {}.")}

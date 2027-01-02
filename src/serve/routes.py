@@ -2,9 +2,9 @@
 
 Pages: /?word=H6763  /?claim=16  /?claim=all  /?ask=Eve+ate+an+apple  /?find=hesed
        /?map=all  /?map=Ps.35.4-Ps.40.15&in=english  /?bridge=Gen.3.16-Gen.4.7  /?visions=Ezek.1-Rev.4  /?river=H2617
-       /?log=all  /?settings=all  /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all   and the reading pages, which are named in src/read/__init__.py
+       /?exhibit=tsela  /?exhibit=all  /?log=all  /?settings=all  /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all   and the reading pages, which are named in src/read/__init__.py
 Records: /data/word/H6763.json  /data/claim/16.json  /data/claims.json  /data/books.json  /data/lesson/1.json  /data/lessons.json  /data/letters/דר.json
-         /data/maps.json  /data/map/original/0/3.5  /data/pairs/Ps.35.json  /data/bridge/Gen.3.16-Gen.4.7.json  /data/chapters.json  /data/visions/Ezek.1-Rev.4.json  /data/river/H2617.json
+         /data/maps.json  /data/map/original/0/3.5  /data/pairs/Ps.35.json  /data/bridge/Gen.3.16-Gen.4.7.json  /data/chapters.json  /data/visions/Ezek.1-Rev.4.json  /data/river/H2617.json  /data/exhibits.json  /data/exhibit/tsela.json
 Answers: /find?q=hesed  /ask?q=Eve+ate+an+apple  and /mine/..., which is the person's own part and is in person.py
 """
 
@@ -22,7 +22,7 @@ from src.learn import store as lessons
 from src.lex import page, refs, river, search
 from src.read import RECORDS as RECORDS_TO_READ
 from src.link import pair, tiles, visions
-from src.read import chapter, margin
+from src.read import chapter, exhibit, margin
 from src.serve import desk, how, person, readable, shell
 from src.serve.device import share
 from src.serve.nothere import NotHere
@@ -127,7 +127,7 @@ def streams(db, name):
 VERSE, CHAPTER = r"\w{2,7}\.\d{1,3}\.\d{1,3}", r"\w{2,7}\.\d{1,3}"
 RECORDS = {"river": streams, "map": sheet, "pairs": pairs, "bridge": two(VERSE, pair.page, "One of these two verses does not exist."), "visions": two(CHAPTER, visions.page, "One of these two chapters does not exist."),
            "word": word, "claim": one_claim, "lesson": one_lesson, "letters": letter_drill} | {kind: reading(kind) for kind in RECORDS_TO_READ}
-LISTS = {"maps": lambda db: pair.maps(db, home() / "links"), "chapters": visions.pages, "strongest": pair.strongest, "books": chapter.books, "claims": store.listing, "lessons": lessons.listing}
+LISTS = {"maps": lambda db: pair.maps(db, home() / "links"), "chapters": visions.pages, "strongest": pair.strongest, "exhibits": exhibit.listing, "books": chapter.books, "claims": store.listing, "lessons": lessons.listing}
 
 
 def record(db, path):

@@ -1,9 +1,11 @@
 """How much a translation loses, in bits: what it merges, and what it scatters."""
 
 import collections
+import functools
 import math
 
 from src.data.load_greek import SMALL
+from src.data.store import connect
 from src.lex.partner import plain
 
 C = collections.Counter
@@ -65,3 +67,43 @@ def _stem(gloss):
                 break
         out.append(word.rstrip("e"))
     return " ".join(out)
+
+
+def each(db):
+    """{Hebrew number: {uses, greek, english}}: the bits still missing about which Hebrew word stood there when you know only its Greek, or only its English. The mean over its uses. Names, Aramaic words and words with fewer than 15 uses are left out."""
+    small, held = {int(n) for n in SMALL}, {"greek": C(), "english": C()}
+    aramaic = {r[0] for r in db.execute("SELECT lemma FROM use WHERE language = 'H' GROUP BY lemma HAVING sum(tongue = 'A') * 2 > count(*)")}
+    for lemma, greek, gloss, n in db.execute("SELECT p.lemma, p.greek_lemma, p.gloss, count(*) FROM piece p JOIN lemma l ON l.language = 'H' AND l.number = p.lemma "
+                                             "WHERE p.kind IN ('noun', 'verb', 'adjective') AND l.name = 0 AND substr(p.tag, 1, 2) != 'Np' GROUP BY 1, 2, 3"):
+        if lemma in aramaic:
+            continue
+        if greek and greek not in small:
+            held["greek"][lemma, greek] += n
+        if word := _stem(plain(gloss)):
+            held["english"][lemma, word] += n
+    out = collections.defaultdict(dict)
+    for name, pairs in held.items():
+        serve, uses, missing = C(), C(), C()
+        for (_, other), n in pairs.items():
+            serve[other] += n
+        for (lemma, other), n in pairs.items():
+            uses[lemma] += n
+            missing[lemma] += n * math.log2(serve[other] / n)
+        for lemma, n in uses.items():
+            if n >= LEAST:
+                out[lemma][name], out[lemma]["uses"] = round(missing[lemma] / n, 2), max(n, out[lemma].get("uses", 0))
+    return {lemma: row for lemma, row in out.items() if len(row) == 3}
+
+
+@functools.lru_cache(maxsize=1)
+def _worst(path):
+    db = connect(path, readonly=True)
+    try:
+        return sorted(each(db).items(), key=lambda r: (-r[1]["greek"] - r[1]["english"], r[0]))
+    finally:
+        db.close()
+
+
+def worst(db):
+    """[(number, {uses, greek, english})], the most lost first. Worked out once for as long as the program runs."""
+    return _worst(db.execute("PRAGMA database_list").fetchone()["file"])

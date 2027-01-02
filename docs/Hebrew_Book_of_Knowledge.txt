@@ -457,7 +457,7 @@ DONE WHEN: you can explain the title Song of Songs
 ## Who
 #### LES-21 I, you, he, she
 NEEDS: LES-17
-WORDS: אֲנִי ani or אָנֹכִי anokhi I. אַתָּה attah you, one man. אַתְּ att you, one woman. הוּא hu he. הִיא hi she. אֲנַחְנוּ anachnu we. אַתֶּם attem you, many. הֵם hem they
+WORDS: אֲנִי ani or אָנֹכִי anokhi I. אַתָּה attah you, one man. אַתְּ at you, one woman. הוּא hu he. הִיא hi she. אֲנַחְנוּ anachnu we. אַתֶּם attem you, many. הֵם hem they
 CONTRAST: modern English has one you. Hebrew has four. In Jeremiah 29:11 it is many. In Isaiah 54:17 it is one woman, the city
 DONE WHEN: every time you meet you in an English Bible, you ask which one
 #### LES-22 My, your, his
@@ -1057,12 +1057,12 @@ NEW: W-0173 לֵבָב levav (heart)
 KJV: Thus saith the LORD of hosts; Consider your ways.
 #### GR-046 Job 3:15
 READ: אוֹ עִם שָׂרִים זָהָב לָהֶם הַמְמַלְאִים בָּתֵּיהֶם כָּסֶף
-SOUND: o im sarim zahav lahem hammalim battehem kasef
+SOUND: o im sarim zahav lahem hamemalim battehem kasef
 NEW: W-0175 מָלֵא male (be full)
 KJV: Or with princes that had gold, who filled their houses with silver:
 #### GR-047 Numbers 25:12
 READ: לָכֵן אֱמֹר הִנְנִי נֹתֵן לוֹ אֶת בְּרִיתִי שָׁלוֹם
-SOUND: lakhen emor hinni noten lo et beriti shalom
+SOUND: lakhen emor hineni noten lo et beriti shalom
 NEW: W-0161 בְּרִית berit (covenant)
 KJV: Wherefore say, Behold, I give unto him my covenant of peace:
 #### GR-048 Exodus 23:32
@@ -1077,7 +1077,7 @@ NEW: W-0128 דָּם dam (blood)
 KJV: Whatsoever soul it be that eateth any manner of blood, even that soul shall be cut off from his people.
 #### GR-050 Proverbs 31:29
 READ: רַבּוֹת בָּנוֹת עָשׂוּ חָיִל וְאַתְּ עָלִית עַל כֻּלָּנָה
-SOUND: rabbot banot asu chayil veatt alit al kullanah
+SOUND: rabbot banot asu chayil veat alit al kullanah
 NEW: W-0185 חַיִל chayil (strength)
 KJV: Many daughters have done virtuously, but thou excellest them all.
 #### GR-051 Psalms 105:42
@@ -1097,7 +1097,7 @@ NEW: W-0179 רֶגֶל regel (foot)
 KJV: And he said unto me, Son of man, stand upon thy feet, and I will speak unto thee.
 #### GR-054 Genesis 9:9
 READ: וַאֲנִי הִנְנִי מֵקִים אֶת בְּרִיתִי אִתְּכֶם וְאֶת זַרְעֲכֶם אַחֲרֵיכֶם
-SOUND: vaani hinni meqim et beriti ittekhem veet zarakhem acharekhem
+SOUND: vaani hineni meqim et beriti ittekhem veet zarakhem acharekhem
 NEW: W-0191 זֶרַע zera (seed)
 KJV: And I, behold, I establish my covenant with you, and with your seed after you;
 #### GR-055 Judges 13:12
@@ -7311,9 +7311,9 @@ DONE WHEN: two screens
 PATH: web/exhibits/human.json; about 60 lines; step 17
 NEEDS: V-22 K-14; CALLED BY: E-30
 WHY: Ezekiel, Daniel 7, Mark 14
-BUILD: Three uses; note that the bridge finder needs the phrase score here
-WATCH FOR: Hiding that the first score missed it
-DONE WHEN: says found by phrase
+BUILD: Three uses; note that neither the rare words nor the phrase score joins Daniel 7:13 straight to Mark 14:62
+WATCH FOR: Hiding that the scores missed it
+DONE WHEN: says found by looking for the phrase
 #### E-20 AlmahParthenos
 PATH: web/exhibits/almah.json; about 50 lines; step 16
 NEEDS: V-21 C-012; CALLED BY: E-30
@@ -7348,7 +7348,7 @@ NEEDS: V-22 K-24; CALLED BY: E-30
 WHY: Proverbs 26:4 and 26:5
 BUILD: The two lines laid over each other
 WATCH FOR: A winner
-DONE WHEN: difference is four words
+DONE WHEN: the four words both share are joined
 #### E-25 FaithAndWorks
 PATH: web/exhibits/works.json; about 60 lines; step 17
 NEEDS: V-22 C-012; CALLED BY: E-30
@@ -7958,7 +7958,7 @@ NEEDS: W-0004 W-0010 W-0012; comes later: זֶה zeh (this), מָקוֹם maqom 
 #### W-0026 מִן min: from
 ENTRY: H4480; preposition; 1,227 uses; the words up to here cover 33.4% of the text
 WHERE: Leviticus 107, Exodus 90, Psalms 77, Genesis 76, Ezekiel 76
-WRITTEN: 15 spellings; מִן min 736, מִמֶּ mimme 341, מִמְּ mimm 40, כֶּם kem 38
+WRITTEN: 15 spellings; מִן min 736, מִמֶּ mimme 341, מִמְּ mim 40, כֶּם kem 38
 ENGLISH: more 39%, some 26%, any 12%, because 11%, more than 5%
 KING JAMES: above, after, among, at, because of, by, from, in
 GREEK: παρά 43% (also stands for עִם 19%, עַל 7%); ὑπέρ 28% (also stands for עַל 32%, בְּעַד 5%); ἤ 6% (also stands for אוֹ 58%, אִם 28%)
@@ -8040,7 +8040,7 @@ NEEDS: nothing earlier; comes later: אַתָּה attah (you), שָׂדֶה sade
 #### W-0032 אַתָּה attah: you
 ENTRY: H859; pronoun; 1,092 uses; the words up to here cover 36.1% of the text
 WHERE: Psalms 119, Jeremiah 104, Ezekiel 92, Deuteronomy 91, Genesis 70
-WRITTEN: 10 spellings; אַתָּה attah 685, אַתֶּם attem 283, אָתָּה attah 54, אַתְּ att 47
+WRITTEN: 10 spellings; אַתָּה attah 685, אַתֶּם attem 283, אָתָּה attah 54, אַתְּ at 47
 KING JAMES: thee, thou, ye, you
 GREEK: νῦν 15% (also stands for עַתָּה 90%); βούλομαι 8% (also stands for חָפֵץ 34%, אָבָה 30%); πείθω 8% (also stands for בָּטַח 60%, בֶּטַח 16%); 15% other words such as σχολασταί and ὑπολάβῃς
 SAME LETTERS: אָתָה atah (come)
@@ -8106,7 +8106,7 @@ NEEDS: W-0006 W-0008 W-0021; comes later: אֵת et (with)
 #### W-0037 עִם im: with
 ENTRY: H5973; preposition; 1,049 uses; the words up to here cover 38.2% of the text
 WHERE: 2 Chronicles 115, 1 Samuel 88, Genesis 83, 2 Samuel 76, Psalms 67
-WRITTEN: 6 spellings; עִם im 517, עִמָּ imma 255, עִמּ imm 187, עִמִּ immi 46
+WRITTEN: 6 spellings; עִם im 517, עִמָּ imma 255, עִמּ im 187, עִמִּ immi 46
 ENGLISH: near 76%, beside 18%, than 6%
 KING JAMES: accompanying, against, and, as, before, beside, by, for all
 GREEK: παρά 68% (also stands for מִן 48%, עַל 7%); σύν 7% (also stands for עַל 39%, תָּוֶךְ 7%); λαός 7% (also stands for עַם 97%)
@@ -8187,7 +8187,7 @@ NEEDS: W-0003 W-0006 W-0017 W-0028 W-0034; comes later: אַיִן ayin (there i
 #### W-0043 אֵת et: with
 ENTRY: H854; preposition; 888 uses; the words up to here cover 40.4% of the text
 WHERE: Genesis 142, Jeremiah 91, 2 Samuel 62, 2 Kings 53, Ezekiel 51
-WRITTEN: 13 spellings; אֶת et 290, אִתּ itt 168, אֵת et 138, אִתָּ itta 136
+WRITTEN: 13 spellings; אֶת et 290, אִתּ it 168, אֵת et 138, אִתָּ itta 136
 KING JAMES: against, among, before, by, for, from, in, of
 SAME LETTERS: אֵת et (marks the object), אֵת et (plowshares)
 LOOKS LIKE: אָח ach (brother), אֵשׁ esh (fire), אָח ach (fire-pot)
@@ -8263,13 +8263,13 @@ SAME LETTERS: שֶׁלַח shelach (weapon), שִׁלֹחַ shiloach (shelah)
 LOOKS LIKE: שָׁלָה shalah (ease), שָׁלָה shalah (deceive), שָׁלָה shalah (take away)
 KEEPS COMPANY WITH: מַלְאָךְ malakh (messenger) 72, יָד yad (hand) 121, לָקַח laqach (take) 77, עֶבֶד eved (servant) 66
 READ: Isaiah 6:8 וָאֶשְׁמַע אֶת קוֹל אֲדֹנָי אֹמֵר אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ וָאֹמַר הִנְנִי שְׁלָחֵנִי
-SOUND: vaeshma et qol adonay omer et mi eshlach umi yelekh lanu vaomar hinni shelacheni
+SOUND: vaeshma et qol adonay omer et mi eshlach umi yelekh lanu vaomar hineni shelacheni
 KJV: Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.
 NEEDS: W-0001 W-0006 W-0029 W-0038; comes later: קוֹל qol (voice), אֲדֹנָי adonay (my Lord), מִי mi (who), הֵן hen (look)
 #### W-0049 הִנֵּה hinneh: look!
 ENTRY: H2009; particle; 842 uses; the words up to here cover 42.4% of the text
 WHERE: Genesis 118, Ezekiel 78, 1 Samuel 74, Jeremiah 72, Isaiah 61
-WRITTEN: 12 spellings; הִנֵּה hinneh 805, הִנָּ hinna 18, הִנֵּנִ hinneni 4, הִנְּ hinn 3
+WRITTEN: 12 spellings; הִנֵּה hinneh 805, הִנָּ hinna 18, הִנֵּנִ hinneni 4, הִנְּ hin 3
 ENGLISH: here 50%, there 50%
 KING JAMES: behold, lo, see
 GREEK: ἰδού 93%; ὅδε 1% (also stands for כֹּה 96%); νῦν 1% (also stands for עַתָּה 90%)
@@ -8597,7 +8597,7 @@ NEEDS: W-0009 W-0016 W-0018 W-0020 W-0027 W-0043; comes later: מַטֶּה matt
 #### W-0073 לֵב lev: heart, mind
 ENTRY: H3820; noun; 595 uses; the words up to here cover 49.2% of the text
 WHERE: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46, Ecclesiastes 41
-WRITTEN: 16 spellings; לֵב lev 236, לִבִּ libbi 101, לִבּ libb 92, לִבָּ libba 64
+WRITTEN: 16 spellings; לֵב lev 236, לִבִּ libbi 101, לִבּ lib 92, לִבָּ libba 64
 ENGLISH: heart 93%, own heart 2%, lebo 2%, own 1%, hearts 1%
 KING JAMES: care for, comfortably, consent, considered, courag, friend, heart, heed
 GREEK: καρδία 92% (also stands for לֵבָב 30%); εἴσοδος 2% (also stands for מָבוֹא 35%, בּוֹא 19%); ψυχή 1% (also stands for נֶפֶשׁ 97%)
@@ -8893,7 +8893,7 @@ NEEDS: W-0003 W-0009 W-0011 W-0020 W-0021 W-0030 W-0032
 ENTRY: H6680; verb; 493 uses; the words up to here cover 53.8% of the text
 WHERE: Deuteronomy 88, Exodus 54, Numbers 48, Joshua 43, Jeremiah 39
 STEMS: piel 484, pual 9. SHAPES: perfect 316, sequential imperfect 73, participle 45, imperfect 28
-WRITTEN: 40 spellings; צִוָּה tsivvah 199, יְצַו yetsav 48, צִוִּיתִי tsivviti 47, מְצַוְּ metsavv 25
+WRITTEN: 40 spellings; צִוָּה tsivvah 199, יְצַו yetsav 48, צִוִּיתִי tsivviti 47, מְצַוְּ metsav 25
 ENGLISH: commanded 76%, commanding 10%, command 9%, about command 1%, appointed 1%
 KING JAMES: appoint, bid, charge, command, send a messenger, put, in order
 GREEK: ἐντέλλομαι 71%; συντάσσω 18% (also stands for דָבַר 5%); προστάσσω 2% (also stands for מָנָה 25%, אֲמַר 12%)
@@ -9102,7 +9102,7 @@ SAME LETTERS: שֹׁר shor (navel)
 LOOKS LIKE: שֹׁד shod (devastation), שַׁד shad (breasts), שֵׁד shed (demons)
 KEEPS COMPANY WITH: חַיִל chayil (strength) 35, צָבָא tsava (army) 44, מֵאָה meah (hundred) 42, אֶלֶף elef (thousand) 33
 READ: Job 3:15 אוֹ עִם שָׂרִים זָהָב לָהֶם הַמְמַלְאִים בָּתֵּיהֶם כָּסֶף
-SOUND: o im sarim zahav lahem hammalim battehem kasef
+SOUND: o im sarim zahav lahem hamemalim battehem kasef
 KJV: Or with princes that had gold, who filled their houses with silver:
 NEEDS: W-0018 W-0037; comes later: כֶּסֶף kesef (silver), זָהָב zahav (gold), אוֹ o (or), מָלֵא male (be full)
 #### W-0111 תָּוֶךְ tavekh: middle
@@ -9115,7 +9115,7 @@ GREEK: μέσος 95% (also stands for בֵּין 47%, קֶרֶב 7%); σύν 1%
 LOOKS LIKE: שׂוּךְ sukh (put hedge), שׂוֹךְ sokh (branch)
 KEEPS COMPANY WITH: עִיר ir (town) 40, אֲנִי ani (I) 37, אֵשׁ esh (fire) 25, גֵּר ger (stranger) 15
 READ: Leviticus 26:12 וְהִתְהַלַּכְתִּי בְּתוֹכְכֶם וְהָיִיתִי לָכֶם לֵאלֹהִים וְאַתֶּם תִּהְיוּ לִי לְעָם
-SOUND: vehithallakhti betokhkhem vehayiti lakhem lelohim veattem tihyu li leam
+SOUND: vehithallakhti betokhekhem vehayiti lakhem lelohim veattem tihyu li leam
 KJV: And I will walk among you, and will be your God, and ye shall be my people.
 NEEDS: W-0009 W-0011 W-0021 W-0032 W-0090
 #### W-0112 חֶרֶב cherev: sword
@@ -9154,7 +9154,7 @@ GREEK: ἀργύριον 76%; ἄργυρος 11% (also stands for כְּסַף 
 SAME LETTERS: כָּסַף kasaf (longed)
 KEEPS COMPANY WITH: זָהָב zahav (gold) 139, שֶׁקֶל sheqel (shekel) 29, כְּלִי keli (tool) 39, מֵאָה meah (hundred) 43
 READ: Job 3:15 אוֹ עִם שָׂרִים זָהָב לָהֶם הַמְמַלְאִים בָּתֵּיהֶם כָּסֶף
-SOUND: o im sarim zahav lahem hammalim battehem kasef
+SOUND: o im sarim zahav lahem hamemalim battehem kasef
 KJV: Or with princes that had gold, who filled their houses with silver:
 NEEDS: W-0018 W-0037 W-0110; comes later: זָהָב zahav (gold), אוֹ o (or), מָלֵא male (be full)
 #### W-0115 נָא na: please
@@ -9229,7 +9229,7 @@ KING JAMES: gold, fair weather
 GREEK: χρυσίον 55%; χρυσοῦς 39%; χρυσός 5%
 KEEPS COMPANY WITH: כֶּסֶף kesef (silver) 139, כְּלִי keli (tool) 50, צָפָה tsafah (overlaid) 30, טָהוֹר tahor (clean) 28
 READ: Job 3:15 אוֹ עִם שָׂרִים זָהָב לָהֶם הַמְמַלְאִים בָּתֵּיהֶם כָּסֶף
-SOUND: o im sarim zahav lahem hammalim battehem kasef
+SOUND: o im sarim zahav lahem hamemalim battehem kasef
 KJV: Or with princes that had gold, who filled their houses with silver:
 NEEDS: W-0018 W-0037 W-0110 W-0114; comes later: אוֹ o (or), מָלֵא male (be full)
 #### W-0121 יָרַד yarad: go down
@@ -9511,7 +9511,7 @@ GREEK: σκεῦος 82%; ἄγγος 5% (also stands for נֶבֶל 11%, כְּ
 LOOKS LIKE: בְּלִי beli (destruction)
 KEEPS COMPANY WITH: זָהָב zahav (gold) 50, כֶּסֶף kesef (silver) 39, נְחֹשֶׁת nechoshet (bronze) 23, מִזְבֵּחַ mizbeach (altar) 23
 READ: 1 Samuel 14:7 וַיֹּאמֶר לוֹ נֹשֵׂא כֵלָיו עֲשֵׂה כָּל אֲשֶׁר בִּלְבָבֶךָ נְטֵה לָךְ הִנְנִי עִמְּךָ כִּלְבָבֶךָ
-SOUND: vayyomer lo nose khelav aseh kol asher bilvavekha neteh lakh hinni immekha kilvavekha
+SOUND: vayyomer lo nose khelav aseh kol asher bilvavekha neteh lakh hineni immekha kilvavekha
 KJV: And his armourbearer said unto him, Do all that is in thine heart: turn thee; behold, I am with thee according to thy heart.
 NEEDS: W-0004 W-0005 W-0006 W-0010 W-0037 W-0068; comes later: הֵן hen (look), לֵבָב levav (heart), נָטָה natah (stretch)
 #### W-0142 אוֹ o: or
@@ -9573,7 +9573,7 @@ KING JAMES: prophecy, that prophesy, prophet
 GREEK: προφήτης 94%; ψευδοπροφήτης 3%; ἱερεύς 2% (also stands for כֹּהֵן 99%)
 KEEPS COMPANY WITH: דָּבָר davar (word) 75, נָבָא nava (prophesy) 31, כֹּהֵן kohen (priest) 45, דָבַר davar (speak) 45
 READ: Ezekiel 33:33 וּבְבֹאָהּ הִנֵּה בָאָה וְיָדְעוּ כִּי נָבִיא הָיָה בְתוֹכָם
-SOUND: uvvoah hinneh vaah veyadu ki navi hayah vetokham
+SOUND: uvevoah hinneh vaah veyadu ki navi hayah vetokham
 KJV: And when this cometh to pass, (lo, it will come,) then shall they know that a prophet hath been among them.
 NEEDS: W-0008 W-0009 W-0012 W-0041 W-0049 W-0111
 #### W-0147 עֶשְׂרִים esrim: twenty
@@ -9661,7 +9661,7 @@ NEEDS: W-0003 W-0006 W-0018 W-0038 W-0043 W-0052
 ENTRY: H6256; noun; 296 uses; the words up to here cover 62.3% of the text
 WHERE: Ecclesiastes 40, Jeremiah 36, Psalms 22, Deuteronomy 18, Ezekiel 18
 STEMS: qal 1. SHAPES: infinitive construct 1
-WRITTEN: 10 spellings; עֵת et 251, עִתִּים ittim 14, עִתּ itt 13, עֶת et 6
+WRITTEN: 10 spellings; עֵת et 251, עִתִּים ittim 14, עִתּ it 13, עֶת et 6
 ENGLISH: time 88%, times 6%, appropriate 4%, appropriate time 1%
 KING JAMES: after, ways, certain, continually, evening, long, season, so as
 GREEK: καιρός 83% (also stands for מוֹעֵד 11%, פַּעַם 5%); ὥρα 6% (also stands for מֶגֶד 14%, מוֹעֵד 9%); ἡνίκα 2% (also stands for כִּי 26%, הָיָה 21%)
@@ -9825,7 +9825,7 @@ NEEDS: W-0002 W-0005 W-0008 W-0023 W-0035 W-0067 W-0098; comes later: מַחֲנ
 #### W-0165 אַף af: nose, anger
 ENTRY: H639; noun, particle; 276 uses; the words up to here cover 63.7% of the text
 WHERE: Psalms 35, Isaiah 26, Jeremiah 24, Job 21, Proverbs 16
-WRITTEN: 13 spellings; אַף af 79, אַפּ app 64, אַפִּ appi 39, אַפַּיִם appayim 27
+WRITTEN: 13 spellings; אַף af 79, אַפּ ap 64, אַפִּ appi 39, אַפַּיִם appayim 27
 ENGLISH: anger 81%, nose 9%, face 7%, nostrils 1%
 KING JAMES: anger, before, countenance, face, forebearing, forehead, suffering, nose
 GREEK: ὀργή 44% (also stands for חָרוֹן 11%, קֶצֶף 8%); θυμός 34% (also stands for חֵמָה 23%, חָרוֹן 8%); πρόσωπον 6% (also stands for פָּנִים 97%); 11% other words such as μακρόθυμος and ὀργίζου
@@ -10100,7 +10100,7 @@ SAME LETTERS: חֵיל chel (rampart), חִיל chil (anguish)
 LOOKS LIKE: חוּל chul (brought forth), חוֹל chol (sand)
 KEEPS COMPANY WITH: גִּבּוֹר gibbor (mighty man) 49, שַׂר sar (chief) 35, אֶלֶף elef (thousand) 34, מֵאָה meah (hundred) 29
 READ: Proverbs 31:29 רַבּוֹת בָּנוֹת עָשׂוּ חָיִל וְאַתְּ עָלִית עַל כֻּלָּנָה
-SOUND: rabbot banot asu chayil veatt alit al kullanah
+SOUND: rabbot banot asu chayil veat alit al kullanah
 KJV: Many daughters have done virtuously, but thou excellest them all.
 NEEDS: W-0002 W-0005 W-0010 W-0032 W-0042 W-0074 W-0100
 #### W-0186 לַיִל layil: night
@@ -10264,7 +10264,7 @@ NEEDS: W-0001 W-0019 W-0034 W-0054 W-0069 W-0074
 #### W-0198 אֵם em: mother
 ENTRY: H517; noun; 220 uses; the words up to here cover 66.8% of the text
 WHERE: Genesis 26, 2 Kings 22, Judges 20, 1 Kings 16, Leviticus 15
-WRITTEN: 9 spellings; אִמּ imm 107, אֵם em 31, אִמִּ immi 29, אִמֶּ imme 16
+WRITTEN: 9 spellings; אִמּ im 107, אֵם em 31, אִמִּ immi 29, אִמֶּ imme 16
 ENGLISH: mother 98%, mothers 2%
 KING JAMES: dam, mother, parting
 GREEK: μήτηρ 96%; ἤ 2% (also stands for אוֹ 58%, אִם 28%); πατήρ 1% (also stands for אָב 99%)
@@ -10396,7 +10396,7 @@ KING JAMES: afternoon, apply, bow, carry aside, decline, deliver, extend, go dow
 GREEK: ἐκτείνω 17% (also stands for שָׁלַח 36%); κλίνω 9% (also stands for עֶרֶשׂ 8%); ἐκκλίνω 8% (also stands for סוּר 46%); 50% other words such as ὑψηλῷ and ἔκλινεν
 KEEPS COMPANY WITH: יָד yad (hand) 60, אֹזֶן ozen (ear) 28, זְרוֹעַ zeroa (arm) 17, חָזָק chazaq (strong) 12
 READ: 1 Samuel 14:7 וַיֹּאמֶר לוֹ נֹשֵׂא כֵלָיו עֲשֵׂה כָּל אֲשֶׁר בִּלְבָבֶךָ נְטֵה לָךְ הִנְנִי עִמְּךָ כִּלְבָבֶךָ
-SOUND: vayyomer lo nose khelav aseh kol asher bilvavekha neteh lakh hinni immekha kilvavekha
+SOUND: vayyomer lo nose khelav aseh kol asher bilvavekha neteh lakh hineni immekha kilvavekha
 KJV: And his armourbearer said unto him, Do all that is in thine heart: turn thee; behold, I am with thee according to thy heart.
 NEEDS: W-0004 W-0005 W-0006 W-0010 W-0037 W-0068 W-0141 W-0145 W-0173
 #### W-0208 מַלְאָךְ malakh: messenger
@@ -10563,7 +10563,7 @@ NEEDS: W-0009 W-0119 W-0135 W-0159 W-0162
 #### W-0220 בַּד bad: alone, pole
 ENTRY: H905; noun; 202 uses; the words up to here cover 68.6% of the text
 WHERE: Exodus 40, Numbers 22, 1 Kings 18, Genesis 14, Zechariah 11
-WRITTEN: 16 spellings; בַד vad 51, בַדּ vadd 38, בַּדִּים baddim 18, בַדָּ vadda 16
+WRITTEN: 16 spellings; בַד vad 51, בַדּ vad 38, בַּדִּים baddim 18, בַדָּ vadda 16
 ENGLISH: poles 48%, besides 41%, part 3%, parts 3%, shoots 3%
 KING JAMES: alone, apart, bar, besides, branch, by self, of each alike, except
 GREEK: μόνος 55% (also stands for בָּדָד 6%); μόνον 10% (also stands for אַךְ 25%, רַק 12%); πλήν 8% (also stands for רַק 36%, אַךְ 34%); 19% other words such as ἀναφορεῖς and φορεῖς
@@ -11017,14 +11017,14 @@ NEEDS: W-0009 W-0016 W-0018 W-0035 W-0090
 ENTRY: H1984; verb; 165 uses; the words up to here cover 70.9% of the text
 WHERE: Psalms 94, Jeremiah 13, 2 Chronicles 12, 1 Chronicles 9, Proverbs 9
 STEMS: piel 115, hithpael 25, pual 10, hithpolel 4, hiphil 4. SHAPES: imperative 55, imperfect 38, infinitive construct 18, jussive 12
-WRITTEN: 52 spellings; הַלְלוּ hallu 50, הַלֵּל hallel 18, יְהַלְלוּ yehallu 15, מְהֻלָּל mehullal 7
+WRITTEN: 52 spellings; הַלְלוּ halelu 50, הַלֵּל hallel 18, יְהַלְלוּ yehalelu 15, מְהֻלָּל mehullal 7
 ENGLISH: praise 56%, boast 15%, praised 13%, praising 4%, boasts 3%
 KING JAMES: boast, celebrate, commend, fool, glory, give, be mad, give in marriage
 GREEK: αἰνέω 49% (also stands for יָדָה 11%); καυχάομαι 6% (also stands for שָׁבַח 15%); ὑμνέω 3% (also stands for שִׁיר 17%, רָנַן 17%); 32% other words such as αἰνετὸς and ᾔνεσαν
 LOOKS LIKE: חָלַל chalal (begin), חָלָל chalal (slain), תָּלַל talal (lofty)
 KEEPS COMPANY WITH: יָדָה yadah (thank) 16, עוֹלָם olam (long ago) 13, שֵׁם shem (name) 16, לֵוִיִּי leviyyi (Levite) 9
 READ: Psalms 148:4 הַלְלוּהוּ שְׁמֵי הַשָּׁמָיִם וְהַמַּיִם אֲשֶׁר מֵעַל הַשָּׁמָיִם
-SOUND: halluhu sheme hashamayim vehammayim asher meal hashamayim
+SOUND: haleluhu sheme hashamayim vehammayim asher meal hashamayim
 KJV: Praise him, ye heavens of heavens, and ye waters that be above the heavens.
 NEEDS: W-0002 W-0004 W-0076 W-0109
 #### W-0254 דָּרַשׁ darash: seek, ask
@@ -11200,7 +11200,7 @@ KING JAMES: bring, cast, fetch, lead, make, walk, whirl, round about
 GREEK: κυκλόω 27%; ἀποστρέφω 13% (also stands for שׁוּב 67%, סָתַר 8%); ἐπιστρέφω 9% (also stands for שׁוּב 85%, פָּנָה 5%); 44% other words such as ἐκύκλωσεν and ἐπέστρεφον
 KEEPS COMPANY WITH: עִיר ir (town) 26, יָם yam (sea) 15, נָקַף naqaf (surrounded) 7, תּוֹצָאָה totsaah (extremities) 4
 READ: Song of Solomon 3:3 מְצָאוּנִי הַשֹּׁמְרִים הַסֹּבְבִים בָּעִיר אֵת שֶׁאָהֲבָה נַפְשִׁי רְאִיתֶם
-SOUND: metsauni hashomrim hassovvim bair et sheahavah nafshi reitem
+SOUND: metsauni hashomrim hassovevim bair et sheahavah nafshi reitem
 KJV: The watchmen that go about the city found me: to whom I said, Saw ye him whom my soul loveth?
 NEEDS: W-0001 W-0024 W-0031 W-0059 W-0098 W-0101 W-0211
 #### W-0267 צְדָקָה tsedaqah: righteousness, justice
@@ -11343,7 +11343,7 @@ NEEDS: W-0002 W-0005 W-0014 W-0063 W-0152 W-0174; comes later: רָעָב raav (
 ENTRY: H7230; noun; 147 uses; the words up to here cover 72.4% of the text
 WHERE: 2 Chronicles 27, Psalms 17, Proverbs 12, Ezekiel 12, 1 Chronicles 11
 STEMS: qal 1. SHAPES: infinitive construct 1
-WRITTEN: 5 spellings; רֹב rov 135, רָב rav 8, רוֹב rov 2, רֻבְּ rubb 1
+WRITTEN: 5 spellings; רֹב rov 135, רָב rav 8, רוֹב rov 2, רֻבְּ rub 1
 ENGLISH: abundance 47%, multitude 28%, greatness 22%, than greatness 1%, numerous 1%
 KING JAMES: abundance, all, common, excellent, great, huge, be increased, long
 GREEK: πλῆθος 63% (also stands for הָמוֹן 20%, רַב 6%); πολύς 32% (also stands for רַב 71%, רָבָה 11%)
@@ -11823,7 +11823,7 @@ NEEDS: W-0010 W-0067 W-0079 W-0103 W-0151
 #### W-0313 אֶמֶת emet: truth, firmness
 ENTRY: H571; noun; 127 uses; the words up to here cover 74.3% of the text
 WHERE: Psalms 37, Proverbs 12, Isaiah 12, Jeremiah 11, Genesis 6
-WRITTEN: 4 spellings; אֱמֶת emet 108, אֲמִתֶּ amitte 11, אֲמִתְּ amitt 5, אֲמִתּ amitt 3
+WRITTEN: 4 spellings; אֱמֶת emet 108, אֲמִתֶּ amitte 11, אֲמִתְּ amit 5, אֲמִתּ amit 3
 ENGLISH: faithfulness 57%, truth 38%, reliability 3%, stability 2%
 KING JAMES: assured, establishment, faithful, right, sure, true, verity
 GREEK: ἀλήθεια 64% (also stands for אֱמוּנָה 17%, אׇמְנָם 5%); ἀληθινός 12% (also stands for שָׁלֵם 14%, יָשָׁר 14%); δικαιοσύνη 5% (also stands for צְדָקָה 53%, צֶדֶק 34%)
@@ -12044,7 +12044,7 @@ SAME LETTERS: יָשַׁר yashar (pleasing), יֹשֶׁר yosher (uprightness)
 LOOKS LIKE: יָתַר yatar (be left over), יֶתֶר yeter (rest)
 KEEPS COMPANY WITH: עַיִן ayin (eye) 43, דֶּרֶךְ derekh (road) 24, צַדִּיק tsaddiq (righteous) 13, טוֹב tov (good) 15
 READ: Jeremiah 26:14 וַאֲנִי הִנְנִי בְיֶדְכֶם עֲשׂוּ לִי כַּטּוֹב וְכַיָּשָׁר בְּעֵינֵיכֶם
-SOUND: vaani hinni veyedkhem asu li kattov vekhayyashar beenekhem
+SOUND: vaani hineni veyedkhem asu li kattov vekhayyashar beenekhem
 KJV: As for me, behold, I am in your hand: do with me as seemeth good and meet unto you.
 NEEDS: W-0010 W-0022 W-0044 W-0046 W-0079 W-0145
 #### W-0330 נָהָר nahar: river
@@ -12269,7 +12269,7 @@ ENGLISH: pour out 36%, shed 27%, poured out 25%, pours out 4%, sheds 3%
 KING JAMES: cast, gush out, pour, shed, slip
 GREEK: ἐκχέω 42% (also stands for יָצַק 6%); 55% other words such as ἐκχεεῖ and ἐξέχεας
 SAME LETTERS: שֶׁפֶךְ shefekh (pouring out)
-KEEPS COMPANY WITH: דָּם dam (blood) 50, חֵמָה chemah (heat) 18, סֹלְלָה sollah (mound) 9, נָקִי naqi (innocent) 10
+KEEPS COMPANY WITH: דָּם dam (blood) 50, חֵמָה chemah (heat) 18, סֹלְלָה solelah (mound) 9, נָקִי naqi (innocent) 10
 READ: Deuteronomy 12:24 לֹא תֹּאכְלֶנּוּ עַל הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם
 SOUND: lo tokhlennu al haarets tishpekhennu kammayim
 KJV: Thou shalt not eat it; thou shalt pour it upon the earth as water.
@@ -12964,7 +12964,7 @@ NEEDS: W-0018 W-0054 W-0086 W-0172 W-0215
 #### W-0398 חָלָל chalal: slain
 ENTRY: H2491; adjective; 94 uses; the words up to here cover 78.0% of the text
 WHERE: Ezekiel 35, Jeremiah 9, Numbers 5, Deuteronomy 5, 2 Samuel 5
-WRITTEN: 9 spellings; חַלְלֵי challe 30, חֲלָלִים chalalim 29, חָלָל chalal 27, חֲלָלָה chalalah 2
+WRITTEN: 9 spellings; חַלְלֵי chalele 30, חֲלָלִים chalalim 29, חָלָל chalal 27, חֲלָלָה chalalah 2
 ENGLISH: slain 86%, fatally wounded 8%, profaned 3%, wounded 1%, than slain 1%
 KING JAMES: kill, profane, slain, slew, wounded
 GREEK: βεβηλόω 4% (also stands for חָלַל 88%); νεκρός 4% (also stands for מוּת 63%, פֶּגֶר 7%); 89% other words such as τραυματίαι and τραυματιῶν
@@ -12972,7 +12972,7 @@ SAME LETTERS: חָלַל chalal (begin)
 LOOKS LIKE: הָלַל halal (praise), תָּלַל talal (lofty)
 KEEPS COMPANY WITH: חֶרֶב cherev (sword) 30, נָפַל nafal (fall) 25, עָרֵל arel (uncircumcised) 8, תָּוֶךְ tavekh (middle) 14
 READ: Ezekiel 11:6 הִרְבֵּיתֶם חַלְלֵיכֶם בָּעִיר הַזֹּאת וּמִלֵּאתֶם חוּצֹתֶיהָ חָלָל
-SOUND: hirbetem challekhem bair hazzot umilletem chutsoteha chalal
+SOUND: hirbetem chalelekhem bair hazzot umilletem chutsoteha chalal
 KJV: Ye have multiplied your slain in this city, and ye have filled the streets thereof with the slain.
 NEEDS: W-0031 W-0071 W-0175 W-0190 W-0255
 #### W-0399 שִׂמְחָה simchah: joy
@@ -13086,7 +13086,7 @@ NEEDS: W-0009 W-0018 W-0033 W-0125 W-0135 W-0191 W-0352
 #### W-0407 עֹז oz: strength
 ENTRY: H5797; noun; 92 uses; the words up to here cover 78.3% of the text
 WHERE: Psalms 44, Proverbs 9, Ezekiel 8, Isaiah 6, 1 Chronicles 4
-WRITTEN: 12 spellings; עֹז oz 42, עֻזּ uzz 12, עֻזְּ uzz 7, עֻזֶּ uzze 6
+WRITTEN: 12 spellings; עֹז oz 42, עֻזּ uz 12, עֻזְּ uz 7, עֻזֶּ uzze 6
 KING JAMES: boldness, loud, might, power, strength, strong
 GREEK: ἰσχύς 36% (also stands for כֹּחַ 46%, חַיִל 15%); δύναμις 21% (also stands for חַיִל 51%, צָבָא 30%); ἰσχυρός 4% (also stands for גִּבּוֹר 24%, עָצוּם 16%); 15% other words such as ἡρμοσμένοις and δυναστείας
 SAME LETTERS: עֵז ez (goats), עַז az (strong)
@@ -13238,7 +13238,7 @@ SAME LETTERS: יָלַד yalad (give birth)
 LOOKS LIKE: וָלָד valad (child)
 KEEPS COMPANY WITH: אִשָּׁה ishah (woman) 16, גָּדַל gadal (grow) 7, עֹל ol (yoke) 4, בָּכָה bakhah (weep) 5
 READ: 1 Kings 14:12 וְאַתְּ קוּמִי לְכִי לְבֵיתֵךְ בְּבֹאָה רַגְלַיִךְ הָעִירָה וּמֵת הַיָּלֶד
-SOUND: veatt qumi lekhi levetekh bevoah raglayikh hairah umet hayyaled
+SOUND: veat qumi lekhi levetekh bevoah raglayikh hairah umet hayyaled
 KJV: Arise thou therefore, get thee to thine own house: and when thy feet enter into the city, the child shall die.
 NEEDS: W-0012 W-0018 W-0031 W-0032 W-0038 W-0050 W-0070 W-0179
 #### W-0419 עֵצָה etsah: advice, plan
@@ -13338,7 +13338,7 @@ NEEDS: W-0015 W-0045 W-0103 W-0321
 ENTRY: H7891; verb; 87 uses; the words up to here cover 79.0% of the text
 WHERE: Psalms 27, Nehemiah 17, 2 Chronicles 9, 1 Chronicles 8, Ezra 6
 STEMS: qal 49, polel 37, hophal 1. SHAPES: participle 47, imperative 15, cohortative 12, imperfect 9
-WRITTEN: 23 spellings; מְשֹׁרְרִים meshorrim 24, שִׁירוּ shiru 15, אָשִׁירָה ashirah 11, מְשֹׁרֲרִים meshorarim 6
+WRITTEN: 23 spellings; מְשֹׁרְרִים meshorerim 24, שִׁירוּ shiru 15, אָשִׁירָה ashirah 11, מְשֹׁרֲרִים meshorarim 6
 ENGLISH: singers 41%, sing 38%, sang 7%, female singers 5%, male singers 3%
 KING JAMES: behold, sing
 GREEK: ᾄδω 73% (also stands for שִׁיר 5%); ἄρχων 2% (also stands for שַׂר 46%, רֹאשׁ 18%); ὑμνέω 2% (also stands for הָלַל 33%, רָנַן 17%); 19% other words such as ψαλτῳδοὶ and ᾖσεν
@@ -13373,7 +13373,7 @@ KING JAMES: accustomed, diligently, expert, instruct, learn, skilful, teach
 GREEK: διδάσκω 68% (also stands for יָרָה 8%, יָדַע 5%); μανθάνω 9%; δείκνυμι 4% (also stands for רָאָה 79%, יָדַע 6%); 18% other words such as μάθωσιν and μάθῃ
 KEEPS COMPANY WITH: חֹק choq (rule) 16, מִשְׁפָּט mishpat (judgment) 13, דַּעַת daat (knowledge) 8, מַעַן maan (for the sake of) 8
 READ: Psalms 119:73 יָדֶיךָ עָשׂוּנִי וַיְכוֹנְנוּנִי הֲבִינֵנִי וְאֶלְמְדָה מִצְוֺתֶיךָ
-SOUND: yadekha asuni vaykhonnuni havineni veelmedah mitsvotekha
+SOUND: yadekha asuni vaykhonenuni havineni veelmedah mitsvotekha
 KJV: Thy hands have made me and fashioned me: give me understanding, that I may learn thy commandments.
 NEEDS: W-0010 W-0022 W-0199 W-0238 W-0248
 #### W-0429 פֵּאָה peah: side
@@ -13420,7 +13420,7 @@ NEEDS: W-0008 W-0016 W-0018 W-0054 W-0066 W-0090
 ENTRY: H8074; verb; 85 uses; the words up to here cover 79.2% of the text
 WHERE: Ezekiel 24, Jeremiah 11, Isaiah 10, Leviticus 7, Daniel 7
 STEMS: qal 30, niphal 24, hiphil 18, hithpolel 5, hophal 4. SHAPES: participle 20, sequential perfect 16, perfect 16, imperfect 14
-WRITTEN: 41 spellings; נָשַׁמּוּ nashammu 11, יִשֹּׁם yishom 6, נְשַׁמּוֹת neshammot 6, שָׁמְמוּ shammu 5
+WRITTEN: 41 spellings; נָשַׁמּוּ nashammu 11, יִשֹּׁם yishom 6, נְשַׁמּוֹת neshammot 6, שָׁמְמוּ shamemu 5
 ENGLISH: desolate 31%, appalled 29%, made desolate 11%, desolated 8%, devastate 6%
 KING JAMES: make amazed, be astonied, astonish, desolate, be destitute, destroy, waste, wonder
 GREEK: ἀφανίζω 10% (also stands for שָׁמַד 15%, אָשַׁם 12%); ἐρήμωσις 8%; ἔρημος 3% (also stands for מִדְבָּר 80%, שְׁמָמָה 5%); 68% other words such as ἐρημωθήσεται and ἠφανίσθη
@@ -13428,7 +13428,7 @@ SAME LETTERS: שָׁמֵם shamem (desolate)
 LOOKS LIKE: תָּמַם tamam (finished), שָׂטַם satam (hostile towards)
 KEEPS COMPANY WITH: יָשַׁב yashav (sit) 17, שְׁמָמָה shemamah (desolation) 7, עָבַר avar (cross) 11, שָׁבַת shavat (cause cease) 6
 READ: Leviticus 26:32 וַהֲשִׁמֹּתִי אֲנִי אֶת הָאָרֶץ וְשָׁמְמוּ עָלֶיהָ אֹיְבֵיכֶם הַיֹּשְׁבִים בָּהּ
-SOUND: vahashimmoti ani et haarets veshammu aleha oyvekhem hayyoshvim bah
+SOUND: vahashimmoti ani et haarets veshamemu aleha oyvekhem hayyoshvim bah
 KJV: And I will bring the land into desolation: and your enemies which dwell therein shall be astonished at it.
 NEEDS: W-0001 W-0002 W-0014 W-0033 W-0046 W-0164
 #### W-0433 יָרָה yarah: teach
@@ -13449,7 +13449,7 @@ NEEDS: W-0004 W-0009 W-0030 W-0037 W-0038 W-0094 W-0105 W-0129
 ENTRY: H6419; verb; 84 uses; the words up to here cover 79.2% of the text
 WHERE: 2 Chronicles 14, 1 Samuel 11, 1 Kings 10, Jeremiah 10, Isaiah 7
 STEMS: hithpael 80, piel 4. SHAPES: sequential imperfect 25, imperfect 13, sequential perfect 12, infinitive construct 10
-WRITTEN: 23 spellings; יִּתְפַּלֵּל yitpallel 16, הִתְפַּלֵּל hitpallel 16, הִתְפַּלְלוּ hitpallu 10, יִתְפַּלֵּל yitpallel 7
+WRITTEN: 23 spellings; יִּתְפַּלֵּל yitpallel 16, הִתְפַּלֵּל hitpallel 16, הִתְפַּלְלוּ hitpalelu 10, יִתְפַּלֵּל yitpallel 7
 ENGLISH: pray 50%, prayed 34%, praying 7%, mediated 2%, judged 1%
 KING JAMES: intreat, judge, pray, make supplication
 GREEK: προσεύχομαι 45%; 55% other words such as προσεύξονται and προσεύξωνται
@@ -14474,7 +14474,7 @@ NEEDS: W-0009 W-0010 W-0047 W-0081 W-0085 W-0136 W-0343
 #### W-0511 חֵן chen: favor
 ENTRY: H2580; noun; 69 uses; the words up to here cover 81.5% of the text
 WHERE: Genesis 14, Proverbs 13, Exodus 9, 1 Samuel 6, Esther 6
-WRITTEN: 2 spellings; חֵן chen 68, חִנּ chinn 1
+WRITTEN: 2 spellings; חֵן chen 68, חִנּ chin 1
 ENGLISH: favor 84%, grace 16%
 KING JAMES: favour, grace, pleasant, precious, favoured
 GREEK: χάρις 91%; ἔλεος 5% (also stands for חֶסֶד 90%)
@@ -15239,7 +15239,7 @@ SAME LETTERS: חָמַס chamas (treat violently)
 LOOKS LIKE: הָמָס hamas (brushwood), תֶּמֶס temes (melting away)
 KEEPS COMPANY WITH: שֹׁד shod (devastation) 7, מָלֵא male (be full) 8, כָּסָה kasah (cover) 7, דָּם dam (blood) 7
 READ: 2 Samuel 22:49 וּמוֹצִיאִי מֵאֹיְבָי וּמִקָּמַי תְּרוֹמְמֵנִי מֵאִישׁ חֲמָסִים תַּצִּילֵנִי
-SOUND: umotsii meoyvay umiqqamay terommeni meish chamasim tatsileni
+SOUND: umotsii meoyvay umiqqamay teromemeni meish chamasim tatsileni
 KJV: And that bringeth me forth from mine enemies: thou also hast lifted me up on high above them that rose up against me: thou hast delivered me from the violent man.
 NEEDS: W-0016 W-0035 W-0070 W-0164 W-0209 W-0228
 #### W-0568 נֶדֶר neder: vow
@@ -15486,14 +15486,14 @@ NEEDS: W-0005 W-0060 W-0116 W-0152 W-0341 W-0405 W-0531; comes later: נִיחו
 ENTRY: H8077; noun; 58 uses; the words up to here cover 83.4% of the text
 WHERE: Ezekiel 22, Jeremiah 15, Isaiah 6, Joel 4, Zephaniah 4
 STEMS: qal 1. SHAPES: participle 1
-WRITTEN: 4 spellings; שְׁמָמָה shemamah 52, שִׁמְמוֹת shimmot 4, שִׁמְמָה shimmah 1, שֹׁמְמֹתֵי shommote 1
+WRITTEN: 4 spellings; שְׁמָמָה shemamah 52, שִׁמְמוֹת shimemot 4, שִׁמְמָה shimemah 1, שֹׁמְמֹתֵי shomemote 1
 ENGLISH: desolation 77%, waste 14%, desolations 5%, wastes 2%, become desolation 2%
 KING JAMES: desolate, waste
 GREEK: ἔρημος 36% (also stands for מִדְבָּר 80%); ἀφανισμός 33% (also stands for שַׁמָּה 42%, מָשָׁל 5%); ἀπώλεια 7% (also stands for אֵיד 15%, אָבַד 10%); 17% other words such as ἄβατον and ἀοίκητον
 LOOKS LIKE: שְׁמִטָּה shemittah (remission)
 KEEPS COMPANY WITH: עִיר ir (town) 14, שָׁמֵם shamem (desolate) 7, מְשַׁמָּה meshammah (waste) 4, יָשַׁב yashav (sit) 12
 READ: Ezekiel 35:7 וְנָתַתִּי אֶת הַר שֵׂעִיר לְשִׁמְמָה וּשְׁמָמָה וְהִכְרַתִּי מִמֶּנּוּ עֹבֵר וָשָׁב
-SOUND: venatatti et har seir leshimmah ushmamah vehikhratti mimmennu over vashav
+SOUND: venatatti et har seir leshimemah ushmamah vehikhratti mimmennu over vashav
 KJV: Thus will I make mount Seir most desolate, and cut off from it him that passeth out and him that returneth.
 NEEDS: W-0001 W-0019 W-0026 W-0036 W-0082 W-0084 W-0156
 #### W-0587 תֵּשַׁע tesha: nine
@@ -15625,7 +15625,7 @@ GREEK: σπείρω 8% (also stands for זֶרַע 33%); σπέρμα 4% (also s
 SAME LETTERS: זֶרַע zera (seed), זֵרֹעַ zeroa (vegetables)
 KEEPS COMPANY WITH: קָצַר qatsar (short) 11, זֶרַע zera (seed) 14, תְּבוּאָה tevuah (produce) 8, כֶּרֶם kerem (vineyard) 7
 READ: Ezekiel 36:9 כִּי הִנְנִי אֲלֵיכֶם וּפָנִיתִי אֲלֵיכֶם וְנֶעֱבַדְתֶּם וְנִזְרַעְתֶּם
-SOUND: ki hinni alekhem ufaniti alekhem veneevadtem venizratem
+SOUND: ki hineni alekhem ufaniti alekhem veneevadtem venizratem
 KJV: For, behold, I am for you, and I will turn unto you, and ye shall be tilled and sown:
 NEEDS: W-0003 W-0008 W-0145 W-0157 W-0300
 #### W-0597 חָזָק chazaq: strong
@@ -15703,7 +15703,7 @@ KING JAMES: vine, tree
 GREEK: ἄμπελος 100%
 KEEPS COMPANY WITH: תְּאֵן teen (figs) 18, רִמּוֹן rimmon (pomegranates) 6, פָּרַח parach (bud) 5, זַיִת zayit (olive) 5
 READ: Judges 9:12 וַיֹּאמְרוּ הָעֵצִים לַגָּפֶן לְכִי אַתְּ מלוכי עָלֵינוּ
-SOUND: vayyomru haetsim laggafen lekhi att mlvkhy alenu
+SOUND: vayyomru haetsim laggafen lekhi at mlvkhy alenu
 KJV: Then said the trees unto the vine, Come thou, and reign over us.
 NEEDS: W-0002 W-0006 W-0032 W-0038 W-0130 W-0139
 #### W-0603 מִדָּה middah: measurement
@@ -16008,7 +16008,7 @@ NEEDS: W-0005 W-0006 W-0007 W-0011 W-0032 W-0046
 ENTRY: H6887; verb; 53 uses; the words up to here cover 84.2% of the text
 WHERE: Psalms 16, Numbers 4, Esther 4, Deuteronomy 3, Isaiah 3
 STEMS: qal 42, hiphil 9, pual 1. SHAPES: participle 23, perfect 9, sequential perfect 6, passive participle 5
-WRITTEN: 35 spellings; צַר tsar 5, צֹרֵר tsorer 5, צוֹרְרָ tsorra 4, צֹרְרֶי tsorre 3
+WRITTEN: 35 spellings; צַר tsar 5, צֹרֵר tsorer 5, צוֹרְרָ tsorera 4, צֹרְרֶי tsorere 3
 ENGLISH: distress 23%, foes 16%, lay siege 6%, harasser 6%, bound up 4%
 KING JAMES: adversary, afflict, beseige, bind, distress, enemy, narrower, oppress
 GREEK: ἐχθρός 15% (also stands for אֹיֵב 82%, צַר 8%); θλῖψις 8% (also stands for צָרָה 55%, צַר 11%); στενός 4% (also stands for צַר 22%, צָרָה 22%); 60% other words such as ἐθλίβη and στενά
@@ -16185,7 +16185,7 @@ NEEDS: W-0001 W-0018 W-0052 W-0201 W-0213
 ENTRY: H4058; verb; 51 uses; the words up to here cover 84.5% of the text
 WHERE: Ezekiel 36, 2 Samuel 2, Psalms 2, Isaiah 2, Jeremiah 2
 STEMS: qal 43, piel 4, niphal 3, hithpolel 1. SHAPES: sequential imperfect 27, perfect 9, sequential perfect 7, imperfect 6
-WRITTEN: 17 spellings; יָּמָד yamad 23, מָדַד madad 9, מָדְדוּ moddu 2, אֲמַדֵּד amadded 2
+WRITTEN: 17 spellings; יָּמָד yamad 23, מָדַד madad 9, מָדְדוּ modedu 2, אֲמַדֵּד amadded 2
 ENGLISH: measured 65%, measure 14%, measured out 10%, measure off 4%, measured off 2%
 KING JAMES: measure, mete, stretch self
 GREEK: μετρέω 5%; 83% other words such as διεμέτρησεν and διαμετρήσω
@@ -16193,7 +16193,7 @@ SAME LETTERS: מִדַּד middad (be gone)
 LOOKS LIKE: מָרַד marad (rebelled), מֶרֶד mered (rebellion)
 KEEPS COMPANY WITH: אַמָּה ammah (cubit) 19, רֹחַב rochav (width) 16, מִדָּה middah (measurement) 11, שַׁעַר shaar (gate) 15
 READ: Deuteronomy 21:2 וְיָצְאוּ זְקֵנֶיךָ וְשֹׁפְטֶיךָ וּמָדְדוּ אֶל הֶעָרִים אֲשֶׁר סְבִיבֹת הֶחָלָל
-SOUND: veyotsu zeqenekha veshoftekha umoddu el hearim asher sevivot hechalal
+SOUND: veyotsu zeqenekha veshoftekha umodedu el hearim asher sevivot hechalal
 KJV: Then thy elders and thy judges shall come forth, and they shall measure unto the cities which are round about him that is slain:
 NEEDS: W-0003 W-0004 W-0031 W-0035 W-0134 W-0217 W-0239 W-0398
 #### W-0640 נָדַח nadach: banished
@@ -16258,7 +16258,7 @@ KING JAMES: beauty, bravery, comely, fair, glory, honour, majesty
 GREEK: δόξα 47% (also stands for כָּבוֹד 76%); καύχημα 9% (also stands for תְּהִלָּה 45%); καύχησις 9%; 18% other words such as δόξαστόν and μεγαλοπρέπεια
 KEEPS COMPANY WITH: עֲטָרָה atarah (crown) 9, צְבִי tsevi (beauty) 5, עֹז oz (strength) 5, תְּהִלָּה tehillah (praise) 4
 READ: 1 Chronicles 29:13 וְעַתָּה אֱלֹהֵינוּ מוֹדִים אֲנַחְנוּ לָךְ וּמְהַלְלִים לְשֵׁם תִּפְאַרְתֶּךָ
-SOUND: veattah elohenu modim anachnu lakh umhallim leshem tifartekha
+SOUND: veattah elohenu modim anachnu lakh umhalelim leshem tifartekha
 KJV: Now therefore, our God, we thank thee, and praise thy glorious name.
 NEEDS: W-0011 W-0047 W-0105 W-0253 W-0328 W-0348
 #### W-0645 בְּתוּלָה betulah: virgin
@@ -16554,7 +16554,7 @@ NEEDS: W-0012 W-0018 W-0027 W-0047 W-0061 W-0148 W-0277 W-0304
 #### W-0667 צֵל tsel: shadow
 ENTRY: H6738; noun; 49 uses; the words up to here cover 85.0% of the text
 WHERE: Isaiah 11, Psalms 10, 2 Kings 4, Job 4, Ecclesiastes 4
-WRITTEN: 8 spellings; צֵל tsel 26, צֵּל tsel 10, צִלּ tsill 5, צִלָּ tsilla 4
+WRITTEN: 8 spellings; צֵל tsel 26, צֵּל tsel 10, צִלּ tsil 5, צִלָּ tsilla 4
 ENGLISH: shadow 57%, shade 38%, shadows 6%
 KING JAMES: defence, shade
 GREEK: σκιά 74% (also stands for צַלְמָוֶת 24%); 20% other words such as σκέπῃ and σκιαί
@@ -16739,7 +16739,7 @@ NEEDS: W-0002 W-0007 W-0027 W-0049 W-0055 W-0071 W-0074 W-0104 W-0112
 #### W-0681 שַׂק saq: sackcloth
 ENTRY: H8242; noun; 48 uses; the words up to here cover 85.3% of the text
 WHERE: Isaiah 8, Genesis 5, 1 Kings 4, Esther 4, Jeremiah 4
-WRITTEN: 9 spellings; שַׂקִּים saqqim 12, שַׂק saq 10, שָׂק saq 10, שַׂקּ saqq 4
+WRITTEN: 9 spellings; שַׂקִּים saqqim 12, שַׂק saq 10, שָׂק saq 10, שַׂקּ saq 4
 ENGLISH: sackcloth 90%, sack 6%, sacks 4%
 KING JAMES: sack
 GREEK: σάκκος 98%
@@ -16913,7 +16913,7 @@ NEEDS: W-0006 W-0007 W-0011 W-0024 W-0038 W-0058 W-0158 W-0288
 #### W-0694 אַיֵּה ayyeh: where
 ENTRY: H346; particle; 46 uses; the words up to here cover 85.5% of the text
 WHERE: Isaiah 10, Job 5, Psalms 5, Jeremiah 5, Genesis 4
-WRITTEN: 2 spellings; אַיֵּה ayyeh 43, אַיּ ayy 3
+WRITTEN: 2 spellings; אַיֵּה ayyeh 43, אַיּ ay 3
 KING JAMES: where
 GREEK: ποῦ 98% (also stands for אָן 22%, אֵיפֹה 11%)
 SAME LETTERS: אַיָּה ayyah (kite)
@@ -17229,7 +17229,7 @@ KING JAMES: assembly, dwell in, dwelling, wherein dwelt, inhabited place, seat, 
 GREEK: κατοικία 47% (also stands for מְשׁוּבָה 31%); καθέδρα 26% (also stands for שֶׁבֶת 25%); κατοικητήριον 16%; 11% other words such as οἰκητὴν and κατοικεσίας
 KEEPS COMPANY WITH: חֻקָּה chuqqah (rule) 5, דּוֹר dor (generation) 5, עִיר ir (town) 9, מַעֲמָד maamad (position) 2
 READ: Psalms 107:32 וִירֹמְמוּהוּ בִּקְהַל עָם וּבְמוֹשַׁב זְקֵנִים יְהַלְלוּהוּ
-SOUND: virommuhu biqhal am uvmoshav zeqenim yehalluhu
+SOUND: viromemuhu biqhal am uvmoshav zeqenim yehaleluhu
 KJV: Let them exalt him also in the congregation of the people, and praise him in the assembly of the elders.
 NEEDS: W-0021 W-0228 W-0239 W-0253 W-0323
 #### W-0718 מֶרְכָּבָה merkavah: chariot
@@ -17369,14 +17369,14 @@ NEEDS: W-0050 W-0059 W-0066 W-0098 W-0238
 ENTRY: H962; verb; 43 uses; the words up to here cover 86.1% of the text
 WHERE: Isaiah 9, Ezekiel 6, 2 Chronicles 5, Numbers 3, Deuteronomy 3
 STEMS: qal 39, niphal 3, pual 1. SHAPES: perfect 9, imperfect 7, infinitive construct 6, sequential perfect 6
-WRITTEN: 26 spellings; בָּזְזוּ bazzu 6, יָּבֹזּוּ yavozzu 5, בֹז voz 4, יָבֹזּוּ yavozzu 3
+WRITTEN: 26 spellings; בָּזְזוּ bazezu 6, יָּבֹזּוּ yavozzu 5, בֹז voz 4, יָבֹזּוּ yavozzu 3
 ENGLISH: plundered 39%, plunder 24%, take spoil 16%, take plunder 5%, taken plunder 3%
 KING JAMES: catch, gather, for a prey, rob, spoil, take, utterly
 GREEK: διαρπάζω 9% (also stands for גָּזַל 22%, שָׁסָה 22%); 89% other words such as ἐπρονόμευσαν and ἐσκύλευσαν
 LOOKS LIKE: בּוּז buz (despises), בּוּז buz (contempt)
 KEEPS COMPANY WITH: שָׁלָל shalal (plunder) 16, בַּז baz (spoil) 8, שָׁלַל shalal (plunder) 6, בְּהֵמָה behemah (cattle) 7
 READ: Numbers 31:53 אַנְשֵׁי הַצָּבָא בָּזְזוּ אִישׁ לוֹ
-SOUND: anshe hatsava bazzu ish lo
+SOUND: anshe hatsava bazezu ish lo
 KJV: (For the men of war had taken spoil, every man for himself.)
 NEEDS: W-0016 W-0097
 #### W-0729 בָּלַל balal: mixed
@@ -17701,7 +17701,7 @@ NEEDS: W-0001 W-0003 W-0009 W-0013 W-0029 W-0031 W-0062 W-0064 W-0071 W-0157 W-0
 #### W-0753 טַף taf: little
 ENTRY: H2945; noun; 42 uses; the words up to here cover 86.5% of the text
 WHERE: Numbers 10, Genesis 8, Deuteronomy 7, Exodus 3, Jeremiah 3
-WRITTEN: 7 spellings; טַפְּ tapp 11, טַפָּ tappa 7, טַּף taf 7, טַפֵּ tappe 6
+WRITTEN: 7 spellings; טַפְּ tap 11, טַפָּ tappa 7, טַּף taf 7, טַפֵּ tappe 6
 KING JAMES: children, families
 GREEK: παιδίον 24% (also stands for יֶלֶד 45%, נַעַר 30%); τέκνον 12% (also stands for בֵּן 82%, יֶלֶד 11%); νήπιος 12% (also stands for עוֹלֵל 55%, פְּתִי 14%); 35% other words such as ἀποσκευῆς and ἀπαρτίᾳ
 KEEPS COMPANY WITH: אִשָּׁה ishah (woman) 26, מִקְנֶה miqneh (livestock) 6, בָּזַז bazaz (plundered) 5, חַיִל chayil (strength) 7
@@ -17987,7 +17987,7 @@ NEEDS: W-0011 W-0038 W-0098 W-0161 W-0200
 #### W-0775 מַעֲלָל maalal: deeds
 ENTRY: H4611; noun; 41 uses; the words up to here cover 86.9% of the text
 WHERE: Jeremiah 17, Psalms 5, Hosea 5, Isaiah 3, Micah 3
-WRITTEN: 9 spellings; מַעַלְלֵי maalle 27, מַעֲלָלָי maalalay 6, מַּעַלְלֵי maalle 2, מַעֲלָלֶי maalale 1
+WRITTEN: 9 spellings; מַעַלְלֵי maalele 27, מַעֲלָלָי maalalay 6, מַּעַלְלֵי maalele 2, מַעֲלָלֶי maalale 1
 KING JAMES: doing, endeavour, invention, work
 GREEK: ἔργον 11% (also stands for מַעֲשֶׂה 40%, מְלָאכָה 33%); 83% other words such as ἐπιτηδευμάτων and ἐπιτηδεύματα
 KEEPS COMPANY WITH: רֹעַ roa (wickedness) 11, דֶּרֶךְ derekh (road) 17, רַע ra (bad) 13, שׁוּב shuv (turn back) 13
@@ -18121,14 +18121,14 @@ NEEDS: W-0005 W-0006 W-0014 W-0020 W-0035 W-0044 W-0062 W-0071
 ENTRY: H1589; verb; 40 uses; the words up to here cover 87.0% of the text
 WHERE: Genesis 12, Exodus 6, 2 Samuel 5, Job 3, Proverbs 3
 STEMS: qal 31, pual 4, piel 2, hithpael 2, niphal 1. SHAPES: imperfect 10, sequential imperfect 8, perfect 8, passive participle 4
-WRITTEN: 30 spellings; תִּגְנֹב tignov 7, גֹּנֵב gonev 2, גָּנְבוּ ganvu 2, גְּנָבַתּ genavatt 2
+WRITTEN: 30 spellings; תִּגְנֹב tignov 7, גֹּנֵב gonev 2, גָּנְבוּ ganvu 2, גְּנָבַתּ genavat 2
 ENGLISH: steal 36%, stolen 28%, stole 14%, stealing 6%, indeed 3%
 KING JAMES: carry away, indeed, secretly bring, steal, get by stealth
 GREEK: κλέπτω 37% (also stands for גַּנָּב 19%); κλοπή 9%; κλέμμα 6%; 37% other words such as ἔκλεψεν and ἐκλοποφόρησάς
 SAME LETTERS: גַּנָּב gannav (thief)
 KEEPS COMPANY WITH: גַּנָּב gannav (thief) 4, כָּחַשׁ kachash (denied) 4, מָצָא matsa (find) 5, מָכַר makhar (sold) 3
 READ: Jeremiah 23:30 לָכֵן הִנְנִי עַל הַנְּבִאִים נְאֻם יְהוָה מְגַנְּבֵי דְבָרַי אִישׁ מֵאֵת רֵעֵהוּ
-SOUND: lakhen hinni al hanneviim neum YHWH meganneve devaray ish meet reehu
+SOUND: lakhen hineni al hanneviim neum YHWH meganneve devaray ish meet reehu
 KJV: Therefore, behold, I am against the prophets, saith the LORD, that steal my words every one from his neighbour.
 NEEDS: W-0002 W-0016 W-0023 W-0043 W-0056 W-0124 W-0145 W-0146 W-0230
 #### W-0786 דָּגָן dagan: grain
@@ -18186,7 +18186,7 @@ NEEDS: W-0004 W-0009 W-0011 W-0027 W-0037 W-0064 W-0204
 #### W-0790 עֹל ol: yoke
 ENTRY: H5923; noun; 40 uses; the words up to here cover 87.1% of the text
 WHERE: Jeremiah 10, 1 Kings 8, 2 Chronicles 7, Isaiah 5, Deuteronomy 2
-WRITTEN: 5 spellings; עֹל ol 21, עֻלּ ull 6, עֻלְּ ull 6, עֻלֵּ ulle 6
+WRITTEN: 5 spellings; עֹל ol 21, עֻלּ ul 6, עֻלְּ ul 6, עֻלֵּ ulle 6
 KING JAMES: yoke
 GREEK: ζυγός 64% (also stands for מֹאזֵן 60%); 27% other words such as κλοιὸν and κλοιοῦ
 SAME LETTERS: עַל al (on), עַל al (above)
@@ -18415,7 +18415,7 @@ VERBS: sequential imperfect 32%, imperfect 16%, perfect 11%. MAIN REST: 27 of 29
 ITS OWN WORDS: בֵּין ben (between) 12, מַבּוּל mabbul (flood) 4, בְּרִית berit (covenant) 7, עֶרְוָה ervah (nakedness) 3
 LEARN FIRST: W-0424 W-0455 W-0617 W-0475 W-0503 W-0346
 REACHES: Genesis 9:3 to Genesis 1:30, score 64, sharing יֶרֶק yereq (greenery), אׇכְלָה okhlah (food), עֶשֶׂב esev (vegetation), חַי chay (alive)
-START WITH: Genesis 9:9 וַאֲנִי הִנְנִי מֵקִים אֶת בְּרִיתִי אִתְּכֶם וְאֶת זַרְעֲכֶם אַחֲרֵיכֶם / vaani hinni meqim et beriti ittekhem veet zarakhem acharekhem
+START WITH: Genesis 9:9 וַאֲנִי הִנְנִי מֵקִים אֶת בְּרִיתִי אִתְּכֶם וְאֶת זַרְעֲכֶם אַחֲרֵיכֶם / vaani hineni meqim et beriti ittekhem veet zarakhem acharekhem
 #### Genesis 10
 SIZE: 32 verses, 287 words, 68 different words, 9.0 words a verse; 37% names
 READING ORDER: 762 of 929; common words known 80% at 300, 87% at 800
@@ -19334,7 +19334,7 @@ ITS OWN WORDS: קְרִי qeri (contrariness) 7, גָּעַל gaal (abhor) 5, א
 FOUND NOWHERE ELSE: 6; קְרִי qeri (contrariness), דּוּב duv (make pine away), דַּיִשׁ dayish (threshing)
 LEARN FIRST: W-0301 W-0432 W-0591 W-0356 W-0505 W-0368
 REACHES: Leviticus 26:31 to Genesis 8:21, score 58, sharing רוּחַ ruach (smell), נִיחוֹחַ nichoach (soothing), רֵיחַ reach (odor)
-START WITH: Leviticus 26:12 וְהִתְהַלַּכְתִּי בְּתוֹכְכֶם וְהָיִיתִי לָכֶם לֵאלֹהִים וְאַתֶּם תִּהְיוּ לִי לְעָם / vehithallakhti betokhkhem vehayiti lakhem lelohim veattem tihyu li leam
+START WITH: Leviticus 26:12 וְהִתְהַלַּכְתִּי בְּתוֹכְכֶם וְהָיִיתִי לָכֶם לֵאלֹהִים וְאַתֶּם תִּהְיוּ לִי לְעָם / vehithallakhti betokhekhem vehayiti lakhem lelohim veattem tihyu li leam
 #### Leviticus 27
 SIZE: 34 verses, 458 words, 109 different words, 13.5 words a verse
 READING ORDER: 424 of 929; common words known 70% at 300, 86% at 800
@@ -19557,7 +19557,7 @@ ITS OWN WORDS: מִדְיָנִי midyani (midianites) 4, מַגֵּפָה magge
 FOUND NOWHERE ELSE: 3; נֵכֶל nekhel (deceitfulness), קֹבָה qovah (belly), קֻבָּה qubbah (tent)
 LEARN FIRST: W-0304 W-0626 W-0741 W-0347 W-0340 W-0404
 REACHES: Numbers 25:8 to Numbers 17:13, score 38, sharing מַגֵּפָה maggefah (plague), עָצָר atsar (shut up)
-START WITH: Numbers 25:12 לָכֵן אֱמֹר הִנְנִי נֹתֵן לוֹ אֶת בְּרִיתִי שָׁלוֹם / lakhen emor hinni noten lo et beriti shalom
+START WITH: Numbers 25:12 לָכֵן אֱמֹר הִנְנִי נֹתֵן לוֹ אֶת בְּרִיתִי שָׁלוֹם / lakhen emor hineni noten lo et beriti shalom
 #### Numbers 26
 SIZE: 65 verses, 674 words, 144 different words, 10.4 words a verse; 28% names
 READING ORDER: 603 of 929; common words known 81% at 300, 85% at 800
@@ -20020,7 +20020,7 @@ ITS OWN WORDS: בָּלֶה baleh (worn out) 4, עֵדָה edah (gathering) 6, �
 FOUND NOWHERE ELSE: 1; צָיַר tsayar (make as if...had been ambassador)
 LEARN FIRST: W-0304 W-0328 W-0431 W-0423 W-0632 W-0490
 REACHES: Joshua 9:1 to Joshua 12:8, score 97, sharing שְׁפֵלָה shefelah (shephelah), פְּרִזִּי perizzi (perizzite), חִוִּי chivvi (hivite), יְבוּסִי yevusi (jebusite)
-START WITH: Joshua 9:25 וְעַתָּה הִנְנוּ בְיָדֶךָ כַּטּוֹב וְכַיָּשָׁר בְּעֵינֶיךָ לַעֲשׂוֹת לָנוּ עֲשֵׂה / veattah hinnu veyadekha kattov vekhayyashar beenekha laasot lanu aseh
+START WITH: Joshua 9:25 וְעַתָּה הִנְנוּ בְיָדֶךָ כַּטּוֹב וְכַיָּשָׁר בְּעֵינֶיךָ לַעֲשׂוֹת לָנוּ עֲשֵׂה / veattah hinenu veyadekha kattov vekhayyashar beenekha laasot lanu aseh
 #### Joshua 10
 SIZE: 43 verses, 766 words, 148 different words, 17.8 words a verse; 21% names
 READING ORDER: 330 of 929; common words known 84% at 300, 94% at 800
@@ -20062,7 +20062,7 @@ VERBS: perfect 60%, infinitive construct 16%, sequential imperfect 16%. MAIN RES
 ITS OWN WORDS: מַטֶּה matteh (staff) 6, נַחֲלָה nachalah (inheritance) 6, קְנִזִּי qenizzi (kenizzite) 2, עֲנָקִי anaqi (anakites) 2
 LEARN FIRST: W-0322 W-0316 W-0574 W-0703 W-0464 W-0544
 REACHES: Joshua 14:12 to Deuteronomy 1:28, score 41, sharing עֲנָקִי anaqi (anakites), בָּצַר batsar (gather grapes), גָּדוֹל gadol (big), עִיר ir (town)
-START WITH: Joshua 14:11 עוֹדֶנִּי הַיּוֹם חָזָק כַּאֲשֶׁר בְּיוֹם שְׁלֹחַ אוֹתִי מֹשֶׁה כְּכֹחִי אָז וּכְכֹחִי עָתָּה לַמִּלְחָמָה וְלָצֵאת וְלָבוֹא / odenni hayyom chazaq kaasher beyom sheloach oti mosheh kekhochi az ukhkhochi attah lammilchamah velatset velavo
+START WITH: Joshua 14:11 עוֹדֶנִּי הַיּוֹם חָזָק כַּאֲשֶׁר בְּיוֹם שְׁלֹחַ אוֹתִי מֹשֶׁה כְּכֹחִי אָז וּכְכֹחִי עָתָּה לַמִּלְחָמָה וְלָצֵאת וְלָבוֹא / odenni hayyom chazaq kaasher beyom sheloach oti mosheh kekhochi az ukhekhochi attah lammilchamah velatset velavo
 #### Joshua 15
 SIZE: 63 verses, 553 words, 97 different words, 8.8 words a verse; 42% names
 READING ORDER: 811 of 929; common words known 80% at 300, 92% at 800
@@ -20485,7 +20485,7 @@ ITS OWN WORDS: פְּלִשְׁתִּי pelishti (Philistine) 15, מַצָּב m
 FOUND NOWHERE ELSE: 2; יַעֲרָה yaarah (honeycomb), מַעְצוֹר matsor (limitation)
 LEARN FIRST: W-0612 W-0415 W-0318 W-0325 W-0379 W-0388
 REACHES: 1 Samuel 14:4 to 1 Samuel 13:23, score 44, sharing מַצָּב matsav (garrison), מַעֲבָר maavar (fords), פְּלִשְׁתִּי pelishti (Philistine)
-START WITH: 1 Samuel 14:7 וַיֹּאמֶר לוֹ נֹשֵׂא כֵלָיו עֲשֵׂה כָּל אֲשֶׁר בִּלְבָבֶךָ נְטֵה לָךְ הִנְנִי עִמְּךָ כִּלְבָבֶךָ / vayyomer lo nose khelav aseh kol asher bilvavekha neteh lakh hinni immekha kilvavekha
+START WITH: 1 Samuel 14:7 וַיֹּאמֶר לוֹ נֹשֵׂא כֵלָיו עֲשֵׂה כָּל אֲשֶׁר בִּלְבָבֶךָ נְטֵה לָךְ הִנְנִי עִמְּךָ כִּלְבָבֶךָ / vayyomer lo nose khelav aseh kol asher bilvavekha neteh lakh hineni immekha kilvavekha
 #### 1 Samuel 15
 SIZE: 35 verses, 529 words, 163 different words, 15.1 words a verse; 24% names
 READING ORDER: 544 of 929; common words known 79% at 300, 93% at 800
@@ -20959,7 +20959,7 @@ ITS OWN WORDS: מָלַךְ malakh (be king) 7, עַמּוֹנִית ammonit (Am
 FOUND NOWHERE ELSE: 2; גָּלָל galal (dung), שֵׂיב sev (old)
 LEARN FIRST: W-0384 W-0310 W-0374 W-0454 W-0396 W-0477
 REACHES: 1 Kings 14:23 to 2 Kings 17:10, score 58, sharing רַעֲנָן raanan (luxuriant), מַצֵּבָה matsevah (pillar), גָּבֹהַּ gavoah (high), גִּבְעָה givah (hills)
-START WITH: 1 Kings 14:12 וְאַתְּ קוּמִי לְכִי לְבֵיתֵךְ בְּבֹאָה רַגְלַיִךְ הָעִירָה וּמֵת הַיָּלֶד / veatt qumi lekhi levetekh bevoah raglayikh hairah umet hayyaled
+START WITH: 1 Kings 14:12 וְאַתְּ קוּמִי לְכִי לְבֵיתֵךְ בְּבֹאָה רַגְלַיִךְ הָעִירָה וּמֵת הַיָּלֶד / veat qumi lekhi levetekh bevoah raglayikh hairah umet hayyaled
 #### 1 Kings 15
 SIZE: 34 verses, 523 words, 121 different words, 15.4 words a verse; 26% names
 READING ORDER: 259 of 929; common words known 89% at 300, 97% at 800
@@ -21492,7 +21492,7 @@ ITS OWN WORDS: נָדַב nadav (volunteered) 7, כִּכָּר kikkar (talent) 
 FOUND NOWHERE ELSE: 1; שַׁיִשׁ shayish (alabaster)
 LEARN FIRST: W-0517 W-0323 W-0469 W-0559 W-0316 W-0399
 REACHES: 1 Chronicles 29:2 to Exodus 25:7, score 43, sharing שֹׁהַם shoham (onyx), מִלֻּא millu (installation offering), אֶבֶן even (stone)
-START WITH: 1 Chronicles 29:13 וְעַתָּה אֱלֹהֵינוּ מוֹדִים אֲנַחְנוּ לָךְ וּמְהַלְלִים לְשֵׁם תִּפְאַרְתֶּךָ / veattah elohenu modim anachnu lakh umhallim leshem tifartekha
+START WITH: 1 Chronicles 29:13 וְעַתָּה אֱלֹהֵינוּ מוֹדִים אֲנַחְנוּ לָךְ וּמְהַלְלִים לְשֵׁם תִּפְאַרְתֶּךָ / veattah elohenu modim anachnu lakh umhalelim leshem tifartekha
 
 ### 2 Chronicles
 EASIEST FIRST: 7, 6, 27, 23, 1, 18, 34, 10, 5, 24, 25, 19, 15, 29, 2, 36, 32, 33, 35, 17, 30, 4, 8, 9, 21, 14, 3, 12, 11, 20, 13, 26, 16, 22, 31, 28
@@ -22110,7 +22110,7 @@ ITS OWN WORDS: רֹגֶז rogez (turmoil) 2, נוּחַ nuach (rest) 3, אוֹר
 FOUND NOWHERE ELSE: 4; יָגִיעַ yagia (weary), כִּמְרִיר kimrir (darkness), נְהָרָה neharah (daylight)
 LEARN FIRST: W-0324 W-0522 W-0564 W-0494 W-0533 W-0450
 REACHES: Job 3:9 to Jeremiah 13:16, score 61, sharing נֶשֶׁף neshef (twilight), חָשַׁךְ chashakh (dark), קָוָה qavah (wait), אוֹר or (light)
-START WITH: Job 3:15 אוֹ עִם שָׂרִים זָהָב לָהֶם הַמְמַלְאִים בָּתֵּיהֶם כָּסֶף / o im sarim zahav lahem hammalim battehem kasef
+START WITH: Job 3:15 אוֹ עִם שָׂרִים זָהָב לָהֶם הַמְמַלְאִים בָּתֵּיהֶם כָּסֶף / o im sarim zahav lahem hamemalim battehem kasef
 #### Job 4
 SIZE: 21 verses, 149 words, 125 different words, 7.1 words a verse
 READING ORDER: 855 of 929; common words known 46% at 300, 70% at 800
@@ -23096,7 +23096,7 @@ ITS OWN WORDS: קֶרֶן qeren (horns) 4, אַל תַּשְׁחֵת altashchet 
 FOUND NOWHERE ELSE: 1; מֶסֶךְ mesekh (spiced drink)
 LEARN FIRST: W-0474 W-0348 W-0705 W-0589 W-0582 W-0616
 REACHES: Psalms 75:9 to Isaiah 51:17, score 43, sharing מָצָה matsah (drained), כּוֹס kos (cup), שָׁתָה shatah (drink), יָד yad (hand)
-START WITH: Psalms 75:5 אָמַרְתִּי לַהוֹלְלִים אַל תָּהֹלּוּ וְלָרְשָׁעִים אַל תָּרִימוּ קָרֶן / amarti lahollim al tahollu velorshaim al tarimu qaren
+START WITH: Psalms 75:5 אָמַרְתִּי לַהוֹלְלִים אַל תָּהֹלּוּ וְלָרְשָׁעִים אַל תָּרִימוּ קָרֶן / amarti laholelim al tahollu velorshaim al tarimu qaren
 #### Psalms 76
 SIZE: 13 verses, 90 words, 69 different words, 6.9 words a verse
 READING ORDER: 781 of 929; common words known 55% at 300, 76% at 800
@@ -23366,7 +23366,7 @@ ITS OWN WORDS: מְצוּקָה metsuqah (troubles) 4, פָּלָא pala (wonder
 FOUND NOWHERE ELSE: 1; מָחוֹז machoz (harbor)
 LEARN FIRST: W-0348 W-0504 W-0359 W-0717 W-0469 W-0369
 REACHES: Psalms 107:35 to Isaiah 41:18, score 63, sharing אֲגַם agam (pools), צִיָּה tsiyyah (dryness), מוֹצָא motsa (utterance), מִדְבָּר midbar (wilderness)
-START WITH: Psalms 107:43 מִי חָכָם וְיִשְׁמָר אֵלֶּה וְיִתְבּוֹנְנוּ חַסְדֵי יְהוָה / mi chakham veyishmar elleh veyitbonnu chasde YHWH
+START WITH: Psalms 107:43 מִי חָכָם וְיִשְׁמָר אֵלֶּה וְיִתְבּוֹנְנוּ חַסְדֵי יְהוָה / mi chakham veyishmar elleh veyitbonenu chasde YHWH
 #### Psalms 108
 SIZE: 14 verses, 99 words, 66 different words, 7.1 words a verse; 15% names
 READING ORDER: 873 of 929; common words known 51% at 300, 77% at 800
@@ -23447,14 +23447,14 @@ READING ORDER: 629 of 929; common words known 71% at 300, 79% at 800
 VERBS: imperative 75%, perfect 25%. MAIN REST: 1 of 2 verses, 62% of the words before it
 ITS OWN WORDS: אֻמַּה ummah (peoples) 1, הָלַל halal (praise) 2, שָׁבַח shavach (extol) 1, גָּבַר gavar (strong) 1
 LEARN FIRST: W-0313
-START WITH: Psalms 117:2 כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת יְהוָה לְעוֹלָם הַלְלוּ יָהּ / ki gavar alenu chasdo veemet YHWH leolam hallu yah
+START WITH: Psalms 117:2 כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת יְהוָה לְעוֹלָם הַלְלוּ יָהּ / ki gavar alenu chasdo veemet YHWH leolam halelu yah
 #### Psalms 118
 SIZE: 29 verses, 198 words, 88 different words, 6.8 words a verse; 18% names
 READING ORDER: 500 of 929; common words known 71% at 300, 87% at 800
 VERBS: perfect 27%, imperfect 24%, participle 13%. MAIN REST: 29 of 29 verses, 54% of the words before it
 ITS OWN WORDS: מוּל mul (circumcised) 3, יָדָה yadah (thank) 5, חֶסֶד chesed (loyal love) 5, אָנָּא anna (please) 2
 LEARN FIRST: W-0348 W-0466 W-0326 W-0733 W-0447 W-0744
-START WITH: Psalms 118:28 אֵלִי אַתָּה וְאוֹדֶךָּ אֱלֹהַי אֲרוֹמְמֶךָּ / eli attah veodekka elohay arommekka
+START WITH: Psalms 118:28 אֵלִי אַתָּה וְאוֹדֶךָּ אֱלֹהַי אֲרוֹמְמֶךָּ / eli attah veodekka elohay aromemekka
 #### Psalms 119
 SIZE: 176 verses, 1064 words, 325 different words, 6.0 words a verse
 READING ORDER: 517 of 929; common words known 59% at 300, 82% at 800
@@ -23703,13 +23703,13 @@ VERBS: imperative 48%, perfect 14%, participle 14%. MAIN REST: 13 of 14 verses, 
 ITS OWN WORDS: הָלַל halal (praise) 12, שָׁמַיִם shamayim (sky) 5, קִיטוֹר qitor (smoke) 1, בָּרָד barad (hail) 1
 LEARN FIRST: W-0324 W-0487 W-0696 W-0609 W-0645 W-0502
 REACHES: Psalms 148:8 to Job 38:22, score 40, sharing שֶׁלֶג sheleg (snow), בָּרָד barad (hail)
-START WITH: Psalms 148:2 הַלְלוּהוּ כָל מַלְאָכָיו הַלְלוּהוּ כָּל צבאו / halluhu khal malakhav halluhu kol tsvv
+START WITH: Psalms 148:2 הַלְלוּהוּ כָל מַלְאָכָיו הַלְלוּהוּ כָּל צבאו / haleluhu khal malakhav haleluhu kol tsvv
 #### Psalms 149
 SIZE: 9 verses, 64 words, 49 different words, 7.1 words a verse
 READING ORDER: 911 of 929; common words known 41% at 300, 70% at 800
 VERBS: imperfect 35%, imperative 18%, participle 18%. MAIN REST: 8 of 9 verses, 52% of the words before it
-ITS OWN WORDS: חָסִיד chasid (faithful) 3, הָלַל halal (praise) 3, רוֹמְמָה rommah (high) 1, כֶּבֶל kevel (shackle) 1
-FOUND NOWHERE ELSE: 1; רוֹמְמָה rommah (high)
+ITS OWN WORDS: חָסִיד chasid (faithful) 3, הָלַל halal (praise) 3, רוֹמְמָה romemah (high) 1, כֶּבֶל kevel (shackle) 1
+FOUND NOWHERE ELSE: 1; רוֹמְמָה romemah (high)
 LEARN FIRST: W-0500 W-0501 W-0469 W-0712 W-0705 W-0620
 REACHES: Psalms 149:3 to Psalms 150:4, score 45, sharing מָחוֹל machol (dancing), תֹּף tof (tambourines), הָלַל halal (praise)
 START WITH: Psalms 149:7 לַעֲשׂוֹת נְקָמָה בַּגּוֹיִם תּוֹכֵחֹת בַּל אֻמִּים / laasot neqamah baggoyim tokhechot bal ummim
@@ -23721,7 +23721,7 @@ ITS OWN WORDS: הָלַל halal (praise) 13, צְלָצַל tselatsal (cymbals) 
 FOUND NOWHERE ELSE: 1; תֵּקַע teqa (blast)
 LEARN FIRST: W-0559 W-0757 W-0407 W-0499
 REACHES: Psalms 150:4 to Job 21:12, score 46, sharing עוּגָב ugav (flute), תֹּף tof (tambourines)
-START WITH: Psalms 150:6 כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ יָהּ / kol hanneshamah tehallel yah hallu yah
+START WITH: Psalms 150:6 כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ יָהּ / kol hanneshamah tehallel yah halelu yah
 
 ### Proverbs
 EASIEST FIRST: 4, 2, 24, 23, 3, 29, 8, 30, 28, 31, 16, 21, 25, 7, 22, 6, 18, 12, 27, 20, 5, 9, 10, 11, 13, 17, 1, 15, 14, 19, 26
@@ -23996,7 +23996,7 @@ ITS OWN WORDS: בַּר bar (son) 3, בַּעַל baal (citizens) 3, דִּין 
 FOUND NOWHERE ELSE: 3; חֲלוֹף chalof (passing away), כִּישׁוֹר kishor (distaff), עַצְלוּת atslut (laziness)
 LEARN FIRST: W-0435 W-0556 W-0407 W-0472 W-0331 W-0377
 REACHES: Proverbs 31:13 to Leviticus 13:47, score 42, sharing צֶמֶר tsemer (wool), פִּשְׁתֶּה pishteh (linen)
-START WITH: Proverbs 31:29 רַבּוֹת בָּנוֹת עָשׂוּ חָיִל וְאַתְּ עָלִית עַל כֻּלָּנָה / rabbot banot asu chayil veatt alit al kullanah
+START WITH: Proverbs 31:29 רַבּוֹת בָּנוֹת עָשׂוּ חָיִל וְאַתְּ עָלִית עַל כֻּלָּנָה / rabbot banot asu chayil veat alit al kullanah
 
 ### Ecclesiastes
 EASIEST FIRST: 3, 8, 11, 6, 7, 1, 9, 4, 2, 5, 10, 12
@@ -24133,7 +24133,7 @@ ITS OWN WORDS: אָהַב ahav (love) 4, בָּקַשׁ baqash (seek) 4, אַה�
 FOUND NOWHERE ELSE: 5; אֲבָקָה avaqah (scent-powder), אַפִּרְיוֹן appiryon (litter), חֲתֻנָּה chatunnah (wedding)
 LEARN FIRST: W-0783 W-0516 W-0452 W-0731 W-0478 W-0428
 REACHES: Song of Solomon 3:5 to Song of Solomon 2:7, score 61, sharing אַיָּלָה ayyalah (doe), צְבִי tsevi (beauty), אַהֲבָה ahavah (love), חָפֵץ chafets (delights)
-START WITH: Song of Solomon 3:3 מְצָאוּנִי הַשֹּׁמְרִים הַסֹּבְבִים בָּעִיר אֵת שֶׁאָהֲבָה נַפְשִׁי רְאִיתֶם / metsauni hashomrim hassovvim bair et sheahavah nafshi reitem
+START WITH: Song of Solomon 3:3 מְצָאוּנִי הַשֹּׁמְרִים הַסֹּבְבִים בָּעִיר אֵת שֶׁאָהֲבָה נַפְשִׁי רְאִיתֶם / metsauni hashomrim hassovevim bair et sheahavah nafshi reitem
 #### Song of Solomon 4
 SIZE: 16 verses, 178 words, 110 different words, 11.1 words a verse
 READING ORDER: 919 of 929; common words known 34% at 300, 55% at 800
@@ -24178,7 +24178,7 @@ ITS OWN WORDS: בּוּז buz (despises) 3, אַהֲבָה ahavah (love) 4, שׁ
 FOUND NOWHERE ELSE: 2; רָפַק rafaq (leaning), רֶקַח reqach (spice)
 LEARN FIRST: W-0783 W-0406 W-0452 W-0347 W-0560 W-0307
 REACHES: Song of Solomon 8:14 to Song of Solomon 2:9, score 102, sharing עֹפֶר ofer (fawn), אַיָּל ayyal (deer), דָּמָה damah (like), צְבִי tsevi (beauty)
-START WITH: Song of Solomon 8:4 הִשְׁבַּעְתִּי אֶתְכֶם בְּנוֹת יְרוּשָׁלִָם מַה תָּעִירוּ וּמַה תְּעֹרְרוּ אֶת הָאַהֲבָה עַד שֶׁתֶּחְפָּץ / hishbati etkhem benot yerushalayim mah tairu umah teorru et haahavah ad shettechpats
+START WITH: Song of Solomon 8:4 הִשְׁבַּעְתִּי אֶתְכֶם בְּנוֹת יְרוּשָׁלִָם מַה תָּעִירוּ וּמַה תְּעֹרְרוּ אֶת הָאַהֲבָה עַד שֶׁתֶּחְפָּץ / hishbati etkhem benot yerushalayim mah tairu umah teoreru et haahavah ad shettechpats
 
 ### Isaiah
 EASIEST FIRST: 6, 39, 56, 36, 64, 37, 38, 65, 55, 48, 52, 43, 66, 57, 41, 49, 63, 45, 2, 14, 7, 62, 47, 60, 9, 51, 54, 21, 50, 12, 26, 27, 8, 22, 3, 59, 29, 31, 10, 46, 42, 1, 4, 13, 53, 61, 24, 40, 32, 44, 58, 5, 34, 30, 18, 20, 19, 23, 25, 35, 28, 11, 17, 33, 16, 15
@@ -24208,7 +24208,7 @@ ITS OWN WORDS: מִשְׁעֵן mishen (support) 3, לַחַשׁ lachash (charmi
 FOUND NOWHERE ELSE: 13; הַכָּרָה hakkarah (expression), טָפַף tafaf (mincing along), כִּי ki (branding)
 LEARN FIRST: W-0775 W-0445 W-0472 W-0793 W-0571 W-0655
 REACHES: Isaiah 3:12 to Isaiah 9:15, score 57, sharing אָשַׁר ashar (called blessed), בָּלַע bala (swallowed up), תָּעָה taah (went astray), עַם am (people)
-START WITH: Isaiah 3:10 אִמְרוּ צַדִּיק כִּי טוֹב כִּי פְרִי מַעַלְלֵיהֶם יֹאכֵלוּ / imru tsaddiq ki tov ki feri maallehem yokhelu
+START WITH: Isaiah 3:10 אִמְרוּ צַדִּיק כִּי טוֹב כִּי פְרִי מַעַלְלֵיהֶם יֹאכֵלוּ / imru tsaddiq ki tov ki feri maalelehem yokhelu
 #### Isaiah 4
 SIZE: 6 verses, 89 words, 65 different words, 14.8 words a verse; 10% names
 READING ORDER: 841 of 929; common words known 57% at 300, 77% at 800
@@ -24235,7 +24235,7 @@ ITS OWN WORDS: מַצֶּבֶת matsevet (pillar) 2, שָׁאָה shaah (make de
 FOUND NOWHERE ELSE: 2; עֲזוּבָה azuvah (forsaking), שַׁלֶּכֶת shallekhet (felling)
 LEARN FIRST: W-0335 W-0421 W-0360 W-0396 W-0449 W-0344
 REACHES: Isaiah 6:13 to Hosea 4:13, score 45, sharing אַלּוֹן allon (oak), אֵלָה elah (terebinth)
-START WITH: Isaiah 6:8 וָאֶשְׁמַע אֶת קוֹל אֲדֹנָי אֹמֵר אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ וָאֹמַר הִנְנִי שְׁלָחֵנִי / vaeshma et qol adonay omer et mi eshlach umi yelekh lanu vaomar hinni shelacheni
+START WITH: Isaiah 6:8 וָאֶשְׁמַע אֶת קוֹל אֲדֹנָי אֹמֵר אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ וָאֹמַר הִנְנִי שְׁלָחֵנִי / vaeshma et qol adonay omer et mi eshlach umi yelekh lanu vaomar hineni shelacheni
 #### Isaiah 7
 SIZE: 25 verses, 345 words, 151 different words, 13.8 words a verse; 18% names
 READING ORDER: 695 of 929; common words known 71% at 300, 84% at 800
@@ -24393,7 +24393,7 @@ ITS OWN WORDS: פַּחַת pachat (pit) 3, בָּקַק baqaq (lay waste) 3, ב
 FOUND NOWHERE ELSE: 3; רָזִי razi (leanness), אֲסֵפָה asefah (gathering), שְׁאִיָּה sheiyyah (ruin)
 LEARN FIRST: W-0654 W-0616 W-0649 W-0793 W-0728 W-0344
 REACHES: Isaiah 24:13 to Isaiah 17:6, score 70, sharing נֹקֶף noqef (beating), עֹלֵלָה olelah (gleanings), זַיִת zayit (olive)
-START WITH: Isaiah 24:19 רֹעָה הִתְרֹעֲעָה הָאָרֶץ פּוֹר הִתְפּוֹרְרָה אֶרֶץ מוֹט הִתְמוֹטְטָה אָרֶץ / roah hitroaah haarets por hitporrah erets mot hitmottah arets
+START WITH: Isaiah 24:19 רֹעָה הִתְרֹעֲעָה הָאָרֶץ פּוֹר הִתְפּוֹרְרָה אֶרֶץ מוֹט הִתְמוֹטְטָה אָרֶץ / roah hitroaah haarets por hitporerah erets mot hitmotetah arets
 #### Isaiah 25
 SIZE: 12 verses, 161 words, 101 different words, 13.4 words a verse
 READING ORDER: 895 of 929; common words known 49% at 300, 67% at 800
@@ -24592,7 +24592,7 @@ ITS OWN WORDS: שְׁכוֹל shekhol (childlessness) 2, כֶּשֶׁף keshef (
 FOUND NOWHERE ELSE: 4; אַלְמֹן almon (widowhood), הָבַר havar (divide), עָדִין adin (adino)
 LEARN FIRST: W-0703 W-0711 W-0687 W-0557 W-0594 W-0326
 REACHES: Isaiah 47:2 to Numbers 11:8, score 47, sharing רֵחֶה recheh (hand-mill), טָחַן tachan (ground)
-START WITH: Isaiah 47:10 וַתִּבְטְחִי בְרָעָתֵךְ אָמַרְתְּ אֵין רֹאָנִי חָכְמָתֵךְ וְדַעְתֵּךְ הִיא שׁוֹבְבָתֶךְ וַתֹּאמְרִי בְלִבֵּךְ אֲנִי וְאַפְסִי עוֹד / vattivtechi veraatekh amart en roani chokhmatekh vedatekh hi shovvatekh vattomri velibbekh ani veafsi od
+START WITH: Isaiah 47:10 וַתִּבְטְחִי בְרָעָתֵךְ אָמַרְתְּ אֵין רֹאָנִי חָכְמָתֵךְ וְדַעְתֵּךְ הִיא שׁוֹבְבָתֶךְ וַתֹּאמְרִי בְלִבֵּךְ אֲנִי וְאַפְסִי עוֹד / vattivtechi veraatekh amart en roani chokhmatekh vedatekh hi shovevatekh vattomri velibbekh ani veafsi od
 #### Isaiah 48
 SIZE: 22 verses, 265 words, 139 different words, 12.0 words a verse; 14% names
 READING ORDER: 536 of 929; common words known 70% at 300, 89% at 800
@@ -24725,7 +24725,7 @@ VERBS: imperfect 39%, imperative 16%, perfect 14%. MAIN REST: 12 of 12 verses, 5
 ITS OWN WORDS: בָּעַל baal (married) 4, דְּמִי demi (rest) 2, סָלַל salal (cast up) 2, חָשָׁה chashah (silent) 2
 LEARN FIRST: W-0332 W-0696 W-0396 W-0645 W-0369 W-0786
 REACHES: Isaiah 62:5 to Isaiah 61:10, score 59, sharing חָתָן chatan (bridegroom), שׂוּשׂ sus (rejoice), כַּלָּה kallah (daughter-in-law), אֱלֹהִים elohim (God)
-START WITH: Isaiah 62:9 כִּי מְאַסְפָיו יֹאכְלֻהוּ וְהִלְלוּ אֶת יְהוָה וּמְקַבְּצָיו יִשְׁתֻּהוּ בְּחַצְרוֹת קָדְשִׁי / ki measfav yokhluhu vehillu et YHWH umqabbetsav yishtuhu bechatsrot qodshi
+START WITH: Isaiah 62:9 כִּי מְאַסְפָיו יֹאכְלֻהוּ וְהִלְלוּ אֶת יְהוָה וּמְקַבְּצָיו יִשְׁתֻּהוּ בְּחַצְרוֹת קָדְשִׁי / ki measfav yokhluhu vehilelu et YHWH umqabbetsav yishtuhu bechatsrot qodshi
 #### Isaiah 63
 SIZE: 19 verses, 239 words, 136 different words, 12.6 words a verse
 READING ORDER: 658 of 929; common words known 62% at 300, 83% at 800
@@ -24992,7 +24992,7 @@ VERBS: sequential imperfect 26%, perfect 20%, infinitive construct 19%. MAIN RES
 ITS OWN WORDS: נָבָא nava (prophesy) 6, נָבִיא navi (prophet) 5, שַׂר sar (chief) 5, מוּת mut (die) 7
 LEARN FIRST: W-0349 W-0364 W-0775 W-0703 W-0313 W-0328
 REACHES: Jeremiah 26:18 to Micah 3:12, score 42, sharing עִי i (heaps ruins), יַעַר yaar (forest), חָרַשׁ charash (silent), בָּמָה bamah (high place)
-START WITH: Jeremiah 26:14 וַאֲנִי הִנְנִי בְיֶדְכֶם עֲשׂוּ לִי כַּטּוֹב וְכַיָּשָׁר בְּעֵינֵיכֶם / vaani hinni veyedkhem asu li kattov vekhayyashar beenekhem
+START WITH: Jeremiah 26:14 וַאֲנִי הִנְנִי בְיֶדְכֶם עֲשׂוּ לִי כַּטּוֹב וְכַיָּשָׁר בְּעֵינֵיכֶם / vaani hineni veyedkhem asu li kattov vekhayyashar beenekhem
 #### Jeremiah 27
 SIZE: 22 verses, 420 words, 109 different words, 19.1 words a verse; 16% names
 READING ORDER: 135 of 929; common words known 86% at 300, 97% at 800
@@ -25311,7 +25311,7 @@ ITS OWN WORDS: שְׁלִישִׁי shelishi (third) 6, סָבִיב saviv (arou
 FOUND NOWHERE ELSE: 2; גְּדוּפָה gedufah (taunt), גַּלָּב gallav (barbers)
 LEARN FIRST: W-0365 W-0320 W-0382 W-0795 W-0368 W-0384
 REACHES: Ezekiel 5:1 to Isaiah 7:20, score 42, sharing תַּעַר taar (sheath), זָקָן zaqan (beard), רֹאשׁ rosh (head)
-START WITH: Ezekiel 5:8 לָכֵן כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי עָלַיִךְ גַּם אָנִי וְעָשִׂיתִי בְתוֹכֵךְ מִשְׁפָּטִים לְעֵינֵי הַגּוֹיִם / lakhen koh amar adonay YHWH hinni alayikh gam ani veasiti vetokhekh mishpatim leene haggoyim
+START WITH: Ezekiel 5:8 לָכֵן כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי עָלַיִךְ גַּם אָנִי וְעָשִׂיתִי בְתוֹכֵךְ מִשְׁפָּטִים לְעֵינֵי הַגּוֹיִם / lakhen koh amar adonay YHWH hineni alayikh gam ani veasiti vetokhekh mishpatim leene haggoyim
 #### Ezekiel 6
 SIZE: 14 verses, 212 words, 100 different words, 15.1 words a verse
 READING ORDER: 359 of 929; common words known 69% at 300, 91% at 800
@@ -25494,7 +25494,7 @@ VERBS: sequential perfect 31%, imperfect 29%, perfect 19%. MAIN REST: 21 of 21 v
 ITS OWN WORDS: אֲדֹנָי adonay (my Lord) 7, מִשְׁטוֹחַ mishtoach (spreading place) 2, צְחִיחַ tsechiach (bareness) 2, אִי i (islands) 3
 FOUND NOWHERE ELSE: 3; מְחִי mechi (blow), סָחָה sachah (scrape away), קֹבֶל qovel (battering-ram)
 LEARN FIRST: W-0307 W-0519 W-0732 W-0751 W-0797 W-0659
-REACHES: Ezekiel 26:8 to Ezekiel 4:2, score 46, sharing דָּיֵק dayeq (siege-work), סֹלְלָה sollah (mound), שָׁפַךְ shafakh (pour out), נָתַן natan (give)
+REACHES: Ezekiel 26:8 to Ezekiel 4:2, score 46, sharing דָּיֵק dayeq (siege-work), סֹלְלָה solelah (mound), שָׁפַךְ shafakh (pour out), נָתַן natan (give)
 START WITH: Ezekiel 26:6 וּבְנוֹתֶיהָ אֲשֶׁר בַּשָּׂדֶה בַּחֶרֶב תֵּהָרַגְנָה וְיָדְעוּ כִּי אֲנִי יְהוָה / uvnoteha asher bassadeh bacherev teharagnah veyodu ki ani YHWH
 #### Ezekiel 27
 SIZE: 36 verses, 407 words, 182 different words, 11.3 words a verse; 12% names
@@ -25522,7 +25522,7 @@ ITS OWN WORDS: דָּגָה dagah (fish) 3, שְׁמָמָה shemamah (desolatio
 FOUND NOWHERE ELSE: 1; עָמַד amad (caused stand)
 LEARN FIRST: W-0586 W-0611 W-0752 W-0384 W-0521 W-0337
 REACHES: Ezekiel 29:19 to Isaiah 10:6, score 60, sharing שָׁלַל shalal (plunder), בַּז baz (spoil), בָּזַז bazaz (plundered), שָׁלָל shalal (plunder)
-START WITH: Ezekiel 29:8 לָכֵן כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי מֵבִיא עָלַיִךְ חָרֶב וְהִכְרַתִּי מִמֵּךְ אָדָם וּבְהֵמָה / lakhen koh amar adonay YHWH hinni mevi alayikh charev vehikhratti mimmekh adam uvhemah
+START WITH: Ezekiel 29:8 לָכֵן כֹּה אָמַר אֲדֹנָי יְהוִה הִנְנִי מֵבִיא עָלַיִךְ חָרֶב וְהִכְרַתִּי מִמֵּךְ אָדָם וּבְהֵמָה / lakhen koh amar adonay YHWH hineni mevi alayikh charev vehikhratti mimmekh adam uvhemah
 #### Ezekiel 30
 SIZE: 26 verses, 342 words, 116 different words, 13.2 words a verse; 19% names
 READING ORDER: 605 of 929; common words known 71% at 300, 92% at 800
@@ -25558,7 +25558,7 @@ ITS OWN WORDS: זָהַר zahar (warn) 8, רָשָׁע rasha (wicked) 11, חָי
 FOUND NOWHERE ELSE: 2; עֶגֶב egev (lustful desires), חַד chad (one)
 LEARN FIRST: W-0624 W-0499 W-0328 W-0752 W-0402 W-0586
 REACHES: Ezekiel 33:15 to Ezekiel 18:7, score 49, sharing חֲבֹל chavol (pledge), גְּזֵלָה gezelah (robbery), שׁוּב shuv (turn back)
-START WITH: Ezekiel 33:33 וּבְבֹאָהּ הִנֵּה בָאָה וְיָדְעוּ כִּי נָבִיא הָיָה בְתוֹכָם / uvvoah hinneh vaah veyadu ki navi hayah vetokham
+START WITH: Ezekiel 33:33 וּבְבֹאָהּ הִנֵּה בָאָה וְיָדְעוּ כִּי נָבִיא הָיָה בְתוֹכָם / uvevoah hinneh vaah veyadu ki navi hayah vetokham
 #### Ezekiel 34
 SIZE: 31 verses, 458 words, 156 different words, 14.8 words a verse
 READING ORDER: 282 of 929; common words known 75% at 300, 88% at 800
@@ -26147,7 +26147,7 @@ START WITH: Micah 6:13 וְגַם אֲנִי הֶחֱלֵיתִי הַכּוֹת
 SIZE: 20 verses, 244 words, 160 different words, 12.2 words a verse
 READING ORDER: 474 of 929; common words known 67% at 300, 83% at 800
 VERBS: imperfect 44%, participle 24%, perfect 15%. MAIN REST: 20 of 20 verses, 54% of the words before it
-ITS OWN WORDS: צָפָה tsafah (watchman) 2, מְסוּכָה mesukhah (thorn hedge) 1, עָבַת avat (wrap up) 1, אַלְלַי allay (woe) 1
+ITS OWN WORDS: צָפָה tsafah (watchman) 2, מְסוּכָה mesukhah (thorn hedge) 1, עָבַת avat (wrap up) 1, אַלְלַי alelay (woe) 1
 FOUND NOWHERE ELSE: 2; מְסוּכָה mesukhah (thorn hedge), עָבַת avat (wrap up)
 LEARN FIRST: W-0324 W-0329 W-0694 W-0509 W-0363 W-0313
 REACHES: Micah 7:1 to Isaiah 32:10, score 50, sharing אֹסֶף osef (gathering), בָּצִיר batsir (grape harvest)
@@ -26628,7 +26628,7 @@ COUNT: 1,100 strongest links, at most two from any verse; 417 of them are not in
 - L-0204 Ezekiel 13:9 = Ezekiel 22:28; 78 bits; same passage told twice; not listed; קָסַם qasam (divine), חֹזֶה chozeh (seer), כָּזָב kazav (falsehood), שָׁוְא shov (worthlessness), נָבִיא navi (prophet) and 1 more
 - L-0205 Leviticus 5:7 = Leviticus 12:8; 77 bits; same passage told twice; listed; תּוֹר tor (turtle-doves), יוֹנָה yonah (dove), דַּי day (sufficiency), שֶׂה seh (sheep), עֹלָה olah (burnt offering) and 5 more
 - L-0206 Deuteronomy 7:5 = Deuteronomy 12:3; 77 bits; same passage told twice; listed; גָּדַע gada (cut down), פְּסִיל pesil (idols), מַצֵּבָה matsevah (pillar), נָתַץ natats (pulled down), שָׂרַף saraf (burn) and 3 more
-- L-0207 2 Kings 19:32 = Isaiah 37:33; 77 bits; same passage told twice; listed; סֹלְלָה sollah (mound), קָדַם qadam (met), חֵץ chets (arrows), מָגֵן magen (shield), יָרָה yarah (teach) and 5 more
+- L-0207 2 Kings 19:32 = Isaiah 37:33; 77 bits; same passage told twice; listed; סֹלְלָה solelah (mound), קָדַם qadam (met), חֵץ chets (arrows), מָגֵן magen (shield), יָרָה yarah (teach) and 5 more
 - L-0208 Exodus 28:31 = Exodus 39:22; 77 bits; same passage told twice; listed; כָּלִיל kalil (whole offering), מְעִיל meil (robe), תְּכֵלֶת tekhelet (violet stuff), אֵפוֹד efod (ephod), עָשָׂה asah (do)
 - L-0209 Exodus 28:17 = Ezekiel 28:13; 77 bits; shared phrase; listed; בָּרֶקֶת bareqet (beryl), אֹדֶם odem (ruby), פִּטְדָה pitdah (topaz), אֶבֶן even (stone)
 - L-0210 Exodus 39:10 = Ezekiel 28:13; 77 bits; shared phrase; listed; בָּרֶקֶת bareqet (beryl), אֹדֶם odem (ruby), פִּטְדָה pitdah (topaz), אֶבֶן even (stone)
@@ -26717,7 +26717,7 @@ COUNT: 1,100 strongest links, at most two from any verse; 417 of them are not in
 - L-0293 Exodus 26:10 = Exodus 36:11; 67 bits; same passage told twice; not listed; קִיצוֹן qitson (outermost), לֻלָאָה lulaah (loops), יְרִיעָה yeriah (curtains), שֵׁנִי sheni (second), שָׂפָה safah (lip) and 2 more
 - L-0294 Exodus 28:40 = Leviticus 8:13; 67 bits; shared phrase; listed; מִגְבָּעָה migbaah (headdresses), אַבְנֵט avnet (sash), כְּתֹנֶת ketonet (tunic), בֵּן ben (son)
 - L-0295 Exodus 28:22 = Exodus 39:15; 67 bits; same passage told twice; not listed; גַּבְלֻת gavlut (twisting), עֲבֹת avot (ropes), חֹשֶׁן choshen (breastpiece), טָהוֹר tahor (clean), מַעֲשֶׂה maaseh (deed) and 2 more
-- L-0296 Ezekiel 4:2 = Ezekiel 21:27; 67 bits; same passage told twice; listed; דָּיֵק dayeq (siege-work), סֹלְלָה sollah (mound), כַּר kar (lambs), שָׁפַךְ shafakh (pour out), בָּנָה banah (build) and 1 more
+- L-0296 Ezekiel 4:2 = Ezekiel 21:27; 67 bits; same passage told twice; listed; דָּיֵק dayeq (siege-work), סֹלְלָה solelah (mound), כַּר kar (lambs), שָׁפַךְ shafakh (pour out), בָּנָה banah (build) and 1 more
 - L-0297 Proverbs 17:12 = Hosea 13:8; 67 bits; shared phrase; listed; שַׁכּוּל shakkul (robbed cubs), דֹּב dov (bear), פָּגַשׁ pagash (met)
 - L-0298 Exodus 29:20 = Leviticus 8:23; 67 bits; same passage told twice; listed; תְּנוּךְ tenukh (lobe), בֹּהֶן bohen (thumb), יְמָנִי yemani (right), שָׁחַט shachat (cut throat), אֹזֶן ozen (ear) and 5 more
 - L-0299 Leviticus 8:23 = Leviticus 14:14; 67 bits; same passage told twice; listed; תְּנוּךְ tenukh (lobe), בֹּהֶן bohen (thumb), יְמָנִי yemani (right), אֹזֶן ozen (ear), רֶגֶל regel (foot) and 4 more
@@ -27391,8 +27391,8 @@ COUNT: 1,100 strongest links, at most two from any verse; 417 of them are not in
 - L-0967 Exodus 12:19 = Leviticus 2:11; 46 bits; echo; listed; שְׂאֹר seor (leaven), חָמֵץ chamets (leaven), כֹּל kol (all)
 - L-0968 2 Samuel 21:18 = 1 Chronicles 20:4; 46 bits; same passage told twice; listed; חֻשָׁתִי chushati (hushathite), יָלִיד yalid (born), פְּלִשְׁתִּי pelishti (Philistine), מִלְחָמָה milchamah (war), נָכָה nakhah (strike) and 1 more
 - L-0969 Isaiah 44:12 = Jeremiah 10:3; 46 bits; echo; listed; מַעֲצָד maatsad (tool), חָרָשׁ charash (craftsmen)
-- L-0970 Ezekiel 4:2 = Ezekiel 17:17; 46 bits; shared phrase; listed; דָּיֵק dayeq (siege-work), סֹלְלָה sollah (mound), שָׁפַךְ shafakh (pour out), בָּנָה banah (build)
-- L-0971 Ezekiel 17:17 = Ezekiel 21:27; 46 bits; echo; not listed; דָּיֵק dayeq (siege-work), סֹלְלָה sollah (mound), שָׁפַךְ shafakh (pour out), בָּנָה banah (build)
+- L-0970 Ezekiel 4:2 = Ezekiel 17:17; 46 bits; shared phrase; listed; דָּיֵק dayeq (siege-work), סֹלְלָה solelah (mound), שָׁפַךְ shafakh (pour out), בָּנָה banah (build)
+- L-0971 Ezekiel 17:17 = Ezekiel 21:27; 46 bits; echo; not listed; דָּיֵק dayeq (siege-work), סֹלְלָה solelah (mound), שָׁפַךְ shafakh (pour out), בָּנָה banah (build)
 - L-0972 Exodus 26:17 = Exodus 36:22; 46 bits; same passage told twice; listed; שָׁלַב shalav (joined), קֶרֶשׁ qeresh (frames), מִשְׁכָּן mishkan (dwelling), שְׁנַיִם shenayim (two), אֶחָד echad (one) and 3 more
 - L-0973 Judges 14:12 = Ezekiel 17:2; 46 bits; echo; listed; חוּד chud (ask riddle), חִידָה chidah (riddle)
 - L-0974 Judges 14:13 = Ezekiel 17:2; 46 bits; echo; not listed; חוּד chud (ask riddle), חִידָה chidah (riddle)
@@ -28366,7 +28366,7 @@ KJV: The LORD lift up his countenance upon thee, and give thee peace.
 #### The bronze sea, 1 Kings 7:23 to 26
 - 23. וַיַּעַשׂ vayyaas = and he made (qal sequential imperfect) / אֶת et = object marker / הַיָּם hayyam = the sea / מוּצָק mutsaq = cast metal (hophal passive participle) / עֶשֶׂר eser = was ten / בָּאַמָּה baammah = by the cubit / מִשְּׂפָתוֹ missefato = from lip its / עַד ad = to / שְׂפָתוֹ sefato = lip its / עָגֹל agol = round / סָבִיב saviv = all around / וְחָמֵשׁ vechamesh = and was five / בָּאַמָּה baammah = by the cubit / קוֹמָתוֹ qomato = height its / וְקָו veqav = and a measuring-line / שְׁלֹשִׁים sheloshim = thirty / בָּאַמָּה baammah = by the cubit / יָסֹב yasov = it went round (qal imperfect) / אֹתוֹ oto = it / סָבִיב saviv = all around
 KJV: And he made a molten sea, ten cubits from the one brim to the other: it was round all about, and his height was five cubits: and a line of thirty cubits did compass it round about.
-- 24. וּפְקָעִים ufqaim = and gourds / מִתַּחַת mittachat = from under / לִשְׂפָתוֹ lisfato = to lip its / סָבִיב saviv = all around / סֹבְבִים sovvim = were going round (qal participle) / אֹתוֹ oto = it / עֶשֶׂר eser = ten / בָּאַמָּה baammah = by the cubit / מַקִּפִים maqqifim = they were encircling (hiphil participle) / אֶת et = object marker / הַיָּם hayyam = the sea / סָבִיב saviv = all around / שְׁנֵי shene = were two / טוּרִים turim = rows / הַפְּקָעִים happeqaim = the gourds / יְצֻקִים yetsuqim = they were cast (qal passive participle) / בִּיצֻקָתוֹ bitsuqato = in casting its
+- 24. וּפְקָעִים ufqaim = and gourds / מִתַּחַת mittachat = from under / לִשְׂפָתוֹ lisfato = to lip its / סָבִיב saviv = all around / סֹבְבִים sovevim = were going round (qal participle) / אֹתוֹ oto = it / עֶשֶׂר eser = ten / בָּאַמָּה baammah = by the cubit / מַקִּפִים maqqifim = they were encircling (hiphil participle) / אֶת et = object marker / הַיָּם hayyam = the sea / סָבִיב saviv = all around / שְׁנֵי shene = were two / טוּרִים turim = rows / הַפְּקָעִים happeqaim = the gourds / יְצֻקִים yetsuqim = they were cast (qal passive participle) / בִּיצֻקָתוֹ bitsuqato = in casting its
 KJV: And under the brim of it round about there were knops compassing it, ten in a cubit, compassing the sea round about: the knops were cast in two rows, when it was cast.
 - 25. עֹמֵד omed = it was standing (qal participle) / עַל al = on / שְׁנֵי shene = two plus / עָשָׂר asar = ten / בָּקָר baqar = oxen / שְׁלֹשָׁה sheloshah = three / פֹנִים fonim = were turning (qal participle) / צָפוֹנָה tsafonah = northward / וּשְׁלֹשָׁה ushloshah = and three / פֹנִים fonim = were turning (qal participle) / יָמָּה yammah = westward / וּשְׁלֹשָׁה ushloshah = and three / פֹּנִים ponim = were turning (qal participle) / נֶגְבָּה negbah = southward / וּשְׁלֹשָׁה ushloshah = and three / פֹּנִים ponim = were turning (qal participle) / מִזְרָחָה mizrachah = eastward / וְהַיָּם vehayyam = and the sea / עֲלֵיהֶם alehem = was on them / מִלְמָעְלָה milmalah = from to above / וְכָל vekhal = and all / אֲחֹרֵיהֶם achorehem = hindquarters their / בָּיְתָה baytah = inside were to the
 KJV: It stood upon twelve oxen, three looking toward the north, and three looking toward the west, and three looking toward the south, and three looking toward the east: and the sea was set above upon them, and all their hinder parts were inward.
@@ -28399,7 +28399,7 @@ KJV: He maketh me to lie down in green pastures: he leadeth me beside the still 
 KJV: He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake.
 - 4. גַּם gam = also / כִּי ki = object marker / אֵלֵךְ elekh = i will go (qal imperfect) / בְּגֵיא bege = in a valley / צַלְמָוֶת tsalmavet = of deep darkness / לֹא lo = not / אִירָא ira = i will fear (qal imperfect) / רָע ra = harm / כִּי ki = object marker / אַתָּה attah = you / עִמָּדִי immadi = are with me / שִׁבְטְךָ shivtekha = rod your / וּמִשְׁעַנְתֶּךָ umishantekha = and staff your / הֵמָּה hemmah = they / יְנַחֲמֻנִי yenachamuni = they comfort me (piel imperfect)
 KJV: Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.
-- 5. תַּעֲרֹךְ taarokh = you arrange (qal imperfect) / לְפָנַי lefanay = before me / שֻׁלְחָן shulchan = a table / נֶגֶד neged = before / צֹרְרָי tsorray = foes my (qal participle) / דִּשַּׁנְתָּ dishanta = you have refreshed (piel perfect) / בַשֶּׁמֶן vashemen = with (the) oil / רֹאשִׁי roshi = head my / כּוֹסִי kosi = cup my / רְוָיָה revayah = is saturation
+- 5. תַּעֲרֹךְ taarokh = you arrange (qal imperfect) / לְפָנַי lefanay = before me / שֻׁלְחָן shulchan = a table / נֶגֶד neged = before / צֹרְרָי tsoreray = foes my (qal participle) / דִּשַּׁנְתָּ dishanta = you have refreshed (piel perfect) / בַשֶּׁמֶן vashemen = with (the) oil / רֹאשִׁי roshi = head my / כּוֹסִי kosi = cup my / רְוָיָה revayah = is saturation
 KJV: Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.
 - 6. אַךְ akh = surely / טוֹב tov = good / וָחֶסֶד vachesed = and covenant loyalty / יִרְדְּפוּנִי yirdefuni = they will pursue me (piel imperfect) / כָּל kol = all / יְמֵי yeme = the days / חַיָּי chayyay = my life my / וְשַׁבְתִּי veshavti = and i will return (qal sequential perfect) / בְּבֵית bevet = in the house / יְהוָה YHWH = of yahweh / לְאֹרֶךְ leorekh = for length / יָמִים yamim = of days
 KJV: Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.
@@ -28418,7 +28418,7 @@ KJV: Then said I, Woe is me! for I am undone; because I am a man of unclean lips
 KJV: Then flew one of the seraphims unto me, having a live coal in his hand, which he had taken with the tongs from off the altar:
 - 7. וַיַּגַּע vayyagga = and he made it touch (hiphil sequential imperfect) / עַל al = (on) / פִּי pi = mouth my / וַיֹּאמֶר vayyomer = and he said (qal sequential imperfect) / הִנֵּה hinneh = here! / נָגַע naga = it has touched (qal perfect) / זֶה zeh = this / עַל al = (on) / שְׂפָתֶיךָ sefatekha = lips your / וְסָר vesar = and it will be removed (qal sequential perfect) / עֲוֺנֶךָ avonekha = iniquity your / וְחַטָּאתְךָ vechattatkha = and sin your / תְּכֻפָּר tekhuppar = it will be atoned for (pual imperfect)
 KJV: And he laid it upon my mouth, and said, Lo, this hath touched thy lips; and thine iniquity is taken away, and thy sin purged.
-- 8. וָאֶשְׁמַע vaeshma = and i heard (qal sequential imperfect) / אֶת et = object marker / קוֹל qol = the voice / אֲדֹנָי adonay = lord of the / אֹמֵר omer = saying (qal participle) / אֶת et = object marker / מִי mi = whom? / אֶשְׁלַח eshlach = will i send (qal imperfect) / וּמִי umi = and who? / יֵלֶךְ yelekh = will he go (qal imperfect) / לָנוּ lanu = for us / וָאֹמַר vaomar = and i said (qal sequential imperfect) / הִנְנִי hinni = here i am / שְׁלָחֵנִי shelacheni = send me (qal imperative)
+- 8. וָאֶשְׁמַע vaeshma = and i heard (qal sequential imperfect) / אֶת et = object marker / קוֹל qol = the voice / אֲדֹנָי adonay = lord of the / אֹמֵר omer = saying (qal participle) / אֶת et = object marker / מִי mi = whom? / אֶשְׁלַח eshlach = will i send (qal imperfect) / וּמִי umi = and who? / יֵלֶךְ yelekh = will he go (qal imperfect) / לָנוּ lanu = for us / וָאֹמַר vaomar = and i said (qal sequential imperfect) / הִנְנִי hineni = here i am / שְׁלָחֵנִי shelacheni = send me (qal imperative)
 KJV: Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.
 #### The sign, Isaiah 7:14 to 16
 - 14. לָכֵן lakhen = therefore / יִתֵּן yitten = he will give (qal imperfect) / אֲדֹנָי adonay = lord the / הוּא hu = he / לָכֶם lakhem = to you / אוֹת ot = a sign / הִנֵּה hinneh = there! / הָעַלְמָה haalmah = the young woman / הָרָה harah = will be pregnant / וְיֹלֶדֶת veyoledet = and she will bear (qal participle) / בֵּן ben = a son / וְקָרָאת veqarat = and she will call (qal sequential perfect) / שְׁמוֹ shemo = name his / עִמָּנוּ immanu = immanuel / אֵל el = immanuel
@@ -28449,7 +28449,7 @@ KJV: Surely he hath borne our griefs, and carried our sorrows: yet we did esteem
 KJV: But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.
 - 6. כֻּלָּנוּ kullanu = of us all / כַּצֹּאן katson = like (the) sheep / תָּעִינוּ tainu = we have gone astray (qal perfect) / אִישׁ ish = each / לְדַרְכּוֹ ledarko = to his own way / פָּנִינוּ paninu = we have turned (qal perfect) / וַיהוָה va-YHWH = and yahweh / הִפְגִּיעַ hifgia = he has caused to touch (hiphil perfect) / בּוֹ bo = (on) him / אֵת et = object marker / עֲוֺן avon = the iniquity / כֻּלָּנוּ kullanu = all of us our
 KJV: All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all.
-- 7. נִגַּשׂ niggas = he was oppressed (niphal perfect) / וְהוּא vehu = and he / נַעֲנֶה naaneh = was afflicted (niphal participle) / וְלֹא velo = and not / יִפְתַּח yiftach = he opened (qal imperfect) / פִּיו piv = mouth his / כַּשֶּׂה kasseh = like (the) sheep / לַטֶּבַח lattevach = which to the slaughter / יוּבָל yuval = it is brought (hophal imperfect) / וּכְרָחֵל ukhrachel = and like a ewe / לִפְנֵי lifne = which before / גֹזְזֶיהָ gozzeha = shearers its (qal participle) / נֶאֱלָמָה neelamah = it is dumb (niphal perfect) / וְלֹא velo = and not / יִפְתַּח yiftach = he opened (qal imperfect) / פִּיו piv = mouth his
+- 7. נִגַּשׂ niggas = he was oppressed (niphal perfect) / וְהוּא vehu = and he / נַעֲנֶה naaneh = was afflicted (niphal participle) / וְלֹא velo = and not / יִפְתַּח yiftach = he opened (qal imperfect) / פִּיו piv = mouth his / כַּשֶּׂה kasseh = like (the) sheep / לַטֶּבַח lattevach = which to the slaughter / יוּבָל yuval = it is brought (hophal imperfect) / וּכְרָחֵל ukhrachel = and like a ewe / לִפְנֵי lifne = which before / גֹזְזֶיהָ gozezeha = shearers its (qal participle) / נֶאֱלָמָה neelamah = it is dumb (niphal perfect) / וְלֹא velo = and not / יִפְתַּח yiftach = he opened (qal imperfect) / פִּיו piv = mouth his
 KJV: He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth.
 - 8. מֵעֹצֶר meotser = from oppression / וּמִמִּשְׁפָּט umimmishpat = and from judgment / לֻקָּח luqqach = he was taken away (pual perfect) / וְאֶת veet = and / דּוֹרוֹ doro = generation his / מִי mi = who? / יְשׂוֹחֵחַ yesocheach = will he consider (piel imperfect) / כִּי ki = that / נִגְזַר nigzar = he was cut off (niphal perfect) / מֵאֶרֶץ meerets = from the land / חַיִּים chayyim = of living people / מִפֶּשַׁע mippesha = from the transgression / עַמִּי ammi = my people my / נֶגַע nega = a wound / לָמוֹ lamo = belonged to him
 KJV: He was taken from prison and from judgment: and who shall declare his generation? for he was cut off out of the land of the living: for the transgression of my people was he stricken.
@@ -28675,7 +28675,7 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - qal jussive 10: 3ms יֹאכַל yokhal, 3fs תֹּאכַל tokhal, 2ms תֹּאכַל tokhal, 2fs תֹּאכְלִי tokhli, 3mp יֹאכֵלוּ yokhelu, 2mp תֹּאכְלוּ tokhlu
 - qal cohortative 7: 1cs אֹכֵלָה okhelah, 1cp נֹאכְלָה nokhlah
 #### נָתַן natan (give)
-- qal perfect 486: 3ms נָתַן natan, 3fs נָתְנָה natnah, 2ms נָתַתָּה natattah, 2fs נָתַתְּ natatt, 1cs נָתַתִּי natatti, 3cp נָתְנוּ natnu, 2mp נְתַתֶּם netattem, 1cp נְתַנּוּ netannu
+- qal perfect 486: 3ms נָתַן natan, 3fs נָתְנָה natnah, 2ms נָתַתָּה natattah, 2fs נָתַתְּ natat, 1cs נָתַתִּי natatti, 3cp נָתְנוּ natnu, 2mp נְתַתֶּם netattem, 1cp נְתַנּוּ netannu
 - qal imperfect 360: 3ms יִתֵּן yitten, 3fs תִּתֵּן titten, 2ms תִּתֵּן titten, 2fs תִתְּנִי titteni, 1cs אֶתֵּן etten, 3mp יִתְּנוּ yittenu, 2mp תִּתְּנוּ tittenu, 1cp נִתֵּן nitten
 - qal sequential imperfect 353: 3ms יִּתֵּן yitten, 3fs תִּתֵּן titten, 2ms תִּתֵּן titten, 2fs תִּתְּנִי titteni, 1cs אֶתֵּן etten, 3mp יִּתְּנוּ yittenu, 1cp נִּתְּנָ nittena
 - qal sequential perfect 298: 3ms נָתַן natan, 3fs נָתְנָה notnah, 2ms נָתַתָּה natattah, 2fs נְתַתִּי netatti, 1cs נָתַתִּי natatti, 3cp נָתְנוּ notnu, 2mp נְתַתֶּם netattem, 1cp נָתַנּוּ natannu
@@ -28692,7 +28692,7 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 #### לָקַח laqach (take)
 - qal sequential imperfect 338: 3ms יִּקַּח yiqqach, 3fs תִּקַּח tiqqach, 2ms תִּקַּח tiqqach, 2fs תִּקְחִי tiqchi, 1cs אֶקַּח eqqach, 3mp יִּקְחוּ yiqchu, 1cp נִּקַּח niqqach
 - qal imperfect 148: 3ms יִקַּח yiqqach, 3fs תִּקַּח tiqqach, 2ms תִּקַּח tiqqach, 2fs תִּקְחִי tiqchi, 1cs אֶקַּח eqqach, 3mp יִקְחוּ yiqchu, 2mp תִּקְחוּ tiqchu, 1cp נִקַּח niqqach
-- qal perfect 130: 3ms לָקַח laqach, 3fs לָקְחָה laqchah, 2ms לָקַחְתָּ laqachta, 2fs לָקַחַתְּ laqachatt, 1cs לָקַחְתִּי laqachti, 3cp לָקְחוּ laqchu, 2mp לְקַחְתֶּם leqachtem, 1cp לָקַחְנוּ laqachnu
+- qal perfect 130: 3ms לָקַח laqach, 3fs לָקְחָה laqchah, 2ms לָקַחְתָּ laqachta, 2fs לָקַחַתְּ laqachat, 1cs לָקַחְתִּי laqachti, 3cp לָקְחוּ laqchu, 2mp לְקַחְתֶּם leqachtem, 1cp לָקַחְנוּ laqachnu
 - qal imperative 127: 2ms קַח qach, 2fs קְחִי qechi, 2mp קְחוּ qechu
 - qal sequential perfect 109: 3ms לָקַח laqach, 3fs לָקְחָה loqchah, 2ms לָקַחְתָּ laqachta, 1cs לָקַחְתִּי laqachti, 3cp לָקְחוּ loqchu, 2mp לְקַחְתֶּם leqachtem, 1cp לָקַחְנוּ laqachnu
 - qal infinitive construct 49: form קַחַת qachat
@@ -28728,9 +28728,9 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - hiphil sequential imperfect 13: 3ms יֹּשֶׁב yoshev, 2ms תּוֹשֶׁב toshev, 3mp יֹּשִׁבוּ yoshivu, 2mp תֹּשִׁיבוּ toshivu, 1cp נֹּשֶׁב noshev
 - hiphil perfect 8: 3ms הוֹשִׁיבַ hoshiva, 1cs הוֹשַׁבְתִּי hoshavti, 3cp הֹשִׁיבוּ hoshivu
 #### יָדַע yada (know)
-- qal perfect 340: 3ms יָדַע yada, 3fs יָדְעָה yadah, 2ms יָדַעְתָּ yadata, 2fs יָדַעַתְּ yadaatt, 1cs יָדַעְתִּי yadati, 3cp יָדְעוּ yadu, 2mp יְדַעְתֶּם yedatem, 2fp יְדַעְתֶּן yedaten, 1cp יָדַעְנוּ yadanu
+- qal perfect 340: 3ms יָדַע yada, 3fs יָדְעָה yadah, 2ms יָדַעְתָּ yadata, 2fs יָדַעַתְּ yadaat, 1cs יָדַעְתִּי yadati, 3cp יָדְעוּ yadu, 2mp יְדַעְתֶּם yedatem, 2fp יְדַעְתֶּן yedaten, 1cp יָדַעְנוּ yadanu
 - qal imperfect 126: 3ms יֵדַע yeda, 2ms תֵּדַע teda, 2fs תֵדְעִי tedi, 1cs אֵדַע eda, 3mp יֵדְעוּ yedu, 2mp תֵּדְעוּ tedu, 1cp נֵדַע neda
-- qal sequential perfect 114: 2ms יָדַעְתָּ yadata, 2fs יָדַעַתְּ yadaatt, 1cs יָדַעְתִּי yadati, 3cp יָדְעוּ yodu, 2mp ידַעְתֶּם ydatem, 2fp ידַעְתֶּן ydaten, 1cp יָדַעְנוּ yadanu
+- qal sequential perfect 114: 2ms יָדַעְתָּ yadata, 2fs יָדַעַתְּ yadaat, 1cs יָדַעְתִּי yadati, 3cp יָדְעוּ yodu, 2mp ידַעְתֶּם ydatem, 2fp ידַעְתֶּן ydaten, 1cp יָדַעְנוּ yadanu
 - qal participle 81: msa יוֹדֵעַ yodea, fsa יֹדַעַת yodaat, mpa יוֹדְעִים yodim, mpc יֹדְעֵי yode, msc יוֹדְע yod
 - qal infinitive construct 48: form דַעַת daat
 - qal imperative 35: 2ms דַּע da, 2fs דְּעִי dei, 2mp דְעוּ deu
@@ -28947,7 +28947,7 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - pual perfect 6: 3ms שֻׁלַּח shullach, 3fs שֻׁלְּחָה shullechah, 1cs שֻׁלַּחְתִּי shullachti, 3cp שֻׁלְּחוּ shullechu
 - qal cohortative 6: 1cs אֶשְׁלְחָה eshlechah, 1cp נִשְׁלְחָה nishlechah
 #### שָׁמַע shama (hear)
-- qal perfect 275: 3ms שָׁמַע shama, 3fs שָׁמְעָה shamah, 2ms שָׁמַעְתָּ shamata, 2fs שָׁמַעַתְּ shamaatt, 1cs שָׁמַעְתִּי shamati, 3cp שָׁמְעוּ shamu, 2mp שְׁמַעְתֶּם shematem, 1cp שָׁמַעְנוּ shamanu
+- qal perfect 275: 3ms שָׁמַע shama, 3fs שָׁמְעָה shamah, 2ms שָׁמַעְתָּ shamata, 2fs שָׁמַעַתְּ shamaat, 1cs שָׁמַעְתִּי shamati, 3cp שָׁמְעוּ shamu, 2mp שְׁמַעְתֶּם shematem, 1cp שָׁמַעְנוּ shamanu
 - qal imperative 201: 2ms שְׁמַע shema, 2fs שִׁמְעִי shimi, 2mp שִׁמְעוּ shimu, 2fp שְׁמַעְנָה shemanah
 - qal imperfect 167: 3ms יִשְׁמַע yishma, 3fs תִּשְׁמַע tishma, 2ms תִּשְׁמַע tishma, 1cs אֶשְׁמָע eshma, 3mp יִשְׁמְעוּ yishmeu, 3fp תִּשְׁמַעְנָה tishmanah, 2mp תִשְׁמְעוּ tishmeu, 1cp נִשְׁמָע nishma
 - qal sequential imperfect 143: 3ms יִּשְׁמַע yishma, 3fs תִּשְׁמַע tishma, 1cs אֶשְׁמַע eshma, 3mp יִּשְׁמְעוּ yishmeu, 2mp תִּשְׁמְעוּ tishmeu, 1cp נִּשְׁמַע nishma
@@ -29009,7 +29009,7 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 #### צָוָה tsavah (command)
 - piel perfect 308: 3ms צִוָּה tsivvah, 3fs צִוַּתָּ tsivvatta, 2ms צִוִּיתָ tsivvita, 1cs צִוִּיתִי tsivviti, 2mp צִוִּיתֶם tsivvitem
 - piel sequential imperfect 73: 3ms יְצַו yetsav, 3fs תְּצַוֵּ tetsavve, 1cs אֲצַוֶּה atsavveh, 3mp יְצַוּוּ yetsavvu
-- piel participle 45: msa מְצַוֶּה metsavveh, fsa מְצַוָּה metsavvah, msc מְצַוְּ metsavv
+- piel participle 45: msa מְצַוֶּה metsavveh, fsa מְצַוָּה metsavvah, msc מְצַוְּ metsav
 - piel imperfect 27: 3ms יְצַוֶּה yetsavveh, 2ms תְּצַוֶּה tetsavveh, 1cs אֲצַוֶּה atsavveh, 2mp תְּצַוֻּ tetsavvu
 - piel imperative 15: 2ms צַו tsav, 2mp צַוּוּ tsavvu
 - piel sequential perfect 10: 3ms צִוָּה tsivvah, 2ms צִוִּיתָה tsivvitah, 1cs צִוִּיתִי tsivviti
@@ -29027,12 +29027,12 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - pual imperfect 7: 3ms יְבֹרַךְ yevorakh, 3fs תְּבֹרַךְ tevorakh
 - pual passive participle 6: msa מְבֹרָךְ mevorakh, fsc מְבֹרֶכֶת mevorekhet, mpc מְבֹרָכָי mevorakhay
 #### הָלַל halal (praise)
-- piel imperative 52: 2fs הַלְלִי halli, 2mp הַלְלוּ hallu
-- piel imperfect 19: 3ms יְהוֹלֵל yeholel, 3fs תְּהַלֵּל tehallel, 1cs אֲהַלֵּל ahallel, 3mp יְהַלְלוּ yehallu
+- piel imperative 52: 2fs הַלְלִי haleli, 2mp הַלְלוּ halelu
+- piel imperfect 19: 3ms יְהוֹלֵל yeholel, 3fs תְּהַלֵּל tehallel, 1cs אֲהַלֵּל ahallel, 3mp יְהַלְלוּ yehalelu
 - piel infinitive construct 16: form הַלֵּל hallel
-- hithpael imperfect 13: 3ms יִתְהַלֵּל yithallel, 3fs תִתְהַלָּל tithallal, 2ms תִּתְהַלֵּל tithallel, 2fs תִּתְהַלְלִי tithalli, 3mp יִתְהַלָּלוּ yithallalu
+- hithpael imperfect 13: 3ms יִתְהַלֵּל yithallel, 3fs תִתְהַלָּל tithallal, 2ms תִּתְהַלֵּל tithallel, 2fs תִּתְהַלְלִי tithaleli, 3mp יִתְהַלָּלוּ yithallalu
 - pual passive participle 7: msa מְהֻלָּל mehullal
-- piel sequential imperfect 6: 3ms יְהַלְלָ yehalla, 3mp יְהַלְלוּ yehallu
+- piel sequential imperfect 6: 3ms יְהַלְלָ yehalela, 3mp יְהַלְלוּ yehalelu
 - hithpael jussive 6: 3ms יִתְהַלֵּל yithallel, 3fs תִּתְהַלֵּל tithallel, 2ms תִּתְהַלֵּל tithallel
 #### קָדַשׁ qadash (be holy)
 - piel sequential perfect 20: 3ms קִדְּשׁ qiddesh, 2ms קִדַּשְׁתָּ qiddashta, 1cs קִדַּשְׁתִּי qiddashti, 3cp קִדְּשׁוּ qiddeshu, 2mp קִדַּשְׁתֶּם qiddashtem
@@ -29085,8 +29085,8 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - qal perfect 22: 3ms סָבַב savav, 1cs סַבּוֹתִי sabboti, 3cp סְבָבוּ sevavu
 - qal imperfect 20: 3ms יִסֹּב yissov, 3fs תִסֹּב tissov, 2ms תִסֹּב tissov, 3mp יָסֹבּוּ yasobbu, 3fp תְסֻבֶּינָה tesubbenah, 2mp תָּסֹבּוּ tasobbu, 1cp נָסֹב nasov
 - hiphil sequential imperfect 16: 3ms יַּסֵּב yassev, 3mp יַּסֵּבּוּ yassebbu
-- qal participle 12: msa סוֹבֵב sovev, mpa סֹּבְבִים sovvim
-- poel imperfect 9: 3ms יְסֹבְבֵ yesovve, 3fs תְּסוֹבֵב tesovev, 2ms תְּסוֹבְבֵ tesovve, 3mp יסוֹבְבוּ ysovvu
+- qal participle 12: msa סוֹבֵב sovev, mpa סֹּבְבִים sovevim
+- poel imperfect 9: 3ms יְסֹבְבֵ yesoveve, 3fs תְּסוֹבֵב tesovev, 2ms תְּסוֹבְבֵ tesoveve, 3mp יסוֹבְבוּ ysovevu
 - qal imperative 9: 2ms סֹב sov, 2fs סֹבִּי sobbi, 2mp סֹבּוּ sobbu
 - niphal perfect 7: 3ms נָסַב nasav, 3fs נָסֵבָּה nasebbah, 3cp נָסַבּוּ nasabbu
 - niphal sequential perfect 7: 3ms נָסַב nasav, 3cp נָסַבּוּ nasabbu
@@ -29100,8 +29100,8 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - piel infinitive construct 11: form חַלֵּל challel
 - hiphil imperfect 8: 3ms יָחֵל yachel, 2ms תָּחֵל tachel, 1cs אָחֵל achel, 2mp תָּחֵלּוּ tachellu
 - piel sequential perfect 7: 3ms חלל chll, 2ms חִלַּלְתָּ chillalta, 3cp חִלְּלוּ chillelu
-- piel participle 7: msa מְחַלֵּל mechallel, fsa מְחַלֶּלֶת mechallelet, mpa מְחַלְּלִים mechallelim, mpc מְחַלְלֶי mechalle
-- piel sequential imperfect 6: 2ms תְּחַלְלֶ techalle, 1cs אֶחַלֶּלְ echallel, 3mp יְחַלְּלוּ yechallelu, 2mp תְּחַלְּלוּ techallelu, 2fp תְּחַלֶּלְנָה techallelnah
+- piel participle 7: msa מְחַלֵּל mechallel, fsa מְחַלֶּלֶת mechallelet, mpa מְחַלְּלִים mechallelim, mpc מְחַלְלֶי mechalele
+- piel sequential imperfect 6: 2ms תְּחַלְלֶ techalele, 1cs אֶחַלֶּלְ echallel, 3mp יְחַלְּלוּ yechallelu, 2mp תְּחַלְּלוּ techallelu, 2fp תְּחַלֶּלְנָה techallelnah
 
 ### Greek words that stand for several Hebrew words
 - γῆ 2398; 0.7 bits lost each time; אֶרֶץ erets (land) 89%, אֲדָמָה adamah (ground) 8%

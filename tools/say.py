@@ -66,7 +66,7 @@ def say_letters(ls, past=False):
         hard = DAGESH in m
         if hard and c in HARD:
             s = HARD[c]
-        if hard and prev_vowel and s not in ONCE and c != "ה":
+        if hard and prev_vowel and s not in ONCE and c != "ה" and not (last and not v):
             s += s
         if last and v == PATACH and c in "חעה" and i:
             out.append("a" + s); break
@@ -74,7 +74,7 @@ def say_letters(ls, past=False):
         if not past and v == QAMATS and nxt and SHEWA in nxt[1] and DAGESH not in nxt[1] and METEG not in m and not re.search("[\u0591-\u05AE]", m) and i + 1 < len(ls) - 1:
             sound = "o"
         if SHEWA in m and not last:
-            vocal = not i or prev_shewa or (hard and prev_vowel)
+            vocal = not i or prev_shewa or (hard and prev_vowel) or (nxt[0] == c and DAGESH not in nxt[1])  # halelu, hineni
             sound = "e" if vocal else ""
             prev_vowel, prev_shewa = False, not vocal
         elif v:

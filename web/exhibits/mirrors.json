@@ -1,0 +1,20 @@
+{
+ "number": 27,
+ "title": "In step, or mirrored",
+ "line": "Words that come back in the same order, and words that come back turned around",
+ "say": [
+  "In {n:same_order.real} verses, three words or more come back in the same order: A, B, C, then A, B, C. Shuffle the words inside each verse and luck makes {n:same_order.shuffled}. So verses walk in step far more often than luck would have them.",
+  "In {n:deep_mirrors.real} verses they come back turned around: A, B, C, then C, B, A. Luck makes {n:deep_mirrors.shuffled}. There are fewer mirrors than luck would make."
+ ],
+ "show": [
+  {"kind": "bars", "rows": [["In step", "same_order"], ["Turned around", "deep_mirrors"]]},
+  {"kind": "returns", "head": "Ten of each, to read for yourself", "step": ["Gen.2.2", "Gen.10.9", "Exod.20.7", "1Sam.17.9", "1Kgs.19.17", "2Kgs.1.10", "2Kgs.13.15", "Isa.15.1", "Jer.2.18", "Num.5.14"], "turned": ["Gen.9.6", "Gen.1.27", "Exod.32.16", "Lev.20.25", "Num.35.30", "Deut.24.16", "Isa.29.12", "Ezek.1.26", "Ezek.18.29", "Eccl.8.14"]}
+ ],
+ "not": "The counts do not say that any one of these was made on purpose. Genesis 9:6 is a fine mirror, and luck alone would still have made many.",
+ "go": [
+  ["Genesis 9:6", "?verse=Gen.9.6"],
+  ["How we count luck", "how.html"],
+  ["The map of links", "?map=all"]
+ ],
+ "source": "Counted in the Open Scriptures Hebrew Bible: nouns, verbs and adjectives, names left out. Luck is the mean of 20 shuffles."
+}

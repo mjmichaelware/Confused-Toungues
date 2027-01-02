@@ -1,0 +1,20 @@
+{
+ "number": 26,
+ "title": "A verse in twos",
+ "line": "The chant marks cut every verse in two, and each half again",
+ "say": [
+  "The small marks above and below the letters are for chanting. They also say which words belong together. The strongest mark cuts the verse in two, the next cut each part in two, down to single words.",
+  "Open {v:Gen.1.1} one cut at a time."
+ ],
+ "show": [
+  {"kind": "fold", "verse": "Gen.1.1"},
+  {"kind": "fold", "head": "A longer one", "verse": "Gen.1.4"}
+ ],
+ "not": "The marks were written by scribes many centuries after the words. They show how the verse was heard, which is not always the only way to hear it.",
+ "go": [
+  ["Genesis 1", "?verse=Gen.1"],
+  ["A lesson on the marks", "?lesson=all"],
+  ["How we know", "how.html"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

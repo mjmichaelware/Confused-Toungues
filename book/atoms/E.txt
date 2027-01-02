@@ -17,12 +17,12 @@ E-15 | EzekielThrone | throne.json | 60 | V-24 | Ezekiel 1 and Revelation 4 | Th
 E-16 | RiverAndTrees | river47.json | 50 | V-24 | Genesis 2, Ezekiel 47, Revelation 22 | Three rivers on one page | Calling it prediction | three texts, no comment
 E-17 | MeasuringReed | reed.json | 40 | V-24 | Ezekiel 40 and Revelation 21 share the strongest Ezekiel link | The two cities to scale | Cubits and stadia differ; state the sizes used | both plans on one sheet
 E-18 | LionThenLamb | lamb.json | 40 | V-24 | Revelation 5:5 is heard, 5:6 is seen | Sound first, then sight | A picture of a lamb; use the words | two screens
-E-19 | SonOfMan | human.json | 60 | V-22 K-14 | Ezekiel, Daniel 7, Mark 14 | Three uses; note that the bridge finder needs the phrase score here | Hiding that the first score missed it | says found by phrase
+E-19 | SonOfMan | human.json | 60 | V-22 K-14 | Ezekiel, Daniel 7, Mark 14 | Three uses; note that neither the rare words nor the phrase score joins Daniel 7:13 straight to Mark 14:62 | Hiding that the scores missed it | says found by looking for the phrase
 E-20 | AlmahParthenos | almah.json | 50 | V-21 C-012 | Isaiah 7:14 in Hebrew, Greek, Matthew | Three columns and the date line in 7:16 | Mocking either side | both readings in their own words
 E-21 | LikeALion | lion.json | 50 | C-014 V-04 | Psalm 22:17: one stroke | Draw the letter; lengthen it; the word changes | Saying which is right | copies listed
 E-22 | RaisedNun | nun.json | 40 | V-04 | Judges 18:30: Moses or Manasseh | The hanging letter drawn as scribes wrote it | Calling it a cover-up | the letter lifts under the finger
 E-23 | OneCensus | census.json | 40 | V-22 | 2 Samuel 24:1 and 1 Chronicles 21:1 | Word by word, what stayed and what changed | Explaining it for them | the changed subject stands out
-E-24 | FoolTwice | fool.json | 30 | V-22 K-24 | Proverbs 26:4 and 26:5 | The two lines laid over each other | A winner | difference is four words
+E-24 | FoolTwice | fool.json | 30 | V-22 K-24 | Proverbs 26:4 and 26:5 | The two lines laid over each other | A winner | the four words both share are joined
 E-25 | FaithAndWorks | works.json | 60 | V-22 C-012 | Romans 3:28 and James 2:24 with Genesis 15:6 and 22 | The bridge, then Abraham's two chapters on a time line | Church history as a fight | same three Greek words lit
 E-26 | TreeOfTwos | accents.json | 70 | S-023 V-04 | A verse splits in two, and again | Genesis 1:1 opens like a folding rule | Musical notes nobody can read | taps open each level
 E-27 | StepOrMirror | mirrors.json | 60 | K-26 V-26 | 599 in step against 318 by luck; 238 turned against 342 | Two bars and their chance lines, then ten verses of each | Selling mirrors; the number says otherwise | luck always beside real

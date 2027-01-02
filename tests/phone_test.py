@@ -94,13 +94,13 @@ class Served(Phone):
             socket.create_connection((outside, self.port), timeout=2).close()
 
     def test_P04_each_address_answers(self):
-        pages = {"word": "H6763", "verse": "Gen.1.1", "claim": "16", "ask": "jesus wept", "find": "hesed", "lesson": "1", "chapter": "Gen.1", "uses": "H6763", "log": "all", "settings": "all", "learn": "today", "train": "pairs", "notes": "all"}
+        pages = {"word": "H6763", "verse": "Gen.1.1", "claim": "16", "ask": "jesus wept", "find": "hesed", "lesson": "1", "chapter": "Gen.1", "uses": "H6763", "log": "all", "settings": "all", "learn": "today", "train": "pairs", "notes": "all", "exhibit": "tsela"}
         for name, value in pages.items():
             status, _, text = self.ask(f"/?{name}={value.replace(' ', '+')}")
             self.assertEqual(status, 200, name)
             self.assertIn("<h1", text.decode(), name)
         records = {"word": "H6763", "claim": "16", "lesson": "1", "letters": "%D7%93%D7%A8", "chapter": "Gen.1", "about": "Gen.1", "verse": "Gen.1.1", "uses": "book.0.H6763", "card": "H6763",
-                   "river": "H2617", "pairs": "Gen.1", "bridge": "Gen.3.16-Gen.4.7", "visions": "Ezek.1-Rev.4"}
+                   "river": "H2617", "pairs": "Gen.1", "bridge": "Gen.3.16-Gen.4.7", "visions": "Ezek.1-Rev.4", "exhibit": "tsela"}
         self.assertEqual(records.keys() | {"map"}, routes.RECORDS.keys())  # a new kind of record has to be named here too
         for name in (*(f"{kind}/{key}" for kind, key in records.items()), *routes.LISTS):
             self.assertTrue(self.read(f"/data/{name}.json"), name)

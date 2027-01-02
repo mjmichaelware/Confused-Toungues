@@ -1,0 +1,19 @@
+{
+ "number": 1,
+ "title": "The side",
+ "line": "One word, 41 places, and a rib in two of them",
+ "say": [
+  "Most English Bibles say God took a rib from the man. The Hebrew word is {w:H6763}. It is used {H6763} times: {H6763 Exod} in Exodus, for the sides of the ark, the tent and its altars, and {H6763 Gen} in Genesis.",
+  "Here is every one of them, sorted by what has the side."
+ ],
+ "show": [
+  {"kind": "groups", "word": "H6763", "groups": [["The ark", ["Exod.25", "Exod.37.3", "Exod.37.5"]], ["The tent", ["Exod.26", "Exod.36"]], ["The two altars", ["Exod.27", "Exod.30", "Exod.37.27", "Exod.38"]], ["Solomon's temple and palace", ["1Kgs"]], ["Ezekiel's temple", ["Ezek"]], ["A hill", ["2Sam"]], ["A wicked man", ["Job"]], ["The man in Eden", ["Gen"]]]}
+ ],
+ "not": "No verse says that the woman is a temple. The list shows where the word stands, and stops there.",
+ "go": [
+  ["Every use in Bible order", "?uses=H6763"],
+  ["People say Eve was made from a rib", "?claim=16"],
+  ["Genesis 2:22", "?verse=Gen.2.22"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

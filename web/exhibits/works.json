@@ -1,0 +1,20 @@
+{
+ "number": 25,
+ "title": "Faith and works",
+ "line": "Paul, James, and the life they both point to",
+ "say": [
+  "{v:Rom.3.28} and {v:Jas.2.24} use the same three Greek words and seem to say opposite things. Both letters turn to Abraham. Paul points to {v:Gen.15.6}. James points to the same verse, and to {v:Gen.22.1}."
+ ],
+ "show": [
+  {"kind": "verses", "lay": "beside", "threads": true, "lit": ["G1344", "G4102", "G2041"], "verses": ["Rom.3.28", "Jas.2.24"]},
+  {"kind": "years", "head": "Abraham's life, in the order Genesis tells it", "points": [["Gen.12.4", 75, "He leaves Haran"], ["Gen.15.6", null, "He believes, and it is counted to him"], ["Gen.16.16", 86, "Ishmael is born"], ["Gen.17.1", 99, "The covenant of circumcision"], ["Gen.21.5", 100, "Isaac is born"], ["Gen.22.1", null, "He is tested with Isaac"]]},
+  {"kind": "verses", "head": "The two verses in Genesis", "lit": ["H539 H6666", "H5254"], "verses": ["Gen.15.6", "Gen.22.1"]}
+ ],
+ "not": "Genesis gives no age at 15:6 or at 22:1. Neither letter names the other.",
+ "go": [
+  ["The bridge", "?bridge=Rom.3.28-Jas.2.24"],
+  ["Romans 4, on Abraham", "?verse=Rom.4"],
+  ["James 2", "?verse=Jas.2"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Greek: SBL Greek New Testament. Word for word: MACULA. King James: public domain."
+}

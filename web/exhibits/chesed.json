@@ -1,0 +1,20 @@
+{
+ "number": 9,
+ "title": "Chesed",
+ "line": "A loyalty English has no one word for",
+ "say": [
+  "{w:H2617} is used {H2617} times, {H2617 Ps} of them in Psalms. The King James most often has mercy for it, and elsewhere kindness, lovingkindness, goodness or favour.",
+  "See where its uses go in Greek and in English, then read a few."
+ ],
+ "show": [
+  {"kind": "river", "words": "H2617"},
+  {"kind": "groups", "head": "Who does it for whom", "word": "H2617", "groups": [["A person for a person", ["Gen.20.13", "Gen.40.14", "Gen.47.29", "Josh.2.12", "Ruth.3.10", "1Sam.20.8", "2Sam.10.2"]], ["God for people", ["Gen.24.12", "Exod.34.6", "Ruth.1.8", "Ps.136.1", "Lam.3.22"]], ["What God asks for", ["Hos.6.6", "Mic.6.8"]], ["The odd ones: a disgrace", ["Lev.20.17", "Prov.14.34"]]]}
+ ],
+ "not": "The text never says what the word means. No one English word has been able to stand for all of its uses.",
+ "go": [
+  ["Every use", "?uses=H2617"],
+  ["Ruth 3:10", "?verse=Ruth.3.10"],
+  ["Psalm 136", "?verse=Ps.136"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

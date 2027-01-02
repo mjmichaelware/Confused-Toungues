@@ -1,0 +1,18 @@
+{
+ "number": 16,
+ "title": "The river and the trees",
+ "line": "Three rivers, in Genesis, Ezekiel and Revelation",
+ "say": [
+  "Three texts, one under another."
+ ],
+ "show": [
+  {"kind": "verses", "lay": "water", "lit": ["H5104 H5158 H4325 G4215 G5204", "H6086 G3586", "H6529 G2590", "H5929 G5444"], "verses": ["Gen.2.9", "Gen.2.10", "Ezek.47.1", "Ezek.47.12", "Rev.22.1", "Rev.22.2"]}
+ ],
+ "not": "None of the three says that it is about the others.",
+ "go": [
+  ["Ezekiel 47:12 and Revelation 22:2", "?bridge=Ezek.47.12-Rev.22.2"],
+  ["Genesis 2:10 and Ezekiel 47:12", "?bridge=Gen.2.10-Ezek.47.12"],
+  ["Ezekiel 47", "?verse=Ezek.47"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Greek: SBL Greek New Testament. Word for word: MACULA. King James: public domain."
+}

@@ -1,0 +1,20 @@
+{
+ "number": 17,
+ "title": "The measuring reed",
+ "line": "Two cities, measured with a reed, drawn at one scale",
+ "say": [
+  "In {v:Ezek.40.5} a man holds a reed and measures. In {v:Rev.21.15} another does the same with a gold one. By shared words, {v:Ezek.40.5} and {v:Rev.21.16} are the strongest pair between the two books.",
+  "Ezekiel's city is 4,500 on each side. John's is 12,000 stadia. Here they are at one scale."
+ ],
+ "show": [
+  {"kind": "cities", "held": {"small": {"name": "Ezekiel's city", "verse": "Ezek.48.16", "says": "4,500 on each side", "km": 2.34}, "large": {"name": "John's city", "verse": "Rev.21.16", "says": "12,000 stadia", "km": 2220}}, "table": [["City", "The text says", "Taken as", "One side"], [["Ezekiel 48:16", "4,500, with no unit named", "cubits of 52 cm, a cubit and a hand as in Ezekiel 40:5", "2.3 km"], ["Ezekiel 48:16", "the same, counted in reeds", "reeds of six such cubits", "14 km"], ["Revelation 21:16", "12,000 stadia", "stadia of 185 m, each side that long", "2,220 km"]]]},
+  {"kind": "verses", "head": "The reed", "lay": "beside", "lit": ["H7070 G2563", "H4060 H4058 G3358 G3354"], "verses": [{"verse": "Ezek.40.5", "words": [7, 23]}, "Rev.21.15"]}
+ ],
+ "not": "How long a cubit and a stadion were is an estimate, and the sizes used are in the table. Ezekiel 48:16 names no unit.",
+ "go": [
+  ["The bridge", "?bridge=Ezek.40.5-Rev.21.16"],
+  ["Ezekiel 48", "?verse=Ezek.48"],
+  ["Revelation 21", "?verse=Rev.21"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Greek: SBL Greek New Testament. Word for word: MACULA. King James: public domain."
+}

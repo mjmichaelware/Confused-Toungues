@@ -1,0 +1,19 @@
+{
+ "number": 12,
+ "title": "Naked and shrewd",
+ "line": "Two words that sound alike, with a chapter break between them",
+ "say": [
+  "The last verse of Genesis 2 says the two were {w:H6174}. The next verse says the snake was {w:H6175}. The chapter numbers came many centuries later. Here the two verses stand as they were written, with a thin line where the break is now."
+ ],
+ "show": [
+  {"kind": "verses", "lay": "seam", "lit": ["H6174 H6175"], "verses": ["Gen.2.25", {"verse": "Gen.3.1", "words": [1, 10]}]},
+  {"kind": "letters", "pairs": [[["Gen.2.25", 3], ["Gen.3.1", 3]]]}
+ ],
+ "not": "The text does not say that the one word explains the other. It sets them side by side.",
+ "go": [
+  ["Genesis 2", "?verse=Gen.2"],
+  ["Genesis 3", "?verse=Gen.3"],
+  ["People say these are two separate facts", "?claim=18"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

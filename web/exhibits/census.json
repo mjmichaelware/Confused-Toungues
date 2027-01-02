@@ -1,0 +1,18 @@
+{
+ "number": 23,
+ "title": "One census, two tellings",
+ "line": "Who moved David to count the people?",
+ "say": [
+  "{v:2Sam.24.1} and {v:1Chr.21.1} tell of the same count, with the same verb. Here they are laid over each other. What both have is joined. What only one has stands alone."
+ ],
+ "show": [
+  {"kind": "compare", "a": "2Sam.24.1", "b": "1Chr.21.1", "who": [[2, 3], [2]]}
+ ],
+ "not": "Neither verse explains why the other tells it differently.",
+ "go": [
+  ["The bridge", "?bridge=2Sam.24.1-1Chr.21.1"],
+  ["People say Satan is the devil's name in the Old Testament", "?claim=58"],
+  ["Every use of satan", "?uses=H7854"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

@@ -1,0 +1,20 @@
+{
+ "number": 21,
+ "title": "Like a lion, or they dug",
+ "line": "Psalm 22:17 and the length of one stroke",
+ "say": [
+  "The last letter of this word is a yod, a short stroke. Drawn longer, it is a vav. With the one the word is כָּאֲרִי, kaari, like a lion. With the other it is a verb. Draw it longer and see."
+ ],
+ "show": [
+  {"kind": "hand", "do": "stroke", "word": ["Ps.22.17", 7], "at": 3, "other": "כארו", "say": ["like a lion", "they dug, or they pierced"]},
+  {"kind": "verses", "head": "The verse", "verses": [{"verse": "Ps.22.17", "at": [7]}]},
+  {"kind": "told", "verse": "Ps.22.17"}
+ ],
+ "not": "This page does not say which one is right. The copies are listed, and each side has good reasons.",
+ "go": [
+  ["People say it is pierced", "?claim=138"],
+  ["Psalm 22", "?verse=Ps.22"],
+  ["Psalm 22:17", "?verse=Ps.22.17"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

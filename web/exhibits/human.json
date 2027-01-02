@@ -1,0 +1,19 @@
+{
+ "number": 19,
+ "title": "Son of man",
+ "line": "Three uses of two small words",
+ "say": [
+  "To Ezekiel it is how God calls him: human. Daniel sees one like a human coming with clouds. Jesus, asked who he is, speaks of the Son of man coming with the clouds."
+ ],
+ "show": [
+  {"kind": "verses", "lit": ["H1121 H120 H1247 H606 G5207 G444", "H6050 H8065 G3507 G3772"], "verses": [{"verse": "Ezek.2.1"}, {"verse": "Dan.7.13", "name": "in Aramaic"}, "Mark.14.62"]},
+  {"kind": "told", "head": "How these were put together", "rows": [["Found by phrase", "Son and man are two of the most common words there are, so the links on this site, which weigh rare words, do not join Daniel 7:13 straight to Mark 14:62. These three were found by looking for the phrase itself."]]}
+ ],
+ "not": "The phrase alone is not a title in Ezekiel, where it only means a human being. What it means in Mark has been argued ever since.",
+ "go": [
+  ["Daniel 7", "?verse=Dan.7"],
+  ["What the links say of these two", "?bridge=Dan.7.13-Mark.14.62"],
+  ["Ezekiel 2", "?verse=Ezek.2"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Greek: SBL Greek New Testament. Word for word: MACULA. King James: public domain."
+}

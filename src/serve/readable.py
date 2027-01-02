@@ -5,6 +5,7 @@ import re
 
 from src.claim import plain
 from src.data.books import title
+from src.lex import river
 from src.lex.page import as_printed
 from src.read import chapter
 from src.serve.nothere import NotHere
@@ -78,8 +79,13 @@ def _piece(body, p):
     return _link("verse", p[1], body["verses"][p[1]]["title"]) if p[0] == "verse" else safe(f"{p[1]} ({p[2]})")
 
 
+def _cell(given):
+    """Text, or [kind, key, text] for something that opens."""
+    return safe(given) if isinstance(given, str) else _link(given[0], given[1], " ".join(given[2:]))
+
+
 def _table(rows):
-    return "<table>" + "".join("<tr>" + "".join(f"<td>{safe(cell)}</td>" for cell in row) + "</tr>" for row in rows) + "</table>"
+    return "<table>" + "".join("<tr>" + "".join(f"<td>{_cell(cell)}</td>" for cell in row) + "</tr>" for row in rows) + "</table>"
 
 
 def _lesson(body):
@@ -142,15 +148,26 @@ def _visions(body):
 
 
 def _river(body):
-    name = lambda row: row.get("text") or row.get("sound") or ("others" if row["key"] == "others" else "no word")  # noqa: E731
-    heads = [("Hebrew", "Greek"), ("Greek", "English")]
-    parts = [f"<h2>{a} to {b}</h2>" + _table((name(body["columns"][k][i]), name(body["columns"][k + 1][j]), f"{n:,}") for i, j, n in flows) for k, ((a, b), flows) in enumerate(zip(heads, body["flows"]))]
+    parts = [f"<h2>{a} to {b}</h2>" + _table(rows) for (a, b), rows in zip([("Hebrew", "Greek"), ("Greek", "English")], river.rows(body))]
     return "A river of words", "<h1>From Hebrew through Greek into English</h1>" + "".join(parts)
+
+
+def _exhibit(body):
+    """The same facts as the pictures, each as its table."""
+    say = lambda pieces: "".join(map(_cell, pieces))  # noqa: E731
+    shown = "".join((f"<h2>{safe(b['head'])}</h2>" if b["head"] else "") + _table([b["table"][0], *b["table"][1]]) for b in body["show"])
+    go = _lines(f'<a href="{html.escape(to, quote=True)}">{safe(text)}</a>' for text, to in body["go"])
+    near = " ".join(_link("exhibit", *n) for n in body["near"] if n)
+    return body["title"], f"<h1>{safe(body['title'])}</h1>" + _lines(map(say, body["say"])) + shown + f"<h2>What this does not say</h2><p>{say(body['not'])}</p>" + go + f"<p><i>{safe(body['source'])}</i></p><p>{near}</p>"
+
+
+def _exhibits(rows):
+    return "Exhibits", "<h1>Exhibits</h1>" + _lines(f"{_link('exhibit', name, text)}<br>{safe(line)}" for name, text, line in rows)
 
 
 def page(db, asked, get):
     """(title, HTML) for an address, or two empty texts for the first page. get holds the functions that bring each kind of record."""
-    kind = next((key for key in asked if (asked[key].strip() or key in ("ask", "bridge")) and key in ("word", "verse", "chapter", "uses", "claim", "ask", "find", "lesson", "map", "bridge", "visions", "river")), "")  # the first one named is the page; a word after a verse is only lit
+    kind = next((key for key in asked if (asked[key].strip() or key in ("ask", "bridge")) and key in ("word", "verse", "chapter", "uses", "claim", "ask", "find", "lesson", "map", "bridge", "visions", "river", "exhibit")), "")  # the first one named is the page; a word after a verse is only lit
     if kind == "word":
         return _word(get["word"](db, asked["word"]))
     if kind == "verse":
@@ -173,6 +190,8 @@ def page(db, asked, get):
         return _visions(get["visions"](db, asked["visions"])) if "-" in asked["visions"] else _pairs(get["chapters"](db))
     if kind == "river":
         return _river(get["river"](db, asked["river"].replace(" ", "+")))
+    if kind == "exhibit":
+        return _exhibits(get["exhibits"](db)) if asked["exhibit"] == "all" else _exhibit(get["exhibit"](db, asked["exhibit"]))
     if kind == "ask" and not asked["ask"].strip():
         return "Ask", ASK
     if kind == "ask":

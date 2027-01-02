@@ -37,6 +37,12 @@ def _join(pairs, first, second):
     return out
 
 
+def rows(body):
+    """The streams as plain lines, one list for each pair of columns: [[[from, to, uses]]]"""
+    name = lambda row: row.get("text") or row.get("sound") or ("others" if row["key"] == "others" else "no word")  # noqa: E731
+    return [[[name(body["columns"][k][a]), name(body["columns"][k + 1][b]), f"{n:,}"] for a, b, n in flows] for k, flows in enumerate(body["flows"])]
+
+
 def river(db, codes):
     """{columns: [Hebrew, Greek, English], flows: [Hebrew to Greek, Greek to English], uses}, or None when there is nothing to follow.
 

@@ -1,8 +1,8 @@
-"""Live counts inside a claim. {H6763} is all uses, {H6763 Exod} is one book, {H157+H3701} is verses that hold both."""
+"""Live counts inside a claim. {H6763} is all uses, {H6763 Exod} is one book, {H4397 Exod.12} one chapter, {H157+H3701} is verses that hold both."""
 
 import re
 
-SPOT = re.compile(r"\{([HG]\d+(?:\+[HG]\d+)*)(?: (\w+))?\}")
+SPOT = re.compile(r"\{([HG]\d+(?:\+[HG]\d+)*)(?: ([\w.]+))?\}")
 TYPED = re.compile(r"(?:(\w+) )?(?<![\d:.])(\d[\d,]* (?:uses|times))\b")
 
 

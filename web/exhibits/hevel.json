@@ -1,0 +1,21 @@
+{
+ "number": 8,
+ "title": "Breath",
+ "line": "The word that Ecclesiastes says first, and the name of a son",
+ "say": [
+  "{w:H1892} is a puff of breath: there, and gone. Ecclesiastes opens with it. Of its {H1892} uses, {H1892 Eccl} are in that book.",
+  "It is spelled like the name of Adam's second son, {w:H1893}. English calls him Abel."
+ ],
+ "show": [
+  {"kind": "versions", "verse": "Eccl.1.2", "lit": "H1892", "senses": ["the word chosen"], "words": {"vanity": 0, "vanities": 0, "futility": 0, "futilities": 0, "futile": 0, "to no purpose": 0, "vanitas": 0, "vanitatum": 0}},
+  {"kind": "verses", "head": "The name and the word", "lay": "beside", "lit": ["H1892", "H1893"], "verses": [{"verse": "Gen.4.2", "words": [1, 10]}, "Eccl.1.2"]},
+  {"kind": "groups", "head": "What else is called a breath", "word": "H1892", "groups": [["Days, and people", ["Ps.39.6", "Ps.144.4", "Job.7.16"]], ["What the wind takes", ["Isa.57.13"]], ["Treasure got by lying", ["Prov.21.6"]], ["Gods that are no gods", ["Deut.32.21"]]]}
+ ],
+ "not": "The book does not say why Abel has that name, and Ecclesiastes does not explain its word. Each translation above is a choice.",
+ "go": [
+  ["Every use", "?uses=H1892"],
+  ["Genesis 4", "?verse=Gen.4"],
+  ["Ecclesiastes 1", "?verse=Eccl.1"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word: MACULA Hebrew. King James, American Standard, World English, Basic English, Berean and Latin: public domain."
+}

@@ -1,0 +1,20 @@
+{
+ "number": 20,
+ "title": "Young woman, virgin",
+ "line": "Isaiah 7:14 in Hebrew, in Greek, and in Matthew",
+ "say": [
+  "Isaiah says {w:H5959}, a young woman, a word used {H5959} times. The old Greek Bible says {w:G3933}, most often a virgin. Matthew quotes the Greek."
+ ],
+ "show": [
+  {"kind": "verses", "lay": "beside", "lit": ["H5959 G3933"], "verses": [{"verse": "Isa.7.14", "name": "in Hebrew", "words": [6, 15]}, {"verse": "Isa.7.14", "name": "in the old Greek", "as": "greek"}, {"verse": "Matt.1.23", "words": [1, 15]}]},
+  {"kind": "verses", "head": "The date in the next lines", "lit": ["H2962 H3045", "H5800 H127 H8147 H4428"], "verses": ["Isa.7.16"]},
+  {"kind": "told", "verse": "Isa.7.14", "claim": "Isaiah 7:14 predicts a virgin birth"}
+ ],
+ "not": "The Hebrew word does not say that she is a virgin, and does not say that she is not. Isaiah 7:16 sets a date within a few years of the king he speaks to.",
+ "go": [
+  ["People say Isaiah 7:14 predicts a virgin birth", "?claim=133"],
+  ["Isaiah 7", "?verse=Isa.7"],
+  ["Every use of almah", "?uses=H5959"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Greek: SBL Greek New Testament. Word for word: MACULA. King James: public domain."
+}

@@ -1,0 +1,20 @@
+{
+ "number": 7,
+ "title": "Wind, breath, spirit",
+ "line": "One Hebrew word. English has to pick",
+ "say": [
+  "{w:H7307} is used {H7307} times. It is the wind that parts the sea, the breath in a body, and the spirit that comes on a judge.",
+  "Ezekiel 37:9 uses it four times in one breath. Watch what each translation does."
+ ],
+ "show": [
+  {"kind": "versions", "verse": "Ezek.37.9", "lit": "H7307", "senses": ["breath", "wind", "spirit"], "words": {"wind": 1, "winds": 1, "ventis": 1, "breath": 0, "spiritum": 2, "spiritus": 2}},
+  {"kind": "groups", "head": "Some of the other places", "word": "H7307", "groups": [["Wind", ["Gen.8.1", "Exod.10.13", "Exod.14.21", "1Kgs.19.11", "Jonah.1.4"]], ["Breath", ["Gen.6.17", "Ps.104.29", "Ezek.37.5"]], ["Spirit", ["Num.11.17", "Judg.6.34", "1Sam.16.14", "Ps.51.13"]], ["Still argued over", ["Gen.1.2", "Gen.3.8", "Eccl.3.21"]]]}
+ ],
+ "not": "Genesis 1:2 can be read as wind, breath or spirit, and all three are in print. This page does not choose.",
+ "go": [
+  ["Ezekiel 37", "?verse=Ezek.37"],
+  ["People say the Spirit of God moved on the water", "?claim=3"],
+  ["Every use", "?uses=H7307"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word: MACULA Hebrew. King James, American Standard, World English, Basic English, Berean and Latin: public domain."
+}

@@ -1,0 +1,18 @@
+{
+ "number": 24,
+ "title": "Answer a fool",
+ "line": "Two proverbs, one after the other, that say opposite things",
+ "say": [
+  "Do not answer a fool, says {v:Prov.26.4}. Answer a fool, says {v:Prov.26.5}. Four words are the same in both."
+ ],
+ "show": [
+  {"kind": "compare", "a": "Prov.26.4", "b": "Prov.26.5", "who": [[1], []]}
+ ],
+ "not": "The book does not say which to follow, and it puts them next to each other.",
+ "go": [
+  ["Proverbs 26", "?verse=Prov.26"],
+  ["The bridge", "?bridge=Prov.26.4-Prov.26.5"],
+  ["Every use of fool", "?uses=H3684"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

@@ -205,8 +205,8 @@ class Reading(unittest.TestCase):
         """The source writes the one it is done to where other verbs have their doer. Checked by eye against the Hebrew."""
         known = {("H5221", "Exod.12.12"): "Yahweh", ("H5221", "Exod.12.29"): "Yahweh", ("H5221", "1Sam.17.49"): "David", ("H914", "Gen.1.4"): "God", ("H914", "Deut.4.41"): "Moses", ("H914", "Deut.10.8"): "Yahweh",
                  ("H3318", "Exod.20.2"): "Yahweh", ("H4191", "1Sam.17.50"): "David", ("H7725", "Gen.14.16"): "Abram", ("H935", "Gen.2.19"): "Yahweh", ("H2142", "Gen.40.14"): "chief"}
-        for (code, verse), who in known.items():
-            self.assertIn(who, [r["doer"] for r in use_list.every(self.db, code) if r["verse"] == verse], (code, verse))
+        for (code, ref), who in known.items():
+            self.assertIn(who, [r["doer"] for r in use_list.every(self.db, code) if r["verse"] == ref], (code, ref))
 
     def test_B16_five_versions_and_where_they_part(self):
         beside = versions.beside(self.db, "Gen.2.22")
@@ -266,7 +266,7 @@ class Reading(unittest.TestCase):
             self.assertNotIn(today.verse(self.db, own)["verse"], order[:3])
 
     def test_B30_each_address_opens(self):
-        names = {"chapter": "Gen.22", "about": "Gen.22", "verse": "Gen.22.1", "uses": "doer.0.H1254", "card": "H1254"}
+        names = {"chapter": "Gen.22", "about": "Gen.22", "verse": "Gen.22.1", "uses": "doer.0.H1254", "card": "H1254", "exhibit": "nun"}
         self.assertEqual(set(names), set(RECORDS))
         for kind, name in names.items():
             self.assertTrue(routes.record(self.db, f"{kind}/{name}.json"), kind)

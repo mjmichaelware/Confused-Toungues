@@ -1,0 +1,19 @@
+{
+ "number": 11,
+ "title": "One letter apart",
+ "line": "Isaiah sings of a vineyard, and the last line turns on two letters",
+ "say": [
+  "God waited for {w:H4941}, justice, and got {w:H4939}, bloodshed. He waited for {w:H6666}, doing right, and got {w:H6818}, a cry. Say each pair aloud."
+ ],
+ "show": [
+  {"kind": "letters", "pairs": [[["Isa.5.7", 12], ["Isa.5.7", 14]], [["Isa.5.7", 15], ["Isa.5.7", 17]]]},
+  {"kind": "verses", "head": "The line", "lit": ["H4941 H4939", "H6666 H6818"], "verses": [{"verse": "Isa.5.7", "words": [11, 17]}]}
+ ],
+ "not": "The verse does not explain its play on words. It lies in the sound, and a translation has to leave it or make a new one.",
+ "go": [
+  ["Isaiah 5", "?verse=Isa.5"],
+  ["Learn these letters", "?lesson=1"],
+  ["The cry", "?word=H6818"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

@@ -1,0 +1,18 @@
+{
+ "number": 29,
+ "title": "A week of words",
+ "line": "Seven things people say, one for each day",
+ "say": [
+  "One a day. Each opens the verse, the words, and what it does not say."
+ ],
+ "show": [
+  {"kind": "claims", "days": [["Sunday", 20], ["Monday", 149], ["Tuesday", 99], ["Wednesday", 101], ["Thursday", 98], ["Friday", 56], ["Saturday", 103]]}
+ ],
+ "not": "These seven were picked by hand out of all the answers, because each can be told in a breath. No one counted how often they are asked.",
+ "go": [
+  ["All the answers", "?claim=all"],
+  ["Ask your own", "?ask="],
+  ["The first lesson", "?lesson=1"]
+ ],
+ "source": "The answers were written by hand for this book. Every count in them is taken from the text."
+}

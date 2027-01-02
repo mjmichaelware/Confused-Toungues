@@ -18,14 +18,14 @@ The book is finished. The app is being built from it, one gate at a time. An ato
 | The reading page | 30 of 30 | proved |
 | 6. The agent | 50 of 50 | proved |
 | 7. The land | 30 of 30 | waits for a three-year-old phone |
-| 8. The door opens | 1 of 62 | started |
-| **All** | **253 of 314** | |
+| 8. The door opens | 30 of 62 | started |
+| **All** | **282 of 314** | |
 <!-- end status -->
 
 **Run it:** [`INSTALL.md`](INSTALL.md), five lines to type on a phone. Anywhere else, `python3 bin/hebrew load` builds the book and `python3 bin/hebrew start` opens it. `python3 -m tests` proves it. `python3 -m src.serve.export FOLDER` writes the public site as plain files, about 330 MB, for any host that serves files.
 
 <!-- numbers: written by tools/build_book.py -->
-**461,816 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.
+**461,828 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.
 
 | Part | What it is | Words | Lines in the text file |
 |---|---|---|---|
@@ -36,7 +36,7 @@ The book is finished. The app is being built from it, one gate at a time. An ato
 | E | The answer desk | 93,569 | 1,334 to 5,135 |
 | F | Data and math | 1,025 | 5,137 to 5,227 |
 | G | The system | 1,706 | 5,229 to 5,356 |
-| H | The build atoms | 16,376 | 5,358 to 7,623 |
+| H | The build atoms | 16,388 | 5,358 to 7,623 |
 | I | Word pages | 133,323 | 7,625 to 18,337 |
 | J | Chapter pages | 115,484 | 18,339 to 26,418 |
 | K | Links and bridges | 38,860 | 26,420 to 28,193 |

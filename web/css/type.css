@@ -30,6 +30,7 @@ p, li { text-wrap: pretty; }
 
 :lang(he), :lang(arc) { font-family: "Ruhl", "Noto Serif Hebrew", "SBL Hebrew", serif; font-size: 1.2em; line-height: 1.9; font-style: normal; }
 :lang(he) :lang(he), :lang(arc) :lang(he) { font-size: 1em; }
+:lang(la) { font-feature-settings: "locl" 0; } /* this face would print every Latin u as v */
 :lang(grc) { font-family: "Garamond", "Gentium Plus", serif; font-style: normal; }
 
 .label { font-style: italic; color: var(--quiet); }

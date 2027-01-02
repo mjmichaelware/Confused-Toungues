@@ -1,0 +1,19 @@
+{
+ "number": 28,
+ "title": "The words that are lost most",
+ "line": "Words you could not guess again from their Greek or their English",
+ "say": [
+  "Take away the Hebrew and keep only the translation. How hard is it to say which Hebrew word stood there? That is counted here in bits. Each bit doubles the guesses: at one bit there are two words to choose from, at five there are thirty-two.",
+  "Many of these are the rarer word of a pair. Hebrew poems say a thing twice, and a translation may have one word for both."
+ ],
+ "show": [
+  {"kind": "lost", "most": 40}
+ ],
+ "not": "Only words used 15 times or more are here, because small counts make the loss look smaller than it is. A word can be lost and its sense still kept.",
+ "go": [
+  ["How we count", "how.html"],
+  ["Three words for wrong", "?exhibit=sins"],
+  ["All the words people ask about", "?claim=all"]
+ ],
+ "source": "Counted in MACULA Hebrew, over nouns, verbs and adjectives. Names and Aramaic words are left out."
+}

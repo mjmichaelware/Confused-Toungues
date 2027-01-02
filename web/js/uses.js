@@ -8,7 +8,7 @@ import { mixed, script } from "./rtl.js";
 const PAGE = 100; // rows at a time
 const ORDERS = { book: "By book", form: "By form", doer: "By who does it" };
 
-function use(row, code) {
+export function use(row, code) {
   const language = code[0], [before, after_] = row.cut;
   return make("li", null, make("a", { href: `?verse=${row.verse}&word=${code}` }, row.title), " ", make("span", { class: "means" }, row.gloss),
     make("p", { class: `plain-line${language === "G" ? " ltr" : ""}` }, before ? "… " : "", row.words.flatMap(([text, after], i) => [make("span", { class: i === row.lit ? "lit" : null }, script(language, written(text, after))), written("", after) ? null : " "]), after_ ? "…" : ""));

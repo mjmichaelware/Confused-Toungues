@@ -1,0 +1,20 @@
+{
+ "number": 22,
+ "title": "The raised letter",
+ "line": "A name in Judges, with one letter hung above the line",
+ "say": [
+  "{v:Judg.18.30} names the priest of a carved image. His grandfather is {w:H4519}, Manasseh. In old Hebrew copies the letter nun hangs above the line. Lift it away, and the name left is Moses."
+ ],
+ "show": [
+  {"kind": "hand", "do": "lift", "word": ["Judg.18.30", 11], "at": 1, "other": "משה", "say": ["Manasseh", "Moses"]},
+  {"kind": "verses", "head": "The verse", "lit": ["H1647 H4519"], "verses": [{"verse": "Judg.18.30", "words": [7, 18]}]},
+  {"kind": "told", "verse": "Judg.18.30"}
+ ],
+ "not": "The scribes did not hide it. They hung the letter where every reader can see it.",
+ "go": [
+  ["Judges 18", "?verse=Judg.18"],
+  ["Gershom is the son of Moses in Exodus 2:22", "?verse=Exod.2.22"],
+  ["The name Manasseh", "?word=H4519"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

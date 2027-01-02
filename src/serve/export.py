@@ -31,13 +31,14 @@ def names(db):
     codes = [f"{r['language']}{r['number']}" for r in db.execute("SELECT language, number FROM lemma WHERE count > 0 ORDER BY language, number")]
     verses = [r[0] for r in db.execute("SELECT id FROM verse ORDER BY place")]
     chapters = list(dict.fromkeys(v.rsplit(".", 1)[0] for v in verses))
-    yield from ("maps", "chapters", "books", "claims", "lessons")
+    yield from ("maps", "chapters", "books", "claims", "lessons", "exhibits")
     yield from (f"{kind}/{c}" for kind in ("word", "card", "river") for c in codes)
     yield from (f"uses/book.{at}.{r['language']}{r['number']}" for r in db.execute("SELECT language, number, count FROM lemma WHERE count > 0") for at in range(0, min(r["count"], LISTED), 100))
     yield from (f"verse/{v}" for v in verses)
     yield from (f"{kind}/{c}" for kind in ("chapter", "about", "pairs") for c in chapters)
     yield from (f"claim/{r[0]}" for r in db.execute("SELECT number FROM claim"))
     yield from (f"lesson/{r[0]}" for r in db.execute("SELECT number FROM lesson"))
+    yield from (f"exhibit/{name}" for name, *_ in routes.record(db, "exhibits"))
     yield from (f"letters/{pair}" for pair in routes.letters.PAIRS)
     yield from (f"map/{name}/{k}/{x}.{y}" for name, held in routes.record(db, "maps")["maps"].items() for k, x, y in held["sheets"])
     yield from (f"visions/{a}-{b}" for a, b, *_ in routes.record(db, "chapters"))

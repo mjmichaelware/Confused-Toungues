@@ -1,0 +1,20 @@
+{
+ "number": 5,
+ "title": "Three words for wrong",
+ "line": "To miss, to bend, to rebel, and one English word",
+ "say": [
+  "Hebrew has three common words here. {w:H2398} can also mean to miss, as slingers do not miss in {v:Judg.20.16}. {w:H5771} is kin to a verb for being bent, as in {v:Ps.38.7}. {w:H6588} is kin to what a people does when it breaks from its king, as in {v:1Kgs.12.19}.",
+  "Follow them from left to right and see where they run together."
+ ],
+ "show": [
+  {"kind": "river", "words": "H2398+H5771+H6588"},
+  {"kind": "verses", "head": "One verse holds all three", "lit": ["H5771", "H6588", "H2403"], "verses": ["Exod.34.7"]}
+ ],
+ "not": "A root is where a word comes from. It does not decide what the word means in each verse, and many uses are plain wrongdoing.",
+ "go": [
+  ["Exodus 34:7", "?verse=Exod.34.7"],
+  ["People say sin means breaking a rule", "?claim=102"],
+  ["The verb for missing", "?word=H2398"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

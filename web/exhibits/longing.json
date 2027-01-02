@@ -1,0 +1,19 @@
+{
+ "number": 2,
+ "title": "Longing and rule",
+ "line": "A word used three times, and two of them in one sentence shape",
+ "say": [
+  "{w:H8669} is a longing, or a turning toward. It stands in only {H8669} places. In {v:Gen.3.16} it is the woman's. In {v:Gen.4.7} it is sin's, toward Cain. In {v:Song.7.11} it is a man's, toward the woman who loves him.",
+  "The first two verses also share the next verb, {w:H4910}, to rule. The third has no ruling in it."
+ ],
+ "show": [
+  {"kind": "verses", "lay": "triangle", "threads": true, "lit": ["H8669", "H4910"], "verses": [{"verse": "Gen.3.16", "words": [11, 16]}, {"verse": "Gen.4.7", "words": [8, 15]}, "Song.7.11"]}
+ ],
+ "not": "Genesis 3:16 does not say whether the ruling is an order or a description. The grammar allows both.",
+ "go": [
+  ["The bridge between the first two", "?bridge=Gen.3.16-Gen.4.7"],
+  ["People say it is God's design for marriage", "?claim=25"],
+  ["The word itself", "?word=H8669"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}

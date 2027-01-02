@@ -22,6 +22,7 @@ view("map", () => import("./map/view.js"));
 view("river", () => import("./river.js"));
 view("bridge", () => import("./bridge.js"));
 view("visions", () => import("./visions.js"));
+view("exhibit", () => import("./frame.js"));
 view("log", () => import("./log.js"));
 view("settings", () => import("./settings.js"));
 

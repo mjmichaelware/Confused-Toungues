@@ -1,0 +1,19 @@
+{
+ "number": 10,
+ "title": "Heard and obeyed",
+ "line": "One verb, two English words",
+ "say": [
+  "{w:H8085} is used {H8085} times. Mostly it is plain hearing. Sometimes the hearing is only finished when something is done about it, and English then says obey."
+ ],
+ "show": [
+  {"kind": "share", "word": "H8085", "columns": {"obey": ["obey", "obedien"], "hearken": ["hearken"], "hear": ["hear"]}},
+  {"kind": "verses", "head": "The same verb in three verses", "lit": ["H8085"], "verses": ["Deut.6.4", "Exod.24.7", "1Sam.15.22"]}
+ ],
+ "not": "Most uses are only hearing. The table counts verses of the King James, and a verse that has two of these words is counted once.",
+ "go": [
+  ["Every use", "?uses=H8085"],
+  ["Deuteronomy 6:4", "?verse=Deut.6.4"],
+  ["The word itself", "?word=H8085"]
+ ],
+ "source": "Hebrew: Open Scriptures Hebrew Bible. Word for word and old Greek: MACULA Hebrew. King James: public domain."
+}
