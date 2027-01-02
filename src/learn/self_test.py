@@ -7,7 +7,7 @@ import datetime
 import hashlib
 from math import comb
 
-from src.data.store import writing
+from src.data.store import setting, writing
 
 DAYS = 30
 NAME = "method test began"
@@ -24,8 +24,8 @@ def stop(mine):
 
 
 def began(mine):
-    row = mine.execute("SELECT value FROM setting WHERE name = ?", (NAME,)).fetchone()
-    return datetime.date.fromisoformat(row["value"]) if row else None
+    day = setting(mine, NAME)
+    return datetime.date.fromisoformat(day) if day else None
 
 
 def way(mine, key):

@@ -52,7 +52,7 @@ def _near(db, verses, top=4):
     for r in db.execute(f"SELECT * FROM link WHERE plane != 'passage' AND (verse_a IN ({marks}) OR verse_b IN ({marks})) ORDER BY bits DESC, verse_a, verse_b LIMIT ?", (*verses, *verses, 3 * top)):
         pair = (r["verse_a"], r["verse_b"])
         if len(out) < top and pair not in {(x["a"], x["b"]) for x in out}:  # a pair can be joined by its words and by a phrase; the stronger speaks for it
-            out.append({"id": f"link:{pair[0]}:{pair[1]}", "a": pair[0], "b": pair[1], "bits": r["bits"], "plane": r["plane"], "listed": r["listed"],
+            out.append({"id": f"link:{pair[0]}:{pair[1]}", "a": pair[0], "b": pair[1], "bits": r["bits"], "plane": r["plane"], "language": r["language"], "listed": r["listed"],
                         "shared": json.loads(r["shared"]), "source": SOURCE["link"]})
     return out
 
@@ -81,10 +81,14 @@ def for_text(db, text):
     places = [v for parsed, _, _ in refs.find_all(text) for v in refs.verses(db, parsed)[:3]]
     found = list(dict.fromkeys(places))[:3] or [v["id"] for v in search.verses(db, text, 3)]
     named = [f"{w['language']}{w['number']}" for w in search.words(db, text, 1)] if len(text.split()) < 3 else []
-    codes = list(dict.fromkeys(named + _telling(db, text, found)))[:MOST]
-    return {"state": "not checked", "claim": text, "verses": [verse(db, v) for v in found], "words": [word(db, c, found) for c in codes], "compare": [], "absent": [],
-            "how": "named" if places else "nearest wording", **(_beside_verses(found) if found else {"readings": [], "copies": []}), "links": _near(db, found) if found else [],
-            "others": [[c["number"], c["claim"]] for c in find(db, text)]}
+    return about(db, text, found, named, "named" if places else "nearest wording", find(db, text))
+
+
+def about(db, text, verses, named, how, others):
+    """A packet about these verses and words, which somebody else has chosen. how says where the verses came from."""
+    codes = list(dict.fromkeys(list(named) + _telling(db, text, verses)))[:MOST]
+    return {"state": "not checked", "claim": text, "verses": [verse(db, v) for v in verses], "words": [word(db, c, verses) for c in codes], "compare": [], "absent": [], "how": how,
+            **(_beside_verses(verses) if verses else {"readings": [], "copies": []}), "links": _near(db, verses) if verses else [], "others": [[c["number"], c["claim"]] for c in others]}
 
 
 def facts(packet):

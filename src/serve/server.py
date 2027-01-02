@@ -1,5 +1,6 @@
 """Serve the book to this device only: python3 -m src.serve.server. Other devices on the same network cannot reach it."""
 
+import contextlib
 import datetime
 import gzip
 import http.server
@@ -10,12 +11,14 @@ import threading
 import traceback
 import urllib.parse
 
+from src.agent import lock
+from src.data.fetch import home
 from src.data.store import connect, mine
 from src.serve import routes
 
 HOST, PORT = "127.0.0.1", 8766
 LONGEST = 2000  # letters in an address; nobody types more
-HEAVIEST = 20000  # bytes sent in one change
+HEAVIEST = {"application/json": 20_000, "image/jpeg": 3_000_000, "image/png": 3_000_000, "application/octet-stream": 60_000_000}  # bytes sent in one change: words, a photo of a page, a copy of your part
 GUARD = {"Content-Security-Policy": "default-src 'self'; img-src 'self' data: blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
          "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", "Cross-Origin-Resource-Policy": "same-origin"}
 
@@ -31,13 +34,16 @@ class Handler(http.server.BaseHTTPRequestHandler):
     do_HEAD = do_GET
 
     def do_POST(self):
-        """A change to the person's own part. Only a page of this book may send one, and only as JSON, which no form on another site can do."""
+        """A change to the person's own part. Only a page of this book may send one, and only as JSON, a photo or a copy, which no form on another site can do."""
         size, kind = self.headers.get("Content-Length", ""), self.headers.get("Content-Type", "").split(";")[0]
-        if not size.isdecimal() or int(size) > HEAVIEST or kind != "application/json" or not self._own_page():
+        if not size.isdecimal() or int(size) > HEAVIEST.get(kind, -1) or not self._own_page():
             self.close_connection = True
             return self._send(403, "text/plain; charset=utf-8", b"This change did not come from the book.")
+        given = self.rfile.read(int(size))
+        if kind != "application/json":
+            return self._serve(given)
         try:
-            sent = json.loads(self.rfile.read(int(size)))
+            sent = json.loads(given)
         except ValueError:
             sent = None
         if not isinstance(sent, dict):
@@ -50,7 +56,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
         where = urllib.parse.urlsplit(self.path)
         if len(self.path) > LONGEST:
             return self._send(414, "text/plain; charset=utf-8", b"That address is too long.")
-        asked, path = dict(urllib.parse.parse_qsl(where.query)), urllib.parse.unquote(where.path)
+        asked, path = dict(urllib.parse.parse_qsl(where.query, keep_blank_values=True)), urllib.parse.unquote(where.path)
         try:
             if path.startswith("/mine/"):
                 found = routes.own(self._held("db", lambda: connect(readonly=True)), self._held("mine", mine), path, asked, sent, datetime.date.today())
@@ -61,7 +67,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
         except Exception:  # one broken page must not leave the browser waiting
             traceback.print_exc()
             found = 500, "application/json; charset=utf-8", routes.as_json({"problem": "This page broke. The fault is in the program, not in what you typed."})
-        return self._send(*found)
+        return self._send(*found) if not callable(found[2]) else self._flow(*found)
 
     def _held(self, name, opener):
         """An open file, kept for as long as the connection lasts."""
@@ -79,19 +85,34 @@ class Handler(http.server.BaseHTTPRequestHandler):
         name = self.headers.get("Host", "").rsplit(":", 1)[0]
         return name in ("127.0.0.1", "localhost") and self.client_address[0] == HOST and self.headers.get("Sec-Fetch-Site", "none") in ("none", "same-origin")
 
+    def _flow(self, status, kind, run):
+        """An answer that is sent while it is being made. run is given a function that sends one piece."""
+        self._head(status, kind, {"Transfer-Encoding": "chunked"})
+
+        def write(piece):
+            with contextlib.suppress(ConnectionError):  # the person left; the answer is still finished and kept
+                self.wfile.write(f"{len(piece):x}\r\n".encode() + piece + b"\r\n")
+                self.wfile.flush()
+        try:
+            run(write)
+            write(b"")
+        except Exception:  # half an answer is out already, so the connection is broken off for the browser to see
+            traceback.print_exc()
+            self.close_connection = True
+
+    def _head(self, status, kind, more):
+        self.send_response(status)
+        for name, value in ({"Content-Type": kind, "Cache-Control": "no-cache"} | more | GUARD).items():
+            self.send_header(name, value)
+        self.end_headers()
+
     def _send(self, status, kind, body):
+        more = {"Location": body.decode()} if status == 303 else {}
         small = len(body) > 1500 and "gzip" in self.headers.get("Accept-Encoding", "") and "font" not in kind
         if small:
             body = gzip.compress(body, 5)
-        self.send_response(status)
-        self.send_header("Content-Type", kind)
-        self.send_header("Content-Length", str(len(body)))
-        self.send_header("Cache-Control", "no-cache")
-        if small:
-            self.send_header("Content-Encoding", "gzip")
-        for name, value in GUARD.items():
-            self.send_header(name, value)
-        self.end_headers()
+            more["Content-Encoding"] = "gzip"
+        self._head(status, kind, more | {"Content-Length": str(len(body))})
         if self.command != "HEAD":
             try:
                 self.wfile.write(body)
@@ -123,9 +144,10 @@ def main():
     except OSError:
         print(f"Port {port} is already in use. The book may already be open at http://{HOST}:{port}")
         return 1
-    print(f"The book is open at http://{HOST}:{port}  Press Ctrl and C to close it.", flush=True)
     try:
-        server.serve_forever()
+        with lock.only_one(home(), f"server.{port}"):  # this is how the stop command knows which program to end
+            print(f"The book is open at http://{HOST}:{port}  Press Ctrl and C to close it.", flush=True)
+            server.serve_forever()
     except KeyboardInterrupt:
         print("Closed.")
     return 0

@@ -4,41 +4,19 @@ import { written } from "./line.js";
 import { added, make, number } from "./make.js";
 import { mine, tell } from "./mine.js";
 import { hebrew } from "./rtl.js";
+import { hebrewVoice, listen, say } from "./voice.js";
 
 const ASK = { verb: "Tap the verb in each half. A half may have none.", front: "Tap what was moved in front of the verb." };
-const LISTENER = globalThis.SpeechRecognition ?? globalThis.webkitSpeechRecognition;
-
-/** The browser's own Hebrew voice, or null. Some browsers bring their list of voices a moment late. */
-async function hebrewVoice() {
-  const voices = globalThis.speechSynthesis;
-  if (!voices) return null;
-  if (!voices.getVoices().length) await new Promise((done) => { voices.addEventListener("voiceschanged", done, { once: true }); setTimeout(done, 700); });
-  return voices.getVoices().find((v) => /^(he|iw)\b/i.test(v.lang)) ?? null;
-}
 
 async function hear(body, note) {
   const voice = await hebrewVoice();
   if (voice) {
-    const say = new SpeechSynthesisUtterance(body.words.map((w) => w[0]).join(" "));
-    say.voice = voice; say.lang = voice.lang; say.rate = 0.75;
-    speechSynthesis.cancel(); speechSynthesis.speak(say);
+    say(body.words.map((w) => w[0]).join(" "), voice.lang, voice);
     note.replaceChildren(make("p", { class: "label" }, "The voice is modern Israeli. Nobody living has heard how King David spoke."));
     return;
   }
   const got = await tell("say", { verse: body.verse });
   note.replaceChildren(make("p", { class: "sound" }, got.sound), make("p", { class: "label" }, got.line));
-}
-
-/** What the browser's recognizer wrote down, or null when this browser has none. */
-function listen() {
-  if (!LISTENER) return Promise.resolve(null);
-  return new Promise((done) => {
-    const ear = new LISTENER();
-    ear.lang = "he-IL";
-    ear.onresult = (event) => done(event.results[0][0].transcript);
-    ear.onerror = ear.onend = () => done("");
-    ear.start();
-  });
 }
 
 async function speak(body, held, note, words) {
@@ -47,7 +25,7 @@ async function speak(body, held, note, words) {
     return;
   }
   note.replaceChildren(make("p", { class: "label" }, "Listening."));
-  const heard = await listen(), got = await tell("heard", heard === null ? { verse: body.verse } : { verse: body.verse, heard });
+  const heard = await listen("he-IL"), got = await tell("heard", heard === null ? { verse: body.verse } : { verse: body.verse, heard });
   words.forEach((w, i) => w.classList.toggle("heard", got.found.includes(i + 1)));
   note.replaceChildren(make("p", null, got.line));
 }

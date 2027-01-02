@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""hebrew load, start, stop, status, doctor, daily, share. One word for each thing the book does on a phone."""
+
+import contextlib
+import os
+import shutil
+import signal
+import subprocess
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from src.agent import kernel, lock  # noqa: E402
+from src.data.fetch import home  # noqa: E402
+from src.serve import doctor  # noqa: E402
+from src.serve.device import ocr, share  # noqa: E402
+from src.serve.server import HOST, PORT  # noqa: E402
+
+PLACE = int(os.environ.get("HEBREW_BOOK_PORT", PORT))
+HERE, SERVER = f"http://{HOST}:{PLACE}/", f"server.{PLACE}"
+PROGRAMS = {SERVER: ("src.serve.server", "server.log"), "agent": ("src.agent", "agent.log")}
+
+
+def python(*words, **given):
+    return subprocess.run([sys.executable, "-m", *words], cwd=ROOT, check=False, **given).returncode
+
+
+def phone(command, *words):
+    """Something only the phone can do. Anywhere else nothing happens."""
+    if shutil.which(command):
+        with contextlib.suppress(OSError, subprocess.TimeoutExpired):
+            subprocess.run([command, *words], timeout=10, check=False, capture_output=True)
+
+
+def load():
+    """Download the texts, build the book, find the links. Safe to run again: what is finished is kept."""
+    phone("termux-wake-lock")  # without it Android puts the job to sleep
+    try:
+        if python("src.data") or python("src.link"):
+            return 1
+        if shutil.which(ocr.COMMAND):
+            python("src.serve.device.ocr")
+    finally:
+        phone("termux-wake-unlock")
+    if "com.termux" in os.environ.get("PREFIX", "") and not (at := Path(os.environ["PREFIX"]) / "bin" / "hebrew").exists():
+        at.write_text(f'#!/bin/sh\nexec "{sys.executable}" "{Path(__file__).resolve()}" "$@"\n', encoding="utf-8")
+        at.chmod(0o755)
+        print("From now on the word hebrew works in any folder.")
+    print("The book is ready. Next: hebrew start")
+    return 0
+
+
+def answers():
+    try:
+        with urllib.request.urlopen(HERE + "data/books.json", timeout=2) as said:
+            return said.status == 200
+    except OSError:
+        return False
+
+
+def start(address="", quiet=False):
+    """The book and its agent, each once, and the page in the phone's browser. Closing Termux does not end them by itself."""
+    folder, was = home(), answers()
+    folder.mkdir(parents=True, exist_ok=True)
+    kernel.go(folder)
+    with lock.only_one(folder, "start", 20):  # two starts at once wait for each other, so neither begins a second program
+        for name, (module, file) in PROGRAMS.items():
+            if lock.holder(folder, name) is None:
+                with open(folder / file, "w", encoding="utf-8") as out:
+                    begun = subprocess.Popen([sys.executable, "-m", module], cwd=ROOT, stdin=subprocess.DEVNULL, stdout=out, stderr=out, start_new_session=True)
+                while begun.poll() is None and lock.holder(folder, name) is None:
+                    time.sleep(.02)
+    until = time.monotonic() + 15
+    while not answers():
+        if time.monotonic() > until:
+            print(f"The book did not open. What it said is in {folder / 'server.log'}. Next: hebrew doctor")
+            return 1
+        time.sleep(.1)
+    if not quiet:
+        print(f"{'The book is already open' if was else 'The book is open'} at {HERE}")
+    phone("termux-open-url", HERE + address.lstrip("/"))
+    return 0
+
+
+def stop():
+    """Everything ends within a second. Only programs that hold the book's own locks are touched."""
+    folder = home()
+    kernel.stop(folder)
+    running = {name: program for name in PROGRAMS if (program := lock.holder(folder, name))}
+    for how, longest in ((signal.SIGTERM, .6), (signal.SIGKILL, .3)):
+        for name, program in running.items():
+            if lock.holder(folder, name) == program:
+                with contextlib.suppress(ProcessLookupError):
+                    os.kill(program, how)
+        until = time.monotonic() + longest
+        while time.monotonic() < until and any(lock.holder(folder, name) for name in running):
+            time.sleep(.02)
+    left = [name for name in running if lock.holder(folder, name)]
+    print("It did not stop. Close Termux to end it." if left else "Stopped." if running else "Nothing was running.")
+    return bool(left)
+
+
+def status():
+    print(*doctor.now(HERE if answers() else ""), sep="\n")
+    return 0
+
+
+def check():
+    found = doctor.look(HERE if answers() else "")
+    print(*(line for _, line in found), sep="\n")
+    return 0 if all(good for good, _ in found) else 1
+
+
+def shared(words):
+    """What another app handed over opens as an answer."""
+    text = share.words(share.given(words[0])) if words else ""
+    return start(share.address(text, ""), quiet=True)
+
+
+def main(words):
+    word, rest = (words[0], words[1:]) if words else ("", [])
+    does = {"load": load, "start": start, "stop": stop, "status": status, "doctor": check, "daily": lambda: python("src.agent", "once"), "share": lambda: shared(rest),
+            "receive": lambda: print(*share.hook(Path(__file__).resolve()), sep="\n")}
+    if word not in does:
+        print("hebrew load      download the texts and build the book\nhebrew start     open the book\nhebrew stop      close it\nhebrew status    what is running\n"
+              "hebrew doctor    find what is wrong\nhebrew receive   let other apps share with the book")
+        return 2
+    return does[word]()
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

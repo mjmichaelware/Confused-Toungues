@@ -16,14 +16,16 @@ export function dress({ size, light } = now()) {
 const one = (name, legend, options, act) => make("fieldset", { class: "pick" }, make("legend", { class: "shown" }, legend), options.map(([value, shown]) => make("label", null,
   make("input", { type: "radio", name, value, checked: now()[name] === value, onchange: () => act(value) }), make("span", null, shown))));
 
-/** The panel. redraw is called when the text itself has to be set again. */
-export function panel(redraw, hebrew = true) {
+/** Help, size, light and the Name. redraw is called when the text itself has to be set again. */
+export function looks(redraw = () => null, hebrew = true) {
   const set = (name) => async (value) => { const saved = keep(name, value); dress(); redraw(); await saved; };
-  return make("details", { class: "panel" }, make("summary", null, "Size, light and help"),
-    make("fieldset", { class: "pick" }, make("legend", { class: "shown" }, "Under the words"), HELP.filter(([key]) => hebrew || key !== "vowels").map(([key, shown]) => make("label", null,
+  return [make("fieldset", { class: "pick" }, make("legend", { class: "shown" }, "Under the words"), HELP.filter(([key]) => hebrew || key !== "vowels").map(([key, shown]) => make("label", null,
       make("input", { type: "checkbox", checked: now().help[key], onchange: async (event) => { const saved = turn(key, event.target.checked); redraw(); await saved; } }), make("span", null, shown)))),
     one("size", "Size", [["1", "Small"], ["2", "Middle"], ["3", "Large"], ["4", "Largest"]], set("size")),
     one("light", "Light", [["dark", "Dark"], ["paper", "Paper"]], set("light")),
-    hebrew ? choose(redraw) : null,
-    make("p", null, make("button", { type: "button", onclick: () => print() }, "Print this chapter")));
+    hebrew ? choose(redraw) : null];
 }
+
+/** The same, folded away beside a chapter. */
+export const panel = (redraw, hebrew = true) => make("details", { class: "panel" }, make("summary", null, "Size, light and help"), ...looks(redraw, hebrew).filter(Boolean),
+  make("p", null, make("button", { type: "button", onclick: () => print() }, "Print this chapter")));

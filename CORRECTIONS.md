@@ -17,7 +17,11 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | 2027-01-02 | Atom G-08: 1 Samuel 1:11 holds both remember and forget | Job 11:16 does | "Do not forget" says remember |
 | 2027-01-02 | Atoms K-22 and K-23 in `axes.py` | `marker.py` | A file and a folder cannot both be called axes |
 | 2027-01-02 | Atom E-27: 505 in step against 236, 149 turned against 250 | 599 against 318, 238 against 342 | The mended search above. This line of the plan had been missed |
+| 2027-01-02 | Atom A-23: the agent makes sound files at night | It makes the day ready without them, and the page speaks the words itself | The phone's voice can speak, but the command for it has no way to save a file |
+| 2027-01-02 | Atom A-17: any maker of models | Only makers with a free amount, and a model on the phone itself | The rule of spending nothing |
 
 ## Known and harmless
 
 - The book's own chance test for verse links (`tools/linking.py`) drops a word when a shuffle deals it twice to one verse: about 4,600 of 177,000 words. With the fault mended, verse pairs sharing three or more rare words by luck are still 3 to 8, against 2,527 in the real text. The app's own chance test does not have the fault.
+- Atom A-11 asks for 50 messy questions and atom A-29 for 30 real ones. Both lists (`tests/hand/messy.json`, `tests/hand/hard.json`) were written by the builder, not gathered from people. The 100 planted errors for atom A-20 were too.
+- Every command of the phone (battery, notices, timer, voice) is played by a small program in the tests. None of it has run on a real phone.

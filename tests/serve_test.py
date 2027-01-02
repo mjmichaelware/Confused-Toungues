@@ -59,7 +59,7 @@ class Served(unittest.TestCase):
         self.assertEqual(self.send("/mine/note", good, Origin=own)[0], 200)
         for status, asked in ((403, {"Origin": "http://evil.example"}), (403, {"Origin": "null"}), (403, {"Host": "evil.example"}), (403, {"Sec-Fetch-Site": "cross-site"}), (403, {"kind": "text/plain"}), (403, {"kind": "application/x-www-form-urlencoded"})):
             self.assertEqual(self.send("/mine/note", good, **asked)[0], status, asked)
-        self.assertEqual(self.send("/mine/note", "x" * (server.HEAVIEST + 1))[0], 403)
+        self.assertEqual(self.send("/mine/note", "x" * (server.HEAVIEST["application/json"] + 1))[0], 403)
         for body in ("", "[1]", "not json", '"text"'):
             self.assertEqual(self.send("/mine/note", body)[0], 400, body)
         for address in ("/data/books.json", "/", "/mine/", "/mine/nothing"):

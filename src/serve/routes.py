@@ -1,7 +1,7 @@
 """One address for each question. The names never change, so a link sent today still opens next year.
 
 Pages: /?word=H6763  /?claim=16  /?claim=all  /?ask=Eve+ate+an+apple  /?find=hesed
-       /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all   and the reading pages, which are named in src/read/__init__.py
+       /?log=all  /?settings=all  /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all   and the reading pages, which are named in src/read/__init__.py
 Records: /data/word/H6763.json  /data/claim/16.json  /data/claims.json  /data/books.json  /data/lesson/1.json  /data/lessons.json  /data/letters/דר.json
 Answers: /find?q=hesed  /ask?q=Eve+ate+an+apple  and /mine/..., which is the person's own part and is in person.py
 """
@@ -19,7 +19,8 @@ from src.learn import store as lessons
 from src.lex import page, refs, search
 from src.read import RECORDS as RECORDS_TO_READ
 from src.read import chapter
-from src.serve import person, readable
+from src.serve import desk, person, readable, shell
+from src.serve.device import share
 from src.serve.nothere import NotHere
 
 WEB = Path(__file__).resolve().parents[2] / "web"
@@ -107,7 +108,7 @@ def file(path):
     return KINDS[at.suffix], at.read_bytes()
 
 
-def shell(db, asked):
+def first(db, asked):
     """The one HTML page, with the readable form of the address already inside it."""
     text = (WEB / "index.html").read_text(encoding="utf-8")
     name, body = readable.page(db, asked, RECORDS | LISTS | {"find": find, "ask": ask})
@@ -118,12 +119,18 @@ def shell(db, asked):
 
 
 def own(db, mine, path, asked, sent, date):
-    """(status, kind, body) for the person's own part. sent is None for reading and a dictionary for a change."""
-    does = (person.READ if sent is None else person.CHANGE).get(path.removeprefix("/mine/"))
+    """(status, kind, body) for the person's own part. sent is None for reading, a dictionary for a change, and bytes for a file."""
+    table = person.READ | desk.READ if sent is None else desk.GIVEN if isinstance(sent, bytes) else person.CHANGE | desk.CHANGE
+    does = table.get(path.removeprefix("/mine/"))
     try:
         if not does:
             raise NotHere("There is nothing at this address.")
-        return 200, KINDS[".json"], as_json(does(db, mine, asked if sent is None else sent, date))
+        found = does(db, mine, asked if sent is None else sent, date)
+        if isinstance(found, bytes):
+            return 200, "application/octet-stream", found
+        if callable(found):  # an answer that comes in steps, one line of JSON for each
+            return 200, "application/x-ndjson; charset=utf-8", lambda write: found(lambda step: write(as_json(step) + b"\n"))
+        return 200, KINDS[".json"], as_json(found)
     except NotHere as err:
         return 404, KINDS[".json"], as_json({"problem": str(err)})
     except ValueError as err:
@@ -136,13 +143,17 @@ def answer(db, path, asked):
     """(status, kind, body) for one request."""
     try:
         if path == "/":
-            return 200, KINDS[".html"], shell(db, asked)
+            return 200, KINDS[".html"], first(db, asked)
         if path == "/find":
             return 200, KINDS[".json"], as_json(find(db, asked.get("q", "")))
         if path == "/ask":
             return 200, KINDS[".json"], as_json(ask(db, asked.get("q", "")))
         if path.startswith("/data/"):
             return 200, KINDS[".json"], as_json(record(db, path[6:]))
+        if path == "/share":  # a phone hands over what was shared, and the answer page opens with the words alone
+            return 303, KINDS[".txt"], share.address(share.words(*(asked.get(k, "") for k in ("title", "text", "url")))).encode()
+        if path == "/sw.js":
+            return 200, KINDS[".js"], shell.worker()
         kind, body = file(path)
         return 200, kind, body
     except NotHere as err:

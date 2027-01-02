@@ -1,12 +1,12 @@
 // The lessons, each one page you can scroll, and the page of today. A rule, a look, a contrast, a try, and your own word that it is done.
 
+import { box, listening, restDay } from "./choice.js";
 import { record } from "./data.js";
 import { line as wordsOf } from "./line.js";
 import { added, make, number } from "./make.js";
 import { mine, shown, tell } from "./mine.js";
 import { curly, hebrew, mixed } from "./rtl.js";
 
-const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const HELP = [["letters", "English letters under the words"], ["glosses", "Meanings under the words"], ["vowels", "Vowel marks"]];
 const PRACTICE = {
   draw: (what) => [`?train=draw&letters=${what}`, "Draw the letters"],
@@ -74,9 +74,6 @@ async function everything() {
     ...sections.map(([name, rows]) => part(name, make("ol", { class: "claims" }, rows.map(([n, title]) => make("li", null, make("a", { href: `?lesson=${n}` }, `${n}. ${curly(title)}`), past.has(n) ? make("span", { class: "label" }, "done") : null)))))] };
 }
 
-/** A switch that is a plain checkbox with its words beside it. */
-const box = (text, on, change) => make("label", { class: "check" }, make("input", { type: "checkbox", checked: on, onchange: (e) => change(e.target.checked) }), text);
-
 function offer(given) {
   if (!given) return null;
   const at = make("section", { class: "mark" }, make("p", null, given.line), make("p", { class: "row" },
@@ -101,14 +98,13 @@ const inside = (day) => (day.rest ? "rest" : [day.lesson ? `lesson ${day.lesson.
 
 async function today() {
   const own = await mine("today"), held = await mine("switches"), { method } = own;
-  const rest = make("select", { onchange: (e) => tell("rest", { day: Number(e.target.value) }).then(async () => page.replaceChildren(...(await today()).body)) }, DAYS.map((d, i) => make("option", { value: i, selected: i === own.rest }, d)));
-  const page = document.getElementById("page");
+  const page = document.getElementById("page"), again = async () => page.replaceChildren(...(await today()).body);
   return { title: "Today", look: "two", body: [
     make("section", { class: "wide" }, make("p", { class: "label" }, shown(own.today.date)), make("h1", null, "Today"), plan(own.today)), offer(own.offer),
-    make("div", { class: "side" }, part("The week", make("ul", { class: "week" }, own.week.map((d) => make("li", null, make("span", null, d.day), make("span", { class: "label" }, inside(d))))), make("label", { class: "check" }, "Day of rest ", rest)),
+    make("div", { class: "side" }, part("The week", make("ul", { class: "week" }, own.week.map((d) => make("li", null, make("span", null, d.day), make("span", { class: "label" }, inside(d))))), restDay(own.rest, again)),
       part("Your words", make("p", null, `You have met ${number(own.words)} different words and done ${own.done.length} of 55 lessons.`), make("p", null, make("a", { href: "?lesson=all" }, "All lessons")), make("p", null, make("a", { href: "?notes=all" }, "Your notes")))),
     make("div", { class: "side" }, part("Help on the page", HELP.map(([name, text]) => box(text, held.help[name], (on) => tell("switch", { name, on })))),
-      part("Listening", make("p", null, held.about), box("Let the phone listen", held.listening, (on) => tell("switch", { name: "listening", on }))),
+      part("Listening", listening(held.listening, held.about)),
       part("Try out the method", make("p", null, "This book mixes the kinds of pairs. For thirty days it can give you half of them one kind at a time, and then show you both side by side."),
         method.report ? make("p", null, method.report.line) : null, box("Try both ways", Boolean(method.began), (on) => tell("method", { on }))))].filter(Boolean) };
 }

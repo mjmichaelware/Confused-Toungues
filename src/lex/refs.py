@@ -44,7 +44,7 @@ def book_of(name):
     key = "".join(words)
     if key in NAMES:
         return NAMES[key]
-    near = {osis for name, osis in NAMES.items() if len(key) >= 3 and name.startswith(key)}
+    near = {osis for name, osis in NAMES.items() if len(key) >= 3 and name.startswith(key) and not name.startswith("the")}
     return near.pop() if len(near) == 1 else None
 
 
@@ -65,7 +65,8 @@ def parse(text):
 
 
 INSIDE = re.compile(r"(?:\b(?:[123]|1st|2nd|3rd|first|second|third|i{1,3})\s*)?\b[A-Za-z]{2,}(?: of [A-Za-z]+)?\.?\s*(?:chapter\s*)?\d{1,3}"
-                    r"(?:\s*[:.]\s*\d{1,3}|\s+verses?\s+\d{1,3})?(?:\s*[-–]\s*\d{1,3}(?:[:.]\d{1,3})?)?", re.I)
+                    r"(?:\s*[:.]\s*\d{1,3}|\s+verses?\s+\d{1,3})?(?:\s*[-–]\s*\d{1,3}(?:[:.]\d{1,3})?)?(?!\d)", re.I)
+ALSO_WORDS = set("is am he so as ho la do go no joe pro act mat ex re job ti song".split()) - {"job", "song"}  # short names that are words too; in a sentence they are places only with a verse behind them
 
 
 def find_all(text):
@@ -73,6 +74,8 @@ def find_all(text):
     out, at = [], 0
     while match := INSIDE.search(text, at):
         place = parse(match.group())
+        if place and place["verse"] is None and match.group().split()[0].lower().strip(".") in ALSO_WORDS:
+            place = None
         if place:
             out.append((place, match.start(), match.end()))
         at = match.end() if place else match.start() + len(match.group().split()[0])

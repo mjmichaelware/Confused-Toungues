@@ -41,15 +41,17 @@ function fail(place, err) {
   place.append(make("p", { class: "problem" }, err.message));
 }
 
-/** Two forms, your words, then the mark. */
-function pair(item, help) {
+const SILENT = { read: (key) => mine("mark", { key }), send: (sent) => tell("pair", sent), heard: null };
+
+/** Two forms, your words, then the mark. heard, where there is a voice, fills in your words. */
+function pair(item, help, { read, send, heard } = SILENT) {
   return (turn, place, next) => {
     const words = make("textarea", { rows: 2, "aria-label": "Your words", placeholder: "Your words" });
     const reveal = async () => {
       let body;
-      try { body = await mine("mark", { key: turn.key }); } catch (err) { fail(place, err); return; }
+      try { body = await read(turn.key); } catch (err) { fail(place, err); return; }
       const choose = async (clear) => {
-        try { const got = await tell("pair", { key: turn.key, words: words.value, clear, way: turn.way }); item.back.push(got.back); next(); } catch (err) { fail(place, err); }
+        try { const got = await send({ key: turn.key, words: words.value, clear, way: turn.way }); item.back.push(got.back); next(); } catch (err) { fail(place, err); }
       };
       place.replaceChildren(...[make("h2", { tabindex: "-1" }, mixed(`${begun(body.mark)}.`)),
         words.value.trim() ? make("p", null, make("span", { class: "label" }, "You said: "), words.value.trim()) : null,
@@ -61,7 +63,7 @@ function pair(item, help) {
       place.querySelector("h2").focus();
     };
     place.replaceChildren(make("div", { class: "poles big" }, turn.forms.map(([text, sound]) => make("div", { class: "pole" }, hebrew(text), help.letters ? make("span", { class: "sound" }, sound) : null))),
-      make("h2", { tabindex: "-1" }, turn.question), words, make("div", { class: "choices" }, button("Show the mark", reveal)));
+      make("h2", { tabindex: "-1" }, turn.question), words, make("div", { class: "choices" }, heard ? button("Say it", () => heard(words).catch((err) => fail(place, err))) : null, button("Show the mark", reveal)));
   };
 }
 
@@ -110,8 +112,27 @@ function claim(item, place, next) {
   place.replaceChildren(make("p", { class: "label" }, "Someone says to you"), make("h1", { tabindex: "-1" }, mixed(begun(item.heard))), make("p", null, "Answer out loud, as you would to a friend. Then look."), make("div", { class: "choices" }, button("I have answered", reveal)));
 }
 
+/** Asked aloud, one question at a time. The next one is not fetched before this one is closed. */
+async function aloud() {
+  const [{ say, listen }, { help, listening, about }] = await Promise.all([import("./voice.js"), mine("switches")]), place = make("section", { class: "turn-card", "aria-live": "polite" }), item = { back: [] };
+  const heard = async (words) => {
+    if (!listening) throw new Error(`${about} The switch is under Settings.`);
+    words.value = (await listen("en-US")) ?? (await tell("listen")).heard;
+  };
+  const read = async (key) => { const body = await mine("its-mark", { key }); say(body.say, "en-US"); return body; };
+  const next = async () => {
+    const got = await mine("question");
+    if (!got.turn) { place.replaceChildren(...home(got.say)); return; }
+    pair(item, help, { read, send: (sent) => tell("its-answer", sent), heard })(got.turn, place, next);
+    place.querySelector(".choices").append(button("Again", () => say(got.say, "en-US")));
+    say(got.say, "en-US");
+  };
+  await next();
+  return [place];
+}
+
 const KINDS = {
-  pairs, letters,
+  pairs, letters, voice: aloud,
   draw: async ({ letters: which }) => (await import("./stroke.js")).pads(which, run, home),
   claims: async () => run((await mine("claims")).claims, claim, () => home("That is all for now")),
 };

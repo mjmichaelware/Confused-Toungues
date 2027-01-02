@@ -102,9 +102,20 @@ def _found(got):
     return f"Found for {got['asked']}", f"<h1>Found for {safe(got['asked'])}</h1>" + (_lines(rows) or "<p>Nothing was found.</p>")
 
 
+ASK = ('<h1>Ask</h1><p>Something you heard, a place, a word, or a page in Hebrew.</p><form action="./"><p><label for="ask">Your question</label></p><p><input id="ask" name="ask" autocomplete="off"></p>'
+       '<p><button>Ask</button></p></form><p>Speaking and photos need scripts, which are off in this browser.</p>')
+YOURS = {"log": ("What it did", "hebrew status"), "settings": ("Settings", "hebrew status"), "learn": ("Today", ""), "train": ("The trainer", ""), "notes": ("Your notes", "")}
+
+
+def _yours(name, command):
+    """Your own part is drawn by scripts alone, so that no page of the book ever has it inside."""
+    other = f" In Termux, the words {command} show what is running." if command else ' The <a href="?lesson=all">lessons</a> can be read without them.'
+    return name, f"<h1>{name}</h1><p>This page needs scripts, which are off in this browser.{other}</p>"
+
+
 def page(db, asked, get):
     """(title, HTML) for an address, or two empty texts for the first page. get holds the functions that bring each kind of record."""
-    kind = next((key for key in asked if key in ("word", "verse", "chapter", "uses", "claim", "ask", "find", "lesson")), "")  # the first one named is the page; a word after a verse is only lit
+    kind = next((key for key in asked if (asked[key].strip() or key == "ask") and key in ("word", "verse", "chapter", "uses", "claim", "ask", "find", "lesson")), "")  # the first one named is the page; a word after a verse is only lit
     if kind == "word":
         return _word(get["word"](db, asked["word"]))
     if kind == "verse":
@@ -117,8 +128,10 @@ def page(db, asked, get):
         return _claims(get["claims"](db)) if asked["claim"] == "all" else _claim(get["claim"](db, asked["claim"]))
     if kind == "lesson":
         return _lessons(get["lessons"](db)) if asked["lesson"] == "all" else _lesson(get["lesson"](db, asked["lesson"]))
+    if kind == "ask" and not asked["ask"].strip():
+        return "Ask", ASK
     if kind == "ask":
         return _claim(get["ask"](db, asked["ask"]))
     if kind == "find":
         return _found(get["find"](db, asked["find"]))
-    return "", ""
+    return _yours(*YOURS[mine]) if (mine := next((key for key in asked if key in YOURS), "")) else ("", "")

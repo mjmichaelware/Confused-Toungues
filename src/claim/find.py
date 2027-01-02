@@ -9,7 +9,9 @@ from src.lex import refs
 COMMON = set("""a about all also am an and any anything are as at be because been being but by can come could did do does doing exactly for from get go going got had has have he her here him his
 how i if in into is it its just like made make many may me mean means meaning more most must my never no not of off on only or our out over really said say saying says she should
 so some somebody someone something than that the their them then there these they thing things this those to too true up us use used very was we well were what when where which who whom
-why will with without would yes you your bible verse verses scripture text book passage christians christian people tell told call called actually literally basically""".split())
+why will with without would yes you your bible verse verses scripture text book passage christians christian people tell told call called actually literally basically
+ok okay um uh hey yo dude honestly whats wheres hows whos thats theres heres isnt arent dont doesnt didnt wasnt werent cant couldnt wont wouldnt shouldnt havent hasnt ive youre theyre shes hes im
+ill youll theyll gonna wanna gotta""".split())
 SAME = {"devil": "satan", "lucifer": "lucifer", "kids": "child", "kid": "child", "children": "child", "childs": "child", "son": "son", "wives": "wife", "women": "woman", "men": "man",
         "gay": "homosexual", "gays": "homosexual", "homosexuality": "homosexual", "lesbian": "homosexual", "christ": "jesus", "yeshua": "jesus", "messianic": "messiah",
         "serpent": "snake", "serpents": "snake", "slave": "slavery", "slaves": "slavery", "burned": "burn", "burning": "burn", "spirits": "spirit", "ghosts": "ghost",
@@ -22,8 +24,8 @@ SAME = {"devil": "satan", "lucifer": "lucifer", "kids": "child", "kid": "child",
 
 def tokens(text):
     """The telling words of a line, each in one shape. Falls back to every word when only common ones were typed."""
-    every = [_shape(w) for w in fold(text.replace("’", "'").replace("'s ", " ")).split()]
-    return [w for w in every if w not in COMMON] or every
+    said = fold(text.replace("’", "'").replace("'s ", " ")).split()
+    return [s for w in said if w not in COMMON and (s := _shape(w)) not in COMMON] or [_shape(w) for w in said]
 
 
 def _shape(word):

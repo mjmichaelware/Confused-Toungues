@@ -6,7 +6,7 @@ Nothing in a plan carries a date from before. It is made from what has been done
 import datetime
 
 from src.data.books import title
-from src.data.store import writing
+from src.data.store import choose, setting
 from src.learn import answer_drill, met, pick, ready
 
 FIRST = "Gen.22 Ruth.1 Ruth.2 Ruth.3 Ruth.4 Jonah.1 Jonah.2 Jonah.3 Jonah.4 1Sam.3 Gen.37 Gen.38 Gen.39 Gen.40 Gen.41 Gen.42 Gen.43 Gen.44 Gen.45".split()  # as in lesson 54
@@ -36,16 +36,14 @@ def skip(mine, chapter, today):
 
 
 def rest_day(mine):
-    row = mine.execute("SELECT value FROM setting WHERE name = 'rest day'").fetchone()
-    return int(row["value"]) if row else REST
+    return int(setting(mine, "rest day", REST))
 
 
 def choose_rest_day(mine, weekday):
     """0 is Monday and 6 is Sunday."""
     if weekday not in range(7):
         raise ValueError("A week has seven days.")
-    with writing(mine):
-        mine.execute("INSERT INTO setting VALUES ('rest day', ?1) ON CONFLICT (name) DO UPDATE SET value = ?1", (str(weekday),))
+    choose(mine, "rest day", str(weekday))
 
 
 def week(db, mine, today):

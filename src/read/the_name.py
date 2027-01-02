@@ -4,7 +4,7 @@ web/js/the_name.js holds the same table for the page; a test keeps the two alike
 """
 
 from src.data.clean import letters
-from src.data.store import writing
+from src.data.store import choose, setting
 
 LETTERS = "YHWH"  # how the sound line shows them until the person has chosen
 # key: (what is said, what is said where the vowels are those of God, what a voice reads, what the choice means)
@@ -17,15 +17,13 @@ CHOICES = {
 
 def get(mine):
     """The person's choice, or an empty text while they have not been asked."""
-    row = mine.execute("SELECT value FROM setting WHERE name = 'the name'").fetchone()
-    return row["value"] if row else ""
+    return setting(mine, "the name")
 
 
 def put(mine, choice):
     if choice not in CHOICES:
         raise ValueError("There are three ways to say it: lord, name or sound.")
-    with writing(mine):
-        mine.execute("INSERT INTO setting VALUES ('the name', ?1) ON CONFLICT (name) DO UPDATE SET value = ?1", (choice,))
+    choose(mine, "the name", choice)
     return choice
 
 

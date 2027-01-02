@@ -7,14 +7,28 @@ const os = require("node:os");
 const path = require("node:path");
 
 const ROOT = path.resolve(__dirname, ".."), PORT = 8700 + (process.pid % 200), BASE = `http://127.0.0.1:${PORT}/`;
-const MINE = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "hebrew-book-")), "mine.db"); // never the person's own file
+const BOOK = process.env.HEBREW_BOOK_HOME ?? path.join(os.homedir(), "hebrew-book");
+
+/** A home for one server: the book itself, and a part that is nobody's. */
+function room() {
+  const at = fs.mkdtempSync(path.join(os.tmpdir(), "hebrew-book-"));
+  for (const name of ["book.db", "links", "sources"]) if (fs.existsSync(path.join(BOOK, name))) fs.symlinkSync(fs.realpathSync(path.join(BOOK, name)), path.join(at, name));
+  return at;
+}
+
+async function serve(port, home = room()) {
+  const server = spawn(process.env.PYTHON ?? "python3", ["-m", "src.serve.server"], { cwd: ROOT, env: { ...process.env, HEBREW_BOOK_PORT: String(port), HEBREW_BOOK_HOME: home, HEBREW_BOOK_MINE: path.join(home, "mine.db") }, stdio: ["ignore", "pipe", "inherit"] });
+  await new Promise((ready, fail) => { server.stdout.once("data", ready); server.once("exit", () => fail(new Error("The server did not start."))); });
+  return server;
+}
+const LONGEST = 90000; // thousandths of a second for one test
 const tests = [];
 const test = (name, run) => tests.push([name, run]);
-module.exports = { test, BASE, PORT, ROOT, assert };
+module.exports = { test, BASE, PORT, ROOT, assert, serve };
 
 const still = (page) => page.waitForFunction(() => !document.getElementById("page").hasAttribute("aria-busy"));
 async function open(browser, address, settings = {}) {
-  const room = await browser.newContext({ viewport: { width: 390, height: 844 }, ...settings });
+  const room = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: "block", ...settings });
   const page = await room.newPage();
   page.faults = [];
   page.on("pageerror", (err) => page.faults.push(String(err)));
@@ -120,7 +134,7 @@ test("nothing typed can become code", async (browser) => {
 });
 
 test("first screen under 300 KB", async (browser) => {
-  const room = await browser.newContext(), page = await room.newPage();
+  const room = await browser.newContext({ serviceWorkers: "block" }), page = await room.newPage();
   let size = 0;
   page.on("response", async (r) => { size += Number(r.headers()["content-length"] ?? 0); });
   await page.goto(BASE, { waitUntil: "networkidle" });
@@ -128,15 +142,14 @@ test("first screen under 300 KB", async (browser) => {
 });
 
 async function main() {
-  const server = spawn(process.env.PYTHON ?? "python3", ["-m", "src.serve.server"], { cwd: ROOT, env: { ...process.env, HEBREW_BOOK_PORT: String(PORT), HEBREW_BOOK_MINE: MINE }, stdio: ["ignore", "pipe", "inherit"] });
-  await new Promise((ready, fail) => { server.stdout.once("data", ready); server.once("exit", () => fail(new Error("The server did not start."))); });
-  const browser = await chromium.launch();
-  for (const file of fs.readdirSync(__dirname).filter((f) => /^browser_.*\.js$/.test(f))) require(path.join(__dirname, file))({ test, open, still });
+  const server = await serve(PORT), browser = await chromium.launch();
+  for (const file of fs.readdirSync(__dirname).filter((f) => /^browser_.*\.js$/.test(f))) require(path.join(__dirname, file))({ test, open, still, serve });
   const wanted = process.argv.slice(2), broken = [], queue = tests.filter(([name]) => !wanted.length || wanted.some((w) => name.includes(w))), all = queue.length;
   await Promise.all([0, 1, 2].map(async () => {
     while (queue.length) {
       const [name, run] = queue.shift();
-      try { await run(browser); } catch (err) { broken.push(name); console.log(`FAIL  ${name}\n${err.stack}`); }
+      const late = new Promise((_, fail) => { setTimeout(() => fail(new Error(`It took longer than ${LONGEST / 1000} seconds.`)), LONGEST).unref(); });
+      try { await Promise.race([run(browser), late]); } catch (err) { broken.push(name); console.log(`FAIL  ${name}\n${err.stack}`); }
     }
   }));
   await browser.close();

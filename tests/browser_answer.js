@@ -18,10 +18,11 @@ module.exports = ({ test, open, still }) => {
   });
 
   test("C-011 a claim nobody checked says so, and so does a proposed one", async (browser) => {
-    const page = await open(browser, "?ask=jesus%20wept%20because%20he%20was%20sad");
+    const page = await open(browser, "?ask=john%2011%3A35%20jesus%20wept%20because%20he%20was%20sad");
     assert.match(await page.textContent(".mark"), /Nobody has checked this one/);
     assert.match(await page.textContent(".answer"), /does not mean that nobody argues/);
     assert.equal(await page.$("text=Make a picture to send"), null);
+    await page.route("**/mine/answer", (route) => route.fulfill({ status: 404, json: {} })); // where no agent runs, the facts still come
     await page.route("**/ask?*", async (route) => { const came = await route.fetch(), body = await came.json(); await route.fulfill({ json: { ...body, state: "proposed", says: "It is used once." } }); });
     await page.goto(page.url());
     await still(page);

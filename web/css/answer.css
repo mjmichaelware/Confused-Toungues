@@ -13,3 +13,20 @@
 .card { display: grid; gap: .9rem; justify-items: start; }
 .card img { display: block; width: 100%; max-width: 24rem; height: auto; border: 1px solid var(--rule); }
 .card a { min-height: 2.75rem; display: inline-flex; align-items: center; }
+/* The page where you ask, the log and the settings. */
+.entry textarea { min-height: 5rem; }
+.entry .choices { max-width: 30rem; }
+.steps { display: grid; gap: .5rem; }
+.steps li { border-left: 3px solid var(--rule); padding-left: .9rem; }
+.steps li:last-child { border-left-color: var(--chosen); }
+.leaves { white-space: pre-wrap; border: 1px solid var(--rule); padding: .9rem; margin: 0; max-height: 22rem; overflow: auto; }
+.care { padding: .9rem; border: 1px solid var(--rule); border-left: 3px solid var(--chosen); }
+.day > summary { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; min-height: 2.75rem; cursor: pointer; }
+.acts { display: grid; }
+.acts summary { min-height: 2.75rem; display: grid; grid-template-columns: 1rem 5.2rem 1fr; gap: .3rem; padding: .5rem 0; cursor: pointer; }
+.past li { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: center; }
+.acts details { border-top: 1px solid var(--rule); }
+.acts details[open] { padding-bottom: .9rem; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .9rem; }
+.field { display: grid; gap: .3rem; }
+.field input { width: 100%; }

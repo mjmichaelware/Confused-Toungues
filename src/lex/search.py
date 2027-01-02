@@ -81,11 +81,11 @@ def _by_english(rows, text, add):
             continue
         glosses, line, old, squashed, folded = _english(row["gloss"], row["renderings"])
         if mind in glosses:
-            add(row, 28 - glosses.index(mind), "meaning")
+            add(row, 28 - .15 * glosses.index(mind), "meaning")
         elif inside in line:
             add(row, 18, "meaning")
         elif tight in old or len(mind) >= 8 and tight in squashed:
-            add(row, 20 + min(row["count"], 400) / 50, "old rendering")
+            add(row, 20 + min(row["count"], 400) / 60, "old rendering")
         elif inside in folded:
             add(row, 14, "old rendering")
 

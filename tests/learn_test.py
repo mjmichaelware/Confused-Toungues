@@ -9,6 +9,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from src.agent import log
 from src.claim import tone
 from src.data.clean import letters as only
 from src.data.store import MINE_NUMBER, connect, mine
@@ -400,6 +401,7 @@ class Plans(Learning):
             self.assertEqual(db.execute("SELECT number FROM schema_meta").fetchone()["number"], MINE_NUMBER)
             self.assertEqual(tuple(db.execute("SELECT times_seen, gap FROM met").fetchone()), (3, 0))
             notes.put(db, "Gen.1.1", "still here")
+            log.add(db, "agent", "A plan")
 
 
 if __name__ == "__main__":

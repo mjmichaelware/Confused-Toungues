@@ -9,9 +9,10 @@ SHOWN = 3
 _GREEK = {book.osis for book in all_books("greek")}
 
 
-def _kind(ref, other, row):
-    """The name of its table of luck: one Testament alone, or one reaching into the other."""
-    return f"{row['plane']} {'across' if (ref.split('.')[0] in _GREEK) != (other.split('.')[0] in _GREEK) else row['language']}"
+def luck(row):
+    """How often luck makes a link as strong as this one, from the table for its kind: one Testament alone, or one reaching into the other."""
+    across = (row["verse_a"].split(".")[0] in _GREEK) != (row["verse_b"].split(".")[0] in _GREEK)
+    return label(numbers()["lines"][f"{row['plane']} {'across' if across else row['language']}"], row["bits"])
 
 
 def ties(db, ref):
@@ -20,9 +21,8 @@ def ties(db, ref):
     for r in db.execute("SELECT * FROM link WHERE plane != 'passage' AND (verse_a = ?1 OR verse_b = ?1) ORDER BY bits DESC, verse_a, verse_b", (ref,)):
         other = r["verse_b"] if r["verse_a"] == ref else r["verse_a"]
         found.setdefault(other, r)
-    lines = numbers().get("lines", {})
     strong = [{"verse": other, "title": title(other), "bits": r["bits"], "plane": r["plane"], "sort": r["sort"], "listed": r["listed"], "shared": [_word(db, w) for w in json.loads(r["shared"])],
-               "odds": label(lines[_kind(ref, other, r)], r["bits"]), "kjv": _english(db, other)} for other, r in list(found.items())[:SHOWN]]
+               "odds": luck(r), "kjv": _english(db, other)} for other, r in list(found.items())[:SHOWN]]
     return {"links": strong, "more": [[other, title(other)] for other in list(found)[SHOWN:]]}
 
 

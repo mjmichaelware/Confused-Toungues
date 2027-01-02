@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 from src.claim import find, packet, plain
-from src.data.books import by_english, by_osis
+from src.data.books import by_english
 from src.data.store import connect
 
 HAND = Path(__file__).parent / "hand" / "questions.txt"

@@ -1,6 +1,6 @@
 // Something people say about the Bible, and what the words say. One page for a checked claim, one for a new one, one list of them all.
 
-import { ask, record } from "./data.js";
+import { record } from "./data.js";
 import { line } from "./line.js";
 import { added, make, number, times } from "./make.js";
 import { curly, hebrew, mixed, script } from "./rtl.js";
@@ -66,15 +66,21 @@ async function everything() {
     ...sections.map(([name, rows]) => part(name, make("ul", { class: "claims" }, rows.map(claimLink))))] };
 }
 
-export async function show(asked) {
-  if (asked.claim === "all") return everything();
-  const body = asked.claim ? await record(`claim/${asked.claim}`) : await ask(asked.ask), checked = body.state === "checked";
+/** Everything a packet holds, as the sections of a page. first goes above what the words say. */
+export function draw(body, first = []) {
+  const checked = body.state === "checked";
   const lit = new Set(body.words.map(code)), mark = MARKS[body.state];
   const head = make("section", { class: "wide" }, make("p", { class: "label" }, checked ? "People say" : "You asked about"), make("h1", null, mixed(body.claim)), mark ? make("p", { class: "mark" }, mark) : null,
     body.verses.length ? body.verses.slice(0, 1).map((v) => passage(v, lit, true)) : make("p", null, "No verse was found for this. Try a place, such as Genesis 2:21, or a few words of the verse."));
   const facts = [words(body.words.length > 1 ? "The words" : "The word", body.words), words("Compare", body.compare), absent(body.absent)].filter(Boolean);
   const places = body.verses.length > 1 ? make("div", { class: "side" }, part("The other places", body.verses.slice(1).map((v) => passage(v, lit)))) : null;
-  const right = make("div", { class: "side answer" }, [...sayings(body), copies(body.copies), body.others.length ? part(checked ? "Asked about the same verses" : "Checked ones that are near it", make("ul", { class: "claims" }, body.others.map(claimLink))) : null,
+  const right = make("div", { class: "side answer" }, [...first, ...sayings(body), copies(body.copies), body.others.length ? part(checked ? "Asked about the same verses" : "Checked ones that are near it", make("ul", { class: "claims" }, body.others.map(claimLink))) : null,
     checked && body.verses.length ? card(body) : null].filter(Boolean));
-  return { title: body.claim, look: "two", body: [head, facts.length ? make("div", { class: "side" }, facts) : null, right, places].filter(Boolean) };
+  return [head, facts.length ? make("div", { class: "side" }, facts) : null, right, places].filter(Boolean);
+}
+
+export async function show({ claim }) {
+  if (claim === "all") return everything();
+  const body = await record(`claim/${claim}`);
+  return { title: body.claim, look: "two", body: draw(body) };
 }

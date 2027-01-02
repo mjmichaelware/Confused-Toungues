@@ -3,20 +3,18 @@
 import shutil
 import subprocess
 
-from src.data.store import writing
+from src.data.store import choose, setting
 
 COMMAND, LONGEST, NAME = "termux-speech-to-text", 20, "listening"
 SAYS = "Your phone turns speech into writing by sending the sound to the company that makes the recognizer. Nothing is sent until you turn this on."
 
 
 def allowed(mine):
-    row = mine.execute("SELECT value FROM setting WHERE name = ?", (NAME,)).fetchone()
-    return bool(row) and row["value"] == "on"
+    return setting(mine, NAME) == "on"
 
 
 def allow(mine, on):
-    with writing(mine):
-        mine.execute("INSERT INTO setting VALUES (?1, ?2) ON CONFLICT (name) DO UPDATE SET value = ?2", (NAME, "on" if on else "off"))
+    choose(mine, NAME, "on" if on else "off")
     return allowed(mine)
 
 

@@ -8,8 +8,8 @@ from pathlib import Path
 from src.data.fetch import home
 
 SCHEMA, NUMBER = Path(__file__).with_name("schema.sql"), 7
-MINE, MINE_NUMBER = Path(__file__).with_name("mine.sql"), 2
-STEPS = {1: ("ALTER TABLE met ADD COLUMN gap INTEGER NOT NULL DEFAULT 0",)}  # what turns each older version of the person's own file into the next one
+MINE, MINE_NUMBER = Path(__file__).with_name("mine.sql"), 3
+STEPS = {1: ("ALTER TABLE met ADD COLUMN gap INTEGER NOT NULL DEFAULT 0",), 2: ("DROP TABLE IF EXISTS event",)}  # what turns each older version of the person's own file into the next one; nothing had written to event
 
 
 WAIT = "Another program is already writing to the book. Wait for it to finish."
@@ -91,3 +91,14 @@ def writing(db):
         db.execute("ROLLBACK")
         raise
     db.execute("COMMIT")
+
+
+def setting(mine, name, default=""):
+    """One choice of the person's, or the default when they never chose."""
+    row = mine.execute("SELECT value FROM setting WHERE name = ?", (name,)).fetchone()
+    return row["value"] if row else default
+
+
+def choose(mine, name, value):
+    with writing(mine):
+        mine.execute("INSERT INTO setting VALUES (?1, ?2) ON CONFLICT (name) DO UPDATE SET value = ?2", (name, value))

@@ -16,13 +16,13 @@ The book is finished. The app is being built from it, one gate at a time. An ato
 | 4. Lessons | 28 of 28 | waits for someone who knows no Hebrew to do lessons 1 to 10 |
 | 5. Links | 45 of 45 | waits for someone who reads Hebrew to check the 60 verses marked by hand |
 | The reading page | 30 of 30 | proved |
-| 6. The agent | 4 of 50 | started |
+| 6. The agent | 50 of 50 | proved |
 | 7. The land | 4 of 30 | started |
 | 8. The door opens | 1 of 62 | started |
-| **All** | **181 of 314** | |
+| **All** | **227 of 314** | |
 <!-- end status -->
 
-**Run it:** [`INSTALL.md`](INSTALL.md) for a phone. `python3 -m src.data` builds the book, `python3 -m src.link` finds the links between verses, `python3 -m src.serve.server` opens it in your browser, `python3 -m tests` proves it.
+**Run it:** [`INSTALL.md`](INSTALL.md), five lines to type on a phone. Anywhere else, `python3 bin/hebrew load` builds the book and `python3 bin/hebrew start` opens it. `python3 -m tests` proves it.
 
 <!-- numbers: written by tools/build_book.py -->
 **461,816 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.
@@ -67,7 +67,8 @@ About 57,000 words were typed: the laws, research, lessons, answers, design and 
 | `book/` | the hand-written sources and the measured numbers |
 | `tools/` | the code that checks every verse, form and count, and builds the book |
 | `docs/` | the finished book |
-| `src/` | the app: the data, the words, the answers, the lessons and the small server |
+| `src/` | the app: the data, the words, the answers, the lessons, the agent and the small server |
+| `bin/` | the one command, `hebrew` |
 | `web/` | the pages you see, with no framework and no build step |
 | `tests/` | one test or more for each finished atom |
 
@@ -85,4 +86,4 @@ python3 build_pdf.py
 
 ## Sources
 
-Hebrew text and tagging: Open Scriptures Hebrew Bible (CC BY 4.0). Dictionary: Strong's 1890. Glosses, Greek partners and Greek New Testament: Clear Bible MACULA (CC BY 4.0), on the SBL Greek New Testament. English: King James, American Standard (1901), Bible in Basic English, World English and Berean Standard, all free to copy. Latin: the Clementine Vulgate. Places: OpenBible.info Bible Geocoding Data (CC BY 4.0). Cross-references: OpenBible.info (CC BY). Notes on where the old copies differ: the SBL Greek New Testament's list of readings, by the Society of Biblical Literature and Logos Bible Software (CC BY 4.0), and STEPBible-Data, by Tyndale House, Cambridge (CC BY 4.0, [STEPBible.org](https://www.stepbible.org)). Commits and hashes are in Part M.
+Hebrew text and tagging: Open Scriptures Hebrew Bible (CC BY 4.0). Dictionary: Strong's 1890. Glosses, Greek partners and Greek New Testament: Clear Bible MACULA (CC BY 4.0), on the SBL Greek New Testament. English: King James, American Standard (1901), Bible in Basic English, World English and Berean Standard, all free to copy. Latin: the Clementine Vulgate. Places: OpenBible.info Bible Geocoding Data (CC BY 4.0). Cross-references: OpenBible.info (CC BY). Notes on where the old copies differ: the SBL Greek New Testament's list of readings, by the Society of Biblical Literature and Logos Bible Software (CC BY 4.0), and STEPBible-Data, by Tyndale House, Cambridge (CC BY 4.0, [STEPBible.org](https://www.stepbible.org)). Reading photos of Hebrew pages, where you turn it on: Tesseract and its Hebrew data (Apache 2.0). Commits and hashes are in Part M.

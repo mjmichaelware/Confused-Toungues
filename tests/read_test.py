@@ -266,7 +266,7 @@ class Reading(unittest.TestCase):
             for bad in ("", "x", "Gen.0", "H0.book.0", "../about"):
                 self.assertRaises(routes.NotHere, routes.record, self.db, f"{kind}/{bad}.json")
         for address in ({"verse": "Gen.22"}, {"verse": "Gen.22.1"}, {"chapter": "Gen.22"}, {"uses": "H1254"}):  # and each reads with scripts off
-            page = routes.shell(self.db, address).decode()
+            page = routes.first(self.db, address).decode()
             self.assertNotIn("What the words say</h1>", page, address)
             self.assertIn('<bdi lang="he"', page.replace('<p lang="he"', '<bdi lang="he"'), address)
 

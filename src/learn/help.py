@@ -1,6 +1,6 @@
 """Three switches for the help on the page: English letters, glosses, vowel marks. Each goes both ways, and only the person moves them."""
 
-from src.data.store import writing
+from src.data.store import choose
 from src.learn import met
 
 SWITCHES = ("letters", "glosses", "vowels")
@@ -20,8 +20,7 @@ def put(mine, name, on):
     """Turn one switch. Off is never kept from going on again."""
     if name not in SWITCHES:
         raise ValueError(f"There is no switch called {name}.")
-    with writing(mine):
-        mine.execute("INSERT INTO setting VALUES (?1, ?2) ON CONFLICT (name) DO UPDATE SET value = ?2", ("help " + name, "on" if on else "off"))
+    choose(mine, "help " + name, "on" if on else "off")
     return get(mine)
 
 
@@ -37,5 +36,4 @@ def offer(mine):
 
 def asked(mine, name):
     """The person said no thanks. It is not asked again."""
-    with writing(mine):
-        mine.execute("INSERT OR REPLACE INTO setting VALUES (?, 'yes')", ("asked " + name,))
+    choose(mine, "asked " + name, "yes")
