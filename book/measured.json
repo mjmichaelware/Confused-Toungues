@@ -564,7 +564,7 @@
   "english": {
    "words": 181879,
    "hebrew_lemmas": 5797,
-   "target_words": 10198,
+   "target_words": 10181,
    "hebrew_bits": 9.6,
    "kept_bits": 8.97,
    "lost_bits": 0.63,

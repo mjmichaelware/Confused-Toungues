@@ -1,8 +1,8 @@
--- The nine tables of the spec, and four that hold the sources beside them. Applied again, nothing changes.
+-- The nine tables of the spec, and six that hold the sources beside them. Applied again, nothing changes.
 -- Foreign keys are off by default in SQLite; the opener turns them on.
 
 CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
-INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 2);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 3);
 
 -- plane is hebrew, aramaic or greek. mark says doubtful for passages the Greek edition prints in double brackets.
 CREATE TABLE IF NOT EXISTS verse (
@@ -72,6 +72,10 @@ CREATE TABLE IF NOT EXISTS version (plane TEXT NOT NULL, verse TEXT NOT NULL, te
 CREATE TABLE IF NOT EXISTS listed (
   verse TEXT NOT NULL, first TEXT NOT NULL, last TEXT NOT NULL, votes INTEGER NOT NULL, PRIMARY KEY (verse, first, last)
 ) WITHOUT ROWID;
+
+-- English words folded for searching, and one finished record for each word page.
+CREATE VIRTUAL TABLE IF NOT EXISTS search USING fts5 (words, verse UNINDEXED, plane UNINDEXED, tokenize = 'porter ascii');
+CREATE TABLE IF NOT EXISTS page (language TEXT NOT NULL, number INTEGER NOT NULL, body TEXT NOT NULL, PRIMARY KEY (language, number));
 
 CREATE INDEX IF NOT EXISTS verse_by_english ON verse (english_id);
 CREATE INDEX IF NOT EXISTS verse_by_place ON verse (place);

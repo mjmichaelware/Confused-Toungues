@@ -8,6 +8,9 @@ git clone -b claude/gracious-gauss-qm3xwm https://github.com/mjmichaelware/Confu
 cd Confused-Toungues
 termux-wake-lock
 python3 -m src.data
+python3 -m src.serve.server
 ```
 
-The last command downloads the texts, checks them, and builds the book. If it stops, run it again: what is finished is kept. `termux-wake-lock` keeps Android from putting the job to sleep.
+The fifth command downloads the texts, checks them, and builds the book. If it stops, run it again: what is finished is kept. The last one opens the book at http://127.0.0.1:8766 in the phone's own browser. Nobody else on the network can reach it. `termux-wake-lock` keeps Android from putting the job to sleep.
+
+Next time, go to the folder and run only the last command.

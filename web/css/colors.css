@@ -1,0 +1,18 @@
+/* Six colors, each named by its job. The "ink" of a color is the lighter shade used for words, so text stays easy to read. */
+:root {
+  color-scheme: dark;
+  --ground: #12100e;
+  --raised: #1b1814;
+  --paper: #efe6d6;
+  --quiet: #b9ad97;
+  --rule: #3b352c;
+  --chosen: #c8a24a;
+  --greek: #5b86a8;
+  --greek-ink: #93b9d6;
+  --luck: #a8503c;
+  --luck-ink: #e9a08c;
+}
+
+@media (forced-colors: active) {
+  :root { --rule: CanvasText; --chosen: Highlight; }
+}

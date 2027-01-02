@@ -1,12 +1,16 @@
 """Fill every table from the pinned files. One function for each table; the order is at the bottom."""
 
+import collections
+
 from src.data import load_crosslist, load_english, load_gloss, load_greek, load_latin
-from src.data.clean import full, greek_letters, letters
+from src.data.books import all_books
+from src.data.clean import fold, full, greek_letters, letters
 from src.data.load_hebrew import aramaic, margins, split_word, verses
 from src.data.load_lexicon import entries
 from src.data.names import names
 from src.data.uses import ranked, uses
 from src.data.versemap import english_of
+from src.lex.sound import say_greek, say_word
 
 
 def _put(db, table, rows, batch=20000):
@@ -81,7 +85,7 @@ def _word_rows(ref, words, inside):
     for position, word in enumerate(words, 1):
         rows, main = inside.get(position, []), main_piece(word)
         partner = next((r.greek_number for r in rows if main and r.number == main.number and r.greek_number), None)
-        yield (ref, position, full(word.text), letters(word.text), word.after or " ", "", main.number if main else None, word.morph,
+        yield (ref, position, full(word.text), letters(word.text), word.after or " ", say_word(word.text, word.morph), main.number if main else None, word.morph,
                " ".join(r.gloss for r in rows if r.gloss), int(partner) if partner else None)
 
 
@@ -89,7 +93,7 @@ def load_greek_words(db):
     def words():
         for ref, group in load_greek.verses():
             for position, w in enumerate(group, 1):
-                yield ref, position, w.text, greek_letters(w.text), w.after or " ", "", w.number or None, w.morph, w.gloss, None
+                yield ref, position, w.text, greek_letters(w.text), w.after or " ", say_greek(w.text), w.number or None, w.morph, w.gloss, None
 
     def found():
         for ref, group in load_greek.verses():
@@ -121,12 +125,12 @@ def load_lemmas(db):
         seen = {}
         for w in load_greek.words():
             if w.number:
-                row = seen.setdefault(w.number, [w.lemma, {}, 0, 0])
-                row[1][w.gloss] = row[1].get(w.gloss, 0) + 1
-                row[2] += 1
-                row[3] += w.morph.startswith("N-") and w.gloss[:1].isupper()
-        for n, (form, glosses, count, _) in seen.items():
-            yield "G", n, form, "", max(glosses, key=lambda g: (glosses[g], g)).strip("[]. "), count, None, None, 0, None, ""
+                forms, glosses = seen.setdefault(w.number, (collections.Counter(), collections.Counter()))
+                forms[w.lemma] += 1
+                glosses[w.gloss.strip("[]. ")] += 1
+        for n, (forms, glosses) in seen.items():
+            form = forms.most_common(1)[0][0]
+            yield "G", n, form, say_greek(form), glosses.most_common(1)[0][0], forms.total(), None, None, 0, None, ""
     return _put(db, "lemma", hebrew()) + _put(db, "lemma", greek())
 
 
@@ -135,12 +139,17 @@ def load_margins(db):
 
 
 def load_versions(db):
-    return _put(db, "version", (("kjv", ref, text) for ref, text in load_english.verses().items())) + \
-        _put(db, "version", (("latin", ref, text) for ref, text in load_latin.verses().items()))
+    """Every version, and a word index over the English ones with old spellings folded to new."""
+    texts = {"kjv": load_english.verses(), "latin": load_latin.verses(), **{code: load_english.modern(code) for code in load_english.MODERN}}
+    books = {book.osis for book in all_books()}  # the King James file also holds the Apocrypha
+    texts = {code: {ref: text for ref, text in lines.items() if ref.split(".")[0] in books} for code, lines in texts.items()}
+    done = sum(_put(db, "version", ((code, ref, text) for ref, text in lines.items())) for code, lines in texts.items())
+    _put(db, "search", ((fold(load_english.plain(text)), ref, code) for code, lines in texts.items() if code != "latin" for ref, text in lines.items()))
+    return done
 
 
 def load_listed(db):
     return _put(db, "listed", ((a, b, c, votes) for (a, b, c), votes in load_crosslist.links().items()))
 
 
-TABLES = ("listed", "version", "margin", "piece", "use", "word", "link", "lemma", "verse")  # children before parents, for emptying
+TABLES = ("page", "search", "listed", "version", "margin", "piece", "use", "word", "link", "lemma", "verse")  # children before parents, for emptying

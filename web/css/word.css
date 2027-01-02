@@ -1,0 +1,67 @@
+/* The page of one word, and the page of one verse. */
+.wheel { width: 100%; max-width: 34rem; margin: 0 auto; position: relative; }
+.wheel svg { display: block; width: 100%; height: auto; overflow: visible; }
+.wheel .book { stroke: var(--rule); stroke-width: 3; fill: none; }
+.wheel .book.has { stroke: var(--quiet); }
+.wheel .uses { stroke: var(--chosen); stroke-width: 2.4; fill: none; stroke-linecap: round; }
+.greek-word .wheel .uses { stroke: var(--greek-ink); }
+.wheel .reach { stroke: transparent; stroke-width: 56; fill: none; }
+.wheel a:hover .book, .wheel a:focus-visible .book { stroke: var(--paper); stroke-width: 5; }
+.wheel text { font-size: 19px; fill: var(--quiet); font-style: italic; }
+.wheel a:hover text { fill: var(--paper); }
+.wheel .middle { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; pointer-events: none; }
+.wheel .middle h1 { font-size: var(--word); line-height: 1; }
+.wheel .middle h1 :lang(he) { font-size: 1em; line-height: 1.45; }
+.wheel .middle h1.long { font-size: clamp(2.6rem, 13vw, 4.8rem); }
+.name { text-align: center; margin-top: -.5rem; }
+.name p, .note p { margin-inline: auto; }
+.name .gloss { font-size: var(--head); }
+.note { padding-top: .6rem; }
+.side { display: grid; gap: 2.75rem; align-content: start; }
+
+.places { display: grid; gap: 1.1rem; }
+.places h3 { display: flex; gap: .6rem; align-items: baseline; }
+.places .refs { display: flex; flex-wrap: wrap; gap: 0 .8rem; max-width: none; }
+.places sup { font-size: .7em; line-height: 0; margin-left: .1em; }
+.places .refs a { min-width: 2.6rem; min-height: 2.5rem; display: inline-flex; align-items: center; font-variant-numeric: lining-nums; }
+.places summary { cursor: pointer; min-height: 2.75rem; display: flex; gap: .6rem; align-items: center; }
+.places summary::before { content: "+"; color: var(--chosen); width: 1ch; }
+.places.folded { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 0 1rem; }
+.places details[open] { grid-column: 1 / -1; padding-bottom: 1rem; }
+.places details[open] summary::before { content: "−"; }
+.places section:target h3 { color: var(--chosen); }
+
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: start; padding-bottom: .5rem; }
+th, td { text-align: start; font-weight: 400; padding: .35rem .8rem .35rem 0; border-bottom: 1px solid var(--rule); vertical-align: baseline; }
+td.count, th.count { text-align: end; padding-right: 0; }
+thead th { font-style: italic; color: var(--quiet); font-size: var(--small); }
+.scroll { overflow-x: auto; }
+
+.shares { display: grid; gap: .55rem; }
+.shares li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; }
+.shares .bar { grid-column: 1 / -1; height: 3px; background: linear-gradient(to right, var(--chosen) var(--share), var(--rule) var(--share)); }
+.shares.from-greek .bar { background: linear-gradient(to right, var(--greek) var(--share), var(--rule) var(--share)); }
+.shares.from-greek :lang(grc) { color: var(--greek-ink); }
+.shares .also { grid-column: 1 / -1; color: var(--quiet); font-size: var(--small); }
+
+.near { display: grid; gap: .25rem; }
+.near a { text-decoration: none; display: flex; flex-wrap: wrap; gap: 0 .7rem; align-items: baseline; padding: .1rem 0; }
+.near a:hover .sound { text-decoration: underline; text-decoration-color: var(--chosen); }
+
+.line { direction: rtl; display: flex; flex-wrap: wrap; gap: .9rem .9rem; align-items: flex-start; }
+.line.ltr { direction: ltr; }
+.line .one { text-decoration: none; display: grid; justify-items: center; text-align: center; max-width: 9rem; padding: .15rem .1rem; border-bottom: 2px solid transparent; }
+.line .one :lang(he) { font-size: 1.75rem; line-height: 1.6; }
+.line .one :lang(grc) { font-size: 1.5rem; }
+.line .one span { direction: ltr; font-size: var(--small); line-height: 1.25; }
+.line .one .sound { color: var(--paper); }
+.line .one .means { color: var(--quiet); }
+.line a.one:hover { border-bottom-color: var(--rule); }
+.line .one.chosen { border-bottom-color: var(--chosen); }
+.line .one.chosen :lang(he), .line .one.chosen :lang(grc) { color: var(--chosen); }
+.verse-text { display: grid; gap: .8rem; }
+.verse-text blockquote { margin: 0; max-width: 36rem; }
+.verse-text blockquote + blockquote { border-top: 1px solid var(--rule); padding-top: .8rem; }
+.turn { display: flex; justify-content: space-between; gap: 1rem; }
+.turn a { min-height: 2.75rem; display: inline-flex; align-items: center; }

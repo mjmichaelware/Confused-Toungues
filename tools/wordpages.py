@@ -2,7 +2,7 @@
 import collections, functools, math, re
 from pathlib import Path
 from corpus import consonants, human, macula, parts, strip_accents, strongs, verses
-from evidence import KIND, SHAPE, behind, books, english, old_greek, old_usage, other_greek, stems, uses, _links
+from evidence import KIND, SHAPE, behind, books, english, kjv_list, old_greek, old_usage, other_greek, stems, uses, _links
 from linking import names
 from say import say
 from texts import english_ref, kjv, title, TITLE
@@ -118,7 +118,7 @@ def chosen():
 
 def king_james(n):
     """Renderings listed in Strong's 1890 dictionary, signs and brackets removed."""
-    return [y for x in re.split(r",(?![^(]*\))", old_usage().get(n, "")) if (y := re.sub(r"[×+]|\([^)]*\)", "", x).strip())]
+    return kjv_list(old_usage().get(n, ""))
 
 
 def gloss(n):

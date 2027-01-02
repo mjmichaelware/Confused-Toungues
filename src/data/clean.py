@@ -29,3 +29,13 @@ def same(a, b):
 def greek_letters(text):
     """Greek letters only: lower case, no accents, no breathings."""
     return "".join(ch for ch in unicodedata.normalize("NFD", text.lower()) if ch.isalpha())
+
+
+OLD = {"thou": "you", "thee": "you", "ye": "you", "thy": "your", "thine": "your", "unto": "to", "hath": "has", "doth": "does", "art": "are", "shalt": "shall",
+       "wilt": "will", "hast": "have", "saith": "says", "spake": "spoke", "wast": "were", "thyself": "yourself", "ghost": "spirit"}
+
+
+def fold(text):
+    """English as it is searched: lower case, no marks, thou and its friends turned into you."""
+    words = re.findall(r"[a-z0-9]+", text.lower().replace("’", "'").replace("'s", ""))
+    return " ".join(OLD.get(w) or (w[:-3] if len(w) > 5 and w.endswith("eth") else w) for w in words)

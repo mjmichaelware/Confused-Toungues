@@ -13,6 +13,7 @@ from src.data.load_lexicon import broken_roots, entries
 from src.data.names import names
 from src.data.store import book_path, connect, writing
 from src.data.uses import coverage, uses
+from src.lex import page
 
 ROOM = 700 * 1024 * 1024  # what the finished database and its log need at most
 
@@ -40,7 +41,8 @@ def build(path=None, say=print, need=ROOM):
         out = {}
         for name, step in (("verses", load_all.load_verses), ("gloss", load_all.load_hebrew_words), ("greek uses", load_all.load_greek_words),
                            ("hebrew uses", load_all.load_uses), ("words of the dictionary", load_all.load_lemmas), ("margin", load_all.load_margins),
-                           ("King James and Latin", load_all.load_versions), ("public cross-references", load_all.load_listed)):
+                           ("King James and Latin", load_all.load_versions), ("public cross-references", load_all.load_listed),
+                           ("word pages", page.build)):
             start = time.time()
             out[name] = step(db)
             say(f"  {name}: {time.time() - start:.0f} s")

@@ -53,7 +53,7 @@ def rows():
         verse, word = from_macula(row["ref"])
         yield Row(verse, word, row["text"], row["transliteration"] or "", None if not digits else 0 if joined else int(digits.group()), row["greek"] or "",
                   greek_number(row["greek"] or "", row["greekstrong"], row["pos"]) if digits else "",
-                  (row["gloss"] or "").replace(".", " ").strip().lower(), row["stem"] or "", row["morph"] or "", row["lang"] or "", row["pos"] or "")
+                  (row["gloss"] or "").replace(".", " ").replace("i(es)", "y").strip(), row["stem"] or "", row["morph"] or "", row["lang"] or "", row["pos"] or "")
 
 
 def align(left, right):

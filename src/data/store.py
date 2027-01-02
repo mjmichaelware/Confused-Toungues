@@ -7,7 +7,10 @@ from pathlib import Path
 from src.data.fetch import home
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-NUMBER = 2
+NUMBER = 3
+
+
+WAIT = "Another program is already writing to the book. Wait for it to finish."
 
 
 class Busy(Exception):
@@ -39,7 +42,12 @@ def connect(path=None, readonly=False):
         found = db.execute("SELECT number FROM schema_meta").fetchone()[0]
         if found != NUMBER:
             raise OldTables(f"{path} has tables of version {found}; this program needs {NUMBER}")
-    db.executescript(SCHEMA.read_text(encoding="utf-8"))
+    try:
+        db.executescript(SCHEMA.read_text(encoding="utf-8"))
+    except sqlite3.OperationalError as err:
+        if "locked" not in str(err):
+            raise
+        raise Busy(WAIT) from err
     return db
 
 
@@ -49,7 +57,7 @@ def writing(db):
     try:
         db.execute("BEGIN IMMEDIATE")
     except sqlite3.OperationalError as err:
-        raise Busy("Another program is already writing to the book. Wait for it to finish.") from err
+        raise Busy(WAIT) from err
     try:
         yield db
     except BaseException:

@@ -5,6 +5,8 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | Date | What it said | What it says now | How it was found |
 | --- | --- | --- | --- |
 | 2027-01-02 | Atom S-009: 1,382 margin readings | 1,260 | Counting the notes in the source file. The old number could not be reproduced |
+| 2027-01-02 | 37 word pages had broken King James lists, such as "all (manner, )" | Whole words only | Comparing the book's word pages with the app's |
+| 2027-01-02 | Glosses such as "loyalti" and "virginiti" | loyalty, virginity | The source writes loyalti(es), and the end was cut off |
 
 ## Known and harmless
 

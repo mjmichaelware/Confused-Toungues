@@ -186,7 +186,7 @@ What is lost, what a link is, and how to see 483 million of anything. Written
 ## What is lost, in numbers
 People say that much is lost in translation. It can be measured. Take every noun, verb and adjective in the Hebrew Bible that lines up with a word in the old Greek translation: 127,050 places, 3,618 Hebrew words, 2,554 Greek ones. If you were handed only the Greek word and had to name the Hebrew word behind it, the best possible guess would be right 82.1% of the time. That sounds high. It means that about one word in six has lost its identity.
 In the language of information, a running Hebrew word carries 8.77 bits of identity and the Greek keeps 7.85. The loss is 10.5%. It is not spread evenly. Words for everyday things cross over whole. The loss gathers in the words people fight about: sin, soul, lord, love, law, spirit, mercy. At least 717 Greek words each stand in for two or more Hebrew ones.
-The English study glosses lose less by this measure, 6.6%, because they use 10,198 different renderings where the Greek used 2,554. But that has a cost the number does not show. When one Hebrew word is given forty English faces, a reader can no longer tell it is one word. Genesis 3:16 and 4:7 use the same rare noun and the same verb in the same order, and few English readers have noticed. So there are two kinds of loss: merging, where two words become one, and scattering, where one becomes many. A translation escapes one by falling into the other.
+The English study glosses lose less by this measure, 6.6%, because they use 10,181 different renderings where the Greek used 2,554. But that has a cost the number does not show. When one Hebrew word is given forty English faces, a reader can no longer tell it is one word. Genesis 3:16 and 4:7 use the same rare noun and the same verb in the same order, and few English readers have noticed. So there are two kinds of loss: merging, where two words become one, and scattering, where one becomes many. A translation escapes one by falling into the other.
 This measures words, not meaning. Sound, rhythm, puns and word order are lost on top, and nothing here counts them. Isaiah 5:7 turns on two pairs of words one letter apart. Its loss in English is total, and the figure above does not feel it.
 
 ## What a link is
@@ -1363,7 +1363,7 @@ SAY IT: One Hebrew word covers wind, breath and spirit. English makes the transl
 PASSAGE: Genesis 1:5 וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי עֶרֶב וַיְהִי בֹקֶר יוֹם אֶחָד
 KING JAMES: And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.
 ALSO: Genesis 2:4. These are the generations of the heavens and of the earth when they were created, in the day that the LORD God made the earth and the heavens,
-WORD: יוֹם yôwm (H3117); 2303 uses: Deuteronomy 167, Genesis 152, 1 Samuel 150, Jeremiah 137; King James has age, always, chronicals, continually, daily, , each, to) day, days, elder, end and more; old Greek ἡμέρα 88%, σήμερον 8%, χρόνος 1%.
+WORD: יוֹם yôwm (H3117); 2303 uses: Deuteronomy 167, Genesis 152, 1 Samuel 150, Jeremiah 137; King James has age, always, chronicals, continually, daily, day, days, elder, end and more; old Greek ἡμέρα 88%, σήμερον 8%, χρόνος 1%.
 WORD: עֶרֶב ʻereb (H6153); 134 uses: Leviticus 33, Genesis 13, Exodus 13, Numbers 13; King James has day, even, night; old Greek ἑσπέρα 83%, δειλός 7%, Ἀραβία 2%.
 WORD: בֹּקֶר bôqer (H1242); 214 uses: Exodus 36, Genesis 19, 1 Samuel 18, Psalms 18; King James has day, early, morning, morrow; old Greek φωσφόρος 53%, πρωΐ 28%, πρωϊνός 5%.
 SAYS: Each day has an evening and a morning, which is normal day language. Yet in 1:5 the same word already means daylight only, and in 2:4 "in the day that the LORD God made" covers the whole week.
@@ -1554,7 +1554,7 @@ ALSO: Genesis 2:17. But of the tree of the knowledge of good and evil, thou shal
 ALSO: Genesis 3:5. For God doth know that in the day ye eat thereof, then your eyes shall be opened, and ye shall be as gods, knowing good and evil.
 WORD: דַּעַת daʻath (H1847); 93 uses: Proverbs 40, Job 11, Isaiah 10, Ecclesiastes 7; King James has cunning, norantly, know, awares; old Greek γνῶσις 33%, αἴσθησις 22%, οἶδα 7%.
 WORD: טוֹב ṭôwb (H2896); 564 uses: Psalms 69, Proverbs 62, Ecclesiastes 52, Genesis 41; King James has beautiful, best, better, bountiful, cheerful, at ease, fair, favour, fine and more; old Greek ἀγαθός 61%, καλός 17%, κρείττων 5%.
-WORD: רַע raʻ (H7451); 664 uses: Jeremiah 122, Proverbs 68, Psalms 64, Genesis 36; King James has adversity, affliction, bad, calamity, displease, distress, evil, man, thing), exceedingly, great and more; old Greek πονηρός 40%, κακός 34%, κακία 13%.
+WORD: רַע raʻ (H7451); 664 uses: Jeremiah 122, Proverbs 68, Psalms 64, Genesis 36; King James has adversity, affliction, bad, calamity, displease, distress, evil, exceedingly, great and more; old Greek πονηρός 40%, κακός 34%, κακία 13%.
 SAYS: It is the tree of knowing good and bad. The verb for knowing is also the word for close experience, as in 4:1. Ra covers harm and trouble as well as moral evil.
 DOES NOT SAY: It does not say knowledge itself was forbidden.
 STILL ARGUED: Readings: moral choice, knowledge of everything ("good and bad" as a pair meaning all), sexual maturity, or the right to decide for oneself what is good.
@@ -1565,7 +1565,7 @@ KING JAMES: But of the tree of the knowledge of good and evil, thou shalt not ea
 ALSO: Genesis 3:4. And the serpent said unto the woman, Ye shall not surely die:
 ALSO: Genesis 5:5. And all the days that Adam lived were nine hundred and thirty years: and he died.
 WORD: מוּת mûwth (H4191); 836 uses: Numbers 79, Genesis 78, 2 Samuel 73, Exodus 59; King James has at all, crying, dead, death, destroy, die, kill, necro, must needs and more; old Greek ἀποθνῄσκω 49%, θάνατος 7%, θνῄσκω 6%, 18% other words such as τελευτήσει and θανατούσθω.
-WORD: יוֹם yôwm (H3117); 2303 uses: Deuteronomy 167, Genesis 152, 1 Samuel 150, Jeremiah 137; King James has age, always, chronicals, continually, daily, , each, to) day, days, elder, end and more; old Greek ἡμέρα 88%, σήμερον 8%, χρόνος 1%.
+WORD: יוֹם yôwm (H3117); 2303 uses: Deuteronomy 167, Genesis 152, 1 Samuel 150, Jeremiah 137; King James has age, always, chronicals, continually, daily, day, days, elder, end and more; old Greek ἡμέρα 88%, σήμερον 8%, χρόνος 1%.
 SAYS: The Hebrew doubles the verb: dying you shall die. It is the form used for a death sentence. Adam lives to 930 in 5:5. The snake says "ye shall not surely die" with the same doubled verb.
 DOES NOT SAY: "In the day" can mean "when", as in 2:4, so it need not mean before sunset.
 STILL ARGUED: Readings: a death sentence that begins that day, a loss of the garden as a kind of death, or mercy that holds off the sentence. The story does not stop to explain.
@@ -1657,7 +1657,7 @@ PASSAGE: Genesis 4:13 וַיֹּאמֶר קַיִן אֶל יְהוָה גָּד
 KING JAMES: And Cain said unto the LORD, My punishment is greater than I can bear.
 ALSO: Leviticus 16:22. And the goat shall bear upon him all their iniquities unto a land not inhabited: and he shall let go the goat in the wilderness.
 WORD: עָוֺן ʻâvôn (H5771); 232 uses: Ezekiel 44, Psalms 31, Isaiah 25, Jeremiah 24; King James has fault, iniquity, mischeif, punishment, sin; old Greek ἀδικία 45%, ἀνομία 36%, ἁμαρτία 17%.
-WORD: נָשָׂא nâsâʼ (H5375); 651 uses: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47; King James has accept, advance, arise, (able to, , suffer to) bear, bring, burn, carry, cast and more; old Greek αἴρω 24%, λαμβάνω 23%, ἀναλαμβάνω 7%, 21% other words such as ἦρα and ἐλάβοσαν.
+WORD: נָשָׂא nâsâʼ (H5375); 651 uses: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47; King James has accept, advance, arise, bear, bring, burn, carry, cast, contain and more; old Greek αἴρω 24%, λαμβάνω 23%, ἀναλαμβάνω 7%, 21% other words such as ἦρα and ἐλάβοσαν.
 SAYS: Avon means guilt, the bent act, and also what it leads to. Nasa means lift, carry, and also forgive. So the line can be "my punishment is more than I can bear" or "my guilt is too great to be forgiven".
 DOES NOT SAY: English has to choose between guilt and punishment. Hebrew holds both in one word.
 SAY IT: The word is avon. It means the wrong and the weight of the wrong. Cain's sentence says both at once.
@@ -1715,7 +1715,7 @@ PASSAGE: Genesis 6:19 וּמִכָּל הָחַי מִכָּל בָּשָׂר ש
 KING JAMES: And of every living thing of all flesh, two of every sort shalt thou bring into the ark, to keep them alive with thee; they shall be male and female.
 ALSO: Genesis 7:2. Of every clean beast thou shalt take to thee by sevens, the male and his female: and of beasts that are not clean by two, the male and his female.
 WORD: שְׁנַיִם shᵉnayim (H8147); 768 uses: Exodus 113, Numbers 87, Genesis 63, 1 Kings 57; King James has both, couple, double, second, twain, twelfth, twelve, twenty thousand, twice and more; old Greek δύο 80%, ἀμφότεροι 6%, δέκα 6%.
-WORD: שֶׁבַע shebaʻ (H7651); 393 uses: Genesis 62, Leviticus 46, Numbers 46, 2 Chronicles 23; King James has seven, -s, , -th, times). Compare 7658; old Greek ἑπτά 88%, ἕβδομος 5%, ἑπτάκις 1%.
+WORD: שֶׁבַע shebaʻ (H7651); 393 uses: Genesis 62, Leviticus 46, Numbers 46, 2 Chronicles 23; King James has seven, -s, -th, times. Compare 7658; old Greek ἑπτά 88%, ἕβδομος 5%, ἑπτάκις 1%.
 WORD: טָהוֹר ṭâhôwr (H2889); 93 uses: Exodus 28, Leviticus 21, Numbers 8, Genesis 6; King James has clean, fair, pure; old Greek καθαρός 88%, ἁγνός 4%, καθαρίζω 2%.
 SAYS: In 6:19 it is two of every kind. In 7:2 it is seven and seven, or seven pairs, of the clean animals, and two of the unclean.
 DOES NOT SAY: The two lines do not match as plain counts.
@@ -1777,7 +1777,7 @@ SAY IT: Jehovah is the consonants of one word with the vowels of another. Yahweh
 PASSAGE: Exodus 3:14 וַיֹּאמֶר אֱלֹהִים אֶל מֹשֶׁה אֶהְיֶה אֲשֶׁר אֶהְיֶה וַיֹּאמֶר כֹּה תֹאמַר לִבְנֵי יִשְׂרָאֵל אֶהְיֶה שְׁלָחַנִי אֲלֵיכֶם
 KING JAMES: And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you.
 ALSO: Exodus 3:12. And he said, Certainly I will be with thee; and this shall be a token unto thee, that I have sent thee: When thou hast brought forth the people out of Egypt, ye shall serve God upon this mountain.
-WORD: הָיָה hâyâh (H1961); 3560 uses: Ezekiel 337, Genesis 316, Jeremiah 264, Exodus 235; King James has beacon, altogether, be, accomplished, committed, like), break, cause, come, do, faint, fall and more; old Greek γίνομαι 92%, ὑπάρχω 1%.
+WORD: הָיָה hâyâh (H1961); 3560 uses: Ezekiel 337, Genesis 316, Jeremiah 264, Exodus 235; King James has beacon, altogether, be, accomplished, committed, like, break, cause, come and more; old Greek γίνομαι 92%, ὑπάρχω 1%.
 SAYS: Ehyeh is the imperfect of to be: I am, I will be, I am being. Two verses earlier God uses the same form to say "I will be with thee". The Greek turned it into "I am the being one".
 DOES NOT SAY: It does not say "I exist" in a philosopher's sense, though the Greek leans that way.
 STILL ARGUED: "I am who I am", "I will be what I will be", and "I will be there as I will be there" are all fair.
@@ -1927,7 +1927,7 @@ ALSO: Exodus 9:12. And the LORD hardened the heart of Pharaoh, and he hearkened 
 ALSO: Exodus 9:34. And when Pharaoh saw that the rain and the hail and the thunders were ceased, he sinned yet more, and hardened his heart, he and his servants.
 WORD: חָזַק châzaq (H2388); 290 uses: Nehemiah 42, 2 Chronicles 39, Isaiah 21, 2 Samuel 18; King James has aid, amend, calker, catch, cleave, confirm, be constant, constrain, continue and more; old Greek κρατέω 15%, κατισχύω 5%, ἐπιλαμβάνομαι 5%, 55% other words such as ἴσξυε and κατισξῦσαι.
 WORD: כָּבַד kâbad (H3513); 115 uses: Isaiah 20, 1 Samuel 11, Psalms 11, Exodus 10; King James has abounding with, more grievously afflict, boast, be chargeable, be dim, glorify, be glorious, glory, great and more; old Greek δοξάζω 12%, βαρύς 6%, καταβαρύνομαι 5%, 65% other words such as ἐβάρυνεν and ἔνδοχος.
-WORD: לֵב lêb (H3820); 595 uses: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46; King James has care for, comfortably, consent, considered, courag, friend, , double) heart, heed, I and more; old Greek καρδία 92%, εἴσοδος 2%, ψυχή 1%.
+WORD: לֵב lêb (H3820); 595 uses: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46; King James has care for, comfortably, consent, considered, courag, friend, heart, heed, I and more; old Greek καρδία 92%, εἴσοδος 2%, ψυχή 1%.
 SAYS: Three verbs are used: be strong, be heavy, be hard. Sometimes his heart is the subject, sometimes Pharaoh does it, and sometimes God does it. God first does it by direct statement at 9:12, after the sixth plague.
 DOES NOT SAY: No verse says he had no choice. God does say beforehand, in 4:21 and 7:3, that he will do it.
 STILL ARGUED: Readings: God gives a man over to what he has already chosen, or God simply rules the outcome. Romans 9 takes it up again.
@@ -2095,7 +2095,7 @@ ALSO: Jude 1:7. Even as Sodom and Gomorrha, and the cities about them in like ma
 ALSO: Titus 1:2. In hope of eternal life, which God, that cannot lie, promised before the world began;
 ALSO: Habakkuk 3:6. He stood, and measured the earth: he beheld, and drove asunder the nations; and the everlasting mountains were scattered, the perpetual hills did bow: his ways are everlasting.
 WORD: αἰώνιος (G166); 69 New Testament uses: John 17, Matthew 6, Hebrews 6, 1 John 6; study glosses eternal, forever; in the Greek Old Testament it stands for עוֹלָם ʻôwlâm 94%, עָלַם ʻâlam 2%.
-WORD: עוֹלָם ʻôwlâm (H5769); 438 uses: Psalms 143, Isaiah 46, Jeremiah 34, 1 Chronicles 25; King James has alway, ancient, any more, continuance, eternal, (for, ) ever, lasting, long and more; old Greek αἰών 74%, αἰώνιος 24%.
+WORD: עוֹלָם ʻôwlâm (H5769); 438 uses: Psalms 143, Isaiah 46, Jeremiah 34, 1 Chronicles 25; King James has alway, ancient, any more, continuance, eternal, ever, lasting, long, old and more; old Greek αἰών 74%, αἰώνιος 24%.
 SAYS: The word comes from aion, an age. It translates Hebrew olam, which is time out to the horizon. In Jude 7 Sodom suffers aionios fire, and that fire is not still burning.
 DOES NOT SAY: It does not always mean endless. It also does not mean merely long when it is used of God.
 STILL ARGUED: Some say "of the age to come". Others say that in Matthew 25:46 the punishment must last as long as the life, since one word covers both.
@@ -2106,7 +2106,7 @@ KING JAMES: Then his master shall bring him unto the judges; he shall also bring
 ALSO: 1 Samuel 1:22. But Hannah went not up; for she said unto her husband, I will not go up until the child be weaned, and then I will bring him, that he may appear before the LORD, and there abide for ever.
 ALSO: Psalms 90:2. Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou art God.
 ALSO: Jonah 2:7, English 2:6. I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption, O LORD my God.
-WORD: עוֹלָם ʻôwlâm (H5769); 438 uses: Psalms 143, Isaiah 46, Jeremiah 34, 1 Chronicles 25; King James has alway, ancient, any more, continuance, eternal, (for, ) ever, lasting, long and more; old Greek αἰών 74%, αἰώνιος 24%.
+WORD: עוֹלָם ʻôwlâm (H5769); 438 uses: Psalms 143, Isaiah 46, Jeremiah 34, 1 Chronicles 25; King James has alway, ancient, any more, continuance, eternal, ever, lasting, long, old and more; old Greek αἰών 74%, αἰώνιος 24%.
 SAYS: Olam is a time whose edge you cannot see, in either direction. A servant serves "for ever", which is his lifetime. Jonah is behind bars "for ever" and comes out in three days. God is from olam to olam.
 DOES NOT SAY: The word does not carry the idea of endlessness by itself.
 SAY IT: Jonah says forever about three days. Olam means as far as I can see.
@@ -2244,7 +2244,7 @@ PASSAGE: Jeremiah 17:9 עָקֹב הַלֵּב מִכֹּל וְאָנֻשׁ ה�
 KING JAMES: The heart is deceitful above all things, and desperately wicked: who can know it?
 ALSO: Proverbs 4:23. Keep thy heart with all diligence; for out of it are the issues of life.
 ALSO: Numbers 15:39. And it shall be unto you for a fringe, that ye may look upon it, and remember all the commandments of the LORD, and do them; and that ye seek not after your own heart and your own eyes, after which ye use to go a whoring:
-WORD: לֵב lêb (H3820); 595 uses: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46; King James has care for, comfortably, consent, considered, courag, friend, , double) heart, heed, I and more; old Greek καρδία 92%, εἴσοδος 2%, ψυχή 1%.
+WORD: לֵב lêb (H3820); 595 uses: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46; King James has care for, comfortably, consent, considered, courag, friend, heart, heed, I and more; old Greek καρδία 92%, εἴσοδος 2%, ψυχή 1%.
 WORD: לֵבָב lêbâb (H3824); 252 uses: Deuteronomy 47, Psalms 35, 2 Chronicles 28, 1 Kings 23; King James has bethink themselves, breast, comfortably, courage, heart, midst, mind, unawares, understanding; old Greek καρδία 93%, ψυχή 2%, διάνοια 1%.
 SAYS: Lev is where you think, plan and decide. It is closer to mind than to feelings. Jeremiah 17:9 calls it crooked beyond all things. Numbers 15:39 warns against following it.
 DOES NOT SAY: It does not separate head from heart. Feelings are often placed lower down, in the kidneys and the belly.
@@ -2277,7 +2277,7 @@ KING JAMES: For the life of the flesh is in the blood: and I have given it to yo
 ALSO: Genesis 9:4. But flesh with the life thereof, which is the blood thereof, shall ye not eat.
 ALSO: Acts 15:29. That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well. Fare ye well.
 WORD: נֶפֶשׁ nephesh (H5315); 754 uses: Psalms 144, Jeremiah 62, Leviticus 60, Proverbs 56; King James has any, appetite, beast, body, breath, creature, dead, desire, contented and more; old Greek ψυχή 97%.
-WORD: דָּם dâm (H1818); 360 uses: Leviticus 88, Ezekiel 55, Exodus 29, Deuteronomy 23; King James has blood(-y, -guiltiness, innocent; old Greek αἷμα 97%, λαός 1%.
+WORD: דָּם dâm (H1818); 360 uses: Leviticus 88, Ezekiel 55, Exodus 29, Deuteronomy 23; King James has blood-y, -guiltiness, innocent; old Greek αἷμα 97%, λαός 1%.
 WORD: αἷμα (G129); 97 New Testament uses: Hebrews 21, Revelation 19, Matthew 11, Acts 11; study glosses blood; in the Greek Old Testament it stands for דָּם dâm 99%.
 SAYS: The nephesh of the flesh is in the blood, so blood goes on the altar and is not eaten. Acts 15:29 keeps "abstain from blood" for gentiles.
 DOES NOT SAY: It is about eating and about the altar. Nothing in the setting is about medicine.
@@ -2302,7 +2302,7 @@ ALSO: Jeremiah 17:10. I the LORD search the heart, I try the reins, even to give
 ALSO: Jeremiah 31:33. But this shall be the covenant that I will make with the house of Israel; After those days, saith the LORD, I will put my law in their inward parts, and write it in their hearts; and will be their God, and they shall be my people.
 WORD: עָקֹב ʻâqôb (H6121); 3 uses: Isaiah 1, Jeremiah 1, Hosea 1; King James has crooked, deceitful, polluted; old Greek βαθύς 50%, 50% other words such as ταράσσουσα.
 WORD: אָנַשׁ ʼânash (H605); 9 uses: Jeremiah 5, 2 Samuel 1, Job 1, Isaiah 1; King James has desperate, incurable, sick, woeful; old Greek ἄνθρωπος 38%, 25% other words such as ἠρρώστησεν and κατεκράτησεν.
-WORD: לֵב lêb (H3820); 595 uses: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46; King James has care for, comfortably, consent, considered, courag, friend, , double) heart, heed, I and more; old Greek καρδία 92%, εἴσοδος 2%, ψυχή 1%.
+WORD: לֵב lêb (H3820); 595 uses: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46; King James has care for, comfortably, consent, considered, courag, friend, heart, heed, I and more; old Greek καρδία 92%, εἴσοδος 2%, ψυχή 1%.
 SAYS: The word for deceitful is aqov, the same root as Jacob. The second word means sick past curing. The next verse says God searches it. In 31:33 God writes his law on that same heart.
 DOES NOT SAY: Jeremiah does not end at 17:9.
 SAY IT: The heart is a Jacob. And Jacob is the one God stayed with. Chapter 31 is where it goes.
@@ -2391,7 +2391,7 @@ PASSAGE: Exodus 20:7 לֹא תִשָּׂא אֶת שֵׁם יְהוָה אֱלֹ
 KING JAMES: Thou shalt not take the name of the LORD thy God in vain; for the LORD will not hold him guiltless that taketh his name in vain.
 ALSO: Leviticus 19:12. And ye shall not swear by my name falsely, neither shalt thou profane the name of thy God: I am the LORD.
 WORD: שָׁוְא shâvᵉʼ (H7723); 53 uses: Psalms 15, Ezekiel 9, Job 6, Jeremiah 5; King James has false, lie, lying, vain, vanity; old Greek μάταιος 32%, κενός 14%, ψεῦδος 12%.
-WORD: נָשָׂא nâsâʼ (H5375); 651 uses: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47; King James has accept, advance, arise, (able to, , suffer to) bear, bring, burn, carry, cast and more; old Greek αἴρω 24%, λαμβάνω 23%, ἀναλαμβάνω 7%, 21% other words such as ἦρα and ἐλάβοσαν.
+WORD: נָשָׂא nâsâʼ (H5375); 651 uses: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47; King James has accept, advance, arise, bear, bring, burn, carry, cast, contain and more; old Greek αἴρω 24%, λαμβάνω 23%, ἀναλαμβάνω 7%, 21% other words such as ἦρα and ἐλάβοσαν.
 SAYS: The verb is lift or carry. Shav is emptiness, falsehood. Do not carry the name for nothing. Leviticus 19:12 gives a case: a false oath.
 DOES NOT SAY: It is not about rude words. It says nothing of saying "oh my God" when you stub your toe.
 SAY IT: Do not carry his name for something empty. People who use God to sell a lie are closer to it than people who curse.
@@ -2432,7 +2432,7 @@ PASSAGE: Joel 2:12 וְגַם עַתָּה נְאֻם יְהוָה שֻׁבוּ 
 KING JAMES: Therefore also now, saith the LORD, turn ye even to me with all your heart, and with fasting, and with weeping, and with mourning:
 ALSO: Ezekiel 18:30. Therefore I will judge you, O house of Israel, every one according to his ways, saith the Lord GOD. Repent, and turn yourselves from all your transgressions; so iniquity shall not be your ruin.
 ALSO: Matthew 3:2. And saying, Repent ye: for the kingdom of heaven is at hand.
-WORD: שׁוּב shûwb (H7725); 1056 uses: Jeremiah 111, Psalms 71, Genesis 68, 1 Kings 62; King James has ) again, answer, in any case, at all, averse, bring, call, carry again, cease and more; old Greek ἐπιστρέφω 26%, ἀποστρέφω 25%, ἀναστρέφω 7%, 18% other words such as ἐπιστρέψουσιν and ἐπιστράφητε.
+WORD: שׁוּב shûwb (H7725); 1056 uses: Jeremiah 111, Psalms 71, Genesis 68, 1 Kings 62; King James has again, answer, in any case, at all, averse, bring, call, carry again, cease and more; old Greek ἐπιστρέφω 26%, ἀποστρέφω 25%, ἀναστρέφω 7%, 18% other words such as ἐπιστρέψουσιν and ἐπιστράφητε.
 WORD: μετανοέω (G3340); 34 New Testament uses: Revelation 12, Luke 9, Matthew 5, Acts 5; study glosses repent, repented, repents; in the Greek Old Testament it stands for נָחַם nâcham 75%.
 COMPARE: נָחַם nâcham (H5162); 108 uses: Isaiah 17, Jeremiah 14, Psalms 12, Genesis 9; King James has comfort, ease, repent; old Greek παρακαλέω 35%, μετανοέω 3%, ἐλεάω 2%, 51% other words such as μετεμελήθη and παρακληθήσεται.
 SAYS: Shuv means turn around, go back. It is the word for walking home. The Greek metanoeo means change your mind.
@@ -2443,7 +2443,7 @@ PASSAGE: Leviticus 16:30 כִּי בַיּוֹם הַזֶּה יְכַפֵּר �
 KING JAMES: For on that day shall the priest make an atonement for you, to cleanse you, that ye may be clean from all your sins before the LORD.
 ALSO: Genesis 6:14. Make thee an ark of gopher wood; rooms shalt thou make in the ark, and shalt pitch it within and without with pitch.
 ALSO: Genesis 32:21, English 32:20. And say ye moreover, Behold, thy servant Jacob is behind us. For he said, I will appease him with the present that goeth before me, and afterward I will see his face; peradventure he will accept of me.
-WORD: כָּפַר kâphar (H3722); 103 uses: Leviticus 49, Numbers 16, Exodus 9, Ezekiel 6; King James has appease, make (an atonement, cleanse, disannul, forgive, be merciful, pacify, pardon, purge and more; old Greek 96% other words such as ἐχιλάσεται and ἐχιλάσασθαι.
+WORD: כָּפַר kâphar (H3722); 103 uses: Leviticus 49, Numbers 16, Exodus 9, Ezekiel 6; King James has appease, make an atonement, cleanse, disannul, forgive, be merciful, pacify, pardon, purge and more; old Greek 96% other words such as ἐχιλάσεται and ἐχιλάσασθαι.
 SAYS: The root k-p-r is used for wiping, covering and making clean. The same letters name the pitch that seals the ark. In Leviticus 16 the altar and the sanctuary are also atoned for.
 DOES NOT SAY: Nobody pays an altar. In the purification offerings the blood goes on places, not on the sinner.
 STILL ARGUED: Readings: cover, wipe clean, ransom. A related noun, kopher, does mean a ransom payment in Exodus 30:12.
@@ -3623,7 +3623,7 @@ ALSO: Galatians 5:22. But the fruit of the Spirit is love, joy, peace, longsuffe
 WORD: πίστις (G4102); 242 New Testament uses: Romans 39, Hebrews 32, Galatians 22, 1 Timothy 19; study glosses faith, faithfulness, proof, belief; in the Greek Old Testament it stands for אֱמוּנָה ʼĕmûwnâh 64%, אֶמֶת ʼemeth 20%.
 WORD: ὑπόστασις (G5287); 5 New Testament uses: Hebrews 3, 2 Corinthians 2; study glosses confidence, confident, nature, assurance.
 WORD: ἐλεγμός (G1650); 2 New Testament uses: 2 Timothy 1, Hebrews 1; study glosses reproof, conviction; in the Greek Old Testament it stands for מַר mar 38%, תּוֹכֵחָה tôwkêchâh 38%, יָכַח yâkach 23%.
-WORD: אֱמוּנָה ʼĕmûwnâh (H530); 49 uses: Psalms 22, 2 Chronicles 5, Isaiah 4, Jeremiah 4; King James has faith(-ful, -ly, -ness, ), set office, stability, steady, truly, truth and more; old Greek πίστις 43%, ἀλήθεια 43%, ἀληθινός 5%.
+WORD: אֱמוּנָה ʼĕmûwnâh (H530); 49 uses: Psalms 22, 2 Chronicles 5, Isaiah 4, Jeremiah 4; King James has faith, set office, stability, steady, truly, truth, verily; old Greek πίστις 43%, ἀλήθεια 43%, ἀληθινός 5%.
 SAYS: Hebrew emunah is steadiness. In Exodus 17:12 it describes Moses's hands held firm until sunset. Pistis is trust, loyalty, and also proof or pledge. Hebrews 11:1 uses two solid words: ground to stand on, and proof.
 DOES NOT SAY: It is not the opposite of evidence.
 SAY IT: The first time the Hebrew word turns up it is about two arms that did not drop. Faith is holding steady.
@@ -3633,7 +3633,7 @@ KING JAMES: Behold, his soul which is lifted up is not upright in him: but the j
 ALSO: Romans 1:17. For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.
 ALSO: Galatians 3:11. But that no man is justified by the law in the sight of God, it is evident: for, The just shall live by faith.
 ALSO: Hebrews 10:38. Now the just shall live by faith: but if any man draw back, my soul shall have no pleasure in him.
-WORD: אֱמוּנָה ʼĕmûwnâh (H530); 49 uses: Psalms 22, 2 Chronicles 5, Isaiah 4, Jeremiah 4; King James has faith(-ful, -ly, -ness, ), set office, stability, steady, truly, truth and more; old Greek πίστις 43%, ἀλήθεια 43%, ἀληθινός 5%.
+WORD: אֱמוּנָה ʼĕmûwnâh (H530); 49 uses: Psalms 22, 2 Chronicles 5, Isaiah 4, Jeremiah 4; King James has faith, set office, stability, steady, truly, truth, verily; old Greek πίστις 43%, ἀλήθεια 43%, ἀληθινός 5%.
 WORD: צַדִּיק tsaddîyq (H6662); 206 uses: Proverbs 66, Psalms 52, Ezekiel 16, Isaiah 14; King James has just, lawful, righteous; old Greek δίκαιος 91%, δικαιοσύνη 3%, εὐσεβής 1%.
 WORD: πίστις (G4102); 242 New Testament uses: Romans 39, Hebrews 32, Galatians 22, 1 Timothy 19; study glosses faith, faithfulness, proof, belief; in the Greek Old Testament it stands for אֱמוּנָה ʼĕmûwnâh 64%, אֶמֶת ʼemeth 20%.
 SAYS: Habakkuk: the righteous one by his emunah shall live, his steadiness. The Greek Old Testament has "my faith", God's. Paul leaves out the pronoun.
@@ -3906,7 +3906,7 @@ KING JAMES: But God led the people about, through the way of the wilderness of t
 ALSO: Exodus 2:3. And when she could not longer hide him, she took for him an ark of bulrushes, and daubed it with slime and with pitch, and put the child therein; and she laid it in the flags by the river’s brink.
 ALSO: 1 Kings 9:26. And king Solomon made a navy of ships in Ezion-geber, which is beside Eloth, on the shore of the Red sea, in the land of Edom.
 WORD: סוּף çûwph (H5488); 28 uses: Exodus 7, Psalms 5, Numbers 4, Deuteronomy 3; King James has flag, Red, weed. Compare 5489; old Greek Ἐρυθρός 67%, θάλασσα 17%, 12% other words such as ἕλει and σιφ.
-WORD: יָם yâm (H3220); 396 uses: Ezekiel 60, Joshua 52, Exodus 39, Psalms 38; King James has sea ( -faring man, ), south, west; old Greek θάλασσα 93%, ὕδωρ 2%, Ἐρυθρός 1%.
+WORD: יָם yâm (H3220); 396 uses: Ezekiel 60, Joshua 52, Exodus 39, Psalms 38; King James has sea, south, west; old Greek θάλασσα 93%, ὕδωρ 2%, Ἐρυθρός 1%.
 SAYS: Yam suph. Suph is reeds, the same plant where baby Moses was hidden. In 1 Kings 9:26 yam suph is the gulf by Elath.
 DOES NOT SAY: Red is from the Greek translation.
 STILL ARGUED: A reedy lake in the eastern delta, or an arm of the Red Sea. The name is used for more than one water.
@@ -4017,7 +4017,7 @@ PASSAGE: Genesis 21:28 וַיַּצֵּב אַבְרָהָם אֶת שֶׁבַע
 KING JAMES: And Abraham set seven ewe lambs of the flock by themselves.
 ALSO: Genesis 21:30. And he said, For these seven ewe lambs shalt thou take of my hand, that they may be a witness unto me, that I have digged this well.
 ALSO: Genesis 21:31. Wherefore he called that place Beer-sheba; because there they sware both of them.
-WORD: שֶׁבַע shebaʻ (H7651); 393 uses: Genesis 62, Leviticus 46, Numbers 46, 2 Chronicles 23; King James has seven, -s, , -th, times). Compare 7658; old Greek ἑπτά 88%, ἕβδομος 5%, ἑπτάκις 1%.
+WORD: שֶׁבַע shebaʻ (H7651); 393 uses: Genesis 62, Leviticus 46, Numbers 46, 2 Chronicles 23; King James has seven, -s, -th, times. Compare 7658; old Greek ἑπτά 88%, ἕβδομος 5%, ἑπτάκις 1%.
 WORD: שָׁבַע shâbaʻ (H7650); 186 uses: Deuteronomy 33, Genesis 19, Joshua 16, Jeremiah 14; King James has adjure, charge, feed to the full, take an oath, straitly, swear; old Greek ὀμνύω 57%, 40% other words such as ὤμοσαν and ὤμοσας.
 SAYS: Seven and to swear are the same three letters. Abraham gives seven lambs, they swear an oath, and the well is called Beersheba, well of seven or well of the oath.
 DOES NOT SAY: It is not magic. It is a word that sounds like a promise.
@@ -4318,7 +4318,7 @@ KING JAMES: But the Spirit of the LORD departed from Saul, and an evil spirit fr
 ALSO: 1 Kings 22:22. And the LORD said unto him, Wherewith? And he said, I will go forth, and I will be a lying spirit in the mouth of all his prophets. And he said, Thou shalt persuade him, and prevail also: go forth, and do so.
 ALSO: Isaiah 45:7. I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things.
 WORD: רוּחַ rûwach (H7307); 378 uses: Ezekiel 52, Isaiah 51, Psalms 39, Job 31; King James has air, anger, blast, breath, cool, courage, mind, quarter, side and more; old Greek πνεῦμα 78%, ἄνεμος 13%, πνοή 1%.
-WORD: רַע raʻ (H7451); 664 uses: Jeremiah 122, Proverbs 68, Psalms 64, Genesis 36; King James has adversity, affliction, bad, calamity, displease, distress, evil, man, thing), exceedingly, great and more; old Greek πονηρός 40%, κακός 34%, κακία 13%.
+WORD: רַע raʻ (H7451); 664 uses: Jeremiah 122, Proverbs 68, Psalms 64, Genesis 36; King James has adversity, affliction, bad, calamity, displease, distress, evil, exceedingly, great and more; old Greek πονηρός 40%, κακός 34%, κακία 13%.
 SAYS: It says a bad spirit from the LORD. Ra is bad, harmful, as well as evil. Isaiah 45:7 says God makes peace and creates ra.
 DOES NOT SAY: It does not say demon.
 SAY IT: Ra is the word for a bad fig as well as a bad king. The spirit was harmful, and the text says who sent it.
@@ -4327,7 +4327,7 @@ PASSAGE: Isaiah 45:7 יוֹצֵר אוֹר וּבוֹרֵא חֹשֶׁךְ עֹ�
 KING JAMES: I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things.
 ALSO: Amos 3:6. Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the LORD hath not done it?
 ALSO: Lamentations 3:38. Out of the mouth of the most High proceedeth not evil and good?
-WORD: רַע raʻ (H7451); 664 uses: Jeremiah 122, Proverbs 68, Psalms 64, Genesis 36; King James has adversity, affliction, bad, calamity, displease, distress, evil, man, thing), exceedingly, great and more; old Greek πονηρός 40%, κακός 34%, κακία 13%.
+WORD: רַע raʻ (H7451); 664 uses: Jeremiah 122, Proverbs 68, Psalms 64, Genesis 36; King James has adversity, affliction, bad, calamity, displease, distress, evil, exceedingly, great and more; old Greek πονηρός 40%, κακός 34%, κακία 13%.
 WORD: שָׁלוֹם shâlôwm (H7965); 237 uses: Jeremiah 31, Isaiah 29, Psalms 27, 2 Kings 20; King James has do, familiar, fare, favour, friend, great, health, peace, prosper and more; old Greek εἰρήνη 82%, εἰρηνικός 6%, σωτηρία 1%.
 WORD: בָּרָא bârâʼ (H1254); 54 uses: Isaiah 21, Genesis 11, Psalms 6, Ezekiel 6; King James has choose, create, cut down, dispatch, do, make; old Greek ποιέω 34%, κτίζω 17%, γίνομαι 6%, 34% other words such as κτίζων and ἐκκάθαρον.
 SAYS: "I make peace, and create evil." Ra is set against shalom, and not against tov. So it is the opposite of peace: disaster.
@@ -4528,7 +4528,7 @@ PASSAGE: Genesis 22:1 וַיְהִי אַחַר הַדְּבָרִים הָאֵ�
 KING JAMES: And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am.
 ALSO: Ruth 1:1. Now it came to pass in the days when the judges ruled, that there was a famine in the land. And a certain man of Bethlehemjudah went to sojourn in the country of Moab, he, and his wife, and his two sons.
 ALSO: Jonah 1:1. Now the word of the LORD came unto Jonah the son of Amittai, saying,
-WORD: הָיָה hâyâh (H1961); 3560 uses: Ezekiel 337, Genesis 316, Jeremiah 264, Exodus 235; King James has beacon, altogether, be, accomplished, committed, like), break, cause, come, do, faint, fall and more; old Greek γίνομαι 92%, ὑπάρχω 1%.
+WORD: הָיָה hâyâh (H1961); 3560 uses: Ezekiel 337, Genesis 316, Jeremiah 264, Exodus 235; King James has beacon, altogether, be, accomplished, committed, like, break, cause, come and more; old Greek γίνομαι 92%, ὑπάρχω 1%.
 SAYS: One word, vayhi. It opens scenes. Hebrew stories run on and, and, and, because the form that carries the story begins with and.
 DOES NOT SAY: It is not wordy in Hebrew.
 SAY IT: It is one short word that means: so, it happened. The ands are the engine and not padding.
@@ -4885,7 +4885,7 @@ ALSO: Numbers 14:19. Pardon, I beseech thee, the iniquity of this people accordi
 WORD: ἀφίημι (G863); 143 New Testament uses: Matthew 47, Mark 34, Luke 31, John 15; study glosses left, forgiven, forgive, let; in the Greek Old Testament it stands for נוּחַ nûwach 27%, סָלַח çâlach 21%, נָשָׂא nâsâʼ 11%.
 WORD: ἄφεσις (G859); 17 New Testament uses: Luke 5, Acts 5, Mark 2, Hebrews 2; study glosses forgiveness, release, liberty; in the Greek Old Testament it stands for יוֹבֵל yôwbêl 54%, דְּרוֹר dᵉrôwr 19%, שְׁמִטָּה shᵉmiṭṭâh 14%.
 WORD: סָלַח çâlach (H5545); 47 uses: Leviticus 10, Numbers 8, Jeremiah 7, 2 Chronicles 6; King James has forgive, pardon, spare; old Greek ἀφίημι 56%, ἵλεως 8%, καθαρίζω 8%, 28% other words such as ἱλάσῃ and καθαρίσει.
-WORD: נָשָׂא nâsâʼ (H5375); 651 uses: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47; King James has accept, advance, arise, (able to, , suffer to) bear, bring, burn, carry, cast and more; old Greek αἴρω 24%, λαμβάνω 23%, ἀναλαμβάνω 7%, 21% other words such as ἦρα and ἐλάβοσαν.
+WORD: נָשָׂא nâsâʼ (H5375); 651 uses: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47; King James has accept, advance, arise, bear, bring, burn, carry, cast, contain and more; old Greek αἴρω 24%, λαμβάνω 23%, ἀναλαμβάνω 7%, 21% other words such as ἦρα and ἐλάβοσαν.
 SAYS: The Greek verb is let go. It is the same verb when fishermen leave their nets. The noun is used in Luke 4:18 for letting captives out. Hebrew has carry, and a second verb, salach, 47 uses, always of God.
 DOES NOT SAY: None of these words says the deed was good, or that it did not happen.
 SAY IT: You drop the claim. You do not change what was done. In Greek it is the word for leaving your nets on the beach.
@@ -7675,7 +7675,7 @@ ENTRY: H3605; noun; 5,413 uses; the words up to here cover 13.0% of the text
 WHERE: Jeremiah 476, Deuteronomy 359, Psalms 350, Genesis 342, Ezekiel 330
 WRITTEN: 16 spellings; כָּל kol 2,699, כָל khal 1,647, כֹּל kol 429, כֹל khol 420
 ENGLISH: all 76%, every 16%, any 4%, everything 1%, o all 1%
-KING JAMES: all (manner, ), altogether, any, enough, every, howsoever, as many as
+KING JAMES: all, altogether, any, enough, every, howsoever, as many as, thing
 GREEK: πᾶς 91%; ὅλος 4%; ὁ 1% (also stands for אֲשֶׁר 21%, אֵל 8%)
 LOOKS LIKE: בַּל bal (lest)
 KEEPS COMPANY WITH: דָּבָר davar (word) 359, צָוָה tsavah (command) 169, אֵלֶּה elleh (these) 215, כְּלִי keli (tool) 124
@@ -7730,7 +7730,7 @@ WHERE: Ezekiel 337, Genesis 316, Jeremiah 264, Exodus 235, Isaiah 211
 STEMS: qal 3,540, niphal 20. SHAPES: sequential imperfect 1,015, imperfect 832, perfect 820, sequential perfect 598
 WRITTEN: 80 spellings; יְהִי yehi 830, הָיָה hayah 738, יִהְיֶה yihyeh 416, הָיוּ hayu 272
 ENGLISH: become 39%, belong 19%, came 14%, belonged 11%, became 7%
-KING JAMES: beacon, altogether, be, accomplished, committed, like), break, cause, come, do, faint
+KING JAMES: beacon, altogether, be, accomplished, committed, like, break, cause
 GREEK: γίνομαι 92%; ὑπάρχω 1% (also stands for רְכוּשׁ 17%, אַיִן 13%)
 SAME LETTERS: הַיָּה hayyah (calamity)
 LOOKS LIKE: חָיָה chayah (live), הַוָּה havvah (destruction), הֹוָה hovah (disaster)
@@ -7809,7 +7809,7 @@ ENTRY: H3117; noun; 2,303 uses; the words up to here cover 26.0% of the text
 WHERE: Deuteronomy 167, Genesis 152, 1 Samuel 150, Jeremiah 137, Numbers 121
 WRITTEN: 28 spellings; יּוֹם yom 912, יוֹם yom 514, יָמִים yamim 286, יָּמִים yamim 216
 ENGLISH: day 63%, days 37%
-KING JAMES: age, always, chronicals, continually, daily, , each, to) day, days, elder
+KING JAMES: age, always, chronicals, continually, daily, day, days, elder
 GREEK: ἡμέρα 88%; σήμερον 8%; χρόνος 1% (also stands for עֵת 10%, מַיִם 7%)
 KEEPS COMPANY WITH: זֶה zeh (this) 251, עַד ad (until) 222, שֶׁבַע sheva (seven) 110, שְׁבִיעִי shevii (seventh) 59
 READ: Psalms 119:91 לְמִשְׁפָּטֶיךָ עָמְדוּ הַיּוֹם כִּי הַכֹּל עֲבָדֶיךָ
@@ -8086,7 +8086,7 @@ WHERE: Jeremiah 111, Psalms 71, Genesis 68, 1 Kings 62, Ezekiel 62
 STEMS: qal 685, hiphil 355, polel 11, hophal 5. SHAPES: imperfect 288, sequential imperfect 208, imperative 124, perfect 118
 WRITTEN: 154 spellings; יָּשָׁב yashav 80, שׁוּב shuv 76, שָׁב shav 72, יָשׁוּב yashuv 51
 ENGLISH: return 28%, returned 18%, turn back 9%, bring back 7%, turned back 6%
-KING JAMES: ) again, answer, in any case, at all, averse, bring, call, carry again
+KING JAMES: again, answer, in any case, at all, averse, bring, call, carry again
 GREEK: ἐπιστρέφω 26% (also stands for פָּנָה 5%, סָבַב 5%); ἀποστρέφω 25% (also stands for סָתַר 8%, סָבַב 5%); ἀναστρέφω 7% (also stands for הָלַךְ 5%); 18% other words such as ἐπιστρέψουσιν and ἐπιστράφητε
 LOOKS LIKE: שִׂיב siv (gray haired), שֵׂיב sev (old)
 KEEPS COMPANY WITH: שְׁבוּת shevut (captivity) 26, אַחַר achar (after) 70, יָלַךְ yalakh (go) 84, אַף af (nose) 45
@@ -8428,7 +8428,7 @@ NEEDS: W-0001 W-0004 W-0009 W-0016 W-0019; comes later: קֹדֶשׁ qodesh (hol
 ENTRY: H428; pronoun; 746 uses; the words up to here cover 46.1% of the text
 WHERE: Genesis 90, 1 Chronicles 84, Numbers 73, Jeremiah 60, Joshua 51
 WRITTEN: 3 spellings; אֵלֶּה elleh 744, אהל hl 1, אֵלֶה eleh 1
-KING JAMES: an- other; one sort, so, some, such, them, these, they, this
+KING JAMES: an- other, one sort, so, some, such, them, these, they
 GREEK: τοιοῦτος 26% (also stands for זֹאת 30%, כֵּן 13%); οὕτω(ς) 16% (also stands for כֵּן 56%, כֹּה 29%); 26% other words such as τερέμινθος and παρερξομένους
 SAME LETTERS: אֱלָהּ elah (god), אָלָה alah (oath), אֵלָה elah (terebinth)
 LOOKS LIKE: אָלַח alach (corrupt)
@@ -8442,7 +8442,7 @@ ENTRY: H4100; particle; 746 uses; the words up to here cover 46.4% of the text
 WHERE: 1 Samuel 67, Psalms 66, Genesis 63, Job 62, Jeremiah 50
 WRITTEN: 7 spellings; מַה mah 291, מָה mah 189, מָּה mah 166, מֶה meh 75
 ENGLISH: what 59%, why 27%, how 9%, whatever 3%, many 1%
-KING JAMES: how (long, oft, ), thing, what, whereby, why
+KING JAMES: how, thing, what, whereby, why
 GREEK: τίς 93% (also stands for מִי 34%, מַדּוּעַ 6%); μήποτε 1% (also stands for פֵּן 69%, אוּלַי 7%); πῶς 1% (also stands for אֵיךְ 77%)
 LOOKS LIKE: מַת mat (men), מֵחַ meach (fatlings), מֹחַ moach (marrow)
 KEEPS COMPANY WITH: זֶה zeh (this) 100, יָדַע yada (know) 78, אַתָּה attah (you) 75, נָגַד nagad (tell) 42
@@ -8510,7 +8510,7 @@ WHERE: Jeremiah 122, Proverbs 68, Psalms 64, Genesis 36, Deuteronomy 35
 STEMS: qal 1. SHAPES: perfect 1
 WRITTEN: 19 spellings; רָעָה raah 256, רָע ra 169, רַע ra 91, רָעִים raim 34
 ENGLISH: evil 54%, calamity 12%, harm 10%, bad 5%, trouble 3%
-KING JAMES: adversity, affliction, bad, calamity, displease, distress, evil, man, thing), exceedingly
+KING JAMES: adversity, affliction, bad, calamity, displease, distress, evil, exceedingly
 GREEK: πονηρός 40% (also stands for רָעַע 6%); κακός 34%; κακία 13%
 SAME LETTERS: רֵעַ rea (friend), רֹעַ roa (wickedness), רֵעַ rea (shouting)
 LOOKS LIKE: דֵּעַ dea (knowledge)
@@ -8525,7 +8525,7 @@ WHERE: Ezekiel 76, Isaiah 58, Psalms 48, Numbers 47, Genesis 46
 STEMS: qal 597, niphal 32, piel 12, hithpael 8, hiphil 2. SHAPES: imperfect 157, sequential imperfect 131, participle 100, perfect 82
 WRITTEN: 107 spellings; יִּשְׂאוּ yisu 43, נָשָׂא nasa 43, יִּשָּׂא yissa 41, יִשָּׂא yissa 40
 ENGLISH: lifted up 19%, lift up 16%, bear 11%, carry 9%, carried 4%
-KING JAMES: accept, advance, arise, (able to, , suffer to) bear, bring, burn, carry
+KING JAMES: accept, advance, arise, bear, bring, burn, carry, cast
 GREEK: αἴρω 24%; λαμβάνω 23% (also stands for לָקַח 80%); ἀναλαμβάνω 7% (also stands for לָקַח 17%); 21% other words such as ἦρα and ἐλάβοσαν
 SAME LETTERS: נָשָׁא nasha (deceive), נָשָׁא nasha (creditor)
 KEEPS COMPANY WITH: אָרוֹן aron (chest) 36, עָוֺן avon (bent) 37, עַיִן ayin (eye) 63, רָאָה raah (see) 70
@@ -8538,7 +8538,7 @@ ENTRY: H251; noun; 630 uses; the words up to here cover 48.3% of the text
 WHERE: Genesis 178, 1 Chronicles 99, Deuteronomy 48, 2 Samuel 34, Judges 29
 WRITTEN: 12 spellings; אָחִי achi 195, אֶחָי echay 145, אֲחֵי ache 107, אֲחִי achi 57
 ENGLISH: brother 43%, brothers 32%, relatives 16%, countrymen 4%, countryman 3%
-KING JAMES: another, brother; kindred, like, other. Compare also the proper names beginning with 'Ah-' or 'Ahi-'
+KING JAMES: another, brother, kindred, like, other. Compare also the proper names beginning with 'Ah-' or 'Ahi-'
 GREEK: ἀδελφός 99%
 SAME LETTERS: אָח ach (fire-pot), אָח ach (alas), אֹחַ oach (jackals)
 LOOKS LIKE: אֵת et (marks the object), אֵת et (with), אֵת et (plowshares)
@@ -8590,7 +8590,7 @@ ENTRY: H3820; noun; 595 uses; the words up to here cover 49.2% of the text
 WHERE: Psalms 100, Proverbs 93, Jeremiah 58, Exodus 46, Ecclesiastes 41
 WRITTEN: 16 spellings; לֵב lev 236, לִבִּ libbi 101, לִבּ libb 92, לִבָּ libba 64
 ENGLISH: heart 93%, own heart 2%, lebo 2%, own 1%, hearts 1%
-KING JAMES: care for, comfortably, consent, considered, courag, friend, , double) heart, heed
+KING JAMES: care for, comfortably, consent, considered, courag, friend, heart, heed
 GREEK: καρδία 92% (also stands for לֵבָב 30%); εἴσοδος 2% (also stands for מָבוֹא 35%, בּוֹא 19%); ψυχή 1% (also stands for נֶפֶשׁ 97%)
 KEEPS COMPANY WITH: רַע ra (bad) 46, חׇכְמָה chokhmah (wisdom) 23, חָכָם chakham (wise) 21, חָסֵר chaser (lacking) 12
 READ: Proverbs 27:19 כַּמַּיִם הַפָּנִים לַפָּנִים כֵּן לֵב הָאָדָם לָאָדָם
@@ -8629,7 +8629,7 @@ ENTRY: H4325; noun; 579 uses; the words up to here cover 49.9% of the text
 WHERE: Isaiah 56, Genesis 54, Psalms 53, Ezekiel 48, Numbers 45
 WRITTEN: 14 spellings; מַיִם mayim 198, מַּיִם mayim 143, מָיִם mayim 74, מֵי me 66
 ENGLISH: water 59%, waters 41%
-KING JAMES: piss, wasting, water(-ing, )
+KING JAMES: piss, wasting, water
 GREEK: ὕδωρ 95%
 KEEPS COMPANY WITH: שָׁתָה shatah (drink) 59, רָחַץ rachats (wash) 40, יָם yam (sea) 48, לֶחֶם lechem (bread) 41
 READ: Proverbs 27:19 כַּמַּיִם הַפָּנִים לַפָּנִים כֵּן לֵב הָאָדָם לָאָדָם
@@ -8641,7 +8641,7 @@ ENTRY: H3967; adjective; 578 uses; the words up to here cover 50.1% of the text
 WHERE: Numbers 96, Genesis 64, 2 Chronicles 64, Ezra 53, Nehemiah 48
 WRITTEN: 12 spellings; מֵאוֹת meot 303, מֵאָה meah 141, מָאתַיִם matayim 57, מְאַת meat 31
 ENGLISH: hundred 82%, two hundred 13%, hundreds 5%
-KING JAMES: hundred, -th), sixscore
+KING JAMES: hundred, sixscore
 GREEK: ἑκατόν 38% (also stands for אַרְבָּעִים 35%, אַמָּה 6%); διακόσιοι 11%; τριακόσιοι 9% (also stands for יִשְׁבּוֹ בְּנֹב 5%); 12% other words such as ἑπτακόσιοι and ἑχακόσιαι
 SAME LETTERS: מֵאָה meah (hundred)
 LOOKS LIKE: סְאָה seah (two seahs)
@@ -8996,8 +8996,8 @@ NEEDS: W-0059 W-0098; comes later: בֹּקֶר boqer (morning)
 ENTRY: H5769; noun; 438 uses; the words up to here cover 55.3% of the text
 WHERE: Psalms 143, Isaiah 46, Jeremiah 34, 1 Chronicles 25, Leviticus 21
 WRITTEN: 6 spellings; עוֹלָם olam 403, עֹלָם olam 22, עוֹלָמִים olamim 8, עֹלָמִים olamim 3
-ENGLISH: perpetuity 71%, forever 14%, antiquity 9%, long ago 3%, everlastingness 1%
-KING JAMES: alway, ancient, any more, continuance, eternal, (for, ) ever, lasting
+ENGLISH: perpetuity 71%, forever 14%, antiquity 10%, long ago 3%, everlastingness 1%
+KING JAMES: alway, ancient, any more, continuance, eternal, ever, lasting, long
 GREEK: αἰών 74%; αἰώνιος 24%
 KEEPS COMPANY WITH: דּוֹר dor (generation) 52, חֶסֶד chesed (loyal love) 58, עַד ad (until) 92, עַד ad (ever) 21
 READ: Deuteronomy 32:40 כִּי אֶשָּׂא אֶל שָׁמַיִם יָדִי וְאָמַרְתִּי חַי אָנֹכִי לְעֹלָם
@@ -9010,7 +9010,7 @@ WHERE: Ezekiel 54, Jeremiah 45, 2 Samuel 30, Psalms 29, 1 Samuel 25
 STEMS: qal 367, hiphil 61, hithpael 5, pilpel 1. SHAPES: imperfect 108, sequential imperfect 105, perfect 92, participle 45
 WRITTEN: 80 spellings; יִּפֹּל yippol 43, נָפַל nafal 32, נָפְלוּ naflu 29, יִּפְּלוּ yippelu 28
 ENGLISH: fall 34%, fell 27%, fallen 15%, make fall 5%, falls 4%
-KING JAMES: be accepted, cast (down, self, , out), cease, die, divide, fail
+KING JAMES: be accepted, cast, cease, die, divide, fail, fall, fell
 GREEK: πίπτω 50%; ἐπιπίπτω 3%; βάλλω 2% (also stands for שׂוּם 15%, שָׁלַךְ 15%); 37% other words such as ἔπεσον and ἐμπεσεῖται
 SAME LETTERS: נֶפֶל nefel (miscarriage)
 LOOKS LIKE: כָּפַל kafal (folded double), כֶּפֶל kefel (double)
@@ -9190,7 +9190,7 @@ ENTRY: H3220; noun; 396 uses; the words up to here cover 57.7% of the text
 WHERE: Ezekiel 60, Joshua 52, Exodus 39, Psalms 38, Isaiah 31
 WRITTEN: 9 spellings; יָּם yam 197, יָם yam 81, יָמָּ yamma 53, יַמִּים yammim 21
 ENGLISH: sea 73%, westward 13%, seas 8%, west 6%
-KING JAMES: sea ( -faring man, ), south, west
+KING JAMES: sea, south, west
 GREEK: θάλασσα 93%; ὕδωρ 2% (also stands for מַיִם 96%); Ἐρυθρός 1% (also stands for סוּף 76%)
 SAME LETTERS: יֵם yem (springs)
 KEEPS COMPANY WITH: גְּבוּל gevul (border) 54, פֵּאָה peah (side) 31, סוּף suf (reed) 24, מַיִם mayim (water) 48
@@ -9203,7 +9203,7 @@ ENTRY: H7651; adjective; 393 uses; the words up to here cover 57.8% of the text
 WHERE: Genesis 62, Leviticus 46, Numbers 46, 2 Chronicles 23, 1 Chronicles 22
 WRITTEN: 8 spellings; שִׁבְעַת shivat 122, שֶׁבַע sheva 118, שִׁבְעָה shivah 102, שְׁבַע sheva 44
 ENGLISH: seven 95%, seven- 3%, sevenfold 1%, than seven 1%
-KING JAMES: seven, -s, , -th, times). Compare 7658
+KING JAMES: seven, -s, -th, times. Compare 7658
 GREEK: ἑπτά 88%; ἕβδομος 5% (also stands for שְׁבִיעִי 85%); ἑπτάκις 1% (also stands for פַּעַם 72%)
 SAME LETTERS: שָׁבַע shava (swear), שָׂבַע sava (be full), שָׂבֵעַ savea (satisfied)
 KEEPS COMPANY WITH: שָׁנֶה shaneh (year) 76, מֵאָה meah (hundred) 68, אֶלֶף elef (thousand) 54, חֹדֶשׁ chodesh (new moon) 30
@@ -9325,7 +9325,7 @@ ENTRY: H1818; noun; 360 uses; the words up to here cover 59.2% of the text
 WHERE: Leviticus 88, Ezekiel 55, Exodus 29, Deuteronomy 23, Psalms 21
 WRITTEN: 26 spellings; דָּם dam 119, דַּם dam 40, דָם dam 38, דָּמ dam 25
 ENGLISH: blood 100%
-KING JAMES: blood(-y, -guiltiness, innocent
+KING JAMES: blood-y, -guiltiness, innocent
 GREEK: αἷμα 97%; λαός 1% (also stands for עַם 97%)
 KEEPS COMPANY WITH: שָׁפַךְ shafakh (pour out) 50, זָרַק zaraq (sprinkle) 22, נָקִי naqi (innocent) 23, שָׁחַט shachat (cut throat) 24
 READ: Leviticus 7:27 כָּל נֶפֶשׁ אֲשֶׁר תֹּאכַל כָּל דָּם וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ
@@ -9978,7 +9978,7 @@ NEEDS: W-0003 W-0017 W-0077; comes later: פֶּתַח petach (doorway), חֲמ�
 ENTRY: H2617; noun; 247 uses; the words up to here cover 64.9% of the text
 WHERE: Psalms 127, 2 Samuel 12, Genesis 11, Proverbs 11, 2 Chronicles 10
 WRITTEN: 15 spellings; חֶסֶד chesed 94, חַסְדּ chasd 61, חַסְדְּ chasd 26, חַסְדֶּ chasde 22
-ENGLISH: loyalty 56%, covenant loyalty 29%, covenant 7%, covenant loyalti 5%, loyalti 2%
+ENGLISH: loyalty 58%, covenant loyalty 33%, covenant 7%, favor 1%, shame 1%
 KING JAMES: favour, good deed, kindly, kindness, merciful, mercy, pity, reproach
 GREEK: ἔλεος 81%; ἐλεημοσύνη 3% (also stands for צְדָקָה 45%); δικαιοσύνη 2% (also stands for צְדָקָה 53%, צֶדֶק 34%)
 SAME LETTERS: חָסַד chasad (show faithful)
@@ -10315,7 +10315,7 @@ WHERE: Jeremiah 22, 1 Kings 21, Genesis 17, Isaiah 17, Ezekiel 16
 STEMS: qal 216, niphal 1. SHAPES: imperfect 63, infinitive construct 42, sequential imperfect 25, participle 20
 WRITTEN: 45 spellings; שְׁתּוֹת shetot 29, יִשְׁתּוּ yishtu 16, יִּשְׁתּוּ yishtu 12, יִשְׁתֶּה yishteh 12
 ENGLISH: drink 62%, drank 16%, drinking 7%, drunk 7%, drinks 3%
-KING JAMES: assuredly, banquet, certainly, drink, drunk, surely.
+KING JAMES: assuredly, banquet, certainly, drink, drunk, surely
 GREEK: πίνω 73%; ἐσθίω 1% (also stands for אָכַל 97%); 25% other words such as πίονται and πίομαι
 SAME LETTERS: שָׁתָה shatah (foundations), שֵׁתָה shetah (buttocks)
 LOOKS LIKE: שָׁחָה shachah (bow down), שָׂחָה sachah (make swim), שָׁתַת shatat (be laid)
@@ -10583,7 +10583,7 @@ WHERE: Genesis 22, Jeremiah 20, Deuteronomy 16, Exodus 13, Numbers 13
 STEMS: qal 193. SHAPES: imperfect 132, perfect 49, sequential imperfect 4, infinitive absolute 4
 WRITTEN: 30 spellings; יוּכַל yukhal 35, אוּכַל ukhal 31, יָכְלוּ yakhlu 28, תוּכַל tukhal 16
 ENGLISH: able 86%, prevail 7%, prevailed 4%, certainly 1%, anyone able 1%
-KING JAMES: be able, any at all, attain, can (away with, ), could, endure, might
+KING JAMES: be able, any at all, attain, can, could, endure, might, overcome
 GREEK: δύναμαι 81%; δυνατός 1% (also stands for גִּבּוֹר 63%, חַיִל 15%); 18% other words such as ἐδύναντο and ἠδυνάσθησαν
 LOOKS LIKE: יָבַל yaval (brought), יָבָל yaval (watercourses), יַבֵּל yabbel (running sore)
 KEEPS COMPANY WITH: אִם im (if) 21, זֶה zeh (this) 22, נָצַל natsal (rescue) 10, רָאָה raah (see) 21
@@ -10596,7 +10596,7 @@ ENTRY: H3709; noun; 193 uses; the words up to here cover 68.8% of the text
 WHERE: Psalms 21, Numbers 20, Leviticus 14, Job 13, Isaiah 13
 WRITTEN: 31 spellings; כַּף kaf 50, כַף khaf 21, כַּפּוֹת kappot 16, כַּפָּי kappay 13
 ENGLISH: palm 38%, palms 30%, sole 7%, pan 7%, pans 6%
-KING JAMES: branch, foot, hand, -dle, ), hollow, middle, palm
+KING JAMES: branch, foot, hand, hollow, middle, palm, paw, power
 GREEK: χείρ 61% (also stands for יָד 93%); πλάτος 2% (also stands for רֹחַב 80%); 31% other words such as θυίσκην and θυίσκας
 SAME LETTERS: כֵּף kef (rocks)
 KEEPS COMPANY WITH: רֶגֶל regel (foot) 22, פָּרַשׂ paras (spread out) 15, קְטֹרֶת qetoret (incense) 14, מָלֵא male (full) 13
@@ -10983,7 +10983,7 @@ ENTRY: H4399; noun; 167 uses; the words up to here cover 70.8% of the text
 WHERE: Exodus 33, Nehemiah 22, 1 Chronicles 20, Leviticus 16, 2 Chronicles 16
 WRITTEN: 10 spellings; מְּלָאכָה melakhah 56, מְלָאכָה melakhah 47, מְלֶאכֶת melekhet 43, מְלַאכְתּ melakht 13
 ENGLISH: work 86%, workmanship 4%, property 3%, product 3%, works 1%
-KING JAMES: business, cattle, industrious, occupation, officer, thing, use, work, -manship)
+KING JAMES: business, cattle, industrious, occupation, officer, thing, use, work
 GREEK: ἔργον 85% (also stands for מַעֲשֶׂה 40%, עֲבֹדָה 9%); ἐργασία 9% (also stands for עֲבֹדָה 27%, מַעֲשֶׂה 8%)
 KEEPS COMPANY WITH: עֲבֹדָה avodah (work) 28, קֹדֶשׁ qodesh (holiness) 26, מִקְרָא miqra (convocation) 13, שְׁבִיעִי shevii (seventh) 16
 READ: Genesis 39:11 וַיְהִי כְּהַיּוֹם הַזֶּה וַיָּבֹא הַבַּיְתָה לַעֲשׂוֹת מְלַאכְתּוֹ וְאֵין אִישׁ מֵאַנְשֵׁי הַבַּיִת שָׁם בַּבָּיִת
@@ -11130,7 +11130,7 @@ WHERE: Psalms 37, Jeremiah 17, Genesis 13, 2 Kings 13, 2 Chronicles 10
 STEMS: piel 67, qal 27, niphal 8, pual 5. SHAPES: imperfect 36, sequential imperfect 23, perfect 11, imperative 9
 WRITTEN: 57 spellings; סֹּפֵר sofer 27, יְסַפֵּר yesapper 13, סּוֹפֵר sofer 10, יְסַפְּרוּ yesapperu 8
 ENGLISH: scribe 25%, recount 21%, recounted 17%, count 11%, counted 9%
-KING JAMES: commune, count; declare, number, penknife, reckon, scribe, shew forth, speak
+KING JAMES: commune, count, declare, number, penknife, reckon, scribe, shew forth
 GREEK: γραμματεύς 26% (also stands for שֹׁטֵר 21%); διηγέομαι 15% (also stands for דָבַר 70%); ἀριθμέω 6% (also stands for מָנָה 43%); 38% other words such as γραμματέως and διηγήσασθε
 SAME LETTERS: סֵפֶר sefer (scroll), סְפָר sefar (census)
 LOOKS LIKE: סָפַד safad (mourn)
@@ -11603,7 +11603,7 @@ ENTRY: H2450; adjective; 137 uses; the words up to here cover 73.5% of the text
 WHERE: Proverbs 46, Ecclesiastes 21, Jeremiah 11, Exodus 9, Isaiah 9
 WRITTEN: 11 spellings; חָכָם chakham 68, חֲכָמִים chakhamim 40, חֲכַם chakham 10, חֲכָמֶי chakhame 6
 ENGLISH: wise 80%, skillful 12%, men 2%, shrewd 1%, skilled 1%
-KING JAMES: cunning, subtil, wise, man)
+KING JAMES: cunning, subtil, wise
 GREEK: σοφός 67% (also stands for חָכַם 8%); συνετός 5% (also stands for אִישׁ 14%, בִּין 14%); φρόνιμος 5% (also stands for תָּבוּן 31%); 20% other words such as σοφοῦ and σοφὸν
 SAME LETTERS: חָכַם chakham (wise)
 LOOKS LIKE: חִנָּם chinnam (without cause)
@@ -12144,7 +12144,7 @@ WHERE: Jeremiah 23, Leviticus 21, 2 Kings 11, Joshua 9, Deuteronomy 6
 STEMS: qal 102, niphal 14, pual 1. SHAPES: imperfect 33, perfect 29, sequential imperfect 22, sequential perfect 17
 WRITTEN: 41 spellings; שָׂרַף saraf 19, יִּשְׂרֹף yisrof 11, שָׂרְפוּ sarfu 8, יִּשְׂרְפוּ yisrefu 7
 ENGLISH: burned 64%, burn 25%, people burn 4%, burns 4%, completely 1%
-KING JAMES: burn, up) kindle, utterly
+KING JAMES: burn kindle, utterly
 GREEK: κατακαίω 39% (also stands for בָּעַר 9%); ἐμπίμπρημι 9%; 51% other words such as ἐνέπρησαν and κατακαύσεις
 SAME LETTERS: שָׂרָף saraf (seraphim)
 LOOKS LIKE: שָׁדַף shadaf (scorched)
@@ -12619,7 +12619,7 @@ WHERE: Leviticus 49, Numbers 16, Exodus 9, Ezekiel 6, Isaiah 5
 STEMS: piel 92, pual 7, qal 1, nithpael 1, hithpael 1. SHAPES: sequential perfect 37, infinitive construct 32, imperfect 21, imperative 5
 WRITTEN: 24 spellings; כִפֶּר khipper 32, כַפֵּר khapper 32, יְכַפֵּר yekhapper 11, יְכֻפַּר yekhuppar 4
 ENGLISH: make atonement 77%, atoned 9%, atone 4%, made atonement 3%, cover 2%
-KING JAMES: appease, make (an atonement, cleanse, disannul, forgive, be merciful, pacify, pardon
+KING JAMES: appease, make an atonement, cleanse, disannul, forgive, be merciful, pacify, pardon
 GREEK: 96% other words such as ἐχιλάσεται and ἐχιλάσασθαι
 SAME LETTERS: כֹּפֶר kofer (ransom), כִּפֻּר kippur (atonement), כָּפָר kafar (villages)
 KEEPS COMPANY WITH: חַטָּאָה chattaah (sin) 38, כֹּהֵן kohen (priest) 27, סָלַח salach (forgive) 12, עֹלָה olah (burnt offering) 17
@@ -13251,7 +13251,7 @@ ENTRY: H1817; noun; 88 uses; the words up to here cover 78.8% of the text
 WHERE: Nehemiah 11, 2 Chronicles 10, 2 Kings 9, Ezekiel 9, 1 Kings 8
 WRITTEN: 22 spellings; דֶּלֶת delet 18, דַּלְתוֹת daltot 17, דְּלָתוֹת delatot 9, דְּלָתַיִם delatayim 6
 ENGLISH: doors 62%, door 25%, gates 7%, leaves 3%, lid 1%
-KING JAMES: door, gate, leaf, lid.
+KING JAMES: door, gate, leaf, lid
 GREEK: θύρα 78% (also stands for פֶּתַח 56%); πύλη 9% (also stands for שַׁעַר 90%); δύο 3% (also stands for שְׁנַיִם 89%, עָשָׂר 7%)
 LOOKS LIKE: דַּלָּה dallah (poor people), דָּלָה dalah (drew), דָּלַח dalach (made turbid)
 KEEPS COMPANY WITH: סָגַר sagar (shut) 19, בְּרִיחַ beriach (bars) 15, פָּתַח patach (open) 14, שַׁעַר shaar (gate) 13
@@ -13781,7 +13781,7 @@ WHERE: Psalms 32, Job 7, Proverbs 6, Isaiah 6, Genesis 4
 STEMS: qal 54, hithpael 17, piel 2, poel 2, hophal 2. SHAPES: imperative 25, imperfect 19, participle 8, perfect 7
 WRITTEN: 43 spellings; חָנֵּ channe 21, חוֹנֵן chonen 6, הִתְחַנְּנוּ hitchannenu 4, אֶתְחַנָּן etchannan 3
 ENGLISH: show 42%, seek favor 14%, sought favor 11%, show favor 9%, shows favor 9%
-KING JAMES: beseech, fair, favour, be (deal, give, grant, intreat, merciful
+KING JAMES: beseech, fair, favour, be deal, give, grant gracious, intreat, merciful
 GREEK: ἐλεάω 44% (also stands for רָחַם 26%, חָמַל 9%); δέομαι 18% (also stands for חָלָה 17%, בִּי 14%); 34% other words such as ἐλεήσει and ἐλεήσατέ
 KEEPS COMPANY WITH: רָחַם racham (compassion) 5, לָוָה lavah (join) 4, חָטָא chata (miss) 6, בָּכָה bakhah (weep) 4
 READ: Psalms 86:3 חָנֵּנִי אֲדֹנָי כִּי אֵלֶיךָ אֶקְרָא כָּל הַיּוֹם
@@ -13833,7 +13833,7 @@ WHERE: 2 Kings 11, 2 Samuel 6, Jeremiah 6, 1 Kings 5, Esther 5
 STEMS: qal 58, hiphil 20. SHAPES: participle 37, sequential imperfect 20, imperfect 10, perfect 4
 WRITTEN: 35 spellings; רֹכֵב rokhev 12, רֹכְבֵי rokhve 9, רֹכְב rokhv 7, רֹכְבִים rokhvim 7
 ENGLISH: rode 20%, rider 16%, ride 16%, riding 12%, made ride 9%
-KING JAMES: bring back), carry, get up, on back, put, ride, set
+KING JAMES: bring, carry, get up, on back, put, ride, set
 GREEK: ἀναβιβάζω 11% (also stands for עָלָה 69%); ἐπιβαίνω 10% (also stands for דָּרַךְ 25%, עָלָה 17%); ἐπικαθίζω 3%; 67% other words such as ἐπιβεβηκότες and ἐπεκάθισαν
 SAME LETTERS: רֶכֶב rekhev (chariots), רַכָּב rakkav (charioteer)
 LOOKS LIKE: רָבַב ravav (many), רָבַב ravav (shot)
@@ -14083,7 +14083,7 @@ NEEDS: W-0176 W-0258 W-0425 W-0429
 ENTRY: H4720; noun; 74 uses; the words up to here cover 80.7% of the text
 WHERE: Ezekiel 30, Leviticus 9, Numbers 5, 2 Chronicles 5, Psalms 5
 WRITTEN: 16 spellings; מִּקְדָּשׁ miqdash 19, מִקְדָּשִׁ miqdashi 18, מִקְדָּשׁ miqdash 11, מִקְדַּשׁ miqdash 9
-ENGLISH: sanctuary 87%, sanctuaries 7%, sanctuari 3%, part 1%, holy places 1%
+ENGLISH: sanctuary 89%, sanctuaries 7%, part 1%, holy places 1%, holy place 1%
 KING JAMES: chapel, hallowed part, holy place, sanctuary
 GREEK: ἅγιος 65% (also stands for קֹדֶשׁ 71%, קָדוֹשׁ 19%); ἁγιασμός 22% (also stands for קֹדֶשׁ 43%)
 KEEPS COMPANY WITH: חָלַל chalal (begin) 12, אֲדֹנָי adonay (my Lord) 11, קֹדֶשׁ qodesh (holiness) 10, תָּוֶךְ tavekh (middle) 10
@@ -14750,7 +14750,7 @@ WHERE: Genesis 9, 1 Samuel 8, 2 Samuel 6, 1 Kings 6, Job 6
 STEMS: qal 59, hiphil 6. SHAPES: sequential imperfect 22, perfect 13, infinitive construct 10, imperfect 7
 WRITTEN: 27 spellings; יִּבְרַח yivrach 14, בָּרַח barach 7, בְרֹחַ veroach 5, יִּבְרְחוּ yivrechu 5
 ENGLISH: fled 60%, flee 19%, fleeing 6%, put flight 3%, about flee 2%
-KING JAMES: chase ; drive away, fain, flee, put to flight, make haste, reach, run away, shoot
+KING JAMES: chase, drive away, fain, flee, put to flight, make haste, reach, run away
 GREEK: φεύγω 37% (also stands for נוּס 77%); ἀναχωρέω 6% (also stands for נוּס 25%); 53% other words such as ἀπέδρα and ἀπέδρασαν
 LOOKS LIKE: בָּרָה barah (eat)
 KEEPS COMPANY WITH: נָגַד nagad (tell) 9, יָלַךְ yalakh (go) 10, קוּם qum (stand up) 8, קֶשֶׁת qeshet (bow) 4
@@ -14833,7 +14833,7 @@ WHERE: Jeremiah 11, 1 Samuel 10, Genesis 8, Judges 8, Joshua 6
 STEMS: hiphil 65. SHAPES: sequential imperfect 36, infinitive absolute 14, participle 4, perfect 3
 WRITTEN: 13 spellings; יַּשְׁכֵּם yashkem 20, הַשְׁכֵּם hashkem 13, יַּשְׁכִּימוּ yashkimu 10, יַּשְׁכִּמוּ yashkimu 6
 ENGLISH: rose early 60%, rising early 22%, rise early 15%, rises early 3%
-KING JAMES: (arise, be up, get up, rise up) early, morning
+KING JAMES: early, morning
 GREEK: ἀνίστημι 14% (also stands for קוּם 88%, עָמַד 5%); ὄρθρος 11% (also stands for שַׁחַר 52%, בֹּקֶר 20%); 73% other words such as ὤρθρισεν and ὤρθρισαν
 SAME LETTERS: שְׁכֶם shekhem (shoulder)
 KEEPS COMPANY WITH: בֹּקֶר boqer (morning) 35, שָׁלַח shalach (send) 13, מׇחֳרָת mochorat (next day) 5, עָלָה alah (go up) 12
@@ -15320,7 +15320,7 @@ WHERE: Numbers 13, Joshua 9, Deuteronomy 8, Proverbs 6, Exodus 3
 STEMS: qal 30, hiphil 17, hithpael 7, piel 4, hophal 1. SHAPES: imperfect 27, perfect 13, sequential perfect 8, infinitive construct 8
 WRITTEN: 37 spellings; נָחֲלוּ nachalu 5, יִנְחָלוּ yinchalu 5, יִנְחֲלוּ yinchalu 4, הַנְחִיל hanchil 3
 ENGLISH: inherit 30%, give inheritance 16%, inherited 8%, inheritance 6%, gave possession 6%
-KING JAMES: divide, have, take as a heritage, inherit, (distribute for, divide, give for, have
+KING JAMES: divide, have, take as a heritage, inherit, inheritance, possess
 GREEK: κληρονομέω 18% (also stands for יָרַשׁ 81%); κατακληρονομέω 5% (also stands for יָרַשׁ 33%); 73% other words such as κατακληρονομήσετε and κατακληρονομήσει
 SAME LETTERS: נַחַל nachal (stream bed)
 LOOKS LIKE: גֶּחֶל gechel (coals), נָהַל nahal (journey), כָּחַל kachal (painted)
@@ -15451,7 +15451,7 @@ WHERE: Psalms 12, Job 8, Isaiah 8, Proverbs 6, Ezekiel 5
 STEMS: qal 30, hiphil 24, piel 4. SHAPES: perfect 19, imperfect 13, jussive 7, imperative 7
 WRITTEN: 31 spellings; הַרְחֵק harcheq 7, רָחֲקוּ rachaqu 5, תִּרְחַק tirchaq 5, יִרְחַק yirchaq 4
 ENGLISH: far 26%, distant 19%, far away 9%, put far away 9%, removed far away 6%
-KING JAMES: (a-, be, cast, drive, get, go, keep, put
+KING JAMES: far, loose, refrain, very, a good way
 GREEK: μακράν 25% (also stands for רָחוֹק 59%); ἀφίσταμαι 14% (also stands for סוּר 48%, מָרַד 6%); μακρός 7% (also stands for רָחוֹק 55%); 39% other words such as μακρύνῃς and ἐμάκρυνας
 SAME LETTERS: רָחֵק racheq (far)
 LOOKS LIKE: דָּחַק dachaq (thrust), רָתַק rataq (snapped)
@@ -15702,7 +15702,7 @@ ENTRY: H4060; noun; 55 uses; the words up to here cover 83.7% of the text
 WHERE: Ezekiel 25, Nehemiah 8, Exodus 4, 1 Kings 4, 1 Chronicles 3
 WRITTEN: 8 spellings; מִדָּה middah 24, מִּדָּה middah 12, מִדּוֹת middot 6, מִּדּוֹת middot 6
 ENGLISH: measurement 39%, measurements 21%, measured portion 12%, size 9%, stature 7%
-KING JAMES: garment, measure(-ing, meteyard, piece, size, stature, tribute, wide
+KING JAMES: garment, measure-ing, meteyard, piece, size, stature, tribute, wide
 GREEK: μέτρον 69% (also stands for אֵיפָה 29%, סְאָה 8%); 23% other words such as ὑπερμήκεις and στήσεσθε
 LOOKS LIKE: מָרָה marah (rebelled against), מֹרָה morah (bitterness), מׇרָּה morrah (bitterness)
 KEEPS COMPANY WITH: אַמָּה ammah (cubit) 14, מָדַד madad (measured) 11, רֹחַב rochav (width) 12, אֹרֶךְ orekh (length) 10
@@ -15975,7 +15975,7 @@ ENTRY: H5766; noun; 53 uses; the words up to here cover 84.2% of the text
 WHERE: Job 12, Psalms 12, Ezekiel 11, Leviticus 2, Deuteronomy 2
 WRITTEN: 8 spellings; עַוְלָה avlah 25, עָוֶל avel 18, עַוְלָתָ avlata 3, עוֹלֹת olot 2
 ENGLISH: injustice 69%, unrighteousness 31%
-KING JAMES: iniquity, perverseness, unjust, unrighteousness; wicked
+KING JAMES: iniquity, perverseness, unjust, unrighteousness, wicked
 GREEK: ἀδικία 43% (also stands for עָוֺן 46%, חָמָס 7%); ἄδικος 23% (also stands for שֶׁקֶר 43%, חָמָס 13%); ἀνομία 16% (also stands for עָוֺן 39%, אָוֶן 19%)
 SAME LETTERS: עוּל ul (nursing), עַוָּל avval (unjust person), עוּל ul (child)
 KEEPS COMPANY WITH: צַדִּיק tsaddiq (righteous) 9, פָּעַל paal (done) 4, צְדָקָה tsedaqah (righteousness) 5, שׁוּב shuv (turn back) 9
@@ -16340,7 +16340,7 @@ ENTRY: H530; noun; 49 uses; the words up to here cover 84.7% of the text
 WHERE: Psalms 22, 2 Chronicles 5, Isaiah 4, Jeremiah 4, 1 Chronicles 3
 WRITTEN: 12 spellings; אֱמוּנָה emunah 25, אֱמוּנָתְ emunat 8, אֱמוּנָת emunat 4, אֱמוּנָתֶ emunate 3
 ENGLISH: faithfulness 94%, steadiness 4%, truth 2%
-KING JAMES: faith(-ful, -ly, -ness, ), set office, stability, steady, truly
+KING JAMES: faith, set office, stability, steady, truly, truth, verily
 GREEK: πίστις 43% (also stands for אֶמֶת 20%); ἀλήθεια 43% (also stands for אֶמֶת 64%, אׇמְנָם 5%); ἀληθινός 5% (also stands for אֶמֶת 50%, שָׁלֵם 14%)
 KEEPS COMPANY WITH: חֶסֶד chesed (loyal love) 11, צֶדֶק tsedeq (rightness) 6, שֶׁקֶר sheqer (lie) 4, פֶּלֶא pele (wonder) 2
 READ: Psalms 92:3 לְהַגִּיד בַּבֹּקֶר חַסְדֶּךָ וֶאֱמוּנָתְךָ בַּלֵּילוֹת
@@ -16958,7 +16958,7 @@ ENTRY: H4960; noun; 46 uses; the words up to here cover 85.6% of the text
 WHERE: Esther 20, Genesis 5, Daniel 4, Judges 3, Isaiah 3
 WRITTEN: 6 spellings; מִשְׁתֶּה mishteh 22, מִּשְׁתֶּה mishteh 9, מִשְׁתֵּה mishteh 8, מִשְׁתֵּי mishte 4
 ENGLISH: feast 89%, drink 11%
-KING JAMES: banquet, drank, drink, feast, -ing)
+KING JAMES: banquet, drank, drink, feast
 GREEK: δοχή 19%; γάμος 6%; χαρά 6% (also stands for שִׂמְחָה 32%, שָׂשׂוֹן 21%); 64% other words such as πότον and πότου
 LOOKS LIKE: מִשְׁחָה mishchah (anointing)
 KEEPS COMPANY WITH: יַיִן yayin (wine) 8, מַלְכָּה malkah (queen) 5, בִּיתָן bitan (palace) 3, גִּנָּה ginnah (garden) 3
@@ -17535,7 +17535,7 @@ NEEDS: W-0096 W-0159 W-0212 W-0514
 ENTRY: H7068; noun; 43 uses; the words up to here cover 86.3% of the text
 WHERE: Ezekiel 10, Numbers 9, Isaiah 7, Psalms 3, Proverbs 3
 WRITTEN: 10 spellings; קִנְאָה qinah 13, קִנְאָתִ qinati 11, קִנְאַת qinat 7, קְנָאֹת qenaot 2
-ENGLISH: jealousy 57%, zeal 29%, jealousi 10%, envy 5%
+ENGLISH: jealousy 67%, zeal 29%, envy 5%
 KING JAMES: envy, jealousy, sake, zeal
 GREEK: ζῆλος 66% (also stands for קָנָא 9%); 28% other words such as ζηλοτυπίας and ζηλώσεως
 KEEPS COMPANY WITH: חֵמָה chemah (heat) 9, קָנָא qana (jealous) 6, אֵשׁ esh (fire) 8, אַף af (nose) 6
@@ -17601,7 +17601,7 @@ ENTRY: H582; noun; 42 uses; the words up to here cover 86.4% of the text
 WHERE: Job 18, Psalms 13, Isaiah 8, Deuteronomy 1, 2 Chronicles 1
 WRITTEN: 1 spelling; אֱנוֹשׁ enosh 42
 ENGLISH: humankind 45%, person 38%, man 10%, human 5%, than human 2%
-KING JAMES: another, thirsty, certain, chap; divers, fellow, in the flower of their age, husband, man
+KING JAMES: another, thirsty, certain, chap, divers, fellow, in the flower of their age, husband
 GREEK: ἄνθρωπος 72% (also stands for אָדָם 47%, אִישׁ 45%); ἀνήρ 5% (also stands for אִישׁ 89%); 23% other words such as βροτὸς and βροτῶν
 KEEPS COMPANY WITH: צָדַק tsadaq (righteous) 5, אָדָם adam (human) 9, אֱלוֹהַּ eloah (god) 4, זָכָה zakhah (pure) 2
 READ: Job 10:4 הַעֵינֵי בָשָׂר לָךְ אִם כִּרְאוֹת אֱנוֹשׁ תִּרְאֶה
@@ -19828,7 +19828,7 @@ START WITH: Deuteronomy 21:19 וְתָפְשׂוּ בוֹ אָבִיו וְאִ�
 SIZE: 29 verses, 437 words, 142 different words, 15.1 words a verse
 READING ORDER: 142 of 929; common words known 76% at 300, 90% at 800
 VERBS: sequential perfect 34%, imperfect 31%, perfect 14%. MAIN REST: 27 of 29 verses, 63% of the words before it
-ITS OWN WORDS: נַעֲרָה naarah (woman) 14, בְּתוּלִים betulim (virginiti) 5, אָרַשׂ aras (betrothed) 4, שָׁכַב shakhav (lie down) 7
+ITS OWN WORDS: נַעֲרָה naarah (woman) 14, בְּתוּלִים betulim (virginity) 5, אָרַשׂ aras (betrothed) 4, שָׁכַב shakhav (lie down) 7
 FOUND NOWHERE ELSE: 1; מַעֲקֶה maaqeh (parapet)
 LEARN FIRST: W-0547 W-0396 W-0645 W-0391 W-0458 W-0533
 REACHES: Deuteronomy 22:6 to Psalms 84:4, score 66, sharing אֶפְרֹחַ efroach (young), קֵן qen (nest), צִפּוֹר tsippor (bird)
@@ -22179,7 +22179,7 @@ SIZE: 25 verses, 183 words, 134 different words, 7.3 words a verse
 READING ORDER: 662 of 929; common words known 57% at 300, 77% at 800
 VERBS: imperfect 38%, participle 33%, sequential imperfect 16%. MAIN REST: 24 of 25 verses, 55% of the words before it
 ITS OWN WORDS: שׁוֹלָל sholal (barefoot) 2, בּוּז buz (contempt) 2, שְׂחוֹק sechoq (laughter) 2, חׇכְמָה chokhmah (wisdom) 3
-FOUND NOWHERE ELSE: 2; בַּטֻּחוֹת battuchot (securiti), עַשְׁתּוּת ashtut (thought)
+FOUND NOWHERE ELSE: 2; בַּטֻּחוֹת battuchot (security), עַשְׁתּוּת ashtut (thought)
 LEARN FIRST: W-0324 W-0564 W-0450 W-0433 W-0764 W-0650
 REACHES: Job 12:11 to Job 34:3, score 81, sharing טָעַם taam (taste), חֵךְ chekh (palate), בָּחַן bachan (test), מִלָּה millah (words)
 START WITH: Job 12:10 אֲשֶׁר בְּיָדוֹ נֶפֶשׁ כָּל חָי וְרוּחַ כָּל בְּשַׂר אִישׁ / asher beyado nefesh kol chay veruach kol besar ish
@@ -22222,8 +22222,8 @@ START WITH: Job 16:1 וַיַּעַן אִיּוֹב וַיֹּאמַר / vayyaa
 SIZE: 16 verses, 112 words, 88 different words, 7.0 words a verse
 READING ORDER: 740 of 929; common words known 54% at 300, 74% at 800
 VERBS: imperfect 53%, perfect 27%, imperative 10%. MAIN REST: 15 of 16 verses, 51% of the words before it
-ITS OWN WORDS: תִּקְוָה tiqvah (hope) 2, אֹמֶץ omets (strength) 1, הָתֹל hatol (mockeri) 1, זָעַךְ zaakh (extinguished) 1
-FOUND NOWHERE ELSE: 6; אֹמֶץ omets (strength), הָתֹל hatol (mockeri), זָעַךְ zaakh (extinguished)
+ITS OWN WORDS: תִּקְוָה tiqvah (hope) 2, אֹמֶץ omets (strength) 1, הָתֹל hatol (mockery) 1, זָעַךְ zaakh (extinguished) 1
+FOUND NOWHERE ELSE: 6; אֹמֶץ omets (strength), הָתֹל hatol (mockery), זָעַךְ zaakh (extinguished)
 LEARN FIRST: W-0450 W-0324 W-0347 W-0516 W-0694 W-0520
 START WITH: Job 17:12 לַיְלָה לְיוֹם יָשִׂימוּ אוֹר קָרוֹב מִפְּנֵי חֹשֶׁךְ / laylah leyom yasimu or qarov mippene choshekh
 #### Job 18
@@ -23022,7 +23022,7 @@ SIZE: 36 verses, 310 words, 178 different words, 8.6 words a verse
 READING ORDER: 829 of 929; common words known 53% at 300, 71% at 800
 VERBS: imperfect 33%, participle 26%, perfect 18%. MAIN REST: 30 of 36 verses, 60% of the words before it
 ITS OWN WORDS: גַּבְנֹן gavnon (peaks) 2, עֹז oz (strength) 5, אֱלֹהִים elohim (God) 26, אֲדֹנָי adonay (my Lord) 6
-FOUND NOWHERE ELSE: 11; גַּבְנֹן gavnon (peaks), חַשְׁמַן chashman (envoys), כּוֹשָׁרָה kosharah (prosperiti)
+FOUND NOWHERE ELSE: 11; גַּבְנֹן gavnon (peaks), חַשְׁמַן chashman (envoys), כּוֹשָׁרָה kosharah (prosperity)
 LEARN FIRST: W-0407 W-0301 W-0484 W-0426 W-0312 W-0705
 REACHES: Psalms 68:30 to Psalms 76:12, score 47, sharing שַׁי shay (gift), יָבַל yaval (brought)
 START WITH: Psalms 68:11 חַיָּתְךָ יָשְׁבוּ בָהּ תָּכִין בְּטוֹבָתְךָ לֶעָנִי אֱלֹהִים / chayyotkha yashvu vah takhin betovotkha leani elohim
@@ -26229,7 +26229,7 @@ SIZE: 20 verses, 276 words, 162 different words, 13.8 words a verse; 12% names
 READING ORDER: 679 of 929; common words known 65% at 300, 83% at 800
 VERBS: imperfect 29%, perfect 26%, participle 17%. MAIN REST: 20 of 20 verses, 47% of the words before it
 ITS OWN WORDS: קֶרֶב qerev (inside) 6, עֲלִילָה alilah (deeds) 2, בֹּשֶׁת boshet (shame) 2, קָבַץ qavats (collect) 3
-FOUND NOWHERE ELSE: 1; בֹּגְדוֹת bogdot (treacheri)
+FOUND NOWHERE ELSE: 1; בֹּגְדוֹת bogdot (treachery)
 LEARN FIRST: W-0315 W-0580 W-0647 W-0624 W-0593 W-0783
 REACHES: Zephaniah 3:11 to Isaiah 13:3, score 44, sharing עַלִּיז alliz (exultant), גַּאֲוָה gaavah (pride)
 START WITH: Zephaniah 3:12 וְהִשְׁאַרְתִּי בְקִרְבֵּךְ עַם עָנִי וָדָל וְחָסוּ בְּשֵׁם יְהוָה / vehisharti veqirbekh am ani vadal vechasu beshem YHWH
@@ -26579,7 +26579,7 @@ COUNT: 1,100 strongest links, at most two from any verse; 417 of them are not in
 - L-0164 Exodus 29:27 = Leviticus 8:29; 81 bits; shared phrase; listed; חָזֶה chazeh (breast), מִלֻּא millu (installation offering), תְּנוּפָה tenufah (wave-offering), נוּף nuf (wave), אַיִל ayil (ram)
 - L-0165 Genesis 10:13 = 1 Chronicles 1:11; 81 bits; same passage told twice; listed; עֲנָמִים anamim (anamites), נַפְתֻּחִים naftuchim (naphtuhites), לְהָבִים lehavim (lehabites), יָלַד yalad (give birth)
 - L-0166 Genesis 10:18 = 1 Chronicles 1:16; 81 bits; same passage told twice; not listed; צְמָרִי tsemari (zemarite), חֲמָתִי chamati (hamathite), אַרְוָדִי arvadi (arvadite)
-- L-0167 1 Kings 10:22 = 2 Chronicles 9:21; 81 bits; same passage told twice; listed; תֻּכִּי tukki (peacocks), שֶׁנְהַבִּים shenhabbim (ivori), קוֹף qof (monkeys), זָהָב zahav (gold), כֶּסֶף kesef (silver) and 6 more
+- L-0167 1 Kings 10:22 = 2 Chronicles 9:21; 81 bits; same passage told twice; listed; תֻּכִּי tukki (peacocks), שֶׁנְהַבִּים shenhabbim (ivory), קוֹף qof (monkeys), זָהָב zahav (gold), כֶּסֶף kesef (silver) and 6 more
 - L-0168 Job 12:11 = Job 34:3; 81 bits; same passage told twice; listed; טָעַם taam (taste), חֵךְ chekh (palate), בָּחַן bachan (test), מִלָּה millah (words), אֹזֶן ozen (ear)
 - L-0169 Jeremiah 49:20 = Jeremiah 50:45; 81 bits; same passage told twice; listed; סָחַב sachav (people), צָעִיר tsair (young), נָוֶה naveh (habitation), מַחֲשָׁבָה machashavah (plans), יָעַץ yaats (counselor) and 5 more
 - L-0170 Exodus 29:40 = Numbers 28:5; 81 bits; shared phrase; listed; כָּתִית katit (pressed), הִין hin (hin), בָּלַל balal (mixed), סֹלֶת solet (fine flour), שֶׁמֶן shemen (oil)
@@ -27362,7 +27362,7 @@ COUNT: 1,100 strongest links, at most two from any verse; 417 of them are not in
 - L-0947 Ezekiel 16:7 = Ezekiel 23:29; 46 bits; echo; not listed; עֶרְיָה eryah (bareness), עֵירֹם erom (naked)
 - L-0948 Ezekiel 18:13 = Ezekiel 22:12; 46 bits; echo; listed; תַּרְבִּית tarbit (usury), נֶשֶׁךְ neshekh (interest), דָּם dam (blood), לָקַח laqach (take)
 - L-0949 Ezekiel 18:17 = Ezekiel 22:12; 46 bits; echo; not listed; תַּרְבִּית tarbit (usury), נֶשֶׁךְ neshekh (interest), לָקַח laqach (take)
-- L-0950 Jeremiah 10:15 = Jeremiah 51:18; 46 bits; same passage told twice; listed; תַּעְתֻּעַ tatua (mockeri), פְּקֻדָּה pequddah (punishment), הֶבֶל hevel (breath), אָבַד avad (perish), מַעֲשֶׂה maaseh (deed) and 1 more
+- L-0950 Jeremiah 10:15 = Jeremiah 51:18; 46 bits; same passage told twice; listed; תַּעְתֻּעַ tatua (mockery), פְּקֻדָּה pequddah (punishment), הֶבֶל hevel (breath), אָבַד avad (perish), מַעֲשֶׂה maaseh (deed) and 1 more
 - L-0951 2 Samuel 8:18 = 2 Samuel 15:18; 46 bits; shared phrase; listed; פְּלֵתִי peleti (pelethite), כְּרֵתִי kereti (kerethite)
 - L-0952 2 Samuel 8:18 = 2 Samuel 20:7; 46 bits; same passage told twice; listed; פְּלֵתִי peleti (pelethite), כְּרֵתִי kereti (kerethite), בֵּן ben (son)
 - L-0953 2 Samuel 15:18 = 2 Samuel 20:7; 46 bits; shared phrase; listed; פְּלֵתִי peleti (pelethite), כְּרֵתִי kereti (kerethite), אִישׁ ish (man), כֹּל kol (all)
@@ -29665,13 +29665,13 @@ RULE: only forms found in the text with no ending attached; a missing person mea
 - "pillar" 54; 1.7 bits lost each time; עַמּוּד ammud (pillar) 57%, מַצֵּבָה matsevah (pillar) 26%, אַיִל ayil (ram) 9%
 - "offerings" 38; 2.4 bits lost each time; עֹלָה olah (burnt offering) 45%, שֶׁלֶם shelem (peace offerings) 24%, קֹדֶשׁ qodesh (holiness) 8%, נֶסֶךְ nesekh (drink) 8%, נְדָבָה nedavah (freewill offering) 5%
 - "branch" 30; 3.0 bits lost each time; עָנָף anaf (branch) 20%, קָצִיר qatsir (harvest) 17%, צֶמַח tsemach (growth) 17%, קָנֶה qaneh (reed) 13%, מַטֶּה matteh (staff) 10%
+- "majesty" 38; 2.4 bits lost each time; הָדָר hadar (splendor) 34%, גָּאוֹן gaon (pride) 26%, הוֹד hod (splendor) 18%, גֵּאוּת geut (pride) 8%, גַּאֲוָה gaavah (pride) 5%
 - "flock" 175; 0.5 bits lost each time; צֹאן tson (flock) 90%, עֵדֶר eder (flock) 10%
 - "changed" 41; 2.2 bits lost each time; הָפַךְ hafakh (overturn) 51%, שְׁנָא shena (changed) 15%, חָלַף chalaf (changed) 10%, סָבַב savav (go around) 10%, שָׁנָא shana (changed) 7%
 - "ruler" 44; 2.0 bits lost each time; נָגִיד nagid (ruler) 43%, מָשַׁל mashal (rule) 36%, קָצִין qatsin (commander) 7%
 - "scroll" 121; 0.7 bits lost each time; סֵפֶר sefer (scroll) 82%, מְגִלָּה megillah (scroll) 17%
 - "angry" 51; 1.7 bits lost each time; קָצַף qatsaf (angry) 55%, אָנַף anaf (angry) 27%, כַּעַס kaas (provoke) 8%, חָרָה charah (burn) 6%
 - "friend" 46; 1.9 bits lost each time; רֵעַ rea (friend) 54%, רַעְיָה rayah (friend) 20%, מֵרֵעַ merea (friend) 11%, רֵעֶה reeh (friend) 7%, אָהַב ahav (love) 7%
-- "majesty" 37; 2.4 bits lost each time; הָדָר hadar (splendor) 32%, גָּאוֹן gaon (pride) 27%, הוֹד hod (splendor) 19%, גֵּאוּת geut (pride) 8%, גַּאֲוָה gaavah (pride) 5%
 - "sides" 32; 2.7 bits lost each time; צַד tsad (side) 25%, צֵלָע tsela (side) 22%, רֶבַע reva (sides) 16%, עֵבֶר ever (other side) 12%, קִיר qir (wall) 9%
 - "numerous" 49; 1.8 bits lost each time; רַב rav (much) 59%, עָצַם atsam (numerous) 18%, כָּבֵד kaved (heavy) 8%, עָצוּם atsum (mighty) 8%
 - "garment" 44; 2.0 bits lost each time; בֶּגֶד beged (clothes) 61%, שַׂלְמָה salmah (garments) 9%, שִׂמְלָה simlah (clothes) 7%, כְּתֹנֶת ketonet (tunic) 7%, מַד mad (garments) 7%

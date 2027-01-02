@@ -35,7 +35,9 @@ def broken_roots():
     return sorted(n for n, e in entries().items() if e["root"] is not None and e["root"] not in entries())
 
 
-def king_james(number):
-    """Renderings as a list, with the dictionary's signs and brackets removed."""
-    line = entries()[number]["renderings"] if number in entries() else ""
-    return [y for x in re.split(r",(?![^(]*\))", line) if (y := re.sub(r"[×+]|\([^)]*\)", "", x).strip())]
+def king_james(line):
+    """The dictionary's list of King James renderings, without its signs and its brackets inside brackets."""
+    flat = re.sub(r"[×+]", "", line)
+    while (less := re.sub(r"\([^()]*\)", "", flat)) != flat:
+        flat = less
+    return [y for x in re.split("[,;]", re.sub("[()]", "", flat)) if (y := " ".join(x.split()).strip("."))]

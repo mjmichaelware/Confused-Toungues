@@ -42,6 +42,18 @@ def verse_sets():
     return out
 
 
+def kjv_list(line):
+    """Strong's list of King James renderings. Its brackets sit inside other brackets, so they are peeled from the inside out."""
+    line = re.sub(r"[×+]", "", line)
+    while True:
+        less = re.sub(r"\([^()]*\)", "", line)
+        if less == line:
+            break
+        line = less
+    parts = (" ".join(x.split()).strip(".") for x in re.split("[,;]", line.replace("(", "").replace(")", "")))
+    return [x for x in parts if x]
+
+
 @functools.cache
 def old_usage():
     """number -> the King James renderings listed in Strong's 1890 dictionary."""
@@ -182,7 +194,7 @@ def word_line(code):
         s, k = strongs()[n], len(uses()[n])
         o = [f"{s['word']} {s['xlit']} ({code})", f"{k} use{'s' * (k != 1)}: " + ", ".join(f"{TITLE[b]} {c}" for b, c in books(n, 4))]
         if old_usage().get(n):
-            u = [y for x in re.split(r",(?![^(]*\))", old_usage()[n]) if (y := re.sub(r"[×+]|\([^)]*\)", "", x).strip())]
+            u = kjv_list(old_usage()[n])
             o.append("King James has " + ", ".join(u[:9]) + (" and more" if len(u) > 9 else ""))
         g = old_greek(n, 3, 2 if k > 4 else 1)
         r, fs = other_greek(n)

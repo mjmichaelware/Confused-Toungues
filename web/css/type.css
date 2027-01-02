@@ -1,0 +1,33 @@
+/* Two faces and one scale. Hebrew is set a fifth larger than the Latin beside it, on tall lines so that no vowel is cut. */
+@font-face { font-family: "Ruhl"; src: url("../fonts/hebrew.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0590-05FF, U+FB1D-FB4F, U+25CC; }
+@font-face { font-family: "Ruhl"; src: url("../fonts/hebrew-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Garamond"; src: url("../fonts/latin.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Garamond"; src: url("../fonts/latin-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Garamond"; src: url("../fonts/greek.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0370-03FF; }
+@font-face { font-family: "Garamond"; src: url("../fonts/greek-marks.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+1F00-1FFF; }
+
+:root {
+  --small: 1rem;
+  --text: 1.25rem;
+  --head: 1.55rem;
+  --large: 2.1rem;
+  --word: clamp(4rem, 20vw, 7.5rem);
+}
+
+html { font-size: 100%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { font: 400 var(--text)/1.5 "Garamond", "Ruhl", Georgia, "Times New Roman", serif; font-synthesis: none; font-variant-numeric: oldstyle-nums proportional-nums; }
+
+h1, h2, h3 { font-weight: 400; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: var(--large); }
+h2 { font-size: var(--head); }
+h3 { font-size: var(--text); }
+p, li { text-wrap: pretty; }
+
+:lang(he), :lang(arc) { font-family: "Ruhl", "Noto Serif Hebrew", "SBL Hebrew", serif; font-size: 1.2em; line-height: 1.9; font-style: normal; }
+:lang(he) :lang(he), :lang(arc) :lang(he) { font-size: 1em; }
+:lang(grc) { font-family: "Garamond", "Gentium Plus", serif; font-style: normal; }
+
+.label { font-style: italic; color: var(--quiet); }
+.small { font-size: var(--small); }
+.sound { font-style: italic; }
+.count { font-variant-numeric: lining-nums tabular-nums; }

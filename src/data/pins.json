@@ -431,5 +431,21 @@
   "bytes": 852572,
   "sha256": "411dd3882b9cae08107831d7aa4c5794352f7e3fe58fe3f0bb7113bf6ec2a053",
   "licence": "CC BY 4.0"
+ },
+ {
+  "repository": "seven1m/open-bibles",
+  "commit": "3c3298f0e12b14f279c3080851e07745d8403d0a",
+  "path": "eng-web.usfx.xml",
+  "bytes": 6210746,
+  "sha256": "5ffa2626f170a109a4a96afc90775c06f0821cb4ba81ed34e63663e085708d68",
+  "licence": "public domain"
+ },
+ {
+  "repository": "seven1m/open-bibles",
+  "commit": "3c3298f0e12b14f279c3080851e07745d8403d0a",
+  "path": "eng-bsb.usfx.xml",
+  "bytes": 17599832,
+  "sha256": "7bf75004ecbc8901f179bd36078cf48fa4eb34cb2894791342ac840bcbf586fb",
+  "licence": "public domain"
  }
 ]

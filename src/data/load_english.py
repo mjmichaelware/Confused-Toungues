@@ -1,10 +1,12 @@
-"""King James. Words the translators added stand in [square brackets]: they are not in the Hebrew or Greek and prove nothing."""
+"""English versions. King James words the translators added stand in [square brackets]: they are not in the
+Hebrew or Greek and prove nothing."""
 
 import collections
 import functools
 import re
 import xml.etree.ElementTree as ET
 
+from src.data import usfx
 from src.data.fetch import checked
 from src.data.load_hebrew import OSIS
 
@@ -40,3 +42,11 @@ def added(text):
 
 def plain(text):
     return text.replace("[", "").replace("]", "")
+
+
+MODERN = {"web": ("World English Bible", "eng-web.usfx.xml"), "bsb": ("Berean Standard Bible", "eng-bsb.usfx.xml")}
+
+
+def modern(code):
+    """verse id -> text of a modern version anyone may copy"""
+    return usfx.verses(MODERN[code][1])

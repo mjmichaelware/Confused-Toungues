@@ -3,7 +3,6 @@
 import collections
 import functools
 
-from src.data.clean import reading
 from src.data.load_hebrew import split_word, verses
 from src.data.load_lexicon import entries
 from src.data.names import names
@@ -19,7 +18,7 @@ def uses():
         for position, word in enumerate(words, 1):
             for part, piece in enumerate(split_word(word), 1):
                 if piece.number:
-                    out[piece.number].append(Use(ref, position, part, reading(piece.text), piece.tag, piece.language))
+                    out[piece.number].append(Use(ref, position, part, piece.text, piece.tag, piece.language))
     return dict(out)
 
 

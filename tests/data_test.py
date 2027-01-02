@@ -155,7 +155,8 @@ class Hebrew(unittest.TestCase):
 class Sources(unittest.TestCase):
     def test_S011_dictionary(self):
         self.assertEqual((len(load_lexicon.entries()), load_lexicon.broken_roots()), (8674, []))
-        self.assertIn("rib", load_lexicon.king_james(6763))
+        self.assertIn("rib", load_lexicon.king_james(load_lexicon.entries()[6763]["renderings"]))
+        self.assertEqual(load_lexicon.king_james("× again, (even (so)) call  out, x."), ["again", "call out", "x"])
 
     def test_S012_S013_glosses_sit_beside_their_words(self):
         text, pieces, matched, missed = dict(load_hebrew.verses()), 0, 0, []
@@ -166,7 +167,7 @@ class Sources(unittest.TestCase):
             if any(at is None for _, at in places):
                 missed.append(ref)
             if ref == "Gen.1.1":
-                self.assertEqual([(row.gloss, at) for row, at in places][:4], [("in", 1), ("beginning", 1), ("he created", 2), ("god", 3)])
+                self.assertEqual([(row.gloss, at) for row, at in places][:4], [("in", 1), ("beginning", 1), ("he created", 2), ("God", 3)])
         self.assertEqual(pieces, 475911)
         self.assertGreater(matched / pieces, .99)
         self.assertIn("Gen.8.17", missed)
