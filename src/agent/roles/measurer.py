@@ -2,7 +2,6 @@
 
 from src.agent.tools import call
 from src.data.books import title
-from src.link.bridge import NONE
 from src.read.margin import luck
 
 
@@ -12,10 +11,7 @@ def measure(db, mine, packet, pair=()):
                      "titles": [title(link["a"]), title(link["b"])]} for link in packet["links"]]
     out = packet | {"links": links}
     if len(pair) == 2:
-        found = call(mine, db, "bridge", a=pair[0], b=pair[1])
-        lucky, tried = found["by_luck"]
-        out["bridge"] = found | {"titles": [title(pair[0]), title(pair[1])], "middle_title": title(found["middle"]["verse"]) if found["middle"] else "",
-                                 "odds": found["says"] if found["state"] == NONE else f"Luck alone builds a bridge between {lucky} of {tried} random pairs."}
+        out["bridge"] = call(mine, db, "bridge", a=pair[0], b=pair[1])
     return out
 
 

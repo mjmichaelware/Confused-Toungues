@@ -1,0 +1,34 @@
+/* The map, flat or as a land, and what stands around it. */
+.all-pairs { display: grid; gap: 1.75rem; }
+.map-side, .about, .pair { display: grid; gap: .9rem; align-content: start; min-width: 0; }
+.stage { position: relative; }
+.square { position: relative; width: 100%; aspect-ratio: 1; user-select: none; -webkit-user-select: none; }
+.square canvas { position: absolute; display: block; }
+.square .sides { inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.square .dots { left: 24px; top: 24px; width: calc(100% - 24px); height: calc(100% - 24px); touch-action: none; cursor: crosshair; }
+.square.whole .dots { touch-action: pan-y; }
+.square.land .dots { inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.stage .beside { position: absolute; top: 32px; right: 0; display: grid; justify-items: end; text-align: right; line-height: 1.25; pointer-events: none; }
+.stage .beside b { font-weight: 400; }
+.stage .beside span { color: var(--quiet); font-style: italic; font-size: var(--small); }
+.slider { display: grid; gap: .1rem; }
+.slider input { width: 100%; accent-color: var(--chosen); padding: 0; background: none; border: 0; }
+.tongues { display: flex; justify-content: space-between; gap: .3rem; }
+.tongues button { border: 0; padding: .3rem .1rem; font-size: var(--small); color: var(--quiet); }
+.hidden-share { color: var(--quiet); }
+.both { display: grid; gap: 1.1rem; }
+.half-pair { border-left: 3px solid var(--rule); padding-left: .9rem; }
+.half-pair + .half-pair { border-left-color: var(--chosen); }
+.half-pair mark { background: none; color: inherit; border-bottom: 2px solid var(--chosen); }
+.lost { color: var(--luck-ink); }
+.behind table, .parted { border-collapse: collapse; width: 100%; }
+.behind th, .behind td, .parted th, .parted td { text-align: left; font-weight: 400; padding: .5rem .9rem .5rem 0; border-top: 1px solid var(--rule); vertical-align: baseline; }
+.behind th, .parted th { color: var(--quiet); font-style: italic; border-top: 0; }
+.behind caption, .parted caption { text-align: left; padding-bottom: .5rem; }
+@media (min-width: 60rem) {
+  .all-pairs { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 2.75rem; }
+  .all-pairs > .map-side:first-child { position: sticky; top: 1rem; align-self: start; }
+  .square { max-width: calc(100vh - 11rem); }
+  .both { grid-template-columns: 1fr 1fr; }
+}
+.behind > .row { margin-top: .9rem; }

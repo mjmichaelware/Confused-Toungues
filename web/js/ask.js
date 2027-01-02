@@ -1,10 +1,11 @@
 // One box: type it, say it, or hold up a page. Each step is shown as it happens, and the verse stands beside every answer.
 
 import { draw } from "./answer.js";
-import { ask, record, title } from "./data.js";
+import { ask, title } from "./data.js";
 import { make } from "./make.js";
 import { give, mine, shown, tell, told } from "./mine.js";
-import { curly, mixed, script } from "./rtl.js";
+import { shared } from "./proof.js";
+import { curly, mixed } from "./rtl.js";
 import { listen } from "./voice.js";
 
 const DOTS = 1600; // the longer side of a photo; more only makes it slow
@@ -69,15 +70,6 @@ function written({ sentences, by, why, preview, entry: kept }, packet, again) {
   const at = make("section", { class: "mark" }, make("h2", null, `Let ${preview.title} put it in a few sentences?`), make("p", null, `${preview.says} This is every word that would leave your phone:`), make("blockquote", { class: "leaves small" }, preview.text),
     make("div", { class: "choices" }, button("Yes, send it", async () => { await tell("choice", { name: "yes send", maker: preview.maker, value: true }); again(); }), button("No", async () => { await tell("choice", { name: "model", value: "none" }); at.replaceChildren(make("p", null, "Nothing was sent, and no model is used now. Settings has the choice.")); })));
   return [at];
-}
-
-/** The words two verses share, each a link. Their forms come a moment later. */
-function shared(codes) {
-  return codes.map((code) => {
-    const at = make("a", { href: `?word=${code}` }, code);
-    record(`card/${code}`).then((c) => at.replaceChildren(script(code[0], c.form), " ", make("i", null, c.sound))).catch(() => null);
-    return [at, " "];
-  });
 }
 
 /** What the verses are tied to. A number of strength never stands without its odds. */

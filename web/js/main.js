@@ -18,6 +18,10 @@ view("learn", () => import("./lesson.js"));
 view("train", () => import("./trainer.js"));
 view("read", () => import("./reading.js"));
 view("notes", () => import("./reading.js"));
+view("map", () => import("./map/view.js"));
+view("river", () => import("./river.js"));
+view("bridge", () => import("./bridge.js"));
+view("visions", () => import("./visions.js"));
 view("log", () => import("./log.js"));
 view("settings", () => import("./settings.js"));
 

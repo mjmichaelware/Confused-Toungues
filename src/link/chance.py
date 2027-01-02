@@ -1,5 +1,6 @@
 """The ground that links stand on: the same verses with their words dealt again, many times."""
 
+import functools
 import json
 import random
 
@@ -60,13 +61,31 @@ def table(side, runs=RUNS):
     return {"columns": [f"share>={k}" for k in SHARED] + [f"bits>={c}" for c in BITS], "real": tally(side), "shuffled": spread([tally(deal(side, seed)) for seed in range(runs)]), "runs": runs}
 
 
-def lines(side, cuts, rare=RARE, runs=3):
-    """{bits: {real, shuffled, runs}} for pairs that share two telling words or more: the shorter table, for a map or a smaller text"""
-    def count(one):
-        found = [total for _, _, shared, total in pairs(one, rare) if shared >= 2]
-        return [sum(total >= cut for total in found) for cut in cuts]
-    real, fake = count(side), [count(deal(side, seed)) for seed in range(runs)]
-    return {str(cut): {"real": real[k], "shuffled": round(sum(f[k] for f in fake) / runs, 1), "runs": runs} for k, cut in enumerate(cuts)}
+def lists(side, rare=RARE, runs=3):
+    """([bits of each link], [the same after each shuffle]) for pairs that share two telling words or more"""
+    def every(one):
+        return [total for _, _, shared, total in pairs(one, rare) if shared >= 2]
+    return every(side), [every(deal(side, seed)) for seed in range(runs)]
+
+
+def lines(found, cuts):
+    """{bits: {real, shuffled, runs}}: the shorter table, for a map or a smaller text"""
+    real, fakes = found
+    return {str(cut): {"real": sum(b >= cut for b in real), "shuffled": round(sum(b >= cut for f in fakes for b in f) / len(fakes), 1), "runs": len(fakes)} for cut in cuts}
+
+
+def falls(real, kinds):
+    """{real, luck}: how many links stand at each whole number of bits or above, from 0 up, and how many luck makes. A map holds several kinds of link; kinds has the shuffles of each."""
+    def down(found, share):
+        out, total = [0.0] * 256, 0.0
+        for b in found:
+            out[min(255, round(b))] += share
+        for k in range(255, -1, -1):
+            total = out[k] = total + out[k]
+        return out
+    luck = [down([b for f in fakes for b in f], 1 / len(fakes)) for fakes in kinds]
+    top = min(255, round(max(real)))
+    return {"real": [round(n) for n in down(real, 1)][:top + 1], "luck": [round(sum(n), 1) for n in zip(*luck)][:top + 1]}
 
 
 def label(table, bits):
@@ -86,7 +105,12 @@ def odds(real, shuffled, runs=RUNS):
     return f"About one in {share:,.0f} of these is luck." if share >= 1.5 else "Luck alone would make about as many."
 
 
+@functools.lru_cache(maxsize=2)
+def _read(path, _):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
 def numbers():
-    """The numbers of the last run, for a page to print beside its lists. Empty before the first run."""
+    """The numbers of the last run, for a page to print beside its lists. Empty before the first run; read again only when the file is a new one."""
     path = home() / "links" / "numbers.json"
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    return _read(path, path.stat().st_mtime_ns) if path.exists() else {}

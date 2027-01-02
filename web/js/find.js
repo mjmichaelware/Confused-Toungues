@@ -1,6 +1,6 @@
 // What was typed, read four ways: a place, something people say, a word, a verse half remembered.
 
-import { find, title } from "./data.js";
+import { AWAY, find, title } from "./data.js";
 import { make, times } from "./make.js";
 import { curly, script } from "./rtl.js";
 
@@ -17,7 +17,7 @@ export async function show({ find: text }) {
   if (got.verses.length) {
     parts.push(make("section", null, make("h2", null, "Verses"), await Promise.all(got.verses.map(async (v) => make("div", null, make("p", null, make("a", { href: `?verse=${v.id}` }, await title(v.id))), make("p", null, v.text.replace(/[[\]]/g, "")))))));
   }
-  if (!got.place && text.trim().split(/\s+/).length > 2) {
+  if (!AWAY && !got.place && text.trim().split(/\s+/).length > 2) {
     parts.push(make("p", null, got.claims.length ? "Not what you heard? " : "", make("a", { href: `?ask=${encodeURIComponent(text)}` }, "Set the words beside it yourself"), "."));
   }
   if (!parts.length) parts.push(make("p", null, "Nothing was found. Try a place such as Genesis 2:22, or a word such as spirit."));

@@ -24,9 +24,16 @@ button:hover { background: var(--raised); }
 
 main { max-width: 66rem; margin: 0 auto; padding: 1.75rem max(1.25rem, env(safe-area-inset-right)) 5rem max(1.25rem, env(safe-area-inset-left)); display: grid; gap: 2.75rem; }
 main > * { min-width: 0; }
-main section { display: grid; gap: .9rem; align-content: start; }
+main section { display: grid; grid-template-columns: minmax(0, 1fr); gap: .9rem; align-content: start; }
 main p { max-width: 36rem; }
+.scroll { overflow-x: auto; }
 footer { max-width: 66rem; margin: 0 auto; padding: 1.25rem; border-top: 1px solid var(--rule); color: var(--quiet); }
+
+[hidden], [data-packs] .at-home { display: none !important; } /* the public site has no agent, no day and no free choice of two */
+.big { display: flex; flex-wrap: wrap; gap: .6rem; max-width: 40rem; }
+.big input { flex: 1 1 14rem; min-width: 0; min-height: 3.5rem; font-size: var(--head); }
+.big button { min-height: 3.5rem; }
+#land { gap: 1.1rem; }
 
 .wait, .problem { color: var(--quiet); font-style: italic; }
 .row { display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: baseline; }

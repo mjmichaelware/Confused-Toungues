@@ -30,6 +30,7 @@ const still = (page) => page.waitForFunction(() => !document.getElementById("pag
 async function open(browser, address, settings = {}) {
   const room = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: "block", ...settings });
   const page = await room.newPage();
+  page.setDefaultTimeout(15000);
   page.faults = [];
   page.on("pageerror", (err) => page.faults.push(String(err)));
   page.on("console", (line) => { if (line.type() === "error") page.faults.push(line.text()); });
@@ -117,7 +118,7 @@ for (const width of [320, 390, 768, 1280, 1600]) {
 }
 
 test("P-05 readable with scripts off", async (browser) => {
-  for (const [address, words] of [["", ["What the words say", "tsela"]], ["?word=H6763", ["tsela", "41 uses", "πλευρά", "Ezekiel 41:5"]], ["?verse=Gen.2.22", ["Genesis 2:22", "hatsela", "And the rib"]], ["?find=hesed", ["chesed", "loyal love"]], ["?lesson=10", ["Read your first verse", "bereshit", "you can read the verse aloud".replace("y", "Y")]], ["?lesson=all", ["Letters that look alike"]]]) {
+  for (const [address, words] of [["", ["What did someone tell you", "tsela"]], ["?word=H6763", ["tsela", "41 uses", "πλευρά", "Ezekiel 41:5"]], ["?verse=Gen.2.22", ["Genesis 2:22", "hatsela", "And the rib"]], ["?find=hesed", ["chesed", "loyal love"]], ["?lesson=10", ["Read your first verse", "bereshit", "you can read the verse aloud".replace("y", "Y")]], ["?lesson=all", ["Letters that look alike"]]]) {
     const page = await open(browser, address, { javaScriptEnabled: false }), text = await page.textContent("#page");
     for (const word of words) assert.ok(text.includes(word), `${address || "home"} does not show ${word}`);
     assert.ok(await page.$$eval("#page a[href]", (all) => all.length) > 0);

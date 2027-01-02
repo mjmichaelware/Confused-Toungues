@@ -99,10 +99,12 @@ class Served(Phone):
             status, _, text = self.ask(f"/?{name}={value.replace(' ', '+')}")
             self.assertEqual(status, 200, name)
             self.assertIn("<h1", text.decode(), name)
-        records = {"word": "H6763", "claim": "16", "lesson": "1", "letters": "%D7%93%D7%A8", "chapter": "Gen.1", "about": "Gen.1", "verse": "Gen.1.1", "uses": "H6763.book.0", "card": "H6763"}
-        self.assertEqual(records.keys(), routes.RECORDS.keys())  # a new kind of record has to be named here too
+        records = {"word": "H6763", "claim": "16", "lesson": "1", "letters": "%D7%93%D7%A8", "chapter": "Gen.1", "about": "Gen.1", "verse": "Gen.1.1", "uses": "book.0.H6763", "card": "H6763",
+                   "river": "H2617", "pairs": "Gen.1", "bridge": "Gen.3.16-Gen.4.7", "visions": "Ezek.1-Rev.4"}
+        self.assertEqual(records.keys() | {"map"}, routes.RECORDS.keys())  # a new kind of record has to be named here too
         for name in (*(f"{kind}/{key}" for kind, key in records.items()), *routes.LISTS):
             self.assertTrue(self.read(f"/data/{name}.json"), name)
+        self.assertGreater(len(self.ask("/data/map/original/0/0.0")[2]), 1000)  # a sheet of the map is plain numbers, not JSON
         for address in ("/find?q=hesed", "/ask?q=jesus+wept"):
             self.assertTrue(self.read(address))
         given = {"mark": "?key=", "reading": "", "verse": "?verse=Gen.1.1", "drill": "?kind=verbs", "sides": "?number=16", "its-mark": "?key="}
@@ -125,7 +127,7 @@ class Served(Phone):
             self.assertEqual(self.ask("/mine/" + name, b"nonsense", "image/jpeg")[0], 400, name)
 
     def test_P05_what_a_browser_with_no_scripts_gets(self):
-        for address, words in (("/?ask=", '<form action="./">'), ("/?log=all", "hebrew status"), ("/?settings=all", "needs scripts"), ("/?find=", "What the words say")):
+        for address, words in (("/?ask=", '<form action="./">'), ("/?log=all", "hebrew status"), ("/?settings=all", "needs scripts"), ("/?find=", "What did someone tell you")):
             self.assertIn(words, self.ask(address)[2].decode(), address)
 
     def test_P06_the_offline_helper_knows_every_file(self):

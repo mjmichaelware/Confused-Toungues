@@ -1,14 +1,12 @@
 """The agent's only hands. Each tool says what it takes, what it gives back and which leave it needs; anything of another shape is refused before it runs."""
 
-import functools
 import re
 from collections.abc import Callable
 from dataclasses import dataclass
 
 from src.agent import permit
 from src.claim import find, packet
-from src.data.store import connect
-from src.link import bridge, chance
+from src.link import pair
 from src.lex import page, refs, search
 from src.read import margin
 
@@ -32,17 +30,6 @@ class Tool:
     gives: tuple  # the keys of the record it returns, or of each record in its list
     run: Callable
     leave: str = "read"
-
-
-@functools.lru_cache(maxsize=1)
-def _finder(path):
-    """Its own open file, kept for as long as the program runs: getting it ready once is enough."""
-    return bridge.Finder(connect(path, readonly=True))
-
-
-def _bridge(db, a, b):
-    found, rate = _finder(db.execute("PRAGMA database_list").fetchone()["file"]).bridge(a, b), chance.numbers()["bridge"]
-    return found | {"id": f"bridge:{a}:{b}", "by_luck": [rate["bridged_by_luck"], rate["random_pairs"]], "says": bridge.no(found, rate) if found["state"] == bridge.NONE else ""}
 
 
 def _gather(db, text, verses, words, how):
@@ -74,7 +61,7 @@ TOOLS = {
     "claim": Tool("Open one checked answer.", {"number": "claim"}, (*FACTS, "says", "does_not", "argued"), packet.for_claim),
     "gather": Tool("Gather the facts about verses and words nobody has written an answer for.", {"text": "text", "verses": "verses", "words": "words", "how": "text"}, FACTS, _gather),
     "ties": Tool("List what a verse is tied to, with the odds.", {"ref": "verse"}, ("links", "more"), margin.ties),
-    "bridge": Tool("Look for a road between two verses.", {"a": "verse", "b": "verse"}, ("id", "state", "by_luck"), _bridge),
+    "bridge": Tool("Look for a road between two verses.", {"a": "verse", "b": "verse"}, ("id", "state", "by_luck", "odds"), pair.between),
 }
 
 

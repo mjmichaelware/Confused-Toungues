@@ -35,6 +35,7 @@ class Work:
         for side in (self.hebrew, self.old, self.new):
             side.count = side.counts()
         whole = {**dict(zip(self.old.refs, self.old.sets)), **dict(zip(self.new.refs, self.new.sets))}
+        self.luck = {"original": [], "greek": []}  # map -> the shuffles of each kind of link that is drawn on it
         self.keeper = keep.Keeper(db, {"H": dict(zip(self.hebrew.refs, self.hebrew.sets)), "G": whole})
 
     def hebrew_links(self):
@@ -46,6 +47,7 @@ class Work:
         self.numbers["hebrew"] = chance.table(side)
         real, fake = self.numbers["hebrew"]["real"], self.numbers["hebrew"]["shuffled"]
         self.numbers["lines"] = {"verse H": {str(cut): {"real": real[4 + k], "shuffled": fake[4 + k][1], "runs": chance.RUNS} for k, cut in enumerate(chance.BITS) if cut >= 30}}
+        self.luck["original"].append(chance.lists(side)[1])
 
     def greek_links(self):
         """From the Hebrew Bible to the New Testament, and inside the New Testament, by Greek words."""
@@ -57,8 +59,11 @@ class Work:
         for a, b, shared, total in score.pairs(new, SMALL_RARE):
             if shared >= 2:
                 self.keeper.add(new.refs[a], new.refs[b], "verse", "G", total, _codes(_proof(new, a, b, SMALL_RARE), "G"))
-        self.numbers["across"] = self.numbers["lines"]["verse across"] = cross.table(old, new)
-        self.numbers["lines"]["verse G"] = chance.lines(new, CUTS[:4], SMALL_RARE)
+        over, inside = cross.lists(old, new), chance.lists(new, SMALL_RARE)
+        self.numbers["across"] = self.numbers["lines"]["verse across"] = chance.lines(over, cross.CUTS)
+        self.numbers["lines"]["verse G"] = chance.lines(inside, CUTS[:4])
+        self.luck["original"] += [over[1], inside[1]]
+        self.luck["greek"] += [over[1], inside[1]]
         self.numbers["sources"] = cross.by_book(self.across, new)
 
     def phrase_links(self):
@@ -68,8 +73,9 @@ class Work:
             found = phrase.phrases(first, second)
             for (a, b), (bits, run) in found.items():
                 self.keeper.add(a, b, "word", letter, bits, _codes(run, letter))
-            luck = [len(phrase.phrases(phrase.shuffled(first, seed)) if second is None else phrase.phrases(first, phrase.shuffled(second, seed))) for seed in range(LUCKY)]
-            self.numbers["lines"][name] = {"0": {"real": len(found), "shuffled": sum(luck) / LUCKY, "runs": LUCKY}}
+            luck = [[bits for bits, _ in (phrase.phrases(phrase.shuffled(first, seed)) if second is None else phrase.phrases(first, phrase.shuffled(second, seed))).values()] for seed in range(LUCKY)]
+            self.numbers["lines"][name] = chance.lines(([bits for bits, _ in found.values()], luck), (0,))
+            self.luck["original"].append(luck)
 
     def passage_links(self):
         """Stretches between the scribes' marks that answer each other in two verses or more."""
@@ -81,9 +87,10 @@ class Work:
             self.keeper.add(parts[i][0], parts[j][0], "passage", "H", sum(r[0] for r in rows), [f"{a}={b}" for _, a, b in rows], kind, min((self.keeper.ask(a, b) for _, a, b in rows), key=(1, 2, 0).index))
         for seed in range(TRIES):
             dealt = chance.deal(side, seed)
-            luck.append(len(keep.join([(total, side.refs[a], side.refs[b]) for a, b, shared, total in score.pairs(dealt) if shared >= 2], parts)))
+            luck.append([sum(r[0] for r in rows) for rows in keep.join([(total, side.refs[a], side.refs[b]) for a, b, shared, total in score.pairs(dealt) if shared >= 2], parts).values()])
         self.numbers["passages"] = {"count": len(parts)}
-        self.numbers["lines"]["passage H"] = {"0": {"real": len(found), "shuffled": round(sum(luck) / TRIES, 1), "runs": TRIES}}
+        self.numbers["lines"]["passage H"] = chance.lines(([sum(r[0] for r in rows) for rows in found.values()], luck), (0,))
+        self.luck["original"].append(luck)
 
     def side_proofs(self):
         """Roots and near words: measured, and kept out of the score."""
@@ -104,20 +111,31 @@ class Work:
         self.numbers["tensions"] = {"count": len(seen), "strongest": seen[:100]}
 
     def maps(self):
-        """One square for each language. Every link in the table is on the first."""
-        place, ask, size = self.every.place, self.keeper.ask, len(self.every.refs)
-        rows = (tiles.Dot(place[a], place[b], bits, tiles.TONGUES[language], tiles.PLANES.index(plane), known) for a, b, plane, language, bits, _, known, _ in self.keeper.rows.values())
-        made = {"original": tiles.write(self.folder, "original", rows, size)}
-        start = len(self.old.refs)
-        greek = [(a, b, t) for a, b, k, t in score.pairs(self.old) if k >= 2] + [(i, start + j, t) for i, j, _, t in self.across if t >= cross.CUTS[0]] \
-            + [(start + a, start + b, t) for a, b, k, t in score.pairs(self.new, SMALL_RARE) if k >= 2]
-        made["greek"] = tiles.write(self.folder, "greek", tiles.chart(self.every, greek, "G", ask), size)
-        lines = {"greek": chance.lines(self.old, CUTS)}
+        """One square for each language. Every link in the table is on the first; the words behind a dot of the others are kept beside them."""
+        place, ask, refs = self.every.place, self.keeper.ask, self.every.refs
+        rows = [tiles.Dot(place[a], place[b], bits, tiles.TONGUES[language], tiles.PLANES.index(plane), known) for a, b, plane, language, bits, _, known, _ in self.keeper.rows.values()]
+        self.numbers["maps"], self.drawn = {"original": self._map("original", rows, {})}, []
+        start, old, new = len(self.old.refs), self.old, self.new
+        telling = cross.worth(old, new)
+        greek = [(a, b, t, _proof(old, a, b, sets.RARE)) for a, b, k, t in score.pairs(old) if k >= 2] \
+            + [(i, start + j, t, sorted((w for w in old.sets[i] & new.sets[j] if w in telling), key=lambda w: (-telling[w][2], w))) for i, j, _, t in self.across if t >= cross.CUTS[0]] \
+            + [(start + a, start + b, t, _proof(new, a, b, SMALL_RARE)) for a, b, k, t in score.pairs(new, SMALL_RARE) if k >= 2]
+        found = chance.lists(old)
+        self.luck["greek"].append(found[1])
+        made = {"greek": ([(a, b, t, _codes(words, "G")) for a, b, t, words in greek], chance.lines(found, CUTS))}
         for name, plane in (("latin", "latin"), ("english", "kjv")):
-            side = versions.side(self.db, plane)
-            made[name] = tiles.write(self.folder, name, tiles.chart(self.every, [(a, b, t) for a, b, k, t in score.pairs(side) if k >= 2], name, ask), size)
-            lines[name] = chance.lines(side, CUTS)
-        self.numbers["maps"] = {name: {"levels": made[name], "lines": lines.get(name, {})} for name in tiles.LANGUAGES}
+            side, printed = versions.side(self.db, plane)
+            side.count, found = side.counts(), chance.lists(side)
+            self.luck[name] = [found[1]]
+            made[name] = [(a, b, t, [[printed[refs[a]][w], printed[refs[b]][w]] for w in _proof(side, a, b, sets.RARE)]) for a, b, k, t in score.pairs(side) if k >= 2], chance.lines(found, CUTS)
+        for name, (links, lines) in made.items():
+            dots = [tiles.Dot(a, b, t, tiles.TONGUES.get(name, 1), tiles.PLANES.index("verse"), int(ask(refs[a], refs[b]))) for a, b, t, _ in links]
+            self.numbers["maps"][name] = self._map(name, dots, lines) | {"sunk": tiles.sunk(rows, dots)}
+            self.drawn += [(name, refs[a], refs[b], round(t, 2), json.dumps(words, ensure_ascii=False, separators=(",", ":")), dot.listed) for (a, b, t, words), dot in zip(links, dots)]
+
+    def _map(self, name, dots, lines):
+        """Write one square, and say what stands at each height of it with what luck makes there."""
+        return {"levels": tiles.write(self.folder, name, dots, len(self.every.refs)), "lines": lines, "falls": chance.falls([dot.bits for dot in tiles.strongest(dots)], self.luck[name])}
 
     def bridges(self):
         """Last, since a bridge also looks in the table of links."""
@@ -125,6 +143,8 @@ class Work:
 
     def save(self):
         self.numbers["stored"] = self.keeper.write()
+        self.db.execute("DELETE FROM drawn")
+        self.db.executemany("INSERT INTO drawn VALUES (?,?,?,?,?,?)", self.drawn)
         self.db.execute("DELETE FROM held")
         self.db.executemany("INSERT OR IGNORE INTO held VALUES (?,?,?,?,?)", [(m.axis, m.verse, m.position, m.pole, m.named) for m in self.marks])
 

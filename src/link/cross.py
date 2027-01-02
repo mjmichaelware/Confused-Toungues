@@ -4,7 +4,7 @@ import array
 import collections
 import math
 
-from src.link.chance import deal
+from src.link.chance import deal, lines
 
 MOST_OLD, MOST_NEW = 300, 150  # a word in more verses than this on its side says little and would fill the memory
 CUTS, RUNS = (35, 40, 45, 50, 60, 70), 3
@@ -38,21 +38,16 @@ def pairs(old, new):
             shared[i], total[i] = 0, 0.0
 
 
-def tally(old, new):
-    count = [0] * len(CUTS)
-    for _, _, _, total in pairs(old, new):
-        for k, cut in enumerate(CUTS):
-            if total < cut:
-                break
-            count[k] += 1
-    return count
+def lists(old, new, runs=RUNS):
+    """([bits of each link], [the same after the Greek words of each New Testament book are dealt again]). The old side is left alone, so that the style of its books does not hide anything."""
+    def every(side):
+        return [total for _, _, _, total in pairs(old, side) if total >= CUTS[0]]
+    return every(new), [every(deal(new, seed)) for seed in range(runs)]
 
 
 def table(old, new, runs=RUNS):
-    """{bits: {real, shuffled, runs}}: links, and the mean after the Greek words of each New Testament book are dealt again. The old side is left alone,
-    so that the style of its books does not hide anything."""
-    real, fake = tally(old, new), [tally(old, deal(new, seed)) for seed in range(runs)]
-    return {str(cut): {"real": real[k], "shuffled": round(sum(f[k] for f in fake) / runs, 1), "runs": runs} for k, cut in enumerate(CUTS)}
+    """{bits: {real, shuffled, runs}}"""
+    return lines(lists(old, new, runs), CUTS)
 
 
 def by_book(found, new, cut=45):

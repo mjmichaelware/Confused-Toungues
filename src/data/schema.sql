@@ -3,7 +3,7 @@
 -- Foreign keys are off by default in SQLite; the opener turns them on.
 
 CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
-INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 7);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 8);
 
 -- plane is hebrew, aramaic or greek. mark says doubtful for verses the Greek edition prints in double brackets, and doubtful end where only the last words are.
 CREATE TABLE IF NOT EXISTS verse (
@@ -37,6 +37,12 @@ CREATE TABLE IF NOT EXISTS use (
 CREATE TABLE IF NOT EXISTS link (
   verse_a TEXT NOT NULL REFERENCES verse (id), verse_b TEXT NOT NULL REFERENCES verse (id), plane TEXT NOT NULL, language TEXT NOT NULL,
   bits REAL NOT NULL, shared TEXT NOT NULL, listed INTEGER NOT NULL, sort TEXT NOT NULL, PRIMARY KEY (verse_a, verse_b, plane, language)
+) WITHOUT ROWID;
+
+-- One row for each dot on the maps of the translations: greek, latin and english. shared holds Greek numbers, or for the others [the word in the one verse, the word in the other].
+CREATE TABLE IF NOT EXISTS drawn (
+  map TEXT NOT NULL, verse_a TEXT NOT NULL REFERENCES verse (id), verse_b TEXT NOT NULL REFERENCES verse (id), bits REAL NOT NULL, shared TEXT NOT NULL,
+  listed INTEGER NOT NULL, PRIMARY KEY (verse_a, verse_b, map)
 ) WITHOUT ROWID;
 
 -- One row for each word that sets a pole of an axis. pole is 0 for A and 1 for B after a not in front of a verb is read; named is the word's own pole.

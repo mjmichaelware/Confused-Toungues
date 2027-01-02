@@ -1,9 +1,11 @@
 """The square of all verse pairs, cut in pieces of 256 by 256. A dot is one pair: x is the earlier verse and y the later, both in Bible order."""
 
 import collections
+import functools
 import json
+import struct
 
-SIDE = 256
+SIDE, SHEET = 256, 8
 LANGUAGES, PLANES = ("original", "greek", "latin", "english"), ("word", "verse", "passage")
 TONGUES = {"H": 0, "G": 1, "latin": 2, "english": 3}
 Dot = collections.namedtuple("Dot", "x y bits language plane listed")
@@ -62,18 +64,41 @@ def write(folder, name, dots, verses):
     return [{"tiles": len(rows), "dots": sum(r[3] for r in rows)} for rows in index]
 
 
+@functools.lru_cache(maxsize=8)
+def _index(path, _):
+    """Where each tile stands in its file: [{(x, y): (first dot, how many)}] for each level. Read again when the file is a new one."""
+    return [{(x, y): (start, count) for x, y, start, count in level} for level in json.loads(path.read_text(encoding="utf-8"))["levels"]]
+
+
+def index(folder, name):
+    path = folder / f"{name}.json"
+    return _index(path, path.stat().st_mtime_ns)
+
+
 def read(folder, name, level, tx, ty):
     """The dots of one tile, or an empty list when it holds nothing."""
-    index = json.loads((folder / f"{name}.json").read_text(encoding="utf-8"))
-    for x, y, start, count in index["levels"][level]:
-        if (x, y) == (tx, ty):
-            with open(folder / f"{name}.bin", "rb") as handle:
-                handle.seek(start * 6)
-                body = handle.read(count * 6)
-            return [Dot(tx * SIDE + body[i], ty * SIDE + body[i + 1], *body[i + 2:i + 6]) for i in range(0, len(body), 6)]
-    return []
+    start, count = index(folder, name)[level].get((tx, ty), (0, 0))
+    if not count:
+        return []
+    with open(folder / f"{name}.bin", "rb") as handle:
+        handle.seek(start * 6)
+        body = handle.read(count * 6)
+    return [Dot(tx * SIDE + body[i], ty * SIDE + body[i + 1], *body[i + 2:i + 6]) for i in range(0, len(body), 6)]
 
 
-def chart(side, found, tongue, ask):
-    """Dots for pairs of one language map: found is (index, index, bits) within side, whose refs are every verse of the Bible in order."""
-    return (Dot(min(a, b), max(a, b), bits, TONGUES[tongue], PLANES.index("verse"), int(ask(side.refs[a], side.refs[b]))) for a, b, bits in found)
+def sheets(folder, name):
+    """[[level, x, y]] of every sheet that holds a dot. A sheet is eight tiles by eight, since most tiles hold so little that asking for each alone would be all waiting."""
+    return sorted({(k, x // SHEET, y // SHEET) for k, level in enumerate(index(folder, name)) for x, y in level})
+
+
+def sheet(folder, name, level, sx, sy):
+    """One sheet as bytes, eight for each dot: x and y in the sheet in two bytes each, the lower first, then bits, language, plane, listed. The weakest come first, so the strongest are drawn on top."""
+    here = [dot for tx, ty in index(folder, name)[level] if (tx // SHEET, ty // SHEET) == (sx, sy) for dot in read(folder, name, level, tx, ty)]
+    return b"".join(struct.pack("<HHBBBB", dot.x - sx * SHEET * SIDE, dot.y - sy * SHEET * SIDE, *dot[2:]) for dot in sorted(here, key=lambda d: (d.bits, d.x, d.y)))
+
+
+def sunk(first, second, most=300):
+    """[[x, y, bits]] of the strongest dots of the first map that are nowhere on the second, strongest first. Only links by rare words are compared, since a translation is measured by nothing else."""
+    there = {(dot.x, dot.y) for dot in second}
+    gone = [dot for dot in strongest(first) if dot.plane == PLANES.index("verse") and (dot.x, dot.y) not in there]
+    return [[dot.x, dot.y, min(255, round(dot.bits))] for dot in sorted(gone, key=lambda dot: (-dot.bits, dot.x, dot.y))[:most]]

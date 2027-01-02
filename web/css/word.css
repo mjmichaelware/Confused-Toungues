@@ -36,7 +36,6 @@ caption { text-align: start; padding-bottom: .5rem; }
 th, td { text-align: start; font-weight: 400; padding: .35rem .8rem .35rem 0; border-bottom: 1px solid var(--rule); vertical-align: baseline; }
 td.count, th.count { text-align: end; padding-right: 0; }
 thead th { font-style: italic; color: var(--quiet); font-size: var(--small); }
-.scroll { overflow-x: auto; }
 
 .shares { display: grid; gap: .55rem; }
 .shares li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; }

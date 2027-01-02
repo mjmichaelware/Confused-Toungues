@@ -19,6 +19,9 @@ If a page is wrong, open an issue that says which page, what it says, and what t
 | 2027-01-02 | Atom E-27: 505 in step against 236, 149 turned against 250 | 599 against 318, 238 against 342 | The mended search above. This line of the plan had been missed |
 | 2027-01-02 | Atom A-23: the agent makes sound files at night | It makes the day ready without them, and the page speaks the words itself | The phone's voice can speak, but the command for it has no way to save a file |
 | 2027-01-02 | Atom A-17: any maker of models | Only makers with a free amount, and a model on the phone itself | The rule of spending nothing |
+| 2027-01-02 | Atom V-15: Genesis 3:16 and 4:7 sink on the English sheet of the map | They are not a dot on any sheet. The map needs two rare words, and they share one, teshuqah. The other, mashal, stands in 74 verses, past the limit of 60. The bridge page joins them by both. Ties that do vanish in English, by Hebrew numbering: Psalm 35:4 and 40:15, Ezekiel 17:24 and 21:31 | Looking the pairs up on all four sheets |
+| 2027-01-02 | 483,651,651 pairs of verses | The same, counted by English verse numbers. By the Hebrew numbers the map uses there are 31,152 verses and 485,207,976 pairs | Counting the places on the map |
+| 2027-01-02 | In the app, a bridge could come out wrong when several were asked for at the same moment | Each waits its turn | A test that asks for 64 at once |
 
 ## Known and harmless
 

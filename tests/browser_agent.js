@@ -211,7 +211,7 @@ module.exports = ({ test, open, still, serve }) => {
     const gone = new Promise((done) => { server.once("exit", done); });
     server.kill("SIGKILL");
     await gone;
-    for (const [address, words] of [["?word=H6763", /tsela/], ["?verse=Gen.1", /Genesis 1/], ["?claim=16", /rib|side/i], ["?lesson=1", /Done when/i], ["", /What the words say/]]) {
+    for (const [address, words] of [["?word=H6763", /tsela/], ["?verse=Gen.1", /Genesis 1/], ["?claim=16", /rib|side/i], ["?lesson=1", /Done when/i], ["", /What did someone tell you/]]) {
       await go(address);
       assert.match(await text(page), words, address);
     }

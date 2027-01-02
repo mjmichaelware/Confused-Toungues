@@ -259,11 +259,11 @@ class Reading(unittest.TestCase):
             self.assertNotIn(today.verse(self.db, own)["verse"], order[:3])
 
     def test_B30_each_address_opens(self):
-        names = {"chapter": "Gen.22", "about": "Gen.22", "verse": "Gen.22.1", "uses": "H1254.doer.0", "card": "H1254"}
+        names = {"chapter": "Gen.22", "about": "Gen.22", "verse": "Gen.22.1", "uses": "doer.0.H1254", "card": "H1254"}
         self.assertEqual(set(names), set(RECORDS))
         for kind, name in names.items():
             self.assertTrue(routes.record(self.db, f"{kind}/{name}.json"), kind)
-            for bad in ("", "x", "Gen.0", "H0.book.0", "../about"):
+            for bad in ("", "x", "Gen.0", "book.0.H0", "../about"):
                 self.assertRaises(routes.NotHere, routes.record, self.db, f"{kind}/{bad}.json")
         for address in ({"verse": "Gen.22"}, {"verse": "Gen.22.1"}, {"chapter": "Gen.22"}, {"uses": "H1254"}):  # and each reads with scripts off
             page = routes.first(self.db, address).decode()

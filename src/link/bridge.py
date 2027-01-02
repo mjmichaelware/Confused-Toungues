@@ -38,6 +38,18 @@ class Finder:
             return {f"G{w}" for _, w in holds(self.db, "new", " AND u.verse = ?", (verse,), self.one)}
         return {f"H{w}" for _, w in holds(self.db, "H", " AND u.verse = ?", (verse,))} | {f"G{w}" for _, w in holds(self.db, "old", " AND u.verse = ?", (verse,))}
 
+    def stands(self, verse, word):
+        """Where in a verse a proof word stands, as places among its written words. In the Hebrew Bible a Greek number points to the Hebrew word behind it."""
+        number = int(word[1:])
+        if word[0] == "H":
+            rows = self.db.execute("SELECT DISTINCT position FROM use WHERE language = 'H' AND lemma = ? AND verse = ? ORDER BY position", (number, verse))
+        elif self.side(verse) == "old":
+            rows = self.db.execute("SELECT DISTINCT position FROM piece WHERE greek_lemma = ? AND verse = ? AND position IS NOT NULL ORDER BY position", (number, verse))
+        else:
+            numbers = self.numbers.get(self.one.get(number, number), [number])
+            rows = self.db.execute(f"SELECT DISTINCT position FROM use WHERE language = 'G' AND lemma IN ({','.join('?' * len(numbers))}) AND verse = ? ORDER BY position", (*numbers, verse))
+        return [r[0] for r in rows]
+
     def _verses(self, word, side):
         """The verses of one side that hold a word, or none when there are too many to prove anything."""
         kind, number = "H" if word[0] == "H" else side, int(word[1:])

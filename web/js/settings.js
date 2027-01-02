@@ -1,6 +1,7 @@
 // One page of choices. Each is kept the moment it is made.
 
 import { box, listening, restDay } from "./choice.js";
+import { AWAY } from "./data.js";
 import { make } from "./make.js";
 import { give, mine, shown, tell } from "./mine.js";
 import { dress, looks } from "./size.js";
@@ -66,6 +67,7 @@ export async function show() {
       box("One quiet line on the phone each day", held.notice, safe(said, (on) => change("notice", on))),
       held.daily === null ? make("p", { class: "label" }, "This phone has no timer the book can use, so the agent works only while Termux is open.") : box("Wake once a day, even when Termux is closed", held.daily, safe(said, (on) => change("daily", on))), said));
   };
+  if (AWAY) return { title: "Settings", look: "narrow", body: [make("h1", null, "Settings"), part("The page", ...looks(() => dress()).filter(Boolean)), make("p", { class: "label" }, "Kept in this browser. Lessons, notes and the agent live in the book on your own phone.")] };
   draw(await mine("choices"));
   return { title: "Settings", look: "two", body: [make("section", { class: "wide" }, make("h1", null, "Settings"), make("p", { class: "label" }, "Each choice is kept the moment you make it, on this phone.")), place, other] };
 }

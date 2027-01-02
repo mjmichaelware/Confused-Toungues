@@ -46,20 +46,17 @@ def _names(texts):
     return {w for w in high if high[w] > 3 * low[w]}
 
 
-def _stems(texts):
-    """verse -> English word stems, by the same rules as the search"""
+def _stems(words):
+    """English word -> its stem, by the same rules as the search"""
     with contextlib.closing(sqlite3.connect(":memory:")) as db:
-        db.execute("CREATE VIRTUAL TABLE t USING fts5 (words, verse UNINDEXED, tokenize = 'porter ascii')")
-        db.executemany("INSERT INTO t VALUES (?, ?)", ((words, verse) for verse, words in texts.items()))
+        db.execute("CREATE VIRTUAL TABLE t USING fts5 (word, tokenize = 'porter ascii')")
+        db.executemany("INSERT INTO t VALUES (?)", ((w,) for w in words))
         db.execute("CREATE VIRTUAL TABLE v USING fts5vocab (t, instance)")
-        out = collections.defaultdict(set)
-        for verse, term in db.execute("SELECT t.verse, v.term FROM v JOIN t ON t.rowid = v.doc"):
-            out[verse].add(term)
-    return out
+        return dict(db.execute("SELECT t.word, v.term FROM v JOIN t ON t.rowid = v.doc").fetchall())
 
 
 def side(db, plane):
-    """Every verse of the Bible in one translation: kjv or latin."""
+    """(every verse of the Bible in one translation, {verse: {telling word: the word as it is printed there}}). plane is kjv or latin."""
     texts = dict(db.execute("SELECT verse, text FROM version WHERE plane = ?", (plane,)).fetchall())
     rows = db.execute("SELECT id, english_id FROM verse ORDER BY place").fetchall()
     names, plain = _names(texts.values()), {}
@@ -67,6 +64,8 @@ def side(db, plane):
     for r in rows:
         text = texts.get(latin_id(*r, alike) if plane == "latin" else r["english_id"], "")
         words = [w for w in re.findall(r"[^\W\d_]+", text) if w.lower() not in names]
-        plain[r["id"]] = {re.sub("que$", "", w.lower())[:LETTERS] for w in words if len(w) >= SHORTEST} if plane == "latin" else fold(" ".join(words))
-    held = plain if plane == "latin" else _stems(plain)
-    return Verses([r["id"] for r in rows], [frozenset(held.get(r["id"], ())) for r in rows])
+        plain[r["id"]] = {re.sub("que$", "", w.lower())[:LETTERS]: w.lower() for w in words if len(w) >= SHORTEST} if plane == "latin" else fold(" ".join(words)).split()
+    if plane != "latin":
+        stems = _stems({w for words in plain.values() for w in words})
+        plain = {verse: {stems[w]: w for w in words if w in stems} for verse, words in plain.items()}
+    return Verses([r["id"] for r in rows], [frozenset(plain[r["id"]]) for r in rows]), plain

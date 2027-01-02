@@ -58,7 +58,7 @@ def _before(body):
 
 def _uses(body):
     """The first hundred uses, each with its line."""
-    line = lambda r: safe("".join(w[0] + w[1] for w in body["lines"][r["verse"]]).strip())  # noqa: E731
+    line = lambda r: safe("".join(text + after for text, after in r["words"]).strip())  # noqa: E731
     return f"Every use of {body['sound']}", f"<h1>{safe(body['form'] + ' ' + body['sound'])}</h1><p>{body['count']:,} uses</p>" + _lines(_link("verse", r["verse"], r["title"]) + " " + line(r) for r in body["rows"])
 
 
@@ -113,9 +113,44 @@ def _yours(name, command):
     return name, f"<h1>{name}</h1><p>This page needs scripts, which are off in this browser.{other}</p>"
 
 
+def _words(rows):
+    return ", ".join(f"{w['form']} {w['sound']} ({w['gloss']})" for w in rows)
+
+
+def _map(rows):
+    """The strongest links, for a browser that cannot draw the map."""
+    return "The map", "<h1>Every verse beside every other</h1><p>The map needs scripts, which are off in this browser. These are its strongest links.</p>" \
+        + _lines(f"{_link('bridge', f'{a}-{b}', f'{title(a)} and {title(b)}')} {bits} bits" for a, b, bits in rows)
+
+
+def _bridge(body, asked):
+    ends = asked.split("-")
+    steps = [f"<h2>{safe(title(s['a']))} and {safe(title(s['b']))}</h2><p>{safe(_words(s['words']))}. {s['bits']} bits.</p>" for s in body["steps"]]
+    common = f"<p>Words both have, too few or too common to prove anything: {safe(_words(body['common']))}.</p>" if body["common"] else ""
+    return " and ".join(body["titles"]), f"<h1>{safe(' and '.join(body['titles']))}</h1>" + ("".join(steps) or "<p>Nothing holds these two together.</p>") + common + f"<p>{safe(body['odds'])}</p>" + _lines(_link("verse", v, title(v)) for v in ends)
+
+
+def _pairs(rows):
+    return "Ezekiel and John", "<h1>Ezekiel beside John</h1>" + _lines(_link("visions", f"{a}-{b}", " and ".join(names)) for a, b, names, _ in rows)
+
+
+def _visions(body):
+    """The shared words with their verses, then the two chapters one after the other."""
+    shared = [(f"{w['form']} {w['sound']}", *(", ".join(str(v["number"]) for v in side if code in v["held"]) for side in body["sides"])) for code, w in body["words"].items()]
+    text = "".join(f"<h2>{safe(name)}</h2>" + "".join(f"<p>{v['number']} {safe(' '.join(w[0] for w in v['words']))}</p><p><i>{safe(v['kjv'])}</i></p>" for v in side) for name, side in zip(body["titles"], body["sides"]))
+    return " and ".join(body["titles"]), f"<h1>{safe(' and '.join(body['titles']))}</h1>" + _table([("Word", *body["titles"]), *shared]) + text
+
+
+def _river(body):
+    name = lambda row: row.get("text") or row.get("sound") or ("others" if row["key"] == "others" else "no word")  # noqa: E731
+    heads = [("Hebrew", "Greek"), ("Greek", "English")]
+    parts = [f"<h2>{a} to {b}</h2>" + _table((name(body["columns"][k][i]), name(body["columns"][k + 1][j]), f"{n:,}") for i, j, n in flows) for k, ((a, b), flows) in enumerate(zip(heads, body["flows"]))]
+    return "A river of words", "<h1>From Hebrew through Greek into English</h1>" + "".join(parts)
+
+
 def page(db, asked, get):
     """(title, HTML) for an address, or two empty texts for the first page. get holds the functions that bring each kind of record."""
-    kind = next((key for key in asked if (asked[key].strip() or key == "ask") and key in ("word", "verse", "chapter", "uses", "claim", "ask", "find", "lesson")), "")  # the first one named is the page; a word after a verse is only lit
+    kind = next((key for key in asked if (asked[key].strip() or key in ("ask", "bridge")) and key in ("word", "verse", "chapter", "uses", "claim", "ask", "find", "lesson", "map", "bridge", "visions", "river")), "")  # the first one named is the page; a word after a verse is only lit
     if kind == "word":
         return _word(get["word"](db, asked["word"]))
     if kind == "verse":
@@ -123,11 +158,21 @@ def page(db, asked, get):
     if kind == "chapter":
         return _before(get["about"](db, ".".join(asked["chapter"].split(".")[:2])))
     if kind == "uses":
-        return _uses(get["uses"](db, f"{asked['uses']}.book.0"))
+        return _uses(get["uses"](db, f"book.0.{asked['uses']}"))
     if kind == "claim":
         return _claims(get["claims"](db)) if asked["claim"] == "all" else _claim(get["claim"](db, asked["claim"]))
     if kind == "lesson":
         return _lessons(get["lessons"](db)) if asked["lesson"] == "all" else _lesson(get["lesson"](db, asked["lesson"]))
+    if kind == "map" and "-" not in asked["map"]:
+        return _map(get["strongest"](db))
+    if kind in ("map", "bridge") and "-" in asked[kind]:
+        return _bridge(get["bridge"](db, asked[kind]), asked[kind])
+    if kind == "bridge":
+        return "Two verses", "<h1>What holds two verses together</h1><p>Choosing two verses needs scripts, which are off in this browser.</p>"
+    if kind == "visions":
+        return _visions(get["visions"](db, asked["visions"])) if "-" in asked["visions"] else _pairs(get["chapters"](db))
+    if kind == "river":
+        return _river(get["river"](db, asked["river"].replace(" ", "+")))
     if kind == "ask" and not asked["ask"].strip():
         return "Ask", ASK
     if kind == "ask":

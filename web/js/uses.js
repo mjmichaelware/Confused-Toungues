@@ -5,18 +5,18 @@ import { make, number, times } from "./make.js";
 import { written } from "./line.js";
 import { mixed, script } from "./rtl.js";
 
-const PAGE = 100, AROUND = 6; // rows at a time, and words shown on each side of a use in a long verse
+const PAGE = 100; // rows at a time
 const ORDERS = { book: "By book", form: "By form", doer: "By who does it" };
 
-function use(row, words, code) {
-  const from = Math.max(0, row.at - 1 - AROUND), to = Math.min(words.length, row.at + AROUND), language = code[0];
-  return make("li", null, make("a", { href: `?verse=${row.verse}&word=${code}` }, row.title), " ", make("span", { class: "means" }, words[row.at - 1][2]),
-    make("p", { class: `plain-line${language === "G" ? " ltr" : ""}` }, from ? "… " : "", words.slice(from, to).flatMap(([text, after], i) => [make("span", { class: from + i + 1 === row.at ? "lit" : null }, script(language, written(text, after))), written("", after) ? null : " "]), to < words.length ? "…" : ""));
+function use(row, code) {
+  const language = code[0], [before, after_] = row.cut;
+  return make("li", null, make("a", { href: `?verse=${row.verse}&word=${code}` }, row.title), " ", make("span", { class: "means" }, row.gloss),
+    make("p", { class: `plain-line${language === "G" ? " ltr" : ""}` }, before ? "… " : "", row.words.flatMap(([text, after], i) => [make("span", { class: i === row.lit ? "lit" : null }, script(language, written(text, after))), written("", after) ? null : " "]), after_ ? "…" : ""));
 }
 
 export async function show({ uses: code, by = "book", rows = PAGE }) {
-  const pages = [await record(`uses/${code}.${by}.0`)], body = pages[0], wanted = Math.min(Number(rows) || PAGE, body.count);
-  for (let at = PAGE; at < wanted; at += PAGE) pages.push(await record(`uses/${code}.${by}.${at}`));
+  const pages = [await record(`uses/${by}.0.${code}`)], body = pages[0], most = body.held ?? body.count, wanted = Math.min(Number(rows) || PAGE, most); // the public site holds the first two hundred
+  for (let at = PAGE; at < wanted; at += PAGE) pages.push(await record(`uses/${by}.${at}.${code}`));
   const list = make("div", { class: "uses-list" }), sizes = new Map(body.groups), told = make("p", { class: "label", role: "status" });
   let last = null, held = null, shown = 0;
   const add = (page) => {
@@ -26,15 +26,15 @@ export async function show({ uses: code, by = "book", rows = PAGE }) {
         list.append(make("h2", null, mixed(row.group), " ", make("span", { class: "count label" }, number(sizes.get(row.group)))), held);
         last = row.group;
       }
-      held.append(use(row, page.lines[row.verse], code));
+      held.append(use(row, code));
     }
     shown += page.rows.length;
-    told.textContent = shown < body.count ? `${number(shown)} of ${number(body.count)} shown.` : "";
-    more.hidden = shown >= body.count;
+    told.replaceChildren(shown < body.count ? `${number(shown)} of ${number(body.count)} shown.` : "", ...(shown >= most && most < body.count ? [" ", make("a", { href: `?word=${code}` }, "The page of the word names every place"), "."] : []));
+    more.hidden = shown >= most;
   };
   const more = make("button", { type: "button", onclick: async () => {
     more.disabled = true;
-    add(await record(`uses/${code}.${by}.${shown}`));
+    add(await record(`uses/${by}.${shown}.${code}`));
     more.disabled = false;
     history.replaceState(history.state, "", `?uses=${code}&by=${by}&rows=${shown}`); // so that coming back finds the same rows
   } }, `Show ${PAGE} more`);

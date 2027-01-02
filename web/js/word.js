@@ -31,7 +31,9 @@ function places(body, all) {
   }));
 }
 
-function greekPartners(found) {
+const flow = (language, n) => make("p", null, make("a", { href: `?river=${language}${n}` }, "Follow it from Hebrew through Greek into English"));
+
+function greekPartners(found, n) {
   if (!found.places) return null;
   const rows = found.partners.map((p) => make("li", null,
     make("a", { href: `?word=G${p.number}` }, greek(p.form), " ", make("i", null, p.sound)), make("span", { class: "count" }, `${p.percent}%`), share(p.percent),
@@ -41,7 +43,7 @@ function greekPartners(found) {
       make("span", { class: "count" }, `${found.other.percent}%`), share(found.other.percent)));
   }
   return part("In the old Greek Bible", rows.length ? make("ul", { class: "shares from-greek" }, rows) : make("p", null, "No Greek word is matched to it."),
-    found.none ? make("p", { class: "label small" }, `In ${number(found.none)} of ${number(found.places)} places no Greek word is matched.`) : null);
+    found.none ? make("p", { class: "label small" }, `In ${number(found.none)} of ${number(found.places)} places no Greek word is matched.`) : null, found.partners.length ? flow("H", n) : null);
 }
 
 function english(body) {
@@ -81,7 +83,7 @@ async function example(body) {
 }
 
 async function hebrewParts(body) {
-  return [english(body), greekPartners(body.greek), await example(body), forms(body), confused(body),
+  return [english(body), greekPartners(body.greek, body.number), await example(body), forms(body), confused(body),
     body.company.length ? part("Often found near", make("ul", { class: "near" }, body.company.map((w) => near(w, make("span", { class: "label" }, `${w.verses} verses`))))) : null,
     claims(body),
     body.root ? part("Its root, as history", make("ul", { class: "near" }, near(body.root)), make("p", { class: "label" }, body.root.note)) : null];
@@ -90,7 +92,7 @@ async function hebrewParts(body) {
 function greekParts(body) {
   return [body.hebrew.length ? part("The Hebrew it stands for", make("p", { class: "label" }, "In the old Greek translation of the Hebrew Bible."),
     make("ul", { class: "shares from-greek" }, body.hebrew.map((h) => make("li", null, make("a", { href: `?word=H${h.number}` }, hebrew(h.word), " ", make("i", null, h.sound), ` ${h.gloss}`), make("span", { class: "count" }, `${h.percent}%`), share(h.percent))))) : null,
-  part("In English", make("p", null, body.glosses.map(([g, n]) => `${g} ${number(n)}`).join(", "), ".")), claims(body)];
+  part("In English", make("p", null, body.glosses.map(([g, n]) => `${g} ${number(n)}`).join(", "), "."), flow("G", body.number)), claims(body)];
 }
 
 export async function show({ word }) {

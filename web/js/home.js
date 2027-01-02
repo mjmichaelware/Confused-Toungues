@@ -1,4 +1,4 @@
-// The first page is already in the HTML. This keeps a copy, so that coming back to it needs no request, and puts at the top what is yours: the verse where you left off, and one you can nearly read.
+// The first page is already in the HTML, so its box works at once. This puts the land below it when you come near, and after it what is yours: the verse where you left off, and one you can nearly read.
 
 import { record, title } from "./data.js";
 import { kept, now } from "./keep.js";
@@ -27,5 +27,17 @@ async function yours() {
 
 export async function show() {
   const body = await page();
-  return { title: "", body, ready: () => yours().then((mine) => body[0].isConnected && body[0].before(...mine)).catch(() => null) };
+  const land = body.find((x) => x.id === "land");
+  return { title: "", body, ready() {
+    yours().then((mine) => body[0].isConnected && body[0].after(...mine)).catch(() => null);
+    const near = new IntersectionObserver(async ([seen]) => {
+      if (!seen.isIntersecting) return;
+      near.disconnect();
+      try {
+        const { map } = await import("./map/page.js");
+        land.querySelector(".instead").replaceWith(await map());
+      } catch { /* the link to the map still stands */ }
+    }, { rootMargin: "150px" });
+    if (land) near.observe(land);
+  } };
 }

@@ -17,12 +17,12 @@ The book is finished. The app is being built from it, one gate at a time. An ato
 | 5. Links | 45 of 45 | waits for someone who reads Hebrew to check the 60 verses marked by hand |
 | The reading page | 30 of 30 | proved |
 | 6. The agent | 50 of 50 | proved |
-| 7. The land | 4 of 30 | started |
+| 7. The land | 30 of 30 | waits for a three-year-old phone |
 | 8. The door opens | 1 of 62 | started |
-| **All** | **227 of 314** | |
+| **All** | **253 of 314** | |
 <!-- end status -->
 
-**Run it:** [`INSTALL.md`](INSTALL.md), five lines to type on a phone. Anywhere else, `python3 bin/hebrew load` builds the book and `python3 bin/hebrew start` opens it. `python3 -m tests` proves it.
+**Run it:** [`INSTALL.md`](INSTALL.md), five lines to type on a phone. Anywhere else, `python3 bin/hebrew load` builds the book and `python3 bin/hebrew start` opens it. `python3 -m tests` proves it. `python3 -m src.serve.export FOLDER` writes the public site as plain files, about 330 MB, for any host that serves files.
 
 <!-- numbers: written by tools/build_book.py -->
 **461,816 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.

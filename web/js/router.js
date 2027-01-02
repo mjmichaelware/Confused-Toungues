@@ -43,9 +43,10 @@ export function start() {
     if (!to || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || link.target) return;
     if (to.startsWith("?") || to === "./") { event.preventDefault(); go(to === "./" ? "" : to); }
   });
-  document.querySelector("header form").addEventListener("submit", (event) => {
-    event.preventDefault();
+  document.addEventListener("submit", (event) => {
     const box = event.target.elements.find;
+    if (!box) return;
+    event.preventDefault();
     if (box.value.trim()) { box.blur(); go(`?find=${encodeURIComponent(box.value.trim())}`); }
   });
   return open();

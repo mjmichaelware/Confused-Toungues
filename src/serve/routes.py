@@ -1,8 +1,10 @@
 """One address for each question. The names never change, so a link sent today still opens next year.
 
 Pages: /?word=H6763  /?claim=16  /?claim=all  /?ask=Eve+ate+an+apple  /?find=hesed
+       /?map=all  /?map=Ps.35.4-Ps.40.15&in=english  /?bridge=Gen.3.16-Gen.4.7  /?visions=Ezek.1-Rev.4  /?river=H2617
        /?log=all  /?settings=all  /?learn=today  /?lesson=1  /?train=pairs  /?read=Gen.1.1  /?notes=all   and the reading pages, which are named in src/read/__init__.py
 Records: /data/word/H6763.json  /data/claim/16.json  /data/claims.json  /data/books.json  /data/lesson/1.json  /data/lessons.json  /data/letters/דר.json
+         /data/maps.json  /data/map/original/0/3.5  /data/pairs/Ps.35.json  /data/bridge/Gen.3.16-Gen.4.7.json  /data/chapters.json  /data/visions/Ezek.1-Rev.4.json  /data/river/H2617.json
 Answers: /find?q=hesed  /ask?q=Eve+ate+an+apple  and /mine/..., which is the person's own part and is in person.py
 """
 
@@ -13,13 +15,15 @@ from pathlib import Path
 
 from src.claim import find as claim_find
 from src.claim import packet, store
+from src.data.fetch import home
 from src.data.store import Busy
 from src.learn import letters
 from src.learn import store as lessons
-from src.lex import page, refs, search
+from src.lex import page, refs, river, search
 from src.read import RECORDS as RECORDS_TO_READ
-from src.read import chapter
-from src.serve import desk, person, readable, shell
+from src.link import pair, tiles, visions
+from src.read import chapter, margin
+from src.serve import desk, how, person, readable, shell
 from src.serve.device import share
 from src.serve.nothere import NotHere
 
@@ -85,8 +89,45 @@ def find(db, text):
             "words": search.words(db, text) if len(text.split()) < 4 else [], "verses": [] if verses else search.verses(db, text)}
 
 
-RECORDS = {"word": word, "claim": one_claim, "lesson": one_lesson, "letters": letter_drill} | {kind: reading(kind) for kind in RECORDS_TO_READ}
-LISTS = {"books": chapter.books, "claims": store.listing, "lessons": lessons.listing}
+def two(shape, make, problem):
+    """A record about two places, named with a line between them."""
+    def bring(db, name):
+        found = re.fullmatch(f"({shape})-({shape})", name)
+        body = found and all(refs.verses(db, refs.parse(ref)) for ref in found.groups()) and make(db, *found.groups())
+        if not body:
+            raise NotHere(problem)
+        return body
+    return bring
+
+
+def sheet(db, name):
+    """A piece of a map, as bytes."""
+    found = re.fullmatch(r"(\w+)/(\d)/(\d{1,3})\.(\d{1,3})", name)
+    if not found or found[1] not in tiles.LANGUAGES or int(found[2]) >= len(tiles.index(home() / "links", found[1])):
+        raise NotHere("There is no such piece of the map.")
+    return tiles.sheet(home() / "links", found[1], *map(int, found.groups()[1:]))
+
+
+def pairs(db, name):
+    body = pair.chapter(db, name, margin.luck) if re.fullmatch(r"\w{2,7}\.\d{1,3}", name) else None
+    if not body:
+        raise NotHere(f"No chapter is called {name}.")
+    return body
+
+
+def streams(db, name):
+    """A word, or several with a plus between them, followed from Hebrew into Greek and English."""
+    codes = name.split("+")
+    body = river.river(db, codes) if len(codes) < 7 and all(map(WORD.match, codes)) and {c[0] for c in codes} in ({"H"}, {"G"}) else None
+    if not body:
+        raise NotHere(f"There is nothing to follow for {name}.")
+    return body
+
+
+VERSE, CHAPTER = r"\w{2,7}\.\d{1,3}\.\d{1,3}", r"\w{2,7}\.\d{1,3}"
+RECORDS = {"river": streams, "map": sheet, "pairs": pairs, "bridge": two(VERSE, pair.page, "One of these two verses does not exist."), "visions": two(CHAPTER, visions.page, "One of these two chapters does not exist."),
+           "word": word, "claim": one_claim, "lesson": one_lesson, "letters": letter_drill} | {kind: reading(kind) for kind in RECORDS_TO_READ}
+LISTS = {"maps": lambda db: pair.maps(db, home() / "links"), "chapters": visions.pages, "strongest": pair.strongest, "books": chapter.books, "claims": store.listing, "lessons": lessons.listing}
 
 
 def record(db, path):
@@ -102,6 +143,8 @@ def record(db, path):
 
 def file(path):
     """A file of the site, and nothing outside its folder."""
+    if path.lstrip("/") == "how.html":
+        return KINDS[".html"], how.page()
     at = (WEB / path.lstrip("/")).resolve()
     if not at.is_relative_to(WEB) or not at.is_file() or at.suffix not in KINDS:
         raise NotHere("There is nothing at this address.")
@@ -149,7 +192,8 @@ def answer(db, path, asked):
         if path == "/ask":
             return 200, KINDS[".json"], as_json(ask(db, asked.get("q", "")))
         if path.startswith("/data/"):
-            return 200, KINDS[".json"], as_json(record(db, path[6:]))
+            body = record(db, path[6:])
+            return (200, "application/octet-stream", body) if isinstance(body, bytes) else (200, KINDS[".json"], as_json(body))
         if path == "/share":  # a phone hands over what was shared, and the answer page opens with the words alone
             return 303, KINDS[".txt"], share.address(share.words(*(asked.get(k, "") for k in ("title", "text", "url")))).encode()
         if path == "/sw.js":

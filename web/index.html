@@ -15,6 +15,8 @@
 <link rel="stylesheet" href="css/answer.css">
 <link rel="stylesheet" href="css/learn.css">
 <link rel="stylesheet" href="css/read.css">
+<link rel="stylesheet" href="css/map.css">
+<link rel="stylesheet" href="css/bridge.css">
 <link rel="stylesheet" href="css/print.css" media="print">
 <script type="module" src="js/main.js"></script>
 </head>
@@ -28,33 +30,41 @@
 </header>
 <main id="page" tabindex="-1">
 <!-- home -->
-<section>
-<h1>What the words say</h1>
-<p>Every word of the Hebrew Bible, with every place it is used, what the old Greek made of it, and what English makes of it.</p>
+<section class="first">
+<h1>What did someone tell you about the Bible?</h1>
+<form action="./" role="search" class="big">
+<input type="search" name="find" aria-label="What you heard, a word, or a verse" placeholder="Eve ate an apple" autocomplete="off" autocapitalize="off" spellcheck="false">
+<button>See the words</button>
+</form>
+<p>Type it the way it was said, such as <a href="?find=money%20is%20the%20root%20of%20all%20evil">money is the root of all evil</a>. You get the verse, the Hebrew or the Greek, what it says and what it does not. A word such as <a href="?find=hesed">hesed</a> or a place such as <a href="?find=Genesis%202%3A22">Genesis 2:22</a> works too.</p>
+</section>
+<section id="land">
+<h2>Every verse beside every other</h2>
+<p>Each light is two verses that share rare words. Touch one to read both.</p>
+<p class="instead"><a href="?map=all">Open the map</a></p>
 </section>
 <section>
 <h2>Start with one word</h2>
-<p>English Bibles say God took a rib from the man. Look at the other places the same word is used.</p>
-<p><a href="?word=H6763"><bdi lang="he" dir="rtl">צֵלָע</bdi> <i>tsela</i></a></p>
+<p>English Bibles say God took a rib from the man. Look at <a href="?word=H6763">the other places the same word is used</a>: <bdi lang="he" dir="rtl">צֵלָע</bdi> <i>tsela</i>.</p>
 </section>
 <section>
-<h2>Or something you heard</h2>
-<p>Type it the way it was said, such as <a href="?find=eve%20ate%20an%20apple">Eve ate an apple</a> or <a href="?find=money%20is%20the%20root%20of%20all%20evil">money is the root of all evil</a>. You get the verse, the words, what they say and what they do not. You can also <a href="?ask=">say it aloud or hold up a page</a>, or read <a href="?claim=all">all 355</a>.</p>
+<h2>Follow a word across languages</h2>
+<p>See what <a href="?river=H2617">chesed</a> became in Greek and then in English, and how <a href="?river=H2398+H5771+H6588">three Hebrew words for wrong</a> run together.</p>
 </section>
 <section>
-<h2>Or learn to read it</h2>
-<p>You start from nothing, with <a href="?lesson=1">the first letters</a>. By lesson 10 you read Genesis 1:1 in Hebrew. There are <a href="?lesson=all">55 lessons</a>, and <a href="?learn=today">a page for each day</a>.</p>
+<h2>Two verses, and what holds them</h2>
+<p><a href="?bridge=Gen.3.16-Gen.4.7">Genesis 3:16 and 4:7</a><span class="at-home">, or <a href="?bridge=">any two you name</a></span>. Or read <a href="?visions=Ezek.1-Rev.4">Ezekiel beside John</a>.</p>
 </section>
 <section>
-<h2>Or open the text</h2>
-<p>Read <a href="?verse=Gen.1">Genesis 1</a>, <a href="?verse=Ps.23">Psalm 23</a> or <a href="?verse=Ruth.1">Ruth</a> in Hebrew, with the help on or off. Tap a word to ask what it is.</p>
+<h2>Learn to read it</h2>
+<p>You start from nothing, with <a href="?lesson=1">the first letters</a>. By lesson 10 you read Genesis 1:1 in Hebrew. There are <a href="?lesson=all">55 lessons</a><span class="at-home">, and <a href="?learn=today">a page for each day</a></span>.</p>
 </section>
 <section>
-<h2>Or look something up</h2>
-<p>Type a sound such as <a href="?find=hesed">hesed</a>, an English word such as <a href="?find=mercy">mercy</a>, a place such as <a href="?find=Genesis%202%3A22">Genesis 2:22</a>.</p>
+<h2>Open the text</h2>
+<p>Read <a href="?verse=Gen.1">Genesis 1</a>, <a href="?verse=Ps.23">Psalm 23</a> or <a href="?verse=Ruth.1">Ruth</a> in Hebrew, with the help on or off. Tap a word to ask what it is. Or read <a href="?claim=all">all 355 answers</a>.</p>
 </section>
 <!-- end home -->
 </main>
-<footer class="small"><nav class="row" aria-label="Yours"><a href="?ask=">Ask</a><a href="?learn=today">Today</a><a href="?log=all">What it did</a><a href="?settings=all">Settings</a></nav><p>No account, no ads, no tracking.</p></footer>
+<footer class="small"><nav class="row" aria-label="Yours"><a class="at-home" href="?ask=">Ask</a><a class="at-home" href="?learn=today">Today</a><a class="at-home" href="?log=all">What it did</a><a href="?settings=all">Settings</a><a href="how.html">How we know</a></nav><p>No account, no ads, no tracking.</p></footer>
 </body>
 </html>

@@ -3,7 +3,7 @@
 /?verse=Gen.22           the chapter, to read        data/chapter/Gen.22.json
 /?verse=Gen.22.1         one verse and what stands beside it    data/verse/Gen.22.1.json
 /?chapter=Gen.22         what to know before you read it        data/about/Gen.22.json
-/?uses=H1254&by=doer&from=0    every use of a word               data/uses/H1254.doer.0.json
+/?uses=H1254&by=doer    every use of a word                      data/uses/doer.0.H1254.json
 """
 
 import re
@@ -24,9 +24,8 @@ def _about(db, name):
 
 
 def _uses(db, name):
-    code, _, rest = name.partition(".")
-    order, _, start = rest.partition(".")
-    return use_list.page(db, code, order, int(start)) if WORD.fullmatch(code) and re.fullmatch(r"\d{1,5}", start) else None
+    found = re.fullmatch(r"(\w+)\.(\d{1,5})\.([HG]\d{1,5})", name)
+    return found and use_list.page(db, found[3], found[1], int(found[2]))
 
 
 def _card(db, name):

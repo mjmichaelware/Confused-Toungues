@@ -131,10 +131,17 @@ class Handler(http.server.BaseHTTPRequestHandler):
         """What you look up is not written down."""
 
 
+class Server(http.server.ThreadingHTTPServer):
+    def handle_error(self, request, client_address):
+        """A browser that leaves in the middle of an answer is no fault."""
+        if not isinstance(sys.exception(), ConnectionError):
+            super().handle_error(request, client_address)
+
+
 def make(port=PORT):
     """A server that is listening but not yet answering. Port 0 picks a free one."""
     connect(readonly=True).close()
-    return http.server.ThreadingHTTPServer((HOST, port), Handler)
+    return Server((HOST, port), Handler)
 
 
 def main():

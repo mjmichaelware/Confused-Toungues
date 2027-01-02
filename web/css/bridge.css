@@ -1,0 +1,40 @@
+/* Pictures made of words: the river, the bridge and the visions. */
+main.narrow { max-width: 46rem; }
+.river { width: 100%; max-width: 40rem; height: auto; overflow: visible; }
+.river .name { font-size: 15px; fill: var(--paper); paint-order: stroke; stroke: var(--ground); stroke-width: 2px; stroke-linejoin: round; }
+.river .H { font-family: "Ruhl", serif; font-size: 22px; }
+.river .faint { fill: var(--quiet); font-style: italic; }
+.river a { text-decoration: none; }
+.stream { fill: var(--chosen); opacity: .42; }
+.stream.second { fill: var(--greek); opacity: .5; }
+.stream.gone { fill: var(--quiet); opacity: .2; }
+.some .stream { opacity: .1; }
+.some .stream.lit { opacity: .8; }
+.river .b0 { fill: var(--chosen); }
+.river .b1 { fill: var(--greek); }
+.river .b2 { fill: var(--paper); }
+.river .gone { fill: var(--quiet); }
+.river .bar { cursor: pointer; }
+.threads { position: absolute; left: 0; top: 0; pointer-events: none; z-index: -1; overflow: visible; }
+.threads path { fill: none; stroke: var(--chosen); stroke-width: 2; opacity: .6; }
+.threads .G { stroke: var(--greek); }
+.bridge, .visions { position: relative; isolation: isolate; }
+.bridge { display: grid; gap: 6.5rem; }
+.bank { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 1.1rem 0; }
+.bridge:not(.none) .line .one.chosen { background: var(--ground); }
+.proof { display: grid; gap: .2rem; }
+.proof a { min-height: 2.5rem; display: inline-flex; align-items: center; gap: .4rem; }
+.picker { display: grid; gap: 1.1rem; justify-items: start; }
+.picker .end { display: grid; gap: .3rem; width: 100%; max-width: 30rem; }
+.picker button:disabled { opacity: .5; cursor: default; }
+.picker .found { display: flex; flex-wrap: wrap; gap: .3rem; }
+.visions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(1.6rem, 9vw, 9rem); align-items: start; }
+.vision { will-change: transform; }
+.vision h2 { margin-bottom: .9rem; }
+.vision-verse { display: grid; gap: .3rem; padding: .9rem 0; border-top: 1px solid var(--rule); }
+.vision-verse .count { color: var(--quiet); font-size: var(--small); min-height: 1.6rem; }
+.vision-verse .one:not(.chosen) .sound, .vision-verse .one:not(.chosen) .means { display: none; }
+.vision-verse .dim { color: inherit; opacity: .45; }
+@media (max-width: 40rem) { main.visions-page { padding-inline: .8rem; } .vision-verse .line { font-size: .88em; } }
+@media (max-width: 22rem) { .visions { column-gap: 1rem; } .vision-verse .line { font-size: .74em; } }
+@media (prefers-reduced-motion: no-preference) { .stream { transition: opacity .25s; } }
