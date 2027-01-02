@@ -1,0 +1,81 @@
+"""Each page as plain HTML, for a browser with scripts off. The scripts, where they run, draw over it."""
+
+import html
+import re
+
+from src.claim import plain
+from src.data.books import title
+from src.lex import chapter
+from src.lex.page import as_printed
+from src.serve.nothere import NotHere
+
+RUN = re.compile("([\u0590-\u05ff](?:[\u0590-\u05ff\\s]*[\u0590-\u05ff])?)|([\u0370-\u03ff\u1f00-\u1fff](?:[\u0370-\u03ff\u1f00-\u1fff\\s\u2019]*[\u0370-\u03ff\u1f00-\u1fff])?)")
+
+
+def safe(text):
+    """Text that cannot become code, with each run of Hebrew or Greek set apart and named."""
+    return RUN.sub(lambda m: f'<bdi lang="he" dir="rtl">{m[1]}</bdi>' if m[1] else f'<bdi lang="grc">{m[2]}</bdi>', html.escape(text, quote=True))
+
+
+def _link(kind, key, text):
+    return f'<a href="?{kind}={html.escape(str(key), quote=True)}">{safe(text)}</a>'
+
+
+def _lines(rows):
+    return "".join(f"<p>{line}</p>" for line in rows)
+
+
+def _word(body):
+    if body["language"] == "G":
+        lines = [f"GREEK: {body['count']:,} uses", "STANDS FOR: " + ", ".join(f"{h['word']} {h['sound']} ({h['gloss']}) {h['percent']}%" for h in body["hebrew"])]
+    else:
+        lines = as_printed(body) if body["rank"] else [f"{body['count']:,} uses"]
+    places = ", ".join(_link("verse", f"{b}.{r}", title(f"{b}.{r}")) for b, found in body["uses"].items() for r in found[:200])
+    note = [f"{title(body['note']['verse'])}: {body['note']['note']}"] if body["note"] else []
+    name = f"{body['sound']}: {body['gloss']}"
+    return name, f"<h1>{safe(body['word'] + ' ' + name)}</h1>" + _lines(map(safe, note + lines)) + _lines(_link("claim", n, c) for n, c in body["claims"]) + f"<p>{places}</p>"
+
+
+def _verses(body, asked):
+    rows = list(chapter.plain(body, asked if asked.count(".") > 1 else None))
+    if not rows:
+        raise NotHere(f"No verse is called {asked}.")
+    language, way = ("grc", "ltr") if body["verses"][0]["plane"] == "greek" else ("he", "rtl")
+    near = " ".join(_link("verse", at, at) for at in (body["before"], f"{body['book']}.{body['chapter']}", body["after"]) if at)
+    said = [c for v in body["verses"] if v["id"] == asked for c in v.get("claims", ())]
+    return rows[0][0], f"<h1>{safe(rows[0][0])}</h1><p>{near}</p>" + "".join(
+        f'<h2>{safe(a)}</h2><p lang="{language}" dir="{way}">{html.escape(b)}</p><p><i>{safe(c)}</i></p><p>{safe(d)}</p>' for a, b, c, d in rows) + _lines(_link("claim", n, c) for n, c in said)
+
+
+def _claim(body):
+    rows = [(head, line) for head, line in plain.lines(body) if head not in ("CLAIM", "ALSO ASKED")]
+    return body["claim"], f"<h1>{safe(body['claim'])}</h1>" + "".join(f"<p><b>{safe(head.capitalize())}.</b> {safe(line)}</p>" for head, line in rows) \
+        + _lines(_link("verse", v["verse"], v["title"]) for v in body["verses"]) + _lines(_link("claim", n, c) for n, c in body["others"])
+
+
+def _claims(sections):
+    return "What people say", "<h1>What people say</h1>" + "".join(f"<h2>{safe(name)}</h2><ul>" + "".join(f"<li>{_link('claim', n, c)}</li>" for n, c in rows) + "</ul>" for name, rows in sections)
+
+
+def _found(got):
+    rows = [_link("verse", v, title(v)) for v in (got["place"] or {"verses": []})["verses"][:12]]
+    rows += [_link("claim", c["number"], c["claim"]) for c in got["claims"]]
+    rows += [_link("word", f"{w['language']}{w['number']}", f"{w['word']} {w['sound']}") + " " + safe(w["gloss"]) for w in got["words"]]
+    rows += [_link("verse", v["id"], title(v["id"])) + " " + safe(v["text"]) for v in got["verses"]]
+    return f"Found for {got['asked']}", f"<h1>Found for {safe(got['asked'])}</h1>" + (_lines(rows) or "<p>Nothing was found.</p>")
+
+
+def page(db, asked, get):
+    """(title, HTML) for an address, or two empty texts for the first page. get holds the functions that bring each kind of record."""
+    kind = next((key for key in asked if key in ("word", "verse", "claim", "ask", "find")), "")  # the first one named is the page; a word after a verse is only lit
+    if kind == "word":
+        return _word(get["word"](db, asked["word"]))
+    if kind == "verse":
+        return _verses(get["chapter"](db, ".".join(asked["verse"].split(".")[:2])), asked["verse"])
+    if kind == "claim":
+        return _claims(get["claims"](db)) if asked["claim"] == "all" else _claim(get["claim"](db, asked["claim"]))
+    if kind == "ask":
+        return _claim(get["ask"](db, asked["ask"]))
+    if kind == "find":
+        return _found(get["find"](db, asked["find"]))
+    return "", ""

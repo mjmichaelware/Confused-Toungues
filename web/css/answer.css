@@ -1,0 +1,15 @@
+/* The page of one claim: the words on one side, what they say on the other. */
+.passage { display: grid; gap: .6rem; }
+.passage + .passage { border-top: 1px solid var(--rule); padding-top: .9rem; }
+.mark { border-left: 3px solid var(--chosen); padding-left: .9rem; }
+.cards { gap: 1.1rem; }
+.cards a { font-size: var(--head); }
+.answer .aloud { border-left: 3px solid var(--chosen); padding-left: .9rem; }
+@media (min-width: 60rem) {
+  main.two > .answer { grid-column: 2; grid-row: 2 / span 2; }
+}
+.claims { display: grid; gap: .1rem; }
+.claims a { min-height: 2.5rem; display: inline-flex; align-items: center; }
+.card { display: grid; gap: .9rem; justify-items: start; }
+.card img { display: block; width: 100%; max-width: 24rem; height: auto; border: 1px solid var(--rule); }
+.card a { min-height: 2.75rem; display: inline-flex; align-items: center; }

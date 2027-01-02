@@ -70,21 +70,31 @@ def words(db, text, top=12):
 def _by_english(rows, text, add):
     """Latin letters are a sound or a meaning; try both, and let an exact hit of either kind win."""
     ear, mind = heard(text), fold(text)
+    inside, tight = f" {mind} ", _squash(mind)
     for row in rows:
         sound = heard(row["sound"])
         if sound == ear:
             add(row, 31 if row["sound"] == text.lower() else 27, "sound")
         elif len(ear) >= 4 and sound and _near(sound, ear):
             add(row, 8, "near sound")
-        glosses = [fold(x) for x in row["gloss"].split(",")]
+        if not mind:
+            continue
+        glosses, line, old, squashed, folded = _english(row["gloss"], row["renderings"])
         if mind in glosses:
             add(row, 28 - glosses.index(mind), "meaning")
-        elif mind and re.search(rf"\b{re.escape(mind)}\b", " ".join(glosses)):
+        elif inside in line:
             add(row, 18, "meaning")
-        elif mind and (_squash(mind) in map(_squash, king_james(row["renderings"])) or len(mind) >= 8 and _squash(mind) in _squash(row["renderings"])):
+        elif tight in old or len(mind) >= 8 and tight in squashed:
             add(row, 20 + min(row["count"], 400) / 50, "old rendering")
-        elif mind and re.search(rf"\b{re.escape(mind)}\b", fold(row["renderings"])):
+        elif inside in folded:
             add(row, 14, "old rendering")
+
+
+@functools.lru_cache(maxsize=50000)
+def _english(gloss, renderings):
+    """The English beside one word, made ready once: its glosses, them in one line, the King James words without spaces, and that whole line twice."""
+    glosses = [fold(x) for x in gloss.split(",")]
+    return glosses, f" {' '.join(glosses)} ", {_squash(x) for x in king_james(renderings)}, _squash(renderings), f" {fold(renderings)} "
 
 
 def _squash(text):

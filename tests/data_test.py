@@ -81,7 +81,9 @@ class Database(unittest.TestCase):
             first = [tuple(r) for r in store.connect(Path(tmp) / "b.db").execute(look)]
             self.assertEqual(first, [tuple(r) for r in store.connect(Path(tmp) / "b.db").execute(look)])
             tables = {name for kind, name, _ in first if kind == "table"}
-            self.assertLessEqual({"verse", "word", "lemma", "use", "link", "contrast", "claim", "met", "event"}, tables)
+            self.assertLessEqual({"verse", "word", "lemma", "use", "link", "contrast", "claim"}, tables)
+            own = {r["name"] for r in store.mine(Path(tmp) / "m.db").execute("SELECT name FROM sqlite_master")}
+            self.assertLessEqual({"met", "event", "entry", "change"}, own)
 
     def test_S005_a_second_writer_is_refused_in_words(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -91,7 +93,7 @@ class Database(unittest.TestCase):
                     with store.writing(two):
                         pass
             with store.writing(two):
-                two.execute("INSERT INTO event (number, time, who, plan) VALUES (1, '', '', '')")
+                two.execute("INSERT INTO contrast VALUES ('a', '', '', '', '', '')")
 
     def test_S025_a_full_phone_is_refused_before_anything_is_written(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -178,7 +180,8 @@ class Sources(unittest.TestCase):
     def test_S014_greek(self):
         self.assertEqual(len(load_greek.verses()), 7939)
         want = {"John.7.53"} | {f"John.8.{n}" for n in range(1, 12)}
-        self.assertLessEqual(want, load_greek.doubtful())
+        self.assertLessEqual(want, load_greek.doubtful().keys())
+        self.assertLess(load_greek.doubtful()["Mark.16.8"], len(dict(load_greek.verses())["Mark.16.8"]))
         self.assertNotIn("John.8.12", load_greek.doubtful())
 
     def test_S015_added_words_are_marked(self):

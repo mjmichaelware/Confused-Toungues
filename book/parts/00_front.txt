@@ -20,7 +20,7 @@ A GATE IS A GATE: do not start past a gate that has not been proved
 ## What is written and what is computed
 WRITTEN BY HAND: the laws, research, lessons, contrast pairs, answer desk, system, math and build atoms. The verses, counts and word data inside them are filled in by code
 COMPUTED: the word pages, chapter pages, links, bridges, graded verses and tables. Code made them from open data. They share a layout on purpose, like a dictionary, and nobody has proofread each line
-WHY IT MATTERS: a computed line is as good as its source and its rule. It will not lie to please you, and it will not notice when it is silly
+WHY IT MATTERS: a computed line is as good as its source and its rule. It will not lie to please you, and it will not notice when it makes no sense
 ## How sure is each kind of statement
 COUNTED: word counts, places, shares, scores. Repeatable with one command. Small differences between sources are in the ledger
 IN THE TEXT: the words in a verse. Checked by code against the Hebrew or Greek named in the sources

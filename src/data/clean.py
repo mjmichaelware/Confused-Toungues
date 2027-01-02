@@ -31,6 +31,15 @@ def greek_letters(text):
     return "".join(ch for ch in unicodedata.normalize("NFD", text.lower()) if ch.isalpha())
 
 
+_SWAP = str.maketrans("χξΧΞ", "ξχΞΧ")
+
+
+def mended_greek(text):
+    """MACULA's old Greek column has every chi and xi the wrong way round: psyxe for psyche, echelthen for exelthen.
+    Pieces in {braces} are its own fragments, not words."""
+    return re.sub(r'"?\{[^}]*\}"?', "", text).translate(_SWAP).strip()
+
+
 OLD = {"thou": "you", "thee": "you", "ye": "you", "thy": "your", "thine": "your", "unto": "to", "hath": "has", "doth": "does", "art": "are", "shalt": "shall",
        "wilt": "will", "hast": "have", "saith": "says", "spake": "spoke", "wast": "were", "thyself": "yourself", "ghost": "spirit"}
 

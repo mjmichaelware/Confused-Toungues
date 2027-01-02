@@ -96,6 +96,9 @@ def one_number():
     return {n: max(g)[3] for g in group.values() for *_, n in g}
 
 
+SWAPPED = str.maketrans("χξΧΞ", "ξχΞΧ")  # the source has chi and xi the wrong way round in its whole Greek column
+
+
 @functools.cache
 def macula():
     """Rows with a Strong number: dict(ref, n, text, translit, greek, gs, gloss, stem, morph, lang).
@@ -110,7 +113,7 @@ def macula():
                 b, cv = r["ref"].split("!")[0].split(" ")
                 joined = r["strongnumberx"][-1].isalpha() and r["pos"] in ("suffix", "particle", "preposition", "conjunction")
                 out.append(dict(ref=f"{M2O[b]}.{cv.replace(':', '.')}", n=0 if joined else int(d.group()), text=r["text"], tr=r["transliteration"],
-                                greek=r["greek"], gs=re.match(r"\d*", r["greekstrong"] or "").group(),
+                                greek=re.sub(r'"?\{[^}]*\}"?', "", r["greek"] or "").translate(SWAPPED).strip(), gs=re.match(r"\d*", r["greekstrong"] or "").group(),
                                 gloss=(r["gloss"] or "").replace(".", " ").replace("i(es)", "y").strip().lower(),
                                 word=r["xml:id"][9:12], stem=r["stem"], morph=r["morph"], lang=r["lang"], cls=r["class"], pos=r["pos"]))
     number = collections.defaultdict(collections.Counter)

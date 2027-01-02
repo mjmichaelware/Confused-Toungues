@@ -14,7 +14,8 @@ from src.data.store import book_path
 
 def _prints(path):
     db = sqlite3.connect(f"{Path(path).resolve().as_uri()}?mode=ro", uri=True)
-    return {t: hashlib.sha256(repr(db.execute(f"SELECT * FROM {t} ORDER BY 1, 2, 3").fetchall()).encode()).hexdigest() for t in TABLES}
+    wide = {t: len(db.execute(f"SELECT * FROM {t} LIMIT 0").description) for t in TABLES}
+    return {t: hashlib.sha256(repr(db.execute(f"SELECT * FROM {t} ORDER BY {', '.join(map(str, range(1, min(n, 3) + 1)))}").fetchall()).encode()).hexdigest() for t, n in wide.items()}
 
 
 def _fresh(path):

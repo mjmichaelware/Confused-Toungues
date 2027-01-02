@@ -8,8 +8,12 @@ export const hebrew = (text) => make("bdi", { lang: "he", dir: "rtl" }, text);
 export const greek = (text) => make("bdi", { lang: "grc", dir: "ltr" }, text);
 export const script = (language, text) => (language === "G" ? greek(text) : hebrew(text));
 
+/** Typed quotation marks as a printer sets them. */
+export const curly = (line) => line.replace(/(^|[\s([—])"/g, "$1“").replaceAll('"', "”").replace(/(^|[\s([“])'/g, "$1‘").replaceAll("'", "’");
+
 /** An English line with Hebrew or Greek in it, as a list of pieces ready to put on the page. */
-export function mixed(line) {
+export function mixed(typed) {
+  const line = curly(typed);
   const out = [];
   let at = 0;
   for (const run of line.matchAll(RUN)) {

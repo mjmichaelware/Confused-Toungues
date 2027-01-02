@@ -19,13 +19,32 @@ ENDINGS = set("α ας αν αι ων αις η ης ην ος ου ω ον οι
 
 
 @functools.cache
+def proper():
+    """Dictionary words whose gloss the source nearly always writes with a capital: names, and God. Others are capital only where a sentence begins."""
+    seen, capital = collections.Counter(), collections.Counter()
+    with opened("SBLGNT/tsv/macula-greek-SBLGNT.tsv") as handle:
+        for row in csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE):
+            last = (row["english"] or row["gloss"] or "").split(" ")[-1]
+            seen[row["lemma"]] += 1
+            capital[row["lemma"]] += last[:1].isupper() and last != "I"
+    return {w for w in seen if capital[w] > .6 * seen[w] and (seen[w] > 3 or w[:1].isupper())}
+
+
+def _case(gloss, lemma):
+    *before, last = gloss.strip().split(" ")
+    if lemma not in proper():
+        last = last.capitalize() if lemma[:1].isupper() else last.lower()
+    return re.sub(r"\bi\b", "I", " ".join([w.lower() for w in before] + [last]))
+
+
+@functools.cache
 def words():
     with opened("SBLGNT/tsv/macula-greek-SBLGNT.tsv") as handle:
         out = []
         for row in csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE):
             digits = re.match(r"\d+", row["strong"] or "")
             out.append(GreekWord(from_macula(row["ref"])[0], row["text"], row["after"] or "", row["lemma"], int(digits.group()) if digits else 0,
-                                 (row["english"] or row["gloss"] or "").strip().lower(), row["morph"] or "", row["class"] or "", row["normalized"] or ""))
+                                 _case(row["english"] or row["gloss"] or "", row["lemma"]), row["morph"] or "", row["class"] or "", row["normalized"] or ""))
         return out
 
 
@@ -37,12 +56,12 @@ def verses():
 
 @functools.cache
 def doubtful():
-    """Verses with a word between double brackets in the edition itself."""
-    found = set()
+    """Verse -> how many of its words stand between double brackets in the edition itself. In Mark 16:8 only the last part does."""
+    found = collections.Counter()
     for path in ("SBLGNT/tei/02-mark.xml", "SBLGNT/tei/04-john.xml"):
         with opened(path) as handle:
             for span in re.findall("⟦(.*?)⟧", handle.read(), re.S):
-                found |= {from_macula(ref)[0] for ref in re.findall(r'<w ref="([^"]+)"', span)}
+                found.update(from_macula(ref)[0] for ref in re.findall(r'<w ref="([^"]+)"', span))
     return found
 
 

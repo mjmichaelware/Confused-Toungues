@@ -1,7 +1,7 @@
 // Fetch little and keep what came. One request for one record, and none at all the second time.
 
 const held = new Map();
-const SHELF = "book-1"; // change the number when the records change
+const SHELF = "book-2"; // change the number when the records change
 
 async function bring(address) {
   const shelf = await globalThis.caches?.open(SHELF).catch(() => null);
@@ -20,11 +20,13 @@ export function record(name) {
 }
 
 /** Look something up. Answers to typed words are not kept. */
-export async function find(text) {
-  const came = await fetch(`find?q=${encodeURIComponent(text)}`);
-  if (!came.ok) throw new Error("The search did not answer.");
+async function typed(address, text) {
+  const came = await fetch(`${address}?q=${encodeURIComponent(text)}`);
+  if (!came.ok) throw new Error((await came.json().catch(() => null))?.problem ?? "The search did not answer.");
   return came.json();
 }
+export const find = (text) => typed("find", text);
+export const ask = (text) => typed("ask", text);
 
 /** [[book, English name, plane, [verses in each chapter]]] */
 export const books = () => record("books");

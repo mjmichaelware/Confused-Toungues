@@ -105,8 +105,18 @@ def build(db):
     glosses = study_glosses(db)
     rows = [("H", n, hebrew_page(words, partners, ends, notes, n)) for n in words.uses if n in words.lemma]
     rows += [("G", n, greek_page(words, partners, glosses, notes, n)) for n in words.greek]
+    said = _claims(db)
+    rows = [(a, n, body | {"claims": said.get(f"{a}{n}", [])}) for a, n, body in rows]
     db.executemany("INSERT INTO page VALUES (?, ?, ?)", ((a, n, json.dumps(body, ensure_ascii=False, separators=(",", ":"))) for a, n, body in rows))
     return len(rows)
+
+
+def _claims(db):
+    """'H6763' -> [[number, claim]]: the claims that stand on a word."""
+    out = collections.defaultdict(list)
+    for r in db.execute("SELECT DISTINCT w.word, c.number, c.claim FROM claim_word w JOIN claim c ON c.number = w.claim WHERE role = 'word' ORDER BY c.number"):
+        out[r["word"]].append([r["number"], r["claim"]])
+    return out
 
 
 def _suffixed(db):
@@ -125,7 +135,7 @@ def as_printed(body):
     """The lines of the printed book for the same word, to prove that book and app agree."""
     tag = lambda t: f"{t['word']} {t['sound']} ({t['gloss']})"  # noqa: E731
     out = [f"ENTRY: H{body['number']}; {', '.join(body['kinds'])}; {body['count']:,} uses; the words up to here cover {body['share']:.1f}% of the text",
-           "WHERE: " + ", ".join(f"{title(b + '.1.1')[:-4]} {c}" for b, c in collections.Counter({b: len(v) for b, v in body["uses"].items()}).most_common(5))]
+           "WHERE: " + ", ".join(f"{title(b)} {c}" for b, c in collections.Counter({b: len(v) for b, v in body["uses"].items()}).most_common(5))]
     if body["stems"]:
         out.append("STEMS: " + ", ".join(f"{a} {c:,}" for a, c in body["stems"][:5]) + ". SHAPES: " + ", ".join(f"{a} {c:,}" for a, c in body["shapes"]))
     if body["same_letters"]:

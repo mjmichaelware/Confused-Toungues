@@ -7,7 +7,7 @@ import itertools
 import re
 
 from src.data.books import from_macula
-from src.data.clean import greek_letters, letters
+from src.data.clean import greek_letters, letters, mended_greek
 from src.data.fetch import opened
 from src.data.load_greek import ENDINGS, one_number, stems
 
@@ -17,7 +17,9 @@ Row = collections.namedtuple("Row", "verse word text sound number greek greek_nu
 
 def _table():
     with opened("WLC/tsv/macula-hebrew.tsv") as handle:
-        yield from csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE)
+        for row in csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE):
+            row["greek"] = mended_greek(row["greek"] or "")
+            yield row
 
 
 @functools.cache
@@ -51,8 +53,8 @@ def rows():
         digits = re.match(r"\d+", row["strongnumberx"] or "")
         joined = digits and row["strongnumberx"][-1].isalpha() and row["pos"] in JOINED
         verse, word = from_macula(row["ref"])
-        yield Row(verse, word, row["text"], row["transliteration"] or "", None if not digits else 0 if joined else int(digits.group()), row["greek"] or "",
-                  greek_number(row["greek"] or "", row["greekstrong"], row["pos"]) if digits else "",
+        yield Row(verse, word, row["text"], row["transliteration"] or "", None if not digits else 0 if joined else int(digits.group()), row["greek"],
+                  greek_number(row["greek"], row["greekstrong"], row["pos"]) if digits else "",
                   (row["gloss"] or "").replace(".", " ").replace("i(es)", "y").strip(), row["stem"] or "", row["morph"] or "", row["lang"] or "", row["pos"] or "")
 
 

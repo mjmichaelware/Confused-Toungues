@@ -96,9 +96,9 @@ def all_books(testament=None):
 
 
 def title(ref):
-    """'1Sam.3.4' -> '1 Samuel 3:4'"""
-    book, chapter, verse = ref.split(".")
-    return f"{_BY_OSIS[book].english} {chapter}:{verse}"
+    """'Exod.26.20' -> 'Exodus 26:20'. A chapter or a book alone is named the same way."""
+    book, *rest = ref.split(".")
+    return " ".join([by_osis(book).english, ":".join(rest)]).strip()
 
 
 def from_macula(ref):

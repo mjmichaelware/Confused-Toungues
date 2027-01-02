@@ -551,15 +551,15 @@
  },
  "translation": {
   "greek": {
-   "words": 127050,
-   "hebrew_lemmas": 3618,
-   "target_words": 2554,
-   "hebrew_bits": 8.77,
+   "words": 127346,
+   "hebrew_lemmas": 3628,
+   "target_words": 2575,
+   "hebrew_bits": 8.78,
    "kept_bits": 7.85,
-   "lost_bits": 0.92,
+   "lost_bits": 0.93,
    "lost_percent": 10.5,
    "best_guess_percent": 82.1,
-   "targets_serving_2_or_more_hebrew": 717
+   "targets_serving_2_or_more_hebrew": 719
   },
   "english": {
    "words": 181879,

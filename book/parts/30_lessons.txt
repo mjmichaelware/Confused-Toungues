@@ -340,7 +340,7 @@ DONE WHEN: you can write one honest line on {f:חֶסֶד}
 #### LES-53 How to answer someone
 NEEDS: LES-52
 STEPS: ask which verse. Open it. Read it in Hebrew or Greek. Say what the words are. Say what they do not say. Say who disagrees. Stop
-WHY STOP: the facts do the work. Nobody has to be told they are stupid
+WHY STOP: the facts do the work. Nobody has to be told they are "stupid"
 CONTRAST: winning and showing. If they look at the page with you, you are done
 DONE WHEN: you can take any entry in the answer desk, close the book, and give it in four sentences
 #### LES-54 What to read, in order

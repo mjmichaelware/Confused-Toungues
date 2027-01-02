@@ -1,10 +1,11 @@
--- The nine tables of the spec, and six that hold the sources beside them. Applied again, nothing changes.
+-- The book: everything here is made from the sources and can be made again. What belongs to the person is in mine.sql.
+-- Applied again, nothing changes.
 -- Foreign keys are off by default in SQLite; the opener turns them on.
 
 CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
-INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 3);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 4);
 
--- plane is hebrew, aramaic or greek. mark says doubtful for passages the Greek edition prints in double brackets.
+-- plane is hebrew, aramaic or greek. mark says doubtful for verses the Greek edition prints in double brackets, and doubtful end where only the last words are.
 CREATE TABLE IF NOT EXISTS verse (
   id TEXT PRIMARY KEY, place INTEGER NOT NULL, book TEXT NOT NULL, chapter INTEGER NOT NULL, number INTEGER NOT NULL,
   plane TEXT NOT NULL, english_id TEXT NOT NULL, mark TEXT NOT NULL DEFAULT ''
@@ -40,19 +41,15 @@ CREATE TABLE IF NOT EXISTS contrast (
   key TEXT PRIMARY KEY, pole_a TEXT NOT NULL, pole_b TEXT NOT NULL, mark TEXT NOT NULL, shows TEXT NOT NULL, example TEXT NOT NULL DEFAULT ''
 );
 
+-- A claim as people say it, with what the words say. role is word, compare or absent; inside is the place a word is absent from.
 CREATE TABLE IF NOT EXISTS claim (
-  key TEXT PRIMARY KEY, text TEXT NOT NULL, verses TEXT NOT NULL, words TEXT NOT NULL DEFAULT '', says TEXT NOT NULL DEFAULT '',
-  does_not TEXT NOT NULL DEFAULT '', argued TEXT NOT NULL DEFAULT '', aloud TEXT NOT NULL DEFAULT '', state TEXT NOT NULL DEFAULT 'checked'
+  number INTEGER PRIMARY KEY, section TEXT NOT NULL, claim TEXT NOT NULL UNIQUE, says TEXT NOT NULL, does_not TEXT NOT NULL, argued TEXT NOT NULL, aloud TEXT NOT NULL
 );
-
--- About the learner. There is no score and no grade, and nothing here leaves the phone.
-CREATE TABLE IF NOT EXISTS met (
-  item TEXT PRIMARY KEY, first_time TEXT, last_time TEXT, times_seen INTEGER NOT NULL DEFAULT 0, next_time TEXT
-);
-
-CREATE TABLE IF NOT EXISTS event (
-  number INTEGER PRIMARY KEY, time TEXT NOT NULL, who TEXT NOT NULL, plan TEXT NOT NULL, effect TEXT, prev_hash TEXT
-);
+CREATE TABLE IF NOT EXISTS claim_verse (claim INTEGER NOT NULL REFERENCES claim (number), place INTEGER NOT NULL, verse TEXT NOT NULL REFERENCES verse (id), PRIMARY KEY (claim, place)) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS claim_word (
+  claim INTEGER NOT NULL REFERENCES claim (number), place INTEGER NOT NULL, role TEXT NOT NULL, inside TEXT NOT NULL, word TEXT NOT NULL, PRIMARY KEY (claim, place)
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS wording (claim INTEGER NOT NULL REFERENCES claim (number), text TEXT NOT NULL, PRIMARY KEY (claim, text)) WITHOUT ROWID;
 
 -- One row for each piece in MACULA. position is the written word it belongs to, empty where the two sources do not agree.
 CREATE TABLE IF NOT EXISTS piece (

@@ -36,10 +36,11 @@ def load_verses(db):
             place += 1
             book, chapter, number = ref.split(".")
             yield ref, place, book, int(chapter), int(number), "aramaic" if aramaic(words) else "hebrew", english_of(ref), ""
-        for ref, _ in load_greek.verses():
+        doubt = load_greek.doubtful()
+        for ref, words in load_greek.verses():
             place += 1
             book, chapter, number = ref.split(".")
-            yield ref, place, book, int(chapter), int(number), "greek", ref, "doubtful" if ref in load_greek.doubtful() else ""
+            yield ref, place, book, int(chapter), int(number), "greek", ref, ["", "doubtful", "doubtful end"][(ref in doubt) + (0 < doubt[ref] < len(words))]
     return _put(db, "verse", rows())
 
 
@@ -81,11 +82,16 @@ def load_hebrew_words(db):
     return {"pieces": pieces, "matched": matched, "unmatched": unmatched}
 
 
+def _gap(after):
+    """What stands after a word. A comma or a bar is followed by a space, which one source leaves out; the joining line is not."""
+    return after + " " if after[-1:] not in " ־—" else after or " "
+
+
 def _word_rows(ref, words, inside):
     for position, word in enumerate(words, 1):
         rows, main = inside.get(position, []), main_piece(word)
         partner = next((r.greek_number for r in rows if main and r.number == main.number and r.greek_number), None)
-        yield (ref, position, full(word.text), letters(word.text), word.after or " ", say_word(word.text, word.morph), main.number if main else None, word.morph,
+        yield (ref, position, full(word.text), letters(word.text), _gap(word.after), say_word(word.text, word.morph), main.number if main else None, word.morph,
                " ".join(r.gloss for r in rows if r.gloss), int(partner) if partner else None)
 
 
@@ -93,7 +99,7 @@ def load_greek_words(db):
     def words():
         for ref, group in load_greek.verses():
             for position, w in enumerate(group, 1):
-                yield ref, position, w.text, greek_letters(w.text), w.after or " ", say_greek(w.text), w.number or None, w.morph, w.gloss, None
+                yield ref, position, w.text, greek_letters(w.text), _gap(w.after), say_greek(w.text), w.number or None, w.morph, w.gloss, None
 
     def found():
         for ref, group in load_greek.verses():
@@ -152,4 +158,4 @@ def load_listed(db):
     return _put(db, "listed", ((a, b, c, votes) for (a, b, c), votes in load_crosslist.links().items()))
 
 
-TABLES = ("page", "search", "listed", "version", "margin", "piece", "use", "word", "link", "lemma", "verse")  # children before parents, for emptying
+TABLES = ("claim_word", "claim_verse", "wording", "claim", "page", "search", "listed", "version", "margin", "piece", "use", "word", "link", "lemma", "verse")  # children before parents, for emptying

@@ -42,7 +42,7 @@ test("X-23 tsela: 41 uses, 19 in Exodus, each opens its verse", async (browser) 
 });
 
 test("V-04 every Hebrew run says it is Hebrew and is set apart", async (browser) => {
-  for (const address of ["?word=H2617", "?word=G4102", "?verse=Ezek.1.4", "?find=hesed", ""]) {
+  for (const address of ["?word=H2617", "?word=G4102", "?verse=Ezek.1.4", "?find=hesed", "?claim=16", "?claim=122", "?ask=jesus%20wept%20because%20he%20was%20sad", ""]) {
     const page = await open(browser, address);
     const loose = await page.evaluate(() => {
       const out = [], walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -90,7 +90,7 @@ test("V-07 each view has an address, and back returns to the same place", async 
 
 test("V-03 nothing is wider than the screen, from 320 to 1600", async (browser) => {
   for (const width of [320, 390, 768, 1280, 1600]) {
-    for (const address of ["", "?word=H6763", "?word=H430", "?word=H3068", "?word=G2316", "?verse=Exod.26.20&word=H6763", "?verse=Ps.23", "?find=mercy"]) {
+    for (const address of ["", "?word=H6763", "?word=H430", "?word=H3068", "?word=G2316", "?verse=Exod.26.20&word=H6763", "?verse=Ps.23", "?find=mercy", "?claim=16", "?claim=all"]) {
       const page = await open(browser, address, { viewport: { width, height: 800 } });
       const [wide, screen] = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
       assert.ok(wide <= screen, `${address} is ${wide} wide on a screen of ${screen}`);

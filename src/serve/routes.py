@@ -1,25 +1,24 @@
 """One address for each question. The names never change, so a link sent today still opens next year.
 
-Pages: /?word=H6763  /?verse=Exod.26.20  /?find=hesed       Records: /data/word/H6763.json  /data/chapter/Exod.26.json  /data/books.json  /find?q=hesed
+Pages: /?word=H6763  /?verse=Exod.26.20  /?claim=16  /?claim=all  /?ask=Eve+ate+an+apple  /?find=hesed
+Records: /data/word/H6763.json  /data/chapter/Exod.26.json  /data/claim/16.json  /data/claims.json  /data/books.json  /find?q=hesed  /ask?q=Eve+ate+an+apple
 """
 
-import functools
 import html
 import json
 import re
 from pathlib import Path
 
-from src.data.books import title
+from src.claim import find as claim_find
+from src.claim import packet, store
 from src.lex import chapter, page, refs, search
+from src.serve import readable
+from src.serve.nothere import NotHere
 
 WEB = Path(__file__).resolve().parents[2] / "web"
 KINDS = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8",
          ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8", ".svg": "image/svg+xml", ".webmanifest": "application/manifest+json"}
 WORD, CHAPTER = re.compile(r"^([HG])(\d{1,5})$"), re.compile(r"^(\w{2,7})\.(\d{1,3})$")
-
-
-class NotHere(Exception):
-    """Nothing at this address. The message is shown to the person."""
 
 
 def word(db, name):
@@ -38,16 +37,30 @@ def one_chapter(db, name):
     return body
 
 
+def one_claim(db, name):
+    body = packet.for_claim(db, int(name)) if name.isdecimal() and len(name) < 6 else None
+    if not body:
+        raise NotHere(f"No claim has the number {name}.")
+    return body
+
+
+def ask(db, text):
+    """The facts about something nobody has checked."""
+    if not text.strip():
+        raise NotHere("Type what you heard, such as: Eve ate an apple.")
+    return packet.for_text(db, " ".join(text.split())[:300])
+
+
 def find(db, text):
-    """What a person typed, read three ways: a place, a word, a half-remembered verse."""
+    """What a person typed, read four ways: a place, something people say, a word, a half-remembered verse."""
     text = text[:300]
     place = refs.parse(text)
     verses = refs.verses(db, place)
-    return {"asked": text, "place": {"shown": refs.shown(place), "verses": verses[:200]} if verses else None,
+    return {"asked": text, "place": {"shown": refs.shown(place), "verses": verses[:200]} if verses else None, "claims": claim_find.find(db, text),
             "words": search.words(db, text) if len(text.split()) < 4 else [], "verses": [] if verses else search.verses(db, text)}
 
 
-RECORDS = {"word": word, "chapter": one_chapter}
+RECORDS = {"word": word, "chapter": one_chapter, "claim": one_claim}
 
 
 def record(db, path):
@@ -55,6 +68,8 @@ def record(db, path):
     name = path.removesuffix(".json")
     if name == "books":
         return chapter.books(db)
+    if name == "claims":
+        return store.listing(db)
     kind, _, rest = name.partition("/")
     if kind not in RECORDS:
         raise NotHere("There is nothing at this address.")
@@ -69,46 +84,10 @@ def file(path):
     return KINDS[at.suffix], at.read_bytes()
 
 
-def _lines(rows):
-    return "".join(f"<p>{line}</p>" for line in rows)
-
-
-def readable(db, asked):
-    """(title, HTML) for an address, without any script. The browser shows this first and the scripts then draw over it."""
-    safe = functools.partial(html.escape, quote=True)
-    if "word" in asked:
-        body = word(db, asked["word"])
-        if body["language"] == "G":
-            lines = [f"GREEK: {body['count']:,} uses", "STANDS FOR: " + ", ".join(f"{h['word']} {h['sound']} ({h['gloss']}) {h['percent']}%" for h in body["hebrew"])]
-        else:
-            lines = page.as_printed(body) if body["rank"] else [f"{body['count']:,} uses"]
-        places = ", ".join(f'<a href="?verse={b}.{r}">{safe(title(f"{b}.{r}"))}</a>' for b, found in body["uses"].items() for r in found[:200])
-        note = [f"{safe(title(body['note']['verse']))}: {safe(body['note']['note'])}"] if body["note"] else []
-        return f"{body['sound']}: {body['gloss']}", f"<h1><bdi lang=\"{'he' if body['language'] == 'H' else 'grc'}\">{safe(body['word'])}</bdi> {safe(body['sound'])}: {safe(body['gloss'])}</h1>" \
-            + _lines(note + [safe(x) for x in lines]) + f"<p>{places}</p>"
-    if "verse" in asked:
-        where = asked["verse"].split(".")
-        body = one_chapter(db, ".".join(where[:2]))
-        rows = list(chapter.plain(body, asked["verse"] if len(where) > 2 else None))
-        if not rows:
-            raise NotHere(f"No verse is called {asked['verse']}.")
-        language = "grc" if body["verses"][0]["plane"] == "greek" else "he"
-        near = " ".join(f'<a href="?verse={at}">{safe(at)}</a>' for at in (body["before"], f"{body['book']}.{body['chapter']}", body["after"]) if at)
-        return rows[0][0], f"<h1>{safe(rows[0][0])}</h1><p>{near}</p>" + "".join(
-            f'<h2>{safe(a)}</h2><p lang="{language}" dir="{"ltr" if language == "grc" else "rtl"}">{safe(b)}</p><p><i>{safe(c)}</i></p><p>{safe(d)}</p>' for a, b, c, d in rows)
-    if "find" in asked:
-        got = find(db, asked["find"])
-        rows = [f'<a href="?verse={v}">{safe(title(v))}</a>' for v in (got["place"] or {"verses": []})["verses"][:12]]
-        rows += [f'<a href="?word={w["language"]}{w["number"]}">{safe(w["word"])} {safe(w["sound"])}</a> {safe(w["gloss"])}' for w in got["words"]]
-        rows += [f'<a href="?verse={v["id"]}">{safe(title(v["id"]))}</a> {safe(v["text"])}' for v in got["verses"]]
-        return f"Found for {got['asked']}", f"<h1>Found for {safe(got['asked'])}</h1>" + (_lines(rows) or "<p>Nothing was found.</p>")
-    return "", ""
-
-
 def shell(db, asked):
     """The one HTML page, with the readable form of the address already inside it."""
     text = (WEB / "index.html").read_text(encoding="utf-8")
-    name, body = readable(db, asked)
+    name, body = readable.page(db, asked, RECORDS | {"find": find, "ask": ask, "claims": store.listing})
     if body:
         text = re.sub(r"(?s)<!-- home -->.*<!-- end home -->", lambda _: body, text)
         text = text.replace("<title>", f"<title>{html.escape(name)} · ", 1)
@@ -122,6 +101,8 @@ def answer(db, path, asked):
             return 200, KINDS[".html"], shell(db, asked)
         if path == "/find":
             return 200, KINDS[".json"], as_json(find(db, asked.get("q", "")))
+        if path == "/ask":
+            return 200, KINDS[".json"], as_json(ask(db, asked.get("q", "")))
         if path.startswith("/data/"):
             return 200, KINDS[".json"], as_json(record(db, path[6:]))
         kind, body = file(path)

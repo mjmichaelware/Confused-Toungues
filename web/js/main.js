@@ -5,6 +5,8 @@ import { start, view } from "./router.js";
 view("home", () => import("./home.js"));
 view("word", () => import("./word.js"));
 view("verse", () => import("./verse.js"));
+view("claim", () => import("./answer.js"));
+view("ask", () => import("./answer.js"));
 view("find", () => import("./find.js"));
 
 start();

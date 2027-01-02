@@ -7,11 +7,12 @@ import shutil
 import sys
 import time
 
+from src.claim import store as claims
 from src.data import accents, fetch, load_all, load_crosslist, load_greek, report
 from src.data.load_hebrew import margins, verses, word_count
 from src.data.load_lexicon import broken_roots, entries
 from src.data.names import names
-from src.data.store import book_path, connect, writing
+from src.data.store import Busy, OldTables, book_path, connect, writing
 from src.data.uses import coverage, uses
 from src.lex import page
 
@@ -33,7 +34,12 @@ def build(path=None, say=print, need=ROOM):
     """Fill the tables in one transaction. Returns the counts."""
     path = path or book_path()
     check_room(path.parent, need)
-    db = connect(path)
+    try:
+        db = connect(path)
+    except OldTables:  # made by an older program; everything in it is made again below
+        for old in path.parent.glob(path.name + "*"):
+            old.unlink()
+        db = connect(path)
     with writing(db):
         db.execute("PRAGMA defer_foreign_keys = ON")
         for table in load_all.TABLES:
@@ -42,7 +48,7 @@ def build(path=None, say=print, need=ROOM):
         for name, step in (("verses", load_all.load_verses), ("gloss", load_all.load_hebrew_words), ("greek uses", load_all.load_greek_words),
                            ("hebrew uses", load_all.load_uses), ("words of the dictionary", load_all.load_lemmas), ("margin", load_all.load_margins),
                            ("King James and Latin", load_all.load_versions), ("public cross-references", load_all.load_listed),
-                           ("word pages", page.build)):
+                           ("claims", claims.build), ("word pages", page.build)):
             start = time.time()
             out[name] = step(db)
             say(f"  {name}: {time.time() - start:.0f} s")
@@ -69,6 +75,14 @@ def counts(gloss):
 
 
 def main():
+    try:
+        return run()
+    except (NoRoom, Busy, fetch.HashMismatch, OSError) as err:
+        print(f"Stopped. {err}", file=sys.stderr)
+        return 1
+
+
+def run():
     start = time.time()
     check_room(fetch.home(), ROOM + sum(row["bytes"] for row in fetch.PINS if not fetch.place(row).exists()))
     print("Getting the sources. About 250 MB once, then never again.")

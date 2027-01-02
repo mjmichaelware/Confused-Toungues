@@ -76,7 +76,7 @@ SAYS: a pattern counts only if shuffled text does not make it
 APP: every score ships with its shuffled twin
 TEST: a chart with no chance line cannot be published
 #### LAW-16 The voice is flat
-SAYS: state the facts. Do not say people are stupid. The page does it, or it is not so
+SAYS: state the facts. Do not say people are "stupid". The page does it, or it is not so
 APP: no adjective of praise or contempt in any generated text
 TEST: a word list of sneers and boasts is checked on every build
 #### LAW-17 What is unknown is written down

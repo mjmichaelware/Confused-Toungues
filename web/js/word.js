@@ -2,7 +2,7 @@
 
 import { books, record, title } from "./data.js";
 import { added, make, number, times } from "./make.js";
-import { greek, hebrew, mixed, script } from "./rtl.js";
+import { curly, greek, hebrew, mixed, script } from "./rtl.js";
 import { wheel } from "./wheel.js";
 
 const MANY = 120; // above this many uses the lists of places stay folded
@@ -62,6 +62,8 @@ function forms(body) {
     make("div", { class: "scroll" }, make("table", null, make("thead", null, make("tr", null, ["form", "sound", "what it is"].map((x) => make("th", { scope: "col" }, x)), make("th", { scope: "col", class: "count" }, "uses"))), lines)), more);
 }
 
+const claims = (body) => (body.claims.length ? part("What people say about it", make("ul", { class: "claims" }, body.claims.map(([n, text]) => make("li", null, make("a", { href: `?claim=${n}` }, curly(text)))))) : null);
+
 function confused(body) {
   if (!body.same_letters.length && !body.look_alikes.length) return null;
   return part("Easy to mix up with", make("ul", { class: "near" },
@@ -80,13 +82,14 @@ async function example(body) {
 async function hebrewParts(body) {
   return [english(body), greekPartners(body.greek), await example(body), forms(body), confused(body),
     body.company.length ? part("Often found near", make("ul", { class: "near" }, body.company.map((w) => near(w, make("span", { class: "label" }, `${w.verses} verses`))))) : null,
+    claims(body),
     body.root ? part("Its root, as history", make("ul", { class: "near" }, near(body.root)), make("p", { class: "label" }, body.root.note)) : null];
 }
 
 function greekParts(body) {
   return [body.hebrew.length ? part("The Hebrew it stands for", make("p", { class: "label" }, "In the old Greek translation of the Hebrew Bible."),
     make("ul", { class: "shares from-greek" }, body.hebrew.map((h) => make("li", null, make("a", { href: `?word=H${h.number}` }, hebrew(h.word), " ", make("i", null, h.sound), ` ${h.gloss}`), make("span", { class: "count" }, `${h.percent}%`), share(h.percent))))) : null,
-  part("In English", make("p", null, body.glosses.map(([g, n]) => `${g} ${number(n)}`).join(", "), "."))];
+  part("In English", make("p", null, body.glosses.map(([g, n]) => `${g} ${number(n)}`).join(", "), ".")), claims(body)];
 }
 
 export async function show({ word }) {
