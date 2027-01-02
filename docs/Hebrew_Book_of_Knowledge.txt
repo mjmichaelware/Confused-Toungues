@@ -5440,7 +5440,7 @@ NEEDS: S-007; CALLED BY: S-020 B-07
 WHY: Written and read forms differ in over a thousand places
 BUILD: Store both, marked ketiv and qere
 WATCH FOR: Counting both inflates every total
-DONE WHEN: 1,382 margin readings found, and the word total stays 305,507
+DONE WHEN: 1,260 margin readings found, and the word total stays 305,507
 #### S-010 GrammarDecoder
 PATH: src/data/grammar.py; about 140 lines; step 6
 NEEDS: S-008; CALLED BY: S-019 S-025 X-04 B-08 T-16 T-17

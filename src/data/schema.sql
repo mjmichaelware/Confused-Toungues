@@ -1,0 +1,83 @@
+-- The nine tables of the spec, and four that hold the sources beside them. Applied again, nothing changes.
+-- Foreign keys are off by default in SQLite; the opener turns them on.
+
+CREATE TABLE IF NOT EXISTS schema_meta (id INTEGER PRIMARY KEY CHECK (id = 1), number INTEGER NOT NULL);
+INSERT OR IGNORE INTO schema_meta (id, number) VALUES (1, 2);
+
+-- plane is hebrew, aramaic or greek. mark says doubtful for passages the Greek edition prints in double brackets.
+CREATE TABLE IF NOT EXISTS verse (
+  id TEXT PRIMARY KEY, place INTEGER NOT NULL, book TEXT NOT NULL, chapter INTEGER NOT NULL, number INTEGER NOT NULL,
+  plane TEXT NOT NULL, english_id TEXT NOT NULL, mark TEXT NOT NULL DEFAULT ''
+);
+
+-- One row for each written word. after is what stands between it and the next: a joining line, a bar, the end of the verse.
+CREATE TABLE IF NOT EXISTS word (
+  verse TEXT NOT NULL REFERENCES verse (id), position INTEGER NOT NULL, text TEXT NOT NULL, bare TEXT NOT NULL,
+  after TEXT NOT NULL DEFAULT ' ', sound TEXT NOT NULL DEFAULT '', lemma INTEGER, grammar TEXT NOT NULL DEFAULT '',
+  gloss TEXT NOT NULL DEFAULT '', greek_lemma INTEGER, PRIMARY KEY (verse, position)
+) WITHOUT ROWID;
+
+-- language is H for Hebrew and Aramaic numbers, G for Greek. rank and share are empty for names.
+CREATE TABLE IF NOT EXISTS lemma (
+  language TEXT NOT NULL, number INTEGER NOT NULL, form TEXT NOT NULL, sound TEXT NOT NULL DEFAULT '', gloss TEXT NOT NULL DEFAULT '',
+  count INTEGER NOT NULL DEFAULT 0, rank INTEGER, share REAL, name INTEGER NOT NULL DEFAULT 0, root INTEGER,
+  renderings TEXT NOT NULL DEFAULT '', PRIMARY KEY (language, number)
+) WITHOUT ROWID;
+
+-- The only place counts come from: one row for each number, verse, word and piece.
+CREATE TABLE IF NOT EXISTS use (
+  language TEXT NOT NULL, lemma INTEGER NOT NULL, verse TEXT NOT NULL REFERENCES verse (id), position INTEGER NOT NULL,
+  part INTEGER NOT NULL, text TEXT NOT NULL, tag TEXT NOT NULL, tongue TEXT NOT NULL,
+  PRIMARY KEY (language, lemma, verse, position, part)
+) WITHOUT ROWID;
+
+CREATE TABLE IF NOT EXISTS link (
+  verse_a TEXT NOT NULL REFERENCES verse (id), verse_b TEXT NOT NULL REFERENCES verse (id), plane TEXT NOT NULL, language TEXT NOT NULL,
+  bits REAL NOT NULL, shared TEXT NOT NULL, PRIMARY KEY (verse_a, verse_b, plane, language)
+) WITHOUT ROWID;
+
+CREATE TABLE IF NOT EXISTS contrast (
+  key TEXT PRIMARY KEY, pole_a TEXT NOT NULL, pole_b TEXT NOT NULL, mark TEXT NOT NULL, shows TEXT NOT NULL, example TEXT NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS claim (
+  key TEXT PRIMARY KEY, text TEXT NOT NULL, verses TEXT NOT NULL, words TEXT NOT NULL DEFAULT '', says TEXT NOT NULL DEFAULT '',
+  does_not TEXT NOT NULL DEFAULT '', argued TEXT NOT NULL DEFAULT '', aloud TEXT NOT NULL DEFAULT '', state TEXT NOT NULL DEFAULT 'checked'
+);
+
+-- About the learner. There is no score and no grade, and nothing here leaves the phone.
+CREATE TABLE IF NOT EXISTS met (
+  item TEXT PRIMARY KEY, first_time TEXT, last_time TEXT, times_seen INTEGER NOT NULL DEFAULT 0, next_time TEXT
+);
+
+CREATE TABLE IF NOT EXISTS event (
+  number INTEGER PRIMARY KEY, time TEXT NOT NULL, who TEXT NOT NULL, plan TEXT NOT NULL, effect TEXT, prev_hash TEXT
+);
+
+-- One row for each piece in MACULA. position is the written word it belongs to, empty where the two sources do not agree.
+CREATE TABLE IF NOT EXISTS piece (
+  verse TEXT NOT NULL REFERENCES verse (id), part INTEGER NOT NULL, position INTEGER, lemma INTEGER, text TEXT NOT NULL, sound TEXT NOT NULL,
+  gloss TEXT NOT NULL, greek TEXT NOT NULL, greek_lemma INTEGER, stem TEXT NOT NULL, tag TEXT NOT NULL, kind TEXT NOT NULL,
+  PRIMARY KEY (verse, part)
+) WITHOUT ROWID;
+
+CREATE TABLE IF NOT EXISTS margin (
+  verse TEXT NOT NULL REFERENCES verse (id), position INTEGER NOT NULL, written TEXT NOT NULL, read TEXT NOT NULL, PRIMARY KEY (verse, position)
+) WITHOUT ROWID;
+
+-- King James in English numbers, with added words in [brackets]; the Vulgate in its own numbers.
+CREATE TABLE IF NOT EXISTS version (plane TEXT NOT NULL, verse TEXT NOT NULL, text TEXT NOT NULL, PRIMARY KEY (plane, verse)) WITHOUT ROWID;
+
+-- The public cross-reference list, in English numbers.
+CREATE TABLE IF NOT EXISTS listed (
+  verse TEXT NOT NULL, first TEXT NOT NULL, last TEXT NOT NULL, votes INTEGER NOT NULL, PRIMARY KEY (verse, first, last)
+) WITHOUT ROWID;
+
+CREATE INDEX IF NOT EXISTS verse_by_english ON verse (english_id);
+CREATE INDEX IF NOT EXISTS verse_by_place ON verse (place);
+CREATE INDEX IF NOT EXISTS use_by_verse ON use (verse, position);
+CREATE INDEX IF NOT EXISTS lemma_by_rank ON lemma (rank);
+CREATE INDEX IF NOT EXISTS piece_by_lemma ON piece (lemma);
+CREATE INDEX IF NOT EXISTS piece_by_greek ON piece (greek_lemma);
+CREATE INDEX IF NOT EXISTS link_by_bits ON link (bits);
+CREATE INDEX IF NOT EXISTS link_back ON link (verse_b);

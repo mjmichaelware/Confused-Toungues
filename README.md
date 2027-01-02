@@ -5,7 +5,23 @@ A course in ancient Hebrew from the first letter, a desk reference for what peop
 - **Read it:** [`docs/Hebrew_Book_of_Knowledge.pdf`](docs/Hebrew_Book_of_Knowledge.pdf)
 - **Give it to an AI:** [`docs/Hebrew_Book_of_Knowledge.txt`](docs/Hebrew_Book_of_Knowledge.txt). Same words, plain text.
 
-The book is finished. The app is not built yet.
+The book is finished. The app is being built from it, one gate at a time. An atom counts below only when its file is here and a test names it.
+
+<!-- status: written by tools/status.py -->
+| Gate | Atoms built and tested | |
+| --- | --- | --- |
+| 1. The text stands | 26 of 26 | proved |
+| 2. One word, done right | 0 of 23 | not started |
+| 3. Answers | 0 of 20 | not started |
+| 4. Lessons | 0 of 28 | not started |
+| 5. Links | 0 of 32 | not started |
+| 6. The agent | 0 of 50 | not started |
+| 7. The land | 0 of 30 | not started |
+| 8. The door opens | 1 of 62 | started |
+| **All** | **27 of 314** | |
+<!-- end status -->
+
+**Run it:** [`INSTALL.md`](INSTALL.md) for a phone. `python3 -m src.data` builds the book, `python3 -m tests` proves it.
 
 <!-- numbers: written by tools/build_book.py -->
 **461,339 words:** 55 lessons, 355 answers, 26 laws, 314 build atoms, 800 word pages, 929 chapter pages and 1,600 verse links.
